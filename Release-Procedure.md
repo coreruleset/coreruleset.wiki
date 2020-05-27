@@ -47,6 +47,7 @@ grep -rl "OWASP ModSecurity Core Rule Set ver\.3\.0\.0" owasp-modsecurity-crs/ |
 * Write: This is the OWASP ModSecurity Core Rule Set version 3.2 RC1
 * In case of a RC, enable the 'pre-release' checkbox.
 * Press Publish on the release; GitHub will automatically create .tar.gz and .zip files of the source and add it to the release.
+* [Sign the release with the CRS PGP key](https://wiki.debian.org/Creating%20signed%20GitHub%20releases)
 
 ## New branch
 
