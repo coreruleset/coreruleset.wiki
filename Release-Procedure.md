@@ -60,6 +60,10 @@ gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
 * Create a new branch `v3.3/dev` forked off v3.2/dev. New development will continue here.
 * Change the branch to be the GitHub default branch.
 
+## Security
+
+Upgrade `SECURITY.md` with the new supported version, and remove the oldest one.
+
 ## Communication
 
 * Finish release message
