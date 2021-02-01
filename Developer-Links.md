@@ -10,3 +10,7 @@
 | fzipi         | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Afzipi) |
 | lifeforms     | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Alifeforms) |
 | theMiddleBlue | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3AtheMiddleBlue) |
+
+## Other useful links
+
+* [Merged PRs, ordered by "recently updated" desc](https://github.com/coreruleset/coreruleset/pulls?q=is%3Apr+is%3Amerged+sort%3Aupdated-desc)
