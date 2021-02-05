@@ -14,3 +14,4 @@
 ## Other useful links
 
 * [Merged PRs, ordered by "recently updated" desc](https://github.com/coreruleset/coreruleset/pulls?q=is%3Apr+is%3Amerged+sort%3Aupdated-desc)
+* [Label "Meeting Agenda"](https://github.com/coreruleset/coreruleset/labels/Meeting%20Agenda)
