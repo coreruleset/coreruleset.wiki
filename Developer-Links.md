@@ -9,6 +9,7 @@
 | franbuehler   | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Afranbuehler) |
 | fzipi         | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Afzipi) |
 | lifeforms     | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Alifeforms) |
+| spartantri    | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Aspartantri) |
 | theMiddleBlue | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3AtheMiddleBlue) |
 
 ## Other useful links
