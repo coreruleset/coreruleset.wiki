@@ -7,5 +7,6 @@ Welcome to the coreruleset wiki!
 * [[Onboarding of Developers]]
 * [[Developer Links]]
 * [[Monthly Meeting Agenda Template]]
+* [[Rule Exclusion Pkg Wishlist]]
 
 
