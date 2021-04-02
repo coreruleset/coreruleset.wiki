@@ -14,6 +14,7 @@ Items on the Agenda:  (see previous meetings decisions: [here](FIXME))
 
 * #1234 FIXME
 
+We merged FIXME PRs since the last monthly project chat.
 
 ## Open PRs
 
