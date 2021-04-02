@@ -20,7 +20,7 @@ We merged FIXME PRs since the last monthly project chat.
 
 * #1234 FIXME
 
-## Open PRs marked "work in progress" / *needs action*
+## Open PRs marked *DRAFT* or *work in progress* or *needs action*
 
 * #1234 FIXME
 
