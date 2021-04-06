@@ -31,7 +31,7 @@ Link to prefilled search query: *FIXME*
 ## Schedule
 
 | *Period*                  | *Dev-on-duty* | *Assumed duty* | *Payment* | *Remarks* |
-| ------------------------- | ------------- | -------- ----- | --------- | --------- 
+| ------------------------- | ------------- | -------------- | --------- | --------- |
 | Week 14 - 5-Apr - 11-Apr  | @franbuehler  | Launched during meeting on April 5, 22:00 CET |   |
 | Week 15 - 12-Apr - 18-Apr | @azurit       |                |           |           |
 | Week 16 - 19-Apr - 25-Apr | @dune73       |                |           |           |
