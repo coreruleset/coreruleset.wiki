@@ -38,6 +38,8 @@ Link to prefilled search query: *FIXME*
 | Week 17 - 26-Apr - 2-May  | @airween      |                |           |           |
 | Week 18 - 3-May - 9-May   | @franbuehler  |                |           |           |
 | Week 19 - 10-May - 16-May | @lifeforms    |                |           |           |
+| Week 20 - 17-May - 23-May | ...           |                |           |           |
+| Week 21 - 24-May - 30-May | ...           |                |           |           |
 
 ### Hand-over : Assumed Duty column
 
