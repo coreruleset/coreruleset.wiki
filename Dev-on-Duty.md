@@ -5,7 +5,7 @@ Dev on Duty is a program where the CRS project assigns a team member the role to
 ## Duties
 
 * Being a first responder to inquiries coming in as github issues.
-* Being a first responder to inquiries coming in via the [CRS Google Group](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project).
+* Being a first responder to inquiries coming in via the CRS Google Group.
 * Being a first responder to inquiries coming in via the #coreruleset channel on Slack.
 * Being a first responder to inquiries coming in via Stack Overflow.
 
