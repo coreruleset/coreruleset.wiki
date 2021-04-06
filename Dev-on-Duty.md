@@ -1,0 +1,44 @@
+# Dev on Duty
+
+Dev on Duty is a program where the CRS project assigns a team member the role to be a first responder for incoming new issues.
+
+## Duties
+
+* Being a first responder to inquiries coming in as github issues.
+* Being a first responder to inquiries coming in via the CRS mailinglist.
+* Being a first responder to inquiries coming in via Stack Overflow.
+
+First response means to respond within 24 hours and cover the following items:
+* Is the issue complete or do we need additional infos.
+* If there is a simple answer, then respond and close the issue (obviously closing on github)
+* If it is a real issue, then test it and confirm if possible.
+* If it is a real issue and it's on the ML or Stack Overflow, then ask the reporter to open an issue on GH. If that does not work, then open the issue yourself.
+* Tagging original authors or people where you think they can help in comments on github would be helpful.
+* If you do not see anybody jumping on the issue and you can not easily solve it, then make sure the issue is scheduled for the next issue chat.
+
+All combined: Try to think for yourself, we are not providing paid support but we try to be helpful.
+
+
+## Schedule
+
+| *Period*                  | *Dev-on-duty* | *Assumed duty* | *Payment* | *Remarks* |
+| ------------------------- | ------------- | -------- ----- | --------- | --------- 
+| Week 14 - 5-Apr - 11-Apr  | @franbuehler  | Launched during meeting on April 5, 22:00 CET |   |
+| Week 15 - 12-Apr - 18-Apr | @azurit       |                |           |           |
+| Week 16 - 19-Apr - 25-Apr | @dune73       |                |           |           |
+| Week 17 - 26-Apr - 2-May  | @airween      |                |           |           |
+| Week 18 - 3-May - 9-May   | @franbuehler  |                |           |           |
+| Week 19 - 10-May - 16-May | @lifeforms    |                |           |           |
+
+### Hand-over : Assumed Duty column
+
+We need to make sure we get the hand-over correct. 
+
+* Hand-over is organised between the previous and the new dev-on-duty. It's perfectly OK to ask if somebody could keep the duty a day longer or if you could hand over a day early (because you are on holiday or whatever. But you need to talk!)
+* The new period starts when the new dev-on-duty fills out the "assumed duty* column above. Of course this is meant to happen on the day indicated above, but you can not silently assume the new dev-on-duty has taken over without formal confirmation.
+* Please indicate the date and the rough time of the hand-over
+
+### Payment
+
+We agreed on 100 USD per week of duty. Payment will be organized by the project leads via OWASP HQ. This may take a bit of time in the beginning until the process works.
+
