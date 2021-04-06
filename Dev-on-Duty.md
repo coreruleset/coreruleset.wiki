@@ -13,7 +13,7 @@ First response means to respond within 24 hours and cover the following items:
 * Is the issue complete or do we need additional infos.
 * If there is a simple answer, then respond and close the issue (obviously closing on github)
 * If it is a real issue, then test it and confirm if possible.
-* If it is a real issue and it's on the ML, Slack or Stack Overflow, then ask the reporter to open an issue on GH. If that does not work, then open the issue yourself.
+* If it is a real issue and it's on the Google Group, Slack or Stack Overflow, then ask the reporter to open an issue on GH. If that does not work, then open the issue yourself.
 * Tagging original authors or people where you think they can help in comments on github would be helpful.
 * If you do not see anybody jumping on the issue and you can not easily solve it, then make sure the issue is scheduled for the next issue chat.
 
