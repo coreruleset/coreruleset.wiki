@@ -8,5 +8,6 @@ Welcome to the coreruleset wiki!
 * [[Developer Links]]
 * [[Monthly Meeting Agenda Template]]
 * [[Rule Exclusion Pkg Wishlist]]
+* [[Dev-on-Duty]]
 
 
