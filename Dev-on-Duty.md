@@ -5,7 +5,7 @@ Dev on Duty is a program where the CRS project assigns a team member the role to
 ## Duties
 
 * Being a first responder to inquiries coming in as github issues.
-* Being a first responder to inquiries coming in via the CRS Google Group.
+* Being a first responder to inquiries coming in via the CRS Google Group Mailinglist.
 * Being a first responder to inquiries coming in via the #coreruleset channel on Slack.
 * Being a first responder to inquiries coming in via Stack Overflow.
 
@@ -13,7 +13,7 @@ First response means to respond within 24 hours and cover the following items:
 * Is the issue complete or do we need additional infos.
 * If there is a simple answer, then respond and close the issue (obviously closing on github)
 * If it is a real issue, then test it and confirm if possible.
-* If it is a real issue and it's on the Google Group, Slack or Stack Overflow, then ask the reporter to open an issue on GH. If that does not work, then open the issue yourself.
+* If it is a real issue and it's on the Google Group Mailinglist, Slack or Stack Overflow, then ask the reporter to open an issue on GH. If that does not work, then open the issue yourself.
 * Tagging original authors or people where you think they can help in comments on github would be helpful.
 * If you do not see anybody jumping on the issue and you can not easily solve it, then make sure the issue is scheduled for the next issue chat.
 
@@ -22,10 +22,12 @@ All combined: Try to think for yourself, we are not providing paid support but w
 ## Keeping track of Stack Overflow
 
 We cover the following keywords:
+* [Core Rule Set](https://stackoverflow.com/search?tab=newest&q=%22core%20rule%20set%22)
+* [CoreRuleSet](https://stackoverflow.com/search?tab=newest&q=coreruleset)
 
-* *FIXME*
-
-Link to prefilled search query: *FIXME*
+Sometimes Core Rule Set questions are hidden in ModSecurity questions. That is why we also cover the following searches and answer them if they are Core Rule Set related:
+* [Mod Security](https://stackoverflow.com/search?tab=newest&q=%22mod%20security%22)
+* [ModSecurity](https://stackoverflow.com/search?tab=newest&q=%22modsecurity%22)
 
 
 ## Schedule
