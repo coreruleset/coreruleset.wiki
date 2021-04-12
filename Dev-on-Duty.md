@@ -22,15 +22,15 @@ All combined: Try to think for yourself, we are not providing paid support but w
 ## Keeping track of Stack Overflow
 
 We cover the following keywords:
-* [Core Rule Set](https://stackoverflow.com/search?tab=newest&q=%22core%20rule%20set%22)
-* [CoreRuleSet](https://stackoverflow.com/search?tab=newest&q=coreruleset)
+* [Core Rule Set](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22core%20rule%20set%22)
+* [CoreRuleSet](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+coreruleset)
 
 Sometimes CRS questions are hidden in ModSecurity questions. That is why we also cover the following searches and answer them if they are CRS related:
-* [Mod Security](https://stackoverflow.com/search?tab=newest&q=%22mod%20security%22)
-* [ModSecurity](https://stackoverflow.com/search?tab=newest&q=%22modsecurity%22)
+* [Mod Security](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22mod%20security%22)
+* [ModSecurity](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+modsecurity)
 
 It is also possible to search for questions created only during your duty using date filtering. Example URL for keyword _coreruleset_:  
-https://stackoverflow.com/search?tab=newest&q=created:2021-04-12..2021-04-18+coreruleset
+https://stackoverflow.com/search?tab=newest&q=created:2021-04-12..2021-04-18+is:question+coreruleset
 
 ## Schedule
 
