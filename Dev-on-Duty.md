@@ -34,7 +34,7 @@ Sometimes CRS questions are hidden in ModSecurity questions. That is why we also
 
 | *Period*                  | *Dev-on-duty* | *Assumed duty*      | *Payment*              | *Remarks* |
 | ------------------------- | ------------- | ------------------- | ---------------------- | --------- |
-| Week 14 - 5-Apr - 11-Apr  | @franbuehler  | April 5, 22:00 CET  | pending with CRS       |           |
+| Week 14 - 5-Apr - 11-Apr  | @franbuehler  | April 5, 22:00 CET  | pending with CRS       | Bit of work on #1947, #2044, #2047 |
 | Week 15 - 12-Apr - 18-Apr | @azurit       | April 12, 7:30 CET  |                        |           |
 | Week 16 - 19-Apr - 25-Apr | @dune73       |                     |                        |           |
 | Week 17 - 26-Apr - 2-May  | @airween      |                     |                        |           |
