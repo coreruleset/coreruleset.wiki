@@ -29,6 +29,8 @@ Sometimes CRS questions are hidden in ModSecurity questions. That is why we also
 * [Mod Security](https://stackoverflow.com/search?tab=newest&q=%22mod%20security%22)
 * [ModSecurity](https://stackoverflow.com/search?tab=newest&q=%22modsecurity%22)
 
+It is also possible to filter questions created only during your duty using date filtering. Example URL for keyword _coreruleset_:  
+https://stackoverflow.com/search?q=created:2021-04-12..2021-04-18+coreruleset
 
 ## Schedule
 
