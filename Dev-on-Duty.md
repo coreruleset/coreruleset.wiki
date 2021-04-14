@@ -5,7 +5,7 @@ Dev on Duty is a program where the CRS project assigns a team member the role to
 ## Duties
 
 * Being a first responder to inquiries coming in as github issues.
-* Being a first responder to inquiries coming in via the CRS Google Group Mailinglist.
+* Being a first responder to inquiries coming in via the CRS Google Group Mailing list.
 * Being a first responder to inquiries coming in via the #coreruleset channel on Slack.
 * Being a first responder to inquiries coming in via Stack Overflow.
 
@@ -18,6 +18,14 @@ First response means to respond within 24 hours and cover the following items:
 * If you do not see anybody jumping on the issue and you can not easily solve it, then make sure the issue is scheduled for the next issue chat.
 
 All combined: Try to think for yourself, we are not providing paid support but we try to be helpful. This is best effort.
+
+## First steps
+
+Before you can start your duty, you need to do following steps:
+* Sign up for [GitHub](https://github.com/join) and watch, at least, issues in [coreruleset](https://github.com/coreruleset/coreruleset) repository.
+* Create a [Google account](https://accounts.google.com/signup) and join [CRS Google Group Mailing list](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project).
+* Sign up for [OWASP on Slack](https://owasp.slack.com/signup) and join _#coreruleset_ channel.
+* Sign up for [Stack Overflow](https://stackoverflow.com/users/signup).
 
 ## Keeping track of Stack Overflow
 
