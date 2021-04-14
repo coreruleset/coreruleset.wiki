@@ -21,7 +21,7 @@ All combined: Try to think for yourself, we are not providing paid support but w
 
 ## First steps
 
-Before you can start your duty, you need to do following steps:
+Before you can start your duty for the first time, you need to do following steps:
 * Sign up for [GitHub](https://github.com/join) and watch, at least, issues in [coreruleset](https://github.com/coreruleset/coreruleset) repository.
 * Create a [Google account](https://accounts.google.com/signup) and join [CRS Google Group Mailing list](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project).
 * Sign up for [OWASP on Slack](https://owasp.slack.com/signup) and join _#coreruleset_ channel.
