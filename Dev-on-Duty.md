@@ -54,7 +54,7 @@ _Hint: Log in to bypass captcha checks._
 | Week 20 - 17-May - 23-May | @azurit       |                     |                        |           |
 | Week 21 - 24-May - 30-May | ...           |                     |                        |           |
 | Week 22 - 31-May - 6-June | @franbuehler  |                     |                        |           |
-| Week 21 - 7-June - 13-June| ...           |                     |                        |           |
+| Week 23 - 7-June - 13-June| ...           |                     |                        |           |
 
 
 ### Hand-over : Assumed Duty column
