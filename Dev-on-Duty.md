@@ -46,12 +46,12 @@ _Hint: Log in to bypass captcha checks._
 | *Period*                  | *Dev-on-duty* | *Assumed duty*      | *Payment*              | *Remarks* |
 | ------------------------- | ------------- | ------------------- | ---------------------- | --------- |
 | Week 14 - 5-Apr - 11-Apr  | @franbuehler  | April 5, 22:00 CET  | pending with CRS       | Bit of work on #1947, #2044, #2047 |
-| Week 15 - 12-Apr - 18-Apr | @azurit       | April 12, 7:30 CET  |                        |           |
+| Week 15 - 12-Apr - 18-Apr | @azurit       | April 12, 7:30 CET  |                        | GitHub: [#2054](https://github.com/coreruleset/coreruleset/issues/2054), [#2055](https://github.com/coreruleset/coreruleset/issues/2055), [#2043](https://github.com/coreruleset/coreruleset/issues/2043), [#2042](https://github.com/coreruleset/coreruleset/issues/2042) |
 | Week 16 - 19-Apr - 25-Apr | @dune73       |                     |                        |           |
 | Week 17 - 26-Apr - 2-May  | @airween      |                     |                        |           |
 | Week 18 - 3-May - 9-May   | @franbuehler  |                     |                        |           |
 | Week 19 - 10-May - 16-May | @lifeforms    |                     |                        |           |
-| Week 20 - 17-May - 23-May | ...           |                     |                        |           |
+| Week 20 - 17-May - 23-May | @azurit       |                     |                        |           |
 | Week 21 - 24-May - 30-May | ...           |                     |                        |           |
 
 ### Hand-over : Assumed Duty column
