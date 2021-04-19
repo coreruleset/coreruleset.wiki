@@ -28,9 +28,8 @@ S>            filedata = filedata.replace('# Copyright (c) 2006-2017', '# Copyri
           with open(file_name, 'w') as fil:
               fil.write(filedata)
 ```
-* Update CRS version in `crs-setup.conf.example` (tx.crs_setup_version) 
-* Update CRS version in `rules/REQUEST-901-INITIALIZATION.conf` (SecComponentSignature)
-* Update CRS version in all rules, e.g. `ver:'OWASP_CRS/3.0.0'`
+* Update CRS version to `xyz` in `crs-setup.conf.example` (tx.crs_setup_version) 
+* Update CRS version from `x.y.z-dev` to `x.y.z` in rules using [python script by airween](https://github.com/coreruleset/coreruleset/wiki/Change-version-in-CRS)
 * Update all copyright for new versions 
 
 ```
@@ -58,6 +57,8 @@ gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
 
 * Create a new branch `v3.2/master` forked off v3.2/dev. Bug fixes will go here.
 * Create a new branch `v3.3/dev` forked off v3.2/dev. New development will continue here.
+* Update CRS version to next version `xyz` (y=y+1) in `crs-setup.conf.example` (tx.crs_setup_version) 
+* Update CRS version to next version `x.y.z-dev` (y=y+1) in rules using [python script by airween](https://github.com/coreruleset/coreruleset/wiki/Change-version-in-CRS)
 * Change the branch to be the GitHub default branch.
 
 ## Security
