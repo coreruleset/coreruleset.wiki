@@ -46,7 +46,7 @@ _Hint: Log in to bypass captcha checks._
 | *Period*                  | *Dev-on-duty* | *Assumed duty*      | *Payment*              | *Remarks* |
 | ------------------------- | ------------- | ------------------- | ---------------------- | --------- |
 | Week 14 - 5-Apr - 11-Apr  | @franbuehler  | April 5, 22:00 CET  | pending with CRS       | Bit of work on #1947, #2044, #2047 |
-| Week 15 - 12-Apr - 18-Apr | @azurit       | April 12, 7:30 CET  |                        | GitHub: [#2054](https://github.com/coreruleset/coreruleset/issues/2054), [#2055](https://github.com/coreruleset/coreruleset/issues/2055), [#2043](https://github.com/coreruleset/coreruleset/issues/2043), [#2042](https://github.com/coreruleset/coreruleset/issues/2042) |
+| Week 15 - 12-Apr - 18-Apr | @azurit       | April 12, 7:30 CET  | pending with CRS       | GitHub: [#2054](https://github.com/coreruleset/coreruleset/issues/2054), [#2055](https://github.com/coreruleset/coreruleset/issues/2055), [#2043](https://github.com/coreruleset/coreruleset/issues/2043), [#2042](https://github.com/coreruleset/coreruleset/issues/2042) |
 | Week 16 - 19-Apr - 25-Apr | @dune73       | April 19, 09:00 CET |                        |           |
 | Week 17 - 26-Apr - 2-May  | @airween      |                     |                        |           |
 | Week 18 - 3-May - 9-May   | @franbuehler  |                     |                        |           |
