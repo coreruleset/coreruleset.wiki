@@ -62,7 +62,7 @@ _Hint: Log in to bypass captcha checks._
 We need to make sure we get the hand-over correct. 
 
 * Hand-over is organised between the previous and the new dev-on-duty. It's perfectly OK to ask if somebody could keep the duty a day longer or if you could hand over a day early (because you are on holiday or whatever. But you need to talk!)
-* The new period starts when the new dev-on-duty fills out the "assumed duty* column above. Of course this is meant to happen on the day indicated above, but you can not silently assume the new dev-on-duty has taken over without formal confirmation.
+* The new period starts when the new dev-on-duty fills out the "assumed duty" column above. Of course this is meant to happen on the day indicated above, but you can not silently assume the new dev-on-duty has taken over without formal confirmation.
 * Please indicate the date and the rough time of the hand-over
 
 ### Payment
