@@ -49,7 +49,7 @@ _Hint: Log in to bypass captcha checks._
 | Week 15 - 12-Apr - 18-Apr | @azurit       | April 12, 7:30 CET  | pending with CRS       | GitHub: [#2054](https://github.com/coreruleset/coreruleset/issues/2054), [#2055](https://github.com/coreruleset/coreruleset/issues/2055), [#2043](https://github.com/coreruleset/coreruleset/issues/2043), [#2042](https://github.com/coreruleset/coreruleset/issues/2042) |
 | Week 16 - 19-Apr - 25-Apr | @dune73       | April 19, 09:00 CET | pending with CRS       |  nothing new on GH, responded to a few SO queries, also old ones |
 | Week 17 - 26-Apr - 2-May  | @airween      | April 26, 7:30 CET  |                        |           |
-| Week 18 - 3-May - 9-May   | @franbuehler  |                     |                        |           |
+| Week 18 - 3-May - 9-May   | @franbuehler  | May 3, 7:45 CEST    |                        |           |
 | Week 19 - 10-May - 16-May | @lifeforms    |                     |                        |           |
 | Week 20 - 17-May - 23-May | @azurit       |                     |                        |           |
 | Week 21 - 24-May - 30-May | ...           |                     |                        |           |
