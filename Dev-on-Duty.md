@@ -36,7 +36,8 @@ We cover the following keywords:
 Sometimes CRS questions are hidden in ModSecurity questions. That is why we also cover the following searches and answer them if they are CRS related:
 * [Mod Security](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22mod%20security%22)
 * [ModSecurity](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+modsecurity)
-* [ModSecurity2](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+modsecurity2)
+* [Mod-Security](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+mod-security)
+* [Mod-Security2](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+mod-security2)
 
 It is also possible to search for questions created only during your duty using date filtering. Example search for keyword _CoreRuleSet_ is [here](https://stackoverflow.com/search?tab=newest&q=created:2021-04-12..2021-04-18+is:question+coreruleset).
 
