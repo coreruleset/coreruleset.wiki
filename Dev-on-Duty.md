@@ -7,7 +7,7 @@ Dev on Duty is a program where the CRS project assigns a team member the role to
 * Being a first responder to inquiries coming in as github issues.
 * Being a first responder to inquiries coming in via the CRS Google Group Mailing list.
 * Being a first responder to inquiries coming in via the #coreruleset channel on Slack.
-* Being a first responder to inquiries coming in via Stack Overflow: [mod-security](https://stackoverflow.com/questions/tagged/?tagnames=mod-security&sort=active) and [mod-security2](https://stackoverflow.com/questions/tagged/?tagnames=mod-security&sort=active) have RSS feeds.
+* Being a first responder to inquiries coming in via Stack Overflow: [mod-security](https://stackoverflow.com/questions/tagged/?tagnames=mod-security&sort=active) and [mod-security2](https://stackoverflow.com/questions/tagged/?tagnames=mod-security2&sort=active) have RSS feeds.
 
 First response means to respond within 24 hours and cover the following items:
 * Is the issue complete or do we need additional infos.
