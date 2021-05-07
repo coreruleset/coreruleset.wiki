@@ -9,5 +9,5 @@ Welcome to the coreruleset wiki!
 * [[Monthly Meeting Agenda Template]]
 * [[Rule Exclusion Pkg Wishlist]]
 * [[Dev-on-Duty]]
-
+* [[New plugin creation and integration]]
 
