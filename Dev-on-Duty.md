@@ -47,20 +47,21 @@ _Hint: Log in to bypass captcha checks._
 
 | *Period*                  | *Dev-on-duty* | *Assumed duty*      | *Payment*              | *Remarks* |
 | ------------------------- | ------------- | ------------------- | ---------------------- | --------- |
-| Week 14 - 5-Apr - 11-Apr  | @franbuehler  | April 5, 22:00 CET  | pending with CRS       | Bit of work on #1947, #2044, #2047 |
+| Week 14 - 5-Apr - 11-Apr  | @franbuehler  | April 5, 22:00 CET  | pending with CRS       | Bit of work on GitHub [#1947](https://github.com/coreruleset/coreruleset/issues/1947), [#2044](https://github.com/coreruleset/coreruleset/issues/2044), [#2047](https://github.com/coreruleset/coreruleset/issues/2047) |
 | Week 15 - 12-Apr - 18-Apr | @azurit       | April 12, 7:30 CET  | pending with CRS       | GitHub: [#2054](https://github.com/coreruleset/coreruleset/issues/2054), [#2055](https://github.com/coreruleset/coreruleset/issues/2055), [#2043](https://github.com/coreruleset/coreruleset/issues/2043), [#2042](https://github.com/coreruleset/coreruleset/issues/2042) |
 | Week 16 - 19-Apr - 25-Apr | @dune73       | April 19, 09:00 CET | pending with CRS       |  nothing new on GH, responded to a few SO queries, also old ones |
 | Week 17 - 26-Apr - 2-May  | @airween      | April 26, 7:30 CET  | pending with CRS       | Two issues on GH ([#2060](https://github.com/coreruleset/coreruleset/issues/2060), [#2062](https://github.com/coreruleset/coreruleset/issues/2062)), nothing on ML, responded 8 SO questions |
-| Week 18 - 3-May - 9-May   | @franbuehler  | May 3, 7:45 CEST    |                        | [GitHub #2064](https://github.com/coreruleset/coreruleset/issues/2064), [SO DoS](https://stackoverflow.com/questions/67371985/modsecurity-block-simultaneous-requests-to-multiple-sites/67390776#67390776), [SO ARGS](https://stackoverflow.com/questions/67394769/how-to-request-uri-args-or-params-dynamic-in-modsecurity/67395300#67395300), [SO franbuehler image](https://stackoverflow.com/questions/64777081/mod-security-paranoia-level-not-taking-in-k8s-implementation/67390820#67390820), [SO ModSec/CRS/NGINX](https://stackoverflow.com/questions/67382888/what-is-the-best-approach-to-implement-waf-on-kong-ingress-controller-like-mod/67400752#67400752), [SO ModSec NGINX Windows](https://stackoverflow.com/questions/67438583/can-modsecurity-be-installed-on-nginx-for-windows/67445904#67445904)          |
+| Week 18 - 3-May - 9-May   | @franbuehler  | May 3, 7:45 CEST    |                        | GitHub: [#2064](https://github.com/coreruleset/coreruleset/issues/2064), SO: [DoS](https://stackoverflow.com/questions/67371985/modsecurity-block-simultaneous-requests-to-multiple-sites/67390776#67390776), SO: [Dynamic ARGS](https://stackoverflow.com/questions/67394769/how-to-request-uri-args-or-params-dynamic-in-modsecurity/67395300#67395300), SO: [franbuehler image](https://stackoverflow.com/questions/64777081/mod-security-paranoia-level-not-taking-in-k8s-implementation/67390820#67390820), SO: [ModSec/CRS/NGINX Kong Ingress](https://stackoverflow.com/questions/67382888/what-is-the-best-approach-to-implement-waf-on-kong-ingress-controller-like-mod/67400752#67400752), SO: [ModSec NGINX Windows](https://stackoverflow.com/questions/67438583/can-modsecurity-be-installed-on-nginx-for-windows/67445904#67445904)          |
 | Week 19 - 10-May - 16-May | @lifeforms    |                     |                        |           |
 | Week 20 - 17-May - 23-May | @azurit       |                     |                        |           |
 | Week 21 - 24-May - 30-May | @airween      |                     |                        |           |
-| Week 22 - 31-May - 6-June | @franbuehler  |                     |                        |           |
-| Week 23 - 14-Jun - 20-Jun | ...           |                     |                        |           |
-| Week 24 - 21-Jun - 27-Jun | ...           |                     |                        |           |
-| Week 25 - 28-Jun - 4-Jun  | ...           |                     |                        |           |
-| Week 26 - 5-Jul - 11-Jun  | ...           |                     |                        |           |
-| Week 27 - 12-Jul - 19-Jun | ...           |                     |                        |           |
+| Week 22 - 31-May - 6-Jun  | @franbuehler  |                     |                        |           |
+| Week 23 - 7-Jun - 13-Jun  | ...           |                     |                        |           |
+| Week 24 - 14-Jun - 20-Jun | ...           |                     |                        |           |
+| Week 25 - 21-Jun - 27-Jun | @franbuehler  |                     |                        |           |
+| Week 26 - 28-Jun - 4-Jul  | ...           |                     |                        |           |
+| Week 27 - 5-Jul - 11-Jul  | ...           |                     |                        |           |
+| Week 28 - 12-Jul - 18-Jul | ...           |                     |                        |           |
 
 
 ### Hand-over : Assumed Duty column
