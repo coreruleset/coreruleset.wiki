@@ -62,6 +62,8 @@ _Hint: Log in to bypass captcha checks._
 | Week 26 - 28-Jun - 4-Jul  | ...           |                     |                        |           |
 | Week 27 - 5-Jul - 11-Jul  | ...           |                     |                        |           |
 | Week 28 - 12-Jul - 18-Jul | ...           |                     |                        |           |
+| Week 29 - 19-Jul - 25-Jul | ...           |                     |                        |           |
+| Week 30 - 26-Jul - 1-Aug  | ...           |                     |                        |           |
 
 
 ### Hand-over : Assumed Duty column
