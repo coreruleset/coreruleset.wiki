@@ -1,9 +1,10 @@
 This page is supposed to summarise steps needed to create and integrate a new plugin.
 
 1. Author of the plugin needs to register it in [plugin-registry](https://github.com/coreruleset/plugin-registry) repository by doing a pull request.
-2. Someone with sufficiet permissions (probably dune73 or lifeforms) will create a new repository and give full access to it to the author of the new plugin.
-3. Author of the new plugin can start development (see notes below).
-4. After the plugin is complete and review is done, pull reguest from the first step will be merged.
+2. Author of the plugin needs to open a new issue in [coreruleset](https://github.com/coreruleset/coreruleset) repository with a link to pull request from step 1 and complete description of a new plugin for review purposes. Review will be done on the next issue meeting.
+3. Someone with sufficiet permissions (probably dune73 or lifeforms) will create a new repository and give full access to it to the author of the new plugin.
+4. Author of the new plugin can start development (see notes below).
+5. After the plugin is complete and review is done, pull reguest from the first step will be merged.
 
 
 
