@@ -56,7 +56,7 @@ _Hint: Log in to bypass captcha checks._
 | Week 20 - 17-May - 23-May | @azurit       |  May 17, 7:00 CEST  |                        |           |
 | Week 21 - 24-May - 30-May | @airween      |                     |                        |           |
 | Week 22 - 31-May - 6-Jun  | @franbuehler  |                     |                        |           |
-| Week 23 - 7-Jun - 13-Jun  | ...           |                     |                        |           |
+| Week 23 - 7-Jun - 13-Jun  | @fzipi        |                     |                        |           |
 | Week 24 - 14-Jun - 20-Jun | @dune73       |                     |                        |           |
 | Week 25 - 21-Jun - 27-Jun | @franbuehler  |                     |                        |           |
 | Week 26 - 28-Jun - 4-Jul  | ...           |                     |                        |           |
