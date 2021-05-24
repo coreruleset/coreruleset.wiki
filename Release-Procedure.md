@@ -29,11 +29,11 @@ S>            filedata = filedata.replace('# Copyright (c) 2006-2017', '# Copyri
               fil.write(filedata)
 ```
 * Update CRS version to `xyz` in `crs-setup.conf.example` (tx.crs_setup_version) 
-* Update CRS version from `x.y.z-dev` to `x.y.z` in rules using [python script by airween](https://github.com/coreruleset/coreruleset/wiki/Change-version-in-CRS)
-* Update all copyright for new versions 
-
+* Update CRS version in rules and comments from `x.y.z-dev` to `x.y.z` using [python script by airween](https://github.com/coreruleset/coreruleset/tree/v3.4/dev/util/change-version)
 ```
-grep -rl "OWASP ModSecurity Core Rule Set ver\.3\.0\.0" owasp-modsecurity-crs/ | xargs sed -i s@"OWASP ModSecurity Core Rule Set ver\.3\.0\.0"@"OWASP ModSecurity Core Rule Set ver\.3\.0\.2"@g
+python3 -m pip install --user --upgrade msc_pyparser
+cd util/change-version
+./change-version.py "../../rules/*.conf" ../../rules/ "OWASP_CRS/3.4.0" "3.4.0"
 ```
 
 * Run tests. Make sure that a vanilla request does not trigger any rules due to messup (problem with 3.0.1 release)
@@ -58,7 +58,12 @@ gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
 * Create a new branch `v3.2/master` forked off v3.2/dev. Bug fixes will go here.
 * Create a new branch `v3.3/dev` forked off v3.2/dev. New development will continue here.
 * Update CRS version to next version `xyz` (y=y+1) in `crs-setup.conf.example` (tx.crs_setup_version) 
-* Update CRS version to next version `x.y.z-dev` (y=y+1) in rules using [python script by airween](https://github.com/coreruleset/coreruleset/wiki/Change-version-in-CRS)
+* Update CRS version to next version `x.y.z-dev` (y=y+1) in rules using [python script by airween](https://github.com/coreruleset/coreruleset/tree/v3.4/dev/util/change-version)
+```
+python3 -m pip install --user --upgrade msc_pyparser
+cd util/change-version
+./change-version.py "../../rules/*.conf" ../../rules/ "OWASP_CRS/3.4.0-dev" "3.4.0-dev"
+```
 * Change the branch to be the GitHub default branch.
 
 ## Security
