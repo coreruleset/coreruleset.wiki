@@ -64,7 +64,7 @@ python3 -m pip install --user --upgrade msc_pyparser
 cd util/change-version
 ./change-version.py "../../rules/*.conf" ../../rules/ "OWASP_CRS/3.4.0-dev" "3.4.0-dev"
 ```
-* Change the branch to be the GitHub default branch.
+* In [GitHub branches settings](https://github.com/coreruleset/coreruleset/settings/branches), set the new branch as the default branch.
 
 ## Security
 
