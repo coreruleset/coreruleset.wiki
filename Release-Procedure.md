@@ -34,6 +34,8 @@ S>            filedata = filedata.replace('# Copyright (c) 2006-2017', '# Copyri
 python3 -m pip install --user --upgrade msc_pyparser
 cd util/change-version
 ./change-version.py "../../rules/*.conf" ../../rules/ "OWASP_CRS/3.4.0" "3.4.0"
+./change-version.py "../../rules/*.conf.example" ../../rules/ "OWASP_CRS/3.4.0" "3.4.0"
+./change-version.py "../../crs-setup.conf.example" ../../ "OWASP_CRS/3.4.0" "3.4.0"
 ```
 
 * Run tests. Make sure that a vanilla request does not trigger any rules due to messup (problem with 3.0.1 release)
@@ -63,6 +65,8 @@ gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
 python3 -m pip install --user --upgrade msc_pyparser
 cd util/change-version
 ./change-version.py "../../rules/*.conf" ../../rules/ "OWASP_CRS/3.4.0-dev" "3.4.0-dev"
+./change-version.py "../../rules/*.conf.example" ../../rules/ "OWASP_CRS/3.4.0-dev" "3.4.0-dev"
+./change-version.py "../../crs-setup.conf.example" ../../ "OWASP_CRS/3.4.0-dev" "3.4.0-dev"
 ```
 * In [GitHub branches settings](https://github.com/coreruleset/coreruleset/settings/branches), set the new branch as the default branch.
 
