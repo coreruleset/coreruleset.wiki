@@ -131,7 +131,7 @@ That's it!
 
 ⚠️ If your test is not matching, you can take a peek at the `modsec_audit.log` file, using: `sudo tail -200 tests/logs/modsec2-apache/modsec_audit.log`
 
-🔧 If you need to write a test that is not text only, we prefer using `encoded_request` in the test, using base64 encoding
+🔧 If you need to write a test that cannot be written using text (e.g. binary content), we prefer using `encoded_request` in the test, using base64 encoding
 
 ## Summary
 
