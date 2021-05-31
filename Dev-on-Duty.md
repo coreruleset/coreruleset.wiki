@@ -36,8 +36,8 @@ We cover the following keywords:
 Sometimes CRS questions are hidden in ModSecurity questions. That is why we also cover the following searches and answer them if they are CRS related:
 * [Mod Security](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22mod%20security%22)
 * [ModSecurity](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+modsecurity)
-* [Mod-Security](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+mod-security)
-* [Mod-Security2](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+mod-security2)
+* [Mod-Security](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22mod-security%22)
+* [Mod-Security2](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22mod-security2%22)
 
 It is also possible to search for questions created only during your duty using date filtering. Example search for keyword _CoreRuleSet_ is [here](https://stackoverflow.com/search?tab=newest&q=created:2021-04-12..2021-04-18+is:question+coreruleset).
 
@@ -54,13 +54,13 @@ _Hint: Log in to bypass captcha checks._
 | Week 18 - 3-May - 9-May   | @franbuehler  | May 3, 7:45 CEST    | pending with CRS       | GitHub: [#2064](https://github.com/coreruleset/coreruleset/issues/2064),  <br/>SO: [DoS](https://stackoverflow.com/questions/67371985/modsecurity-block-simultaneous-requests-to-multiple-sites/67390776#67390776),  <br/> SO: [Dynamic ARGS](https://stackoverflow.com/questions/67394769/how-to-request-uri-args-or-params-dynamic-in-modsecurity/67395300#67395300),  <br/> SO: [franbuehler image](https://stackoverflow.com/questions/64777081/mod-security-paranoia-level-not-taking-in-k8s-implementation/67390820#67390820),  <br/> SO: [ModSec/CRS/NGINX Kong Ingress](https://stackoverflow.com/questions/67382888/what-is-the-best-approach-to-implement-waf-on-kong-ingress-controller-like-mod/67400752#67400752),  <br/> SO: [ModSec NGINX Windows](https://stackoverflow.com/questions/67438583/can-modsecurity-be-installed-on-nginx-for-windows/67445904#67445904), <br/> SO not responded: [syslog-ng related](https://stackoverflow.com/questions/67363791/syslog-ng-read-and-delete-wildcard-file-option?r=SearchResults)     |
 | Week 19 - 10-May - 16-May | @lifeforms    |  May 10, 10:15 CEST | pending with CRS       |           |
 | Week 20 - 17-May - 23-May | @azurit       |  May 17, 7:00 CEST  |                        | GH: [2091](https://github.com/coreruleset/coreruleset/issues/2091), [#2093](https://github.com/coreruleset/coreruleset/issues/2093), [#2089](https://github.com/coreruleset/coreruleset/issues/2089), [#2079](https://github.com/coreruleset/coreruleset/issues/2079), [#2076](https://github.com/coreruleset/coreruleset/issues/2076), [#2075](https://github.com/coreruleset/coreruleset/issues/2075) |
-| Week 21 - 24-May - 30-May | @airween      |  May 24, 08:15 CEST |                        |           |
+| Week 21 - 24-May - 30-May | @airween      |  May 24, 08:15 CEST | pending with CRS       | GH: [2105](https://github.com/coreruleset/coreruleset/issues/2105), [2108](https://github.com/coreruleset/coreruleset/issues/2108), 4 issues on SO: [#1](https://stackoverflow.com/questions/67496856/modsecurity-count-the-number-of-hosts-accessed-by-an-ip), [#2](https://stackoverflow.com/questions/67481330/modsecurity-block-invalid-host-referer), [#3](https://stackoverflow.com/questions/41917062/mod-security-owasp-with-spring-boot), [#4](https://stackoverflow.com/questions/66343494/weird-behavior-of-apache2-modsecurity2)  |
 | Week 22 - 31-May - 6-Jun  | @franbuehler  |                     |                        |           |
 | Week 23 - 7-Jun - 13-Jun  | @fzipi        |                     |                        |           |
 | Week 24 - 14-Jun - 20-Jun | @dune73       |                     |                        |           |
 | Week 25 - 21-Jun - 27-Jun | @franbuehler  |                     |                        |           |
 | Week 26 - 28-Jun - 4-Jul  | @azurit       |                     |                        |           |
-| Week 27 - 5-Jul - 11-Jul  | ...           |                     |                        |           |
+| Week 27 - 5-Jul - 11-Jul  | @airween      |                     |                        |           |
 | Week 28 - 12-Jul - 18-Jul | ...           |                     |                        |           |
 | Week 29 - 19-Jul - 25-Jul | ...           |                     |                        |           |
 | Week 30 - 26-Jul - 1-Aug  | ...           |                     |                        |           |
