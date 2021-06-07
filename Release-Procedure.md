@@ -68,7 +68,7 @@ cd util/change-version
 ./change-version.py "../../rules/*.conf.example" ../../rules/ "OWASP_CRS/3.4.0-dev" "3.4.0-dev"
 ./change-version.py "../../crs-setup.conf.example" ../../ "OWASP_CRS/3.4.0-dev" "3.4.0-dev"
 ```
-* In [GitHub branches settings](https://github.com/coreruleset/coreruleset/settings/branches), set the new branch as the default branch.
+* In [GitHub branches settings](https://github.com/coreruleset/coreruleset/settings/branches), set the new dev branch as the default branch.
 
 ## Security
 
