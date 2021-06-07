@@ -39,6 +39,10 @@ Sometimes CRS questions are hidden in ModSecurity questions. That is why we also
 * [Mod-Security](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22mod-security%22)
 * [Mod-Security2](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22mod-security2%22)
 
+and https://security.stackexchange.com tags:
+* [OWASP](https://security.stackexchange.com/questions/tagged/owasp)
+* [mod-security](https://security.stackexchange.com/questions/tagged/mod-security)
+
 It is also possible to search for questions created only during your duty using date filtering. Example search for keyword _CoreRuleSet_ is [here](https://stackoverflow.com/search?tab=newest&q=created:2021-04-12..2021-04-18+is:question+coreruleset).
 
 _Hint: Log in to bypass captcha checks._
