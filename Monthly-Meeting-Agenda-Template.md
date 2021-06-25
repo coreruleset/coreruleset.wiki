@@ -12,17 +12,17 @@ Items on the Agenda:  (see previous meetings decisions: [here](FIXME))
 
 ### PRs that have been merged since the last meeting
 
-* #1234 FIXME
+* #0000 FIXME
 
 We merged FIXME PRs since the last monthly project chat.
 
 ## Open PRs
 
-* #1234 FIXME
+* #0000 FIXME
 
 ## Open PRs marked *DRAFT* or *work in progress* or *needs action*
 
-* #1234 FIXME
+* #0000 FIXME
 
 
 ## Other items
@@ -33,7 +33,7 @@ We merged FIXME PRs since the last monthly project chat.
 
 ### Status of issues covered last month
 
-* #1234 FIXME
+* #0000 FIXME
 
 **Stats**
 
@@ -46,7 +46,7 @@ We merged FIXME PRs since the last monthly project chat.
 
 We generally cover 10 issues per month in a separate issue meeting. Add them as you see fit.
 
-* Issue slot 1: #1234 FIXME
+* Issue slot 1: #0000 FIXME
 * Issue slot 2: 
 * Issue slot 3: 
 * Issue slot 4: 
