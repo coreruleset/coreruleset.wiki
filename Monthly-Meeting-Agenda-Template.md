@@ -31,9 +31,22 @@ We merged FIXME PRs since the last monthly project chat.
 
 ## Open Issues - Separate Issues Meeting (Monday, FIXME)
 
+### Status of issues covered last month
+
+* #1234 FIXME
+
+**Stats**
+
+* Covered in chat: FIXME
+* Closed: FIXME
+* Pending: FIXME (re-scheduled ???)
+
+
+### This month's issues
+
 We generally cover 10 issues per month in a separate issue meeting. Add them as you see fit.
 
-* Issue slot 1: #1234
+* Issue slot 1: #1234 FIXME
 * Issue slot 2: 
 * Issue slot 3: 
 * Issue slot 4: 
@@ -43,6 +56,7 @@ We generally cover 10 issues per month in a separate issue meeting. Add them as 
 * Issue slot 8: 
 * Issue slot 9: 
 * Issue slot 10: 
+
 
 ## How to get to our slack and join the meeting?
 
