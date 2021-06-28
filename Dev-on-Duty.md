@@ -64,10 +64,10 @@ _Hint: Log in to bypass captcha checks._
 | Week 24 - 14-Jun - 20-Jun | @dune73       | Jun 14, 08:00 CEST |                        | SO: [auditlog on NGINX](https://stackoverflow.com/questions/67985987/cant-send-auditlog-with-modsecurity-with-custom-error-pages/68035305#68035305), SO: [Rewrite ModSec in Spring](https://stackoverflow.com/questions/67935990/to-realize-modsecurity-same-processing-on-spring-cloud-gateway), GH: [Issue 2133](https://github.com/coreruleset/coreruleset/issues/2133) (a wee bit late, though) |
 | Week 25 - 21-Jun - 27-Jun | @franbuehler  | Jun 21, 08:00 CEST |                        | SSE: [FP Wordpress](https://security.stackexchange.com/questions/251556/modsecurity-owasp-crs-3-3-0-false-positives-on-a-wordpress-site), GitHub Docker: [#74](https://github.com/coreruleset/modsecurity-docker/pull/74), GitHub: [#2139](https://github.com/coreruleset/coreruleset/issues/2139), created [#2135](https://github.com/coreruleset/coreruleset/issues/2135)        |
 | Week 26 - 28-Jun - 4-Jul  | @azurit       | Jun 28, 06:45 CEST |                        |           |
-| Week 27 - 5-Jul - 11-Jul  | @airween      |                     |                        |           |
-| Week 28 - 12-Jul - 18-Jul | ...           |                     |                        |           |
-| Week 29 - 19-Jul - 25-Jul | ...           |                     |                        |           |
-| Week 30 - 26-Jul - 1-Aug  | ...           |                     |                        |           |
+| Week 27 - 5-Jul - 11-Jul  | @airween      |                    |                        |           |
+| Week 28 - 12-Jul - 18-Jul | ...           |                    |                        |           |
+| Week 29 - 19-Jul - 25-Jul | ...           |                    |                        |           |
+| Week 30 - 26-Jul - 1-Aug  | @azurit       |                    |                        |           |
 
 
 ### Hand-over : Assumed Duty column
