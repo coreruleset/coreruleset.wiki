@@ -1,5 +1,9 @@
 # Step by Step Guide Through CRS release
 
+## Doing fixes which are backported
+
+Ensure that you make the releases in order from _oldest version_ to _newest version_. Then, the newest version will be shown by GitHub as the "latest release" on the repository page.
+
 ## Preparation
 
 * Update `CHANGES` file
