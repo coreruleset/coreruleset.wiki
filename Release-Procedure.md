@@ -82,11 +82,11 @@ Upgrade `SECURITY.md` with the new supported version, and remove the oldest one.
 
 * Finish release message
 * Post to OWASP slack channel
-* Send release message to crs mailinglist - modsecurity-core-rule-set-project@owasp.org
-* Crosspost release message to modsec mailinglist - mod-security-users@lists.sourceforge.net
 * Update CRS homepage with new version and release date
 * Update CRS installation page (versions, zip, tar.gz, SHA sums, CHANGES, INSTALL, KNOWN_BUGS)
 * Publish blog post on CRS site
+* Send release message to crs mailinglist - modsecurity-core-rule-set-project@owasp.org
+* Crosspost release message to modsec mailinglist - mod-security-users@lists.sourceforge.net
 * Announce blog post on twitter with CoreRuleSet twitter account
 * Ask Trustwave to tweet about release with ModSecurity twitter account
 * Make sure release is mentioned in monthly OWASP connector
