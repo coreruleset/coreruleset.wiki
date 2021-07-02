@@ -21,14 +21,14 @@ Dev on Duty is a program where the CRS project assigns a team member the role to
 | Week 25 - 21-Jun - 27-Jun | @franbuehler  | Jun 21, 08:00 CEST | pending with CRS       | SSE: [FP Wordpress](https://security.stackexchange.com/questions/251556/modsecurity-owasp-crs-3-3-0-false-positives-on-a-wordpress-site), GitHub Docker: [#74](https://github.com/coreruleset/modsecurity-docker/pull/74), GitHub: [#2139](https://github.com/coreruleset/coreruleset/issues/2139), created [#2135](https://github.com/coreruleset/coreruleset/issues/2135)        |
 | Week 26 - 28-Jun - 4-Jul  | @azurit       | Jun 28, 06:45 CEST | pending with CRS       |           |
 | Week 27 - 5-Jul - 11-Jul  | @airween      |                    |                        |           |
-| Week 28 - 12-Jul - 18-Jul | ...           |                    |                        |           |
+| Week 28 - 12-Jul - 18-Jul | @fzipi          |                    |                        |           |
 | Week 29 - 19-Jul - 25-Jul | ...           |                    |                        |           |
 | Week 30 - 26-Jul - 1-Aug  | @azurit       |                    |                        |           |
 | Week 31 - 2-Aug - 8-Aug   | @airween      |                    |                        |           |
 | Week 32 - 9-Aug - 15-Aug  | ...           |                    |                        |           |
 | Week 33 - 16-Aug - 22-Aug | ...           |                    |                        |           |
 | Week 34 - 23-Aug - 29-Aug | ...           |                    |                        |           |
-| Week 35 - 30-Aug - 5-Sep  | ...           |                    |                        |           |
+| Week 35 - 30-Aug - 5-Sep  | @fzipi           |                    |                        |           |
 | Week 36 - 6-Sep - 12-Sep  | ...           |                    |                        |           |
 
 
