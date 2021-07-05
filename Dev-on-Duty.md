@@ -26,7 +26,7 @@ Dev on Duty is a program where the CRS project assigns a team member the role to
 | Week 30 - 26-Jul - 1-Aug  | @azurit       |                    |                        |           |
 | Week 31 - 2-Aug - 8-Aug   | @airween      |                    |                        |           |
 | Week 32 - 9-Aug - 15-Aug  | ...           |                    |                        |           |
-| Week 33 - 16-Aug - 22-Aug | ...           |                    |                        |           |
+| Week 33 - 16-Aug - 22-Aug | @franbuehler  |                    |                        |           |
 | Week 34 - 23-Aug - 29-Aug | ...           |                    |                        |           |
 | Week 35 - 30-Aug - 5-Sep  | @fzipi           |                    |                        |           |
 | Week 36 - 6-Sep - 12-Sep  | ...           |                    |                        |           |
