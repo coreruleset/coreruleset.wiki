@@ -1,6 +1,4 @@
-# Dev on Duty
-
-Dev on Duty is a program where the CRS project assigns a team member the role to be a first responder for incoming new issues.
+*Dev on Duty* is a program where the CRS project assigns a team member the role to be a first responder for incoming new issues.
 
 
 ## Schedule
