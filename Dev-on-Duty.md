@@ -19,7 +19,7 @@
 | Week 25 - 21-Jun - 27-Jun | @franbuehler  | Jun 21, 08:00 CEST | pending with CRS       | SSE: [FP Wordpress](https://security.stackexchange.com/questions/251556/modsecurity-owasp-crs-3-3-0-false-positives-on-a-wordpress-site), GitHub Docker: [#74](https://github.com/coreruleset/modsecurity-docker/pull/74), GitHub: [#2139](https://github.com/coreruleset/coreruleset/issues/2139), created [#2135](https://github.com/coreruleset/coreruleset/issues/2135)        |
 | Week 26 - 28-Jun - 4-Jul  | @azurit       | Jun 28, 06:45 CEST | pending with CRS       | GH: [#2142](https://github.com/coreruleset/coreruleset/issues/2142)<br/>SO: [#1](https://stackoverflow.com/questions/68185842/could-not-block-ip-address-of-brute-force-attack-using-modsecurity-core-rule-s), [#2](https://stackoverflow.com/questions/68192148/ngnix-ingress-controller-modsecurity-owasp-ruleset-high-latency-response), [#3](https://stackoverflow.com/questions/68175408/modsecurity-block-request-uri-but-return-code-200) |
 | Week 27 - 5-Jul - 11-Jul  | @airween      | Jul 05, 07:15 CEST |                        |           |
-| Week 28 - 12-Jul - 18-Jul | @fzipi          |                    |                        |           |
+| Week 28 - 12-Jul - 18-Jul | @fzipi          |  Jul 12, 15:00 CEST                  |                        |           |
 | Week 29 - 19-Jul - 25-Jul | ...           |                    |                        |           |
 | Week 30 - 26-Jul - 1-Aug  | @azurit       |                    |                        |           |
 | Week 31 - 2-Aug - 8-Aug   | @airween      |                    |                        |           |
