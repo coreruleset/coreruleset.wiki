@@ -18,7 +18,7 @@
 | Week 24 - 14-Jun - 20-Jun | @dune73       | Jun 14, 08:00 CEST | pending with CRS       | SO: [auditlog on NGINX](https://stackoverflow.com/questions/67985987/cant-send-auditlog-with-modsecurity-with-custom-error-pages/68035305#68035305), SO: [Rewrite ModSec in Spring](https://stackoverflow.com/questions/67935990/to-realize-modsecurity-same-processing-on-spring-cloud-gateway), GH: [Issue 2133](https://github.com/coreruleset/coreruleset/issues/2133) (a wee bit late, though) |
 | Week 25 - 21-Jun - 27-Jun | @franbuehler  | Jun 21, 08:00 CEST | pending with CRS       | SSE: [FP Wordpress](https://security.stackexchange.com/questions/251556/modsecurity-owasp-crs-3-3-0-false-positives-on-a-wordpress-site), GitHub Docker: [#74](https://github.com/coreruleset/modsecurity-docker/pull/74), GitHub: [#2139](https://github.com/coreruleset/coreruleset/issues/2139), created [#2135](https://github.com/coreruleset/coreruleset/issues/2135)        |
 | Week 26 - 28-Jun - 4-Jul  | @azurit       | Jun 28, 06:45 CEST | pending with CRS       | GH: [#2142](https://github.com/coreruleset/coreruleset/issues/2142)<br/>SO: [#1](https://stackoverflow.com/questions/68185842/could-not-block-ip-address-of-brute-force-attack-using-modsecurity-core-rule-s), [#2](https://stackoverflow.com/questions/68192148/ngnix-ingress-controller-modsecurity-owasp-ruleset-high-latency-response), [#3](https://stackoverflow.com/questions/68175408/modsecurity-block-request-uri-but-return-code-200) |
-| Week 27 - 5-Jul - 11-Jul  | @airween      | Jul 05, 07:15 CEST | pending with CRS       | GH: [#2150](https://github.com/coreruleset/coreruleset/issues/2150)<br />SO: [#1](https://security.stackexchange.com/questions/252081/prevent-url-encoding-on-form-submit/252107)<br /> [#2](https://stackoverflow.com/questions/68298543/selenium-crawling-http-error-403-modsecurity-action-when-using-wget)<br /> [#3](https://stackoverflow.com/questions/68320724/modsecurity-and-northwind/68321213)<br /> [#4](https://stackoverflow.com/questions/68322586/is-thre-an-any-function-in-modsecurity-to-set-relevant-parameters-regular-expres/68325936)<br />     |
+| Week 27 - 5-Jul - 11-Jul  | @airween      | Jul 05, 07:15 CEST | pending with CRS       | GH: [#2150](https://github.com/coreruleset/coreruleset/issues/2150)<br />SO: [#1](https://security.stackexchange.com/questions/252081/prevent-url-encoding-on-form-submit/252107),  [#2](https://stackoverflow.com/questions/68298543/selenium-crawling-http-error-403-modsecurity-action-when-using-wget), [#3](https://stackoverflow.com/questions/68320724/modsecurity-and-northwind/68321213), [#4](https://stackoverflow.com/questions/68322586/is-thre-an-any-function-in-modsecurity-to-set-relevant-parameters-regular-expres/68325936)     |
 | Week 28 - 12-Jul - 18-Jul | @fzipi          |  Jul 12, 15:00 CEST                  |                        |           |
 | Week 29 - 19-Jul - 25-Jul | ...           |                    |                        |           |
 | Week 30 - 26-Jul - 1-Aug  | @azurit       |                    |                        |           |
@@ -26,8 +26,8 @@
 | Week 32 - 9-Aug - 15-Aug  | ...           |                    |                        |           |
 | Week 33 - 16-Aug - 22-Aug | @franbuehler  |                    |                        |           |
 | Week 34 - 23-Aug - 29-Aug | ...           |                    |                        |           |
-| Week 35 - 30-Aug - 5-Sep  | @fzipi           |                    |                        |           |
-| Week 36 - 6-Sep - 12-Sep  | ...           |                    |                        |           |
+| Week 35 - 30-Aug - 5-Sep  | @fzipi        |                    |                        |           |
+| Week 36 - 6-Sep - 12-Sep  | @airween      |                    |                        |           |
 
 
 ## Duties
