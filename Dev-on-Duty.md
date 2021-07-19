@@ -23,7 +23,7 @@
 | Week 29 - 19-Jul - 25-Jul | @azurit       | Jul 19, 08:12 CEST |                        |           |
 | Week 30 - 26-Jul - 1-Aug  | @dune73       |                    |                        |           |
 | Week 31 - 2-Aug - 8-Aug   | @airween      |                    |                        |           |
-| Week 32 - 9-Aug - 15-Aug  | ...           |                    |                        |           |
+| Week 32 - 9-Aug - 15-Aug  | @azurit       |                    |                        |           |
 | Week 33 - 16-Aug - 22-Aug | @franbuehler  |                    |                        |           |
 | Week 34 - 23-Aug - 29-Aug | ...           |                    |                        |           |
 | Week 35 - 30-Aug - 5-Sep  | @fzipi        |                    |                        |           |
