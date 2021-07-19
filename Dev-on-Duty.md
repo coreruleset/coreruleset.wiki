@@ -21,7 +21,7 @@
 | Week 27 - 5-Jul - 11-Jul  | @airween      | Jul 05, 07:15 CEST | pending with CRS       | GH: [#2150](https://github.com/coreruleset/coreruleset/issues/2150)<br />SO: [#1](https://security.stackexchange.com/questions/252081/prevent-url-encoding-on-form-submit/252107),  [#2](https://stackoverflow.com/questions/68298543/selenium-crawling-http-error-403-modsecurity-action-when-using-wget), [#3](https://stackoverflow.com/questions/68320724/modsecurity-and-northwind/68321213), [#4](https://stackoverflow.com/questions/68322586/is-thre-an-any-function-in-modsecurity-to-set-relevant-parameters-regular-expres/68325936)     |
 | Week 28 - 12-Jul - 18-Jul | @fzipi          |  Jul 12, 15:00 CEST                  |                        | SO: [#1](https://serverfault.com/questions/1066195/is-it-okay-to-use-core-ruleset-v3-3-on-modsecurity-v2-9/1069579#1069579) Updated [CII bestpractices repo](https://bestpractices.coreinfrastructure.org/en/projects/1390) [#2](https://serverfault.com/questions/1053539/owasp-csr-on-ats/1069583) GH: [#1991](https://github.com/coreruleset/coreruleset/issues/1991)        |
 | Week 29 - 19-Jul - 25-Jul | @azurit       | Jul 19, 08:12 CEST |                        |           |
-| Week 30 - 26-Jul - 1-Aug  | ...           |                    |                        |           |
+| Week 30 - 26-Jul - 1-Aug  | @dune73       |                    |                        |           |
 | Week 31 - 2-Aug - 8-Aug   | @airween      |                    |                        |           |
 | Week 32 - 9-Aug - 15-Aug  | ...           |                    |                        |           |
 | Week 33 - 16-Aug - 22-Aug | @franbuehler  |                    |                        |           |
