@@ -1,0 +1,15 @@
+## Developer Retreat 2021
+
+CRS is doing a developer retreat in Switzerland from October 23 to October 30, 2021.
+
+This page is meant as a blackboard to add ideas 
+
+
+## Project topics
+
+## Spare time plans
+
+* Hiking
+* Tolkien Museum
+* Historical Museum(s) and dinner party
+* Swimming in a fun park (Alpamare)
