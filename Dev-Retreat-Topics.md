@@ -11,6 +11,8 @@ This page is meant as a blackboard to add ideas
 * Replace existing *ModSec Recommended Rules*
 * Finalize Machine Learning Plugin
 * Write CRS success stories
+* Prepare 3.4 / 4.0 release
+* Workshop on recommended rules branded by CRS
 
 ## Spare time plans
 
