@@ -10,4 +10,5 @@ Welcome to the coreruleset wiki!
 * [[Rule Exclusion Pkg Wishlist]]
 * [[Dev-on-Duty]]
 * [[New plugin creation and integration]]
+* [[Dev Retreat Topics]]
 
