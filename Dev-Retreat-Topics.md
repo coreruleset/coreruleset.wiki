@@ -10,6 +10,7 @@ This page is meant as a blackboard to add ideas
 * Integrating CRS into Coraza WAF
 * Replace existing *ModSec Recommended Rules*
 * Finalize Machine Learning Plugin
+* Write CRS success stories
 
 ## Spare time plans
 
