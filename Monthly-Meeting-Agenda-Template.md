@@ -1,5 +1,7 @@
 ## Title:  Monthly Chat Agenda FIXME (2021-FIXME and 2021-FIXME)
 
+## Template
+
 ```
 This is the Agenda for the Monthly CRS Chat.
 
