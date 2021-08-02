@@ -13,6 +13,7 @@ This page is meant as a blackboard to add ideas
 * Write CRS success stories
 * Prepare 3.4 / 4.0 release
 * Workshop on recommended rules branded by CRS
+* Create more exclusion profiles for popular CMS
 
 ## Spare time plans
 
