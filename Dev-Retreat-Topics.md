@@ -7,6 +7,10 @@ This page is meant as a blackboard to add ideas
 
 ## Project topics
 
+* Integrating CRS into Coraza WAF
+* Replace existing *ModSec Recommended Rules*
+* Finalize Machine Learning Plugin
+
 ## Spare time plans
 
 * Hiking
