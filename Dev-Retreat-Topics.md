@@ -12,8 +12,9 @@ This page is meant as a blackboard to add ideas
 * Finalize Machine Learning Plugin
 * Write CRS success stories
 * Prepare 3.4 / 4.0 release
-* Workshop on recommended rules branded by CRS
 * Create more exclusion profiles for popular CMS (Typo3?)
+* How to avoid bypasses live the CVE we published in July - what is wrong with our development process
+* Setup a CRS demo site where people can test their payloads
 
 ## Spare time plans
 
