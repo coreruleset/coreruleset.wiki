@@ -24,4 +24,4 @@ This page is meant as a blackboard to add ideas
 * Tolkien Museum
 * Historical Museum(s) and dinner party
 * Swimming in a fun park (Alpamare)
-* Cinema
+* Cinema / onsite movie night with beamer
