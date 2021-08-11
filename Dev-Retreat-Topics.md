@@ -16,6 +16,7 @@ This page is meant as a blackboard to add ideas
 * Create more exclusion profiles for popular CMS (Typo3?)
 * How to avoid bypasses like the CVE we published in July - what is wrong with our development process?
 * Setup a CRS demo site where people can test their payloads
+* Regexp engines other than pcre (re2)
 
 
 ## Spare time plans
