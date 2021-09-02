@@ -30,8 +30,11 @@
 | Week 36 - 6-Sep - 12-Sep   | @airween      |                    |                        |           |
 | Week 37 - 13-Sep - 19-Sep  | @franbuehler  |                    |                        |           |
 | Week 38 - 20-Sep - 26-Sep  | ...           |                    |                        |           |
-
-
+| Week 39 - 27-Sep - 3-Oct  | ...           |                    |                        |           |
+| Week 40 - 4-Oct - 10-Oct  | ...           |                    |                        |           |
+| Week 41 - 11-Oct - 17-Oct  | ...           |                    |                        |           |
+| Week 42 - 18-Oct - 24-Oct  | ...           |                    |                        |           |
+| Week 43 - 25-Oct - 31-Nov  | ...           |                    |                        |           |
 ## Duties
 
 * Being a first responder to inquiries coming in as github issues.
