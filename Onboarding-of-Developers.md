@@ -6,3 +6,4 @@ This is a list of steps to onboard new CRS project developers.
 * Give commit permission on github
 * Create account on coreruleset.org
 * Give access to coreruleset-dev channel on OWASP slack
+* Add to list of developer links at https://github.com/coreruleset/coreruleset/wiki/Developer-Links
