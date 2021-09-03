@@ -18,6 +18,7 @@ This page is meant as a blackboard to add ideas
 * How to avoid bypasses like the CVE we published in July - what is wrong with our development process?
 * Setup a CRS demo site where people can test their payloads
 * Regexp engines other than pcre (re2)
+* Planning workshop: Where do we want to go with the project
 
 
 ## Spare time plans
