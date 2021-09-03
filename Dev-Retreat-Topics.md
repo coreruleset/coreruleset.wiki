@@ -8,6 +8,7 @@ This page is meant as a blackboard to add ideas
 ## Project topics
 
 * Integrating CRS into Coraza WAF
+* Cleanup open issues
 * Talk about replacing existing *ModSec Recommended Rules*
 * Finalize Machine Learning Plugin
 * Write CRS success stories
