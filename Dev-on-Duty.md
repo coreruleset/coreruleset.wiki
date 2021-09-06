@@ -34,7 +34,10 @@
 | Week 40 - 4-Oct - 10-Oct   | ...           |                    |                        |           |
 | Week 41 - 11-Oct - 17-Oct  | ...           |                    |                        |           |
 | Week 42 - 18-Oct - 24-Oct  | ...           |                    |                        |           |
-| Week 43 - 25-Oct - 31-Nov  | ...           |                    |                        |           |
+| Week 43 - 25-Oct - 31-Oct  | ...           |                    |                        |           |
+| Week 44 - 01-Nov - 07-Nov  | ...           |                    |                        |           |
+| Week 43 - 08-Nov - 14-Nov  | ...           |                    |                        |           |
+
 ## Duties
 
 * Being a first responder to inquiries coming in as github issues.
