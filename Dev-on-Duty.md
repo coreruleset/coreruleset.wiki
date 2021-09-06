@@ -29,7 +29,7 @@
 | Week 35 - 30-Aug - 5-Sep   | @fzipi        | Aug 30, 9:30 CEST  |                        |           |
 | Week 36 - 6-Sep - 12-Sep   | @airween      |                    |                        |           |
 | Week 37 - 13-Sep - 19-Sep  | @franbuehler  |                    |                        |           |
-| Week 38 - 20-Sep - 26-Sep  | ...           |                    |                        |           |
+| Week 38 - 20-Sep - 26-Sep  | @azurit       |                    |                        |           |
 | Week 39 - 27-Sep - 3-Oct   | ...           |                    |                        |           |
 | Week 40 - 4-Oct - 10-Oct   | ...           |                    |                        |           |
 | Week 41 - 11-Oct - 17-Oct  | ...           |                    |                        |           |
