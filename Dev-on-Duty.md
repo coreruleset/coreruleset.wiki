@@ -27,7 +27,7 @@
 | Week 33 - 16-Aug - 22-Aug | @franbuehler  | Aug 16, 14:30 CEST |                        |  GH: [#2177](https://github.com/coreruleset/coreruleset/issues/2177), [#2179](https://github.com/coreruleset/coreruleset/issues/2179), [Docker #41](https://github.com/coreruleset/modsecurity-crs-docker/pull/41) <br/> SSE: [FP ruby 932150](https://security.stackexchange.com/questions/254392/modsecurity-rule-932150-false-positive-remove-ruby-from-criteria/254395#254395), </br> Slack: [FP 930100](https://owasp.slack.com/archives/CBKGH8A5P/p1629569435326100)   |
 | Week 34 - 23-Aug - 29-Aug  | @azurit       | Aug 23, 9:30 CEST  |                        | GH: [#2182](https://github.com/coreruleset/coreruleset/issues/2182), [#2181](https://github.com/coreruleset/coreruleset/issues/2181)<br />SO: [#1](https://stackoverflow.com/questions/68970754/modsecurity-3-0-doesnt-block-post-requests)<br />ML: [#1](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project/c/vKUMM0s5pD0)        |
 | Week 35 - 30-Aug - 5-Sep   | @fzipi        | Aug 30, 9:30 CEST  |                        |           |
-| Week 36 - 6-Sep - 12-Sep   | @airween      |                    |                        |           |
+| Week 36 - 6-Sep - 12-Sep   | @airween      | Sep 06, 13:45 CEST |                        |           |
 | Week 37 - 13-Sep - 19-Sep  | @franbuehler  |                    |                        |           |
 | Week 38 - 20-Sep - 26-Sep  | @azurit       |                    |                        |           |
 | Week 39 - 27-Sep - 3-Oct   | ...           |                    |                        |           |
