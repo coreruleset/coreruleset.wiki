@@ -32,7 +32,7 @@
 | Week 38 - 20-Sep - 26-Sep  | @azurit       |                    |                        |           |
 | Week 39 - 27-Sep - 3-Oct   | ...           |                    |                        |           |
 | Week 40 - 4-Oct - 10-Oct   | ...           |                    |                        |           |
-| Week 41 - 11-Oct - 17-Oct  | ...           |                    |                        |           |
+| Week 41 - 11-Oct - 17-Oct  | @fzipi           |                    |                        |           |
 | Week 42 - 18-Oct - 24-Oct  | ...           |                    |                        |           |
 | Week 43 - 25-Oct - 31-Oct  | ...           |                    |                        |           |
 | Week 44 - 01-Nov - 07-Nov  | ...           |                    |                        |           |
