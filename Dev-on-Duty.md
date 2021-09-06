@@ -36,7 +36,7 @@
 | Week 42 - 18-Oct - 24-Oct  | ...           |                    |                        |           |
 | Week 43 - 25-Oct - 31-Oct  | ...           |                    |                        |           |
 | Week 44 - 01-Nov - 07-Nov  | ...           |                    |                        |           |
-| Week 43 - 08-Nov - 14-Nov  | ...           |                    |                        |           |
+| Week 45 - 08-Nov - 14-Nov  | @lifeforms    |                    |                        |           |
 
 ## Duties
 
