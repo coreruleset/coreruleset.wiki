@@ -19,6 +19,8 @@ This page is meant as a blackboard to add ideas
 * Setup a CRS demo site where people can test their payloads
 * Regexp engines other than pcre (re2)
 * Planning workshop: Where do we want to go with the project
+* How to cope with / profit from TW's announcement about ModSecurity's future
+* Write a guide on options / best practices for setting up CRS with custom rules / rule exclusions and how to perform updates (bonus points for CI/CD setup)
 
 
 ## Spare time plans
