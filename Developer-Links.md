@@ -1,16 +1,19 @@
-| **Dev**       | **Issues and PRs assigned** |
-| ------------- | ------------- |
-| airween       | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Aairween) |
-| azurit        | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Aazurit) |
-| csanders-git  | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Acsanders-git) |
-| dune73        | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Adune73) |
-| emphazer      | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Aemphazer) |
-| fgsch         | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Afgsch) |
-| franbuehler   | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Afranbuehler) |
-| fzipi         | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Afzipi) |
-| lifeforms     | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Alifeforms) |
-| spartantri    | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Aspartantri) |
-| theMiddleBlue | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3AtheMiddleBlue) |
+| **Dev**                        | **Issues and PRs assigned** |
+| ------------------------------ | ------------- |
+| azurit                         | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Aazurit) |
+| Andrea Menin / theMiddleBlue   | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3AtheMiddleBlue) |
+| Andrew Howe / RedXanadu        | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3ARedXanadu) |
+| Chaim Sanders / csanders-git   | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Acsanders-git) |
+| Christian Folini / dune73      | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Adune73) |
+| Christoph Hansen / emphazer    | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Aemphazer) |
+| Ervin Hegedüs / airween        | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Aairween) |
+| Federico Schwindt / fgsch      | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Afgsch) |
+| Felipe Zipitria / fzipi        | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Afzipi) |
+| Franziska Bühler / franbuehler | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Afranbuehler) |
+| Manuel Spartan / spartantri    | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Aspartantri) |
+| Max Leske / theseion           | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Atheseion) |
+| Paul Beckett / 53cur3M3        | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3A53cur3M3) |
+| Walter Hop / lifeforms         | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Alifeforms) |
 
 ## Other useful links
 
