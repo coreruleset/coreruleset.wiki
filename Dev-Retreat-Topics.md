@@ -14,7 +14,7 @@ This page is meant as a blackboard to add ideas
 * Write CRS success stories
 * Write technical blog posts
 * Prepare 3.4 / 4.0 release
-* Create more exclusion profiles for popular CMS (Typo3?)
+* Create more exclusion profiles for popular CMS (Typo3?Joomla?)
 * How to avoid bypasses like the CVE we published in July - what is wrong with our development process?
 * Setup a CRS demo site where people can test their payloads
 * Regexp engines other than pcre (re2)
