@@ -23,27 +23,27 @@
 | Week 29 - 19-Jul - 25-Jul | @azurit       | Jul 19, 08:12 CEST | pending with CRS       | GH: [#2167](https://github.com/coreruleset/coreruleset/issues/2167)<br />SO: [#1](https://stackoverflow.com/questions/68450931/403-modsecurity-action-for-a-blazor-server-side-web-app), [#2](https://stackoverflow.com/questions/68453924/issue-with-the-modsecurity-in-updating-wordpress-site)<br />ML: [#1](https://sourceforge.net/p/mod-security/mailman/mod-security-users/thread/CANCGKErmozmXOwK1GMXWB8qFjhrc_2JZUcNxr9OdeGcKRvGa8g%40mail.gmail.com/#msg37323775)          |
 | Week 30 - 26-Jul - 1-Aug  | @dune73       | Jul 26, 09:00 CEST | pending with CRS       | GH: [#2162](https://github.com/coreruleset/coreruleset/issues/2162) <br/> ML: [Containerized Logging (just noticed my response and the conversation evolving on Wed was private)](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project/c/5U3vJaZdO0c/m/WI7Xz9hYAgAJ), [Trustwave Rules](https://groups.google.com/u/1/a/owasp.org/g/modsecurity-core-rule-set-project/c/-4ezlubicT0)<br/> SO: [Docker Image Problems](https://serverfault.com/questions/1070809/cant-get-docker-image-owasp-modsecurity-crsapache-reverse-proxy-to-work/1073271#1073271)  |
 | Week 31 - 2-Aug - 8-Aug   | @airween      | Aug 02, 08:05 CEST | pending with CRS       | GH: [#2170](https://github.com/coreruleset/coreruleset/issues/2170), [#2171](https://github.com/coreruleset/coreruleset/issues/2171), [#2173](https://github.com/coreruleset/coreruleset/issues/2173), [#2175](https://github.com/coreruleset/coreruleset/issues/2175); SO: [Azure WAF 403 Response](https://stackoverflow.com/questions/50375252/azure-waf-403-response) |
-| Week 32 - 9-Aug - 15-Aug  | @azurit       | Aug 09, 10:20 CEST |                        | GH: [#2176](https://github.com/coreruleset/coreruleset/issues/2176)<br />SO: [#1](https://stackoverflow.com/questions/68732515/modsecurity-whitelist-directory), [#2](https://stackoverflow.com/questions/68764078/mod-sec-rule-fails-with-hex-cr-or-lf-in-post)<br />Slack: answered one question |
-| Week 33 - 16-Aug - 22-Aug | @franbuehler  | Aug 16, 14:30 CEST |                        |  GH: [#2177](https://github.com/coreruleset/coreruleset/issues/2177), [#2179](https://github.com/coreruleset/coreruleset/issues/2179), [Docker #41](https://github.com/coreruleset/modsecurity-crs-docker/pull/41) <br/> SSE: [FP ruby 932150](https://security.stackexchange.com/questions/254392/modsecurity-rule-932150-false-positive-remove-ruby-from-criteria/254395#254395), </br> Slack: [FP 930100](https://owasp.slack.com/archives/CBKGH8A5P/p1629569435326100)   |
-| Week 34 - 23-Aug - 29-Aug  | @azurit       | Aug 23, 9:30 CEST  |                        | GH: [#2182](https://github.com/coreruleset/coreruleset/issues/2182), [#2181](https://github.com/coreruleset/coreruleset/issues/2181)<br />SO: [#1](https://stackoverflow.com/questions/68970754/modsecurity-3-0-doesnt-block-post-requests)<br />ML: [#1](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project/c/vKUMM0s5pD0)        |
-| Week 35 - 30-Aug - 5-Sep   | @fzipi        | Aug 30, 9:30 CEST  |                        | GH: [#2163](https://github.com/coreruleset/coreruleset/issues/2163) [#80](https://github.com/coreruleset/modsecurity-docker/pull/80) [#2186](https://github.com/coreruleset/coreruleset/issues/2186) <br />SO: [#1](https://serverfault.com/questions/1074742/how-to-reduce-modsecurity-disk-io/1076911#1076911)        |
-| Week 36 - 6-Sep - 12-Sep   | @airween      | Sep 06, 13:45 CEST |                        |           |
-| Week 37 - 13-Sep - 19-Sep  | @franbuehler  |                    |                        |           |
-| Week 38 - 20-Sep - 26-Sep  | @azurit       |                    |                        |           |
-| Week 39 - 27-Sep - 3-Oct   | @spartantri   |                    |                        |           |
-| Week 40 - 4-Oct - 10-Oct   | ...           |                    |                        |           |
-| Week 41 - 11-Oct - 17-Oct  | @fzipi        |                    |                        |           |
-| Week 42 - 18-Oct - 24-Oct  | ...           |                    |                        |           |
-| Week 43 - 25-Oct - 31-Oct  | *ALLSTARS*    |                    |                        |           |
-| Week 44 - 01-Nov - 07-Nov  | @spartantri   |                    |                        |           |
-| Week 45 - 08-Nov - 14-Nov  | @lifeforms    |                    |                        |           |
-| Week 46 - 15-Nov - 21-Nov  | ...           |                    |                        |           |
-| Week 47 - 22-Nov - 28-Nov  | ...           |                    |                        |           |
-| Week 48 - 29-Nov - 05-Dec  | ...           |                    |                        |           |
-| Week 49 - 06-Dec - 12-Dec  | ...           |                    |                        |           |
-| Week 50 - 13-Dec - 19-Dec  | ...           |                    |                        |           |
-| Week 51 - 20-Dec - 26-Dec  | ...           |                    |                        |           |
-| Week 52 - 27-Dec - 02-Jan  | ...           |                    |                        |           |
+| Week 32 - 9-Aug - 15-Aug  | @azurit       | Aug 09, 10:20 CEST | pending with CRS       | GH: [#2176](https://github.com/coreruleset/coreruleset/issues/2176)<br />SO: [#1](https://stackoverflow.com/questions/68732515/modsecurity-whitelist-directory), [#2](https://stackoverflow.com/questions/68764078/mod-sec-rule-fails-with-hex-cr-or-lf-in-post)<br />Slack: answered one question |
+| Week 33 - 16-Aug - 22-Aug | @franbuehler  | Aug 16, 14:30 CEST | pending with CRS       |  GH: [#2177](https://github.com/coreruleset/coreruleset/issues/2177), [#2179](https://github.com/coreruleset/coreruleset/issues/2179), [Docker #41](https://github.com/coreruleset/modsecurity-crs-docker/pull/41) <br/> SSE: [FP ruby 932150](https://security.stackexchange.com/questions/254392/modsecurity-rule-932150-false-positive-remove-ruby-from-criteria/254395#254395), </br> Slack: [FP 930100](https://owasp.slack.com/archives/CBKGH8A5P/p1629569435326100)   |
+| Week 34 - 23-Aug - 29-Aug  | @azurit       | Aug 23, 9:30 CEST | pending with CRS       | GH: [#2182](https://github.com/coreruleset/coreruleset/issues/2182), [#2181](https://github.com/coreruleset/coreruleset/issues/2181)<br />SO: [#1](https://stackoverflow.com/questions/68970754/modsecurity-3-0-doesnt-block-post-requests)<br />ML: [#1](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project/c/vKUMM0s5pD0)        |
+| Week 35 - 30-Aug - 5-Sep   | @fzipi        | Aug 30, 9:30 CEST  | pending with CRS       | GH: [#2163](https://github.com/coreruleset/coreruleset/issues/2163) [#80](https://github.com/coreruleset/modsecurity-docker/pull/80) [#2186](https://github.com/coreruleset/coreruleset/issues/2186) <br />SO: [#1](https://serverfault.com/questions/1074742/how-to-reduce-modsecurity-disk-io/1076911#1076911)        |
+| Week 36 - 6-Sep - 12-Sep   | @airween      | Sep 06, 13:45 CEST |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 37 - 13-Sep - 19-Sep  | @franbuehler  |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 38 - 20-Sep - 26-Sep  | @azurit       |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 39 - 27-Sep - 3-Oct   | @spartantri   |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 40 - 4-Oct - 10-Oct   | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 41 - 11-Oct - 17-Oct  | @fzipi        |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 42 - 18-Oct - 24-Oct  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 43 - 25-Oct - 31-Oct  | *ALLSTARS*    |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 44 - 01-Nov - 07-Nov  | @spartantri   |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 45 - 08-Nov - 14-Nov  | @lifeforms    |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 46 - 15-Nov - 21-Nov  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 47 - 22-Nov - 28-Nov  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 48 - 29-Nov - 05-Dec  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 49 - 06-Dec - 12-Dec  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 50 - 13-Dec - 19-Dec  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 51 - 20-Dec - 26-Dec  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 52 - 27-Dec - 02-Jan  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
 
 ## Duties
 
