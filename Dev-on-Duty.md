@@ -34,9 +34,16 @@
 | Week 40 - 4-Oct - 10-Oct   | ...           |                    |                        |           |
 | Week 41 - 11-Oct - 17-Oct  | @fzipi        |                    |                        |           |
 | Week 42 - 18-Oct - 24-Oct  | ...           |                    |                        |           |
-| Week 43 - 25-Oct - 31-Oct  | ...           |                    |                        |           |
+| Week 43 - 25-Oct - 31-Oct  | *ALLSTARS*    |                    |                        |           |
 | Week 44 - 01-Nov - 07-Nov  | @spartantri   |                    |                        |           |
 | Week 45 - 08-Nov - 14-Nov  | @lifeforms    |                    |                        |           |
+| Week 46 - 15-Nov - 21-Nov  | ...           |                    |                        |           |
+| Week 47 - 22-Nov - 28-Nov  | ...           |                    |                        |           |
+| Week 48 - 29-Nov - 05-Dec  | ...           |                    |                        |           |
+| Week 49 - 06-Dec - 12-Dec  | ...           |                    |                        |           |
+| Week 50 - 13-Dec - 19-Dec  | ...           |                    |                        |           |
+| Week 51 - 20-Dec - 26-Dec  | ...           |                    |                        |           |
+| Week 52 - 27-Dec - 02-Jan  | ...           |                    |                        |           |
 
 ## Duties
 
