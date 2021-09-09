@@ -23,6 +23,7 @@ This page is meant as a blackboard to add ideas
 * Write a guide on options / best practices for setting up CRS with custom rules / rule exclusions and how to perform updates (bonus points for CI/CD setup)
 * Workshop: template for rule documentation in the rules files. The descriptions are very chaotic and can't be used in a systematic way. If the docs would be systematic, tools / integrators could import them into their solution 1:1.
 * Get down to business with request smuggling: We need to do a better job here.
+* Calls with / visits by existing sponsors
 
 
 ## Spare time plans
