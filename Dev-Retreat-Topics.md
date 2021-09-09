@@ -31,3 +31,7 @@ This page is meant as a blackboard to add ideas
 * Historical Museum(s) and dinner party
 * Swimming in a fun park (Alpamare)
 * Cinema / onsite movie night with beamer
+* Läderach Chocolate Museum
+* Glarus Tourism: https://glarnerland.ch/en/year-round.html
+* Freuler Palace https://glarnerland.ch/en/map/detail/freulerpalast-museum-des-landes-glarus-740d67b0-0d50-429c-bc12-5ed05abcfe97.html
+* UNESCO Nature World Heritage Sardona: hhttps://unesco-sardona.ch
