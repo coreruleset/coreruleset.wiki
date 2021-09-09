@@ -21,6 +21,7 @@ This page is meant as a blackboard to add ideas
 * Planning workshop: Where do we want to go with the project
 * How to cope with / profit from TW's announcement about ModSecurity's future
 * Write a guide on options / best practices for setting up CRS with custom rules / rule exclusions and how to perform updates (bonus points for CI/CD setup)
+* Workshop: template for rule documentation in the rules files. The descriptions are very chaotic and can't be used in a systematic way. If the docs would be systematic, tools / integrators could import them into their solution 1:1.
 
 
 ## Spare time plans
