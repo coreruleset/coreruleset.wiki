@@ -31,7 +31,7 @@
 | Week 37 - 13-Sep - 19-Sep  | @franbuehler  |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 38 - 20-Sep - 26-Sep  | @azurit       |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 39 - 27-Sep - 3-Oct   | @spartantri   |                    |                        | GH:  <br/> SO:  <br/> ML: |
-| Week 40 - 4-Oct - 10-Oct   | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 40 - 4-Oct - 10-Oct   | @redxanadu    |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 41 - 11-Oct - 17-Oct  | @fzipi        |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 42 - 18-Oct - 24-Oct  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 43 - 25-Oct - 31-Oct  | *ALLSTARS*    |                    |                        | GH:  <br/> SO:  <br/> ML: |
