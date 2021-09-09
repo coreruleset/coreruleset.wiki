@@ -24,6 +24,7 @@ This page is meant as a blackboard to add ideas
 * Workshop: template for rule documentation in the rules files. The descriptions are very chaotic and can't be used in a systematic way. If the docs would be systematic, tools / integrators could import them into their solution 1:1.
 * Get down to business with request smuggling: We need to do a better job here.
 * Calls with / visits by existing sponsors
+* Move existing rule exclusions to plugins
 
 
 ## Spare time plans
