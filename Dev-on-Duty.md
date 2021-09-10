@@ -33,7 +33,7 @@
 | Week 39 - 27-Sep - 3-Oct   | @spartantri   |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 40 - 4-Oct - 10-Oct   | @redxanadu    |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 41 - 11-Oct - 17-Oct  | @fzipi        |                    |                        | GH:  <br/> SO:  <br/> ML: |
-| Week 42 - 18-Oct - 24-Oct  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 42 - 18-Oct - 24-Oct  | @azurit           |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 43 - 25-Oct - 31-Oct  | *ALLSTARS*    |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 44 - 01-Nov - 07-Nov  | @spartantri   |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 45 - 08-Nov - 14-Nov  | @lifeforms    |                    |                        | GH:  <br/> SO:  <br/> ML: |
