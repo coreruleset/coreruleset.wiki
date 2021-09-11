@@ -25,6 +25,7 @@ This page is meant as a blackboard to add ideas
 * Get down to business with request smuggling: We need to do a better job here.
 * Calls with / visits by existing sponsors
 * Move existing rule exclusions to plugins
+* OWASP TOP 20 Automated Threats: rules or plugins idea for "anti automation"
 
 
 ## Spare time plans
