@@ -27,7 +27,7 @@
 | Week 33 - 16-Aug - 22-Aug | @franbuehler  | Aug 16, 14:30 CEST | pending with CRS       |  GH: [#2177](https://github.com/coreruleset/coreruleset/issues/2177), [#2179](https://github.com/coreruleset/coreruleset/issues/2179), [Docker #41](https://github.com/coreruleset/modsecurity-crs-docker/pull/41) <br/> SSE: [FP ruby 932150](https://security.stackexchange.com/questions/254392/modsecurity-rule-932150-false-positive-remove-ruby-from-criteria/254395#254395), </br> Slack: [FP 930100](https://owasp.slack.com/archives/CBKGH8A5P/p1629569435326100)   |
 | Week 34 - 23-Aug - 29-Aug  | @azurit       | Aug 23, 9:30 CEST | pending with CRS       | GH: [#2182](https://github.com/coreruleset/coreruleset/issues/2182), [#2181](https://github.com/coreruleset/coreruleset/issues/2181)<br />SO: [#1](https://stackoverflow.com/questions/68970754/modsecurity-3-0-doesnt-block-post-requests)<br />ML: [#1](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project/c/vKUMM0s5pD0)        |
 | Week 35 - 30-Aug - 5-Sep   | @fzipi        | Aug 30, 9:30 CEST  | pending with CRS       | GH: [#2163](https://github.com/coreruleset/coreruleset/issues/2163) [#80](https://github.com/coreruleset/modsecurity-docker/pull/80) [#2186](https://github.com/coreruleset/coreruleset/issues/2186) <br />SO: [#1](https://serverfault.com/questions/1074742/how-to-reduce-modsecurity-disk-io/1076911#1076911)        |
-| Week 36 - 6-Sep - 12-Sep   | @airween      | Sep 06, 13:45 CEST |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 36 - 6-Sep - 12-Sep   | @airween      | Sep 06, 13:45 CEST | pending with CRS       | GH: [#2198](https://github.com/coreruleset/coreruleset/issues/2198)<br/> SO:  [#1](https://stackoverflow.com/questions/69017197/owasp-crs-mod-security-false-positive-rule-942150-contains), [#2](https://security.stackexchange.com/questions/254785/why-is-my-secaction-rule-being-ignored)<br/> ML: - |
 | Week 37 - 13-Sep - 19-Sep  | @franbuehler  |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 38 - 20-Sep - 26-Sep  | @azurit       |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 39 - 27-Sep - 3-Oct   | @spartantri   |                    |                        | GH:  <br/> SO:  <br/> ML: |
@@ -37,7 +37,7 @@
 | Week 43 - 25-Oct - 31-Oct  | *ALLSTARS*    |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 44 - 01-Nov - 07-Nov  | @spartantri   |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 45 - 08-Nov - 14-Nov  | @lifeforms    |                    |                        | GH:  <br/> SO:  <br/> ML: |
-| Week 46 - 15-Nov - 21-Nov  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 46 - 15-Nov - 21-Nov  | @airween      |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 47 - 22-Nov - 28-Nov  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 48 - 29-Nov - 05-Dec  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 49 - 06-Dec - 12-Dec  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
