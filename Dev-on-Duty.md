@@ -39,7 +39,7 @@
 | Week 45 - 08-Nov - 14-Nov  | @lifeforms    |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 46 - 15-Nov - 21-Nov  | @airween      |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 47 - 22-Nov - 28-Nov  | @franbuehler  |                    |                        | GH:  <br/> SO:  <br/> ML: |
-| Week 48 - 29-Nov - 05-Dec  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 48 - 29-Nov - 05-Dec  | @azurit       |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 49 - 06-Dec - 12-Dec  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 50 - 13-Dec - 19-Dec  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 51 - 20-Dec - 26-Dec  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
