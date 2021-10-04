@@ -31,9 +31,9 @@
 | Week 37 - 13-Sep - 19-Sep  | @franbuehler  | Sep 13, 10:30 CEST |                        | GH: [#44](https://github.com/coreruleset/modsecurity-crs-docker/issues/44) <br/> SO:   [#1](https://security.stackexchange.com/questions/255206/crs-cannot-intercept-attacks-in-multipart-form-data/255296#255296), [#2](https://stackoverflow.com/questions/69205272/why-modsecurity-blocks-external-links) <br/> ML: -|
 | Week 38 - 20-Sep - 26-Sep  | @azurit       | Sep 20, 11:10 CEST |                        | GH: -<br/> SO: -<br/> ML: - |
 | Week 39 - 27-Sep - 3-Oct   | @spartantri   |                    |                        | GH:  <br/> SO:  <br/> ML: |
-| Week 40 - 4-Oct - 10-Oct   | @redxanadu    |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 40 - 4-Oct - 10-Oct   | @redxanadu    | Oct 04, 11:30 CEST |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 41 - 11-Oct - 17-Oct  | @fzipi        |                    |                        | GH:  <br/> SO:  <br/> ML: |
-| Week 42 - 18-Oct - 24-Oct  | @azurit           |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 42 - 18-Oct - 24-Oct  | @azurit       |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 43 - 25-Oct - 31-Oct  | *ALLSTARS*    |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 44 - 01-Nov - 07-Nov  | @spartantri   |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 45 - 08-Nov - 14-Nov  | @lifeforms    |                    |                        | GH:  <br/> SO:  <br/> ML: |
