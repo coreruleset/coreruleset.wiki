@@ -35,3 +35,16 @@ Detailed infos, including travel information:
 For Non-European vaccination certs, bring them in print. They should be accepted. Actually until October 24 and afterwards there should be an option to scan them into the Swiss covid certificate app. Not quite sure how this plays out, though.
 
 Entrance into Switzerland, namely by plane, you must fill the online form at https://swissplf.admin.ch/formular. Some people have to show the QR code this produces, some people don't...
+
+### Basic Daily Schedule
+
+| *Timeslot*  | *Topic* | *Remarks* |
+|-------------|---------|-----------|
+| 0800 - 0900 | Breakfast |     |
+| 0900 - 1230 | Big Projects | |
+| 1230 - 1400 | Extended lunch time | |
+| 1400 - 1600 | Small projects / workshops / or external fun activity | We might stay in the house - or we do something outside. | |
+| 1600 - 1630 | Afternoon break or external fun activity | |
+| 1630 - 1830 | Small tasks or external fun activity | |
+| 1830 - 2000 | Extended supper time or external fun activity | |
+| 2000 - open end | If afternoon was external fun: Small tasks / if afternoon was work: internal fun activity | |
