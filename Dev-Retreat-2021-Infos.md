@@ -43,8 +43,8 @@ Entrance into Switzerland, namely by plane, you must fill the online form at htt
 | 0800 - 0900 | Breakfast |     |
 | 0900 - 1230 | Big Projects | |
 | 1230 - 1400 | Extended lunch time | |
-| 1400 - 1600 | Small projects / workshops / or external fun activity | We might stay in the house - or we do something outside. | |
+| 1400 - 1600 | Small projects / workshops  or external fun activity | We might stay in the house - or we do something outside. | |
 | 1600 - 1630 | Afternoon break or external fun activity | |
-| 1630 - 1830 | Small tasks or external fun activity | |
+| 1630 - 1830 | Small projects / workshops  or external fun activity | |
 | 1830 - 2000 | Extended supper time or external fun activity | |
-| 2000 - open end | If afternoon was external fun: Small tasks / if afternoon was work: internal fun activity | |
+| 2000 - open end | If afternoon was external fun: Small projects / workshops; if afternoon was work: internal fun activity | |
