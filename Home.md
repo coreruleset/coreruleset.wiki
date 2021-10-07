@@ -10,6 +10,8 @@ Welcome to the coreruleset wiki!
 * [[Rule Exclusion Pkg Wishlist]]
 * [[Dev-on-Duty]]
 * [[New plugin creation and integration]]
-* [[Dev Retreat Topics]]
 * [[CRS Expense Policy]]
+* [[Dev Retreat Topics]]
+* [[Dev-Retreat-2021-Infos]]
+
 
