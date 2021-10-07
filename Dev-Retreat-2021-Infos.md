@@ -1,27 +1,37 @@
 ### Location
-https://ungleich.ch/u/projects/hacking-villa/
+https://ungleich.ch/u/projects/hacking-villa/ - Hauptstrasse 28 / 8777 Diesbach / Switzerland.
 
 ### Date
 Sat Oct 23 - Sat Oct 30
 
 ### Getting there
-https://map.search.ch/Diesbach,Hauptstr.28 - there is a direct train from Zurich Main station (-> S25); Zurich Main station is one hop from Zurich airport.
+https://map.search.ch/Diesbach,Hauptstr.28 - there is a direct train from Zurich Main station (-> S25)
 
 Every train from Zurich Airport going Westwards (direction Zurich) will stop at Zurich Main station. Every single one of them. Most of them next stop Zurich Main station, for other trains it's 2-3 hops.
 
-At Zurich Main station there is a direct train to Diesbach, it's the S25 (direction Linthal), which is a regional train. You can use any different train and change train at some hard to pronounce station and then use a bus or what not. S25 leaving Zurich in every hour at xx:43.
+At Zurich Main station there is a direct train to Diesbach, it's the S25 (direction Linthal), which is a regional train. You can use any different train and change train at some hard to pronounce station and then use a bus or what not. Might be faster, but the slow regional train is the dead sure bet. S25 is leaving Zurich in every hour at xx:43.
 
 Train timetable at https://sbb.ch/en.
 
 ### Food and venue
+
 We are booking 3 meals per day. Not all meals in the Hacking Villa, sometimes we will be out for lunch or dinner. If we need additional stuff, we are renting a car together with the venue and there are shops close by.
 
 ### Weather forecast
+
 https://www.landi.ch/wetter/lokalprognose -> then enter "Diesbach GL"
 
+Expect temperatures from 5 to 20C during the day. And rain. So be prepared. We might want to go hiking, so a raincoat and sturdy shoes are a smart move.
+
 ### COVID information
-Use a mask in public transport, show your green pass / COVID certificate when entering a restaurant.
 
-You should check the rules of your entrance: https://travelcheck.admin.ch/home.
+Basics: Use a mask in public transport, show your green pass / COVID certificate when entering a restaurant.
 
-Entrance into Switzerland: it depends how you enter, you must fill the online form at https://swissplf.admin.ch/formular.
+Detailed infos, including travel information:
+
+* [Legally binding](https://travelcheck.admin.ch/home)
+* [Readable](https://www.myswitzerland.com/en-ch/planning/transport-accommodation/travel-to-switzerland/where-and-when-is-what-open/)
+
+For Non-European vaccination certs, bring them in print. They should be accepted. Actually until October 24 and afterwards there should be an option to scan them into the Swiss covid certificate app. Not quite sure how this plays out, though.
+
+Entrance into Switzerland, namely by plane, you must fill the online form at https://swissplf.admin.ch/formular. Some people have to show the QR code this produces, some people don't...
