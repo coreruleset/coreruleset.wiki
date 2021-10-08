@@ -31,6 +31,7 @@ Detailed infos, including travel information:
 
 * [Legally binding](https://travelcheck.admin.ch/home)
 * [Readable](https://www.myswitzerland.com/en-ch/planning/transport-accommodation/travel-to-switzerland/where-and-when-is-what-open/)
+* [Other info] https://www.sem.admin.ch/sem/en/home/sem/aktuell/faq-einreiseverweigerung.html#2005127624
 
 For Non-European vaccination certs, bring them in print. They should be accepted. Actually until October 24 and afterwards there should be an option to scan them into the Swiss covid certificate app. Not quite sure how this plays out, though.
 
