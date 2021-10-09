@@ -42,7 +42,7 @@
 | Week 48 - 29-Nov - 05-Dec  | @azurit       |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 49 - 06-Dec - 12-Dec  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 50 - 13-Dec - 19-Dec  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
-| Week 51 - 20-Dec - 26-Dec  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 51 - 20-Dec - 26-Dec  | @azurit       |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 52 - 27-Dec - 02-Jan  | ...           |                    |                        | GH:  <br/> SO:  <br/> ML: |
 
 ## Duties
