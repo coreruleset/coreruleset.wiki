@@ -82,3 +82,4 @@ We have 10 beds and 11 participants. @theseion will leave a few hours after @air
 | Friday |  7/10                               | 8 | 8 | 7 |
 | Saturday | -                                 | 7 | - | - |
 
+There is a plan to eat dinner outside at least two times during the week. Days not yet fixed.
