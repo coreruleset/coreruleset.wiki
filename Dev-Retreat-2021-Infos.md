@@ -71,13 +71,14 @@ We have 10 beds and 11 participants. @theseion will leave a few hours after @air
 
 ### Venue capacity 
 
-| *Day* | *Capacity* |
+| *Day* | *Beds* | *Breakfast* | *Lunch* | *Dinner* |
 |-------------|---------|
-| Saturday night |  10/10 (10 of 10 beds used) |
-| Sunday night |  10/10 (Airween replacing theseion) |
-| Monday night |  10/10 |
-| Tuesday night |  10/10 |
-| Wednesday night |  8/10 |
-| Thursday night |  8/10 |
-| Friday night |  7/10 |
+| Saturday |  10/10 (10 of 10 beds used)       | 0 | 0 | 10 |
+| Sunday |  10/10 (Airween replacing theseion) | 10 | 10 | 10 |
+| Monday |  10/10                              | 10 | 10 | 10 |
+| Tuesday |  10/10                             | 10 | 10 | 10 |
+| Wednesday |  8/10                            | 10 | 10 | 8 |
+| Thursday |  8/10                             | 8 | 8 | 8 |
+| Friday |  7/10                               | 8 | 8 | 7 |
+| Saturday | -                                 | 7 | - | - |
 
