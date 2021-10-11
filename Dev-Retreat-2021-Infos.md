@@ -50,7 +50,6 @@ Entrance into Switzerland, namely by plane, you must fill the online form at htt
 | 1830 - 2000 | Extended supper time or external fun activity | |
 | 2000 - open end | If afternoon was external fun: Small projects / workshops; if afternoon was work: internal fun activity | |
 
-
 ### Participants
 
 | *Name*            | *Duration* |
@@ -66,6 +65,8 @@ Entrance into Switzerland, namely by plane, you must fill the online form at htt
 | @emphazer         | Sat to Fri |
 | @airween          | Sun 15:00 to Wed 14:00 |
 | @theseion         | Sat to Sun night | 
+
+We have 10 beds and 11 participants. @theseion will leave a few hours after @airween joins. So the only time where everybody is there is Sunday late afternoon and maybe @theseion stays for dinner.
 
 
 ### Venue capacity 
