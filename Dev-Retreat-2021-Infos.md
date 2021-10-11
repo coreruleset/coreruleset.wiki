@@ -49,3 +49,33 @@ Entrance into Switzerland, namely by plane, you must fill the online form at htt
 | 1630 - 1830 | Small projects / workshops  or external fun activity | |
 | 1830 - 2000 | Extended supper time or external fun activity | |
 | 2000 - open end | If afternoon was external fun: Small projects / workshops; if afternoon was work: internal fun activity | |
+
+
+### Participants
+
+| *Name*            | *Duration* |
+|-------------------|------------|
+| @fzipi            | full       |
+| @lifeforms        | full       |
+| @dune73           | full       |
+| @redXanadu        | full       |
+| @spartantri       | full       |
+| @theMiddle        | full       |
+| Juan Pablo Tosso (guest) | full |
+| @franbuehler      | Sat to Wed  |
+| @emphazer         | Sat to Fri |
+| @airween          | Sun 15:00 to Wed 14:00 |
+| @theseion         | Sat to Sun night | 
+
+
+### Venue capacity 
+
+| *Day* | *Capacity* |
+| Saturday night |  10/10 (10 of 10 beds used) |
+| Sunday night |  10/10 (Airween replacing theseion) |
+| Monday night |  10/10 |
+| Tuesday night |  10/10 |
+| Wednesday night |  8/10 |
+| Thursday night |  8/10 |
+| Friday night |  7/10 |
+
