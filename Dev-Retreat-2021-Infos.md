@@ -1,10 +1,14 @@
-### Location
+## Location
 https://ungleich.ch/u/projects/hacking-villa/ - Hauptstrasse 28 / 8777 Diesbach / Switzerland.
 
-### Date
-Sat Oct 23 - Sat Oct 30
+## Dates
 
-### Getting there
+* Sat Oct 23 - Sat Oct 30
+* The first meal we'll serve will be dinner on Oct 23.
+* The last meal we'll serve will be breakfast on Oct 30.
+
+
+## Getting there
 https://map.search.ch/Diesbach,Hauptstr.28 - there is a direct train from Zurich Main station (-> S25)
 
 Every train from Zurich Airport going Westwards (direction Zurich) will stop at Zurich Main station. Every single one of them. Most of them next stop Zurich Main station, for other trains it's 2-3 hops.
@@ -13,17 +17,17 @@ At Zurich Main station there is a direct train to Diesbach, it's the S25 (direct
 
 Train timetable at https://sbb.ch/en.
 
-### Food and venue
+## Food and venue
 
 We are booking 3 meals per day. Not all meals in the Hacking Villa, sometimes we will be out for lunch or dinner. If we need additional stuff, we are renting a car together with the venue and there are shops close by.
 
-### Weather forecast
+## Weather forecast
 
 https://www.landi.ch/wetter/lokalprognose -> then enter "Diesbach GL"
 
 Expect temperatures from 5 to 20C during the day. And rain. So be prepared. We might want to go hiking, so a raincoat and sturdy shoes are a smart move.
 
-### COVID information
+## COVID information
 
 Basics: Use a mask in public transport, show your green pass / COVID certificate when entering a restaurant.
 
@@ -37,18 +41,35 @@ For Non-European vaccination certs, bring them in print. They should be accepted
 
 Entrance into Switzerland, namely by plane, you must fill the online form at https://swissplf.admin.ch/formular. Some people have to show the QR code this produces, some people don't...
 
-### Basic Daily Schedule
+## Basic Daily Schedules
+
+There are two variants of the basic schedule. One variant where we stay in the venue all day. The 2nd variant is where we leave after lunch and spend the rest of the day incl dinner outside.
+
+## Schedule 1 : We work in the venue all day
 
 | *Timeslot*  | *Topic* | *Remarks* |
 |-------------|---------|-----------|
 | 0800 - 0900 | Breakfast |     |
 | 0900 - 1230 | Big Projects | |
 | 1230 - 1400 | Extended lunch time | |
-| 1400 - 1600 | Small projects / workshops  or external fun activity | We might stay in the house - or we do something outside. | |
-| 1600 - 1630 | Afternoon break or external fun activity | |
-| 1630 - 1830 | Small projects / workshops  or external fun activity | |
-| 1830 - 2000 | Extended supper time or external fun activity | |
-| 2000 - open end | If afternoon was external fun: Small projects / workshops; if afternoon was work: internal fun activity | |
+| 1400 - 1600 | Small projects / workshops |  | |
+| 1600 - 1630 | Afternoon break | |
+| 1630 - 1830 | Small projects / workshops | |
+| 1830 - 2000 | Extended supper time | |
+| 2000 - open end | Internal fun activity | |
+
+## Schedule 2 : We do something fun outside
+
+| *Timeslot*  | *Topic* | *Remarks* |
+|-------------|---------|-----------|
+| 0800 - 0900 | Breakfast |     |
+| 0900 - 1230 | Big Projects | |
+| 1230 - 1330 | Lunch time | |
+| 1330 - 2000 or open end | External fun activity | Mybe returning before 2000, or afterwards |
+| 2000 - open end | Small projects / workshops | If returning before 2000 |
+
+
+
 
 ### Participants
 
@@ -71,7 +92,7 @@ We have 10 beds and 11 participants. @theseion will leave a few hours after @air
 
 ### Venue capacity 
 
-| *Day* | *Beds* | *Breakfast* | *Lunch* | *Dinner* |
+| *Day* | *Beds* | *Breakfast 08:00 | *Lunch 12:30* | *Dinner 19:00* |
 |-------------|---------|------|---------|----------|
 | Saturday |  10/10 (10 of 10 beds used)       | 0 | 0 | 10 |
 | Sunday |  10/10 (Airween replacing theseion) | 10 | 10 | 10 |
