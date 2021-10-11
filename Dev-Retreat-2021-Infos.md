@@ -71,6 +71,7 @@ Entrance into Switzerland, namely by plane, you must fill the online form at htt
 ### Venue capacity 
 
 | *Day* | *Capacity* |
+|-------------|---------|
 | Saturday night |  10/10 (10 of 10 beds used) |
 | Sunday night |  10/10 (Airween replacing theseion) |
 | Monday night |  10/10 |
