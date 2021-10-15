@@ -42,7 +42,7 @@ The table distinguishes between *Project* (-> big project) and *Workshop* (-> sm
 
 * Hiking
 * Tolkien Museum
-* Historical Museum(s) and dinner party
+* Anna Göldi museum (https://annagoeldimuseum.ch); the last witch burnt in Switzerland, modern museum around a very important case of Swiss history, open from Wednesday to Sunday
 * Swimming in a fun park (Alpamare)
 * Cinema / onsite movie night with beamer
 * Läderach Chocolate Museum
