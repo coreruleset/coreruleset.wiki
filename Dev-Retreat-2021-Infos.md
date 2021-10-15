@@ -29,7 +29,7 @@ Expect temperatures from 5 to 20C during the day. And rain. So be prepared. We m
 
 ## COVID information
 
-Basics: Use a mask in public transport, show your green pass / COVID certificate when entering a restaurant.
+Basics: Use a mask in public transport, show your green pass / COVID certificate when entering a restaurant. Any mask will do, no quality requirement.
 
 Detailed infos, including travel information:
 
@@ -92,7 +92,7 @@ We have 10 beds and 11 participants. @theseion will leave a few hours after @air
 
 ### Venue capacity 
 
-| *Day* | *Beds* | *Breakfast 08:00 | *Lunch 12:30* | *Dinner 19:00* |
+| *Day* | *Beds* | *Breakfast 08:00* | *Lunch 12:30* | *Dinner 19:00* |
 |-------------|---------|------|---------|----------|
 | Saturday |  10/10 (10 of 10 beds used)       | 0 | 0 | 10 |
 | Sunday |  10/10 (Airween replacing theseion) | 10 | 10 | 10 |
@@ -104,3 +104,15 @@ We have 10 beds and 11 participants. @theseion will leave a few hours after @air
 | Saturday | -                                 | 7 | - | - |
 
 There is a plan to eat dinner outside at least two times during the week. Days not yet fixed.
+
+### Room plan
+
+| *Room Number*  | *People*              | *Remarks* |
+|----------------|-----------------------|-----------|
+| Single Room #1 | @lifeforms            |           |
+| Single Room #2 | @franbuehler          |           |
+| Double Room #1 |                       |           |
+| Double Room #2 |                       |           |
+| Double Room #3 |                       |           |
+| Double Room #4 |                       |           |
+
