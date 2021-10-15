@@ -46,6 +46,7 @@ The table distinguishes between *Project* (-> big project) and *Workshop* (-> sm
 * Swimming in a fun park (Alpamare)
 * Cinema / onsite movie night with beamer
 * Läderach Chocolate Museum
+* Fondue: hard to find in this region, but here with a trip of 40min: http://www.fischli-aeschen.ch/restaurant.html
 * Glarus Tourism: https://glarnerland.ch/en/year-round.html
 * Freuler Palace https://glarnerland.ch/en/map/detail/freulerpalast-museum-des-landes-glarus-740d67b0-0d50-429c-bc12-5ed05abcfe97.html
 * UNESCO Nature World Heritage Sardona: hhttps://unesco-sardona.ch
