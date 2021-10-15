@@ -7,28 +7,36 @@ This page is meant as a blackboard to add ideas
 
 ## Project topics
 
-| Priority | Complexity | Description |
-|----------|------------|------------|
-| | Easy | Integrating CRS into Coraza WAF |
-| | Easy | Talk about replacing existing *ModSec Recommended Rules* |
-| | Easy | Finalize Machine Learning Plugin |
-| | Easy | Prepare 3.4 / 4.0 release |
-| | Easy | Write a guide on options / best practices for setting up CRS with custom rules / rule exclusions and how to perform updates (bonus points for CI/CD setup) |
-| | Easy | Calls with / visits by existing sponsors |
-| | Easy | Move existing rule exclusions to plugins |
-| | Medium | Cleanup open issues |
-| | Medium | Update CRS documentation |
-| | Medium | Write CRS success stories |
-| | Medium | Write technical blog posts |
-| | Medium | Create more exclusion profiles for popular CMS (Typo3?Joomla?) |
-| | Medium | How to avoid bypasses like the CVE we published in July - what is wrong with our development process? |
-| | Medium | Setup a CRS demo site where people can test their payloads |
-| | Medium | Planning workshop: Where do we want to go with the project |
-| | Medium | How to cope with / profit from TW's announcement about ModSecurity's future |
-| | Medium | Workshop: template for rule documentation in the rules files. The descriptions are very chaotic and can't be used in a systematic way. If the docs would be systematic, tools / integrators could import them into their solution 1:1. |
-| | Medium | Get down to business with request smuggling: We need to do a better job here. |
-| | Medium | OWASP TOP 20 Automated Threats: rules or plugins idea for "anti automation" |
-| | Medium | Application Rule Set template (active rules based on application type, OS, etc...) |
+We will need about 4-5 big projects (running 2-3 in parallel every day) plus about 8 workshop style tasks.
+
+The table distinguishes between *Project* (-> big project) and *Workshop* (-> small project or workshop).
+
+
+
+| Priority | Size       | Description |
+|-------------------|------------|------------|
+| dune73            | Project    | Integrating CRS into Coraza WAF |
+|                   | Project    | Finalize Machine Learning Plugin |
+|                   | Project    | Prepare 3.4 / 4.0 release |
+|                   | Project    | Write a guide on options / best practices for setting up CRS with custom rules / rule exclusions and how to perform updates (bonus points for CI/CD setup) |
+|                   | Project    | Cleanup open issues |
+|                   | Project    | Update CRS documentation |
+|                   | Project    | Write CRS success stories |
+| dune73            | Project    | Write technical blog posts |
+|                   | Project    | Create more exclusion profiles for popular CMS (Typo3?Joomla?) |
+| dune73            | Project    | Setup a CRS demo site where people can test their payloads |
+| dune73            | Project    | Status page where status of CRS unit tests executed against various CRS installations / containers / integrations like Azure, AWS is tested |
+|                   | Workshop   | Calls with / visits by existing sponsors |
+| dune73            | Workshop   | Move existing rule exclusions to plugins |
+| dune73            | Workshop   | How to avoid bypasses like the CVE we published in July - what is wrong with our development process? |
+| dune73            | Workshop   | Planning workshop: Where do we want to go with the project |
+| dune73            | Workshop   | How to cope with / profit from TW's announcement about ModSecurity's future |
+| dune73            | Workshop   | Workshop: template for rule documentation in the rules files. The descriptions are very chaotic and can't be used in a systematic way. If the docs would be systematic, tools / integrators could import them into their solution 1:1. |
+| dune73            | Workshop   | Get down to business with request smuggling: We need to do a better job here. |
+|                   | Workshop   | OWASP TOP 20 Automated Threats: rules or plugins idea for "anti automation" |
+|                   | Workshop   | Application Rule Set template (active rules based on application type, OS, etc...) |
+| dune73            | Workshop   | Talk about replacing existing *ModSec Recommended Rules* |
+| dune73            | Workshop   | Improve Sponsoring Slidedeck |
 
 ## Spare time plans
 
