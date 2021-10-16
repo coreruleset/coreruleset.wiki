@@ -31,7 +31,7 @@ The table distinguishes between *Project* (-> big project) and *Workshop* (-> sm
 | dune73            | Workshop   | How to avoid bypasses like the CVE we published in July - what is wrong with our development process? |
 | dune73            | Workshop   | Planning workshop: Where do we want to go with the project |
 | dune73            | Workshop   | How to cope with / profit from TW's announcement about ModSecurity's future |
-| dune73            | Workshop   | Workshop: template for rule documentation in the rules files. The descriptions are very chaotic and can't be used in a systematic way. If the docs would be systematic, tools / integrators could import them into their solution 1:1. |
+| dune73, redxanadu | Workshop   | Workshop: template for rule documentation in the rules files. The descriptions are very chaotic and can't be used in a systematic way. If the docs would be systematic, tools / integrators could import them into their solution 1:1. |
 | dune73            | Workshop   | Get down to business with request smuggling: We need to do a better job here. |
 |                   | Workshop   | OWASP TOP 20 Automated Threats: rules or plugins idea for "anti automation" |
 |                   | Workshop   | Application Rule Set template (active rules based on application type, OS, etc...) |
