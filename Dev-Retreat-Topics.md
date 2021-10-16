@@ -13,7 +13,7 @@ The table distinguishes between *Project* (-> big project) and *Workshop* (-> sm
 
 
 
-| Priority | Size       | Description |
+| Votes | Size       | Description |
 |-------------------|------------|------------|
 | dune73            | Project    | Integrating CRS into Coraza WAF |
 |                   | Project    | Finalize Machine Learning Plugin |
