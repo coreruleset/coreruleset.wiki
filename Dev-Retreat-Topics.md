@@ -41,7 +41,7 @@ The table distinguishes between *Project* (-> big project) and *Workshop* (-> sm
 ## Spare time plans
 
 * Hiking
-* Tolkien Museum
+* [Tolkien Museum](https://www.greisinger.museum/)
 * Anna Göldi museum (https://annagoeldimuseum.ch); the last witch burnt in Switzerland, modern museum around a very important case of Swiss history, open from Wednesday to Sunday
 * Swimming in a fun park (Alpamare)
 * Cinema / onsite movie night with beamer
