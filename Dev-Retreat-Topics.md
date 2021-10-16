@@ -18,12 +18,12 @@ The table distinguishes between *Project* (-> big project) and *Workshop* (-> sm
 | dune73            | Project    | Integrating CRS into Coraza WAF |
 |                   | Project    | Finalize Machine Learning Plugin |
 |                   | Project    | Prepare 3.4 / 4.0 release |
-|                   | Project    | Write a guide on options / best practices for setting up CRS with custom rules / rule exclusions and how to perform updates (bonus points for CI/CD setup) |
+| fzipi             | Project    | Write a guide on options / best practices for setting up CRS with custom rules / rule exclusions and how to perform updates (bonus points for CI/CD setup) |
 |                   | Project    | Cleanup open issues |
-|                   | Project    | Update CRS documentation |
+| fzipi             | Project    | Update CRS documentation |
 |                   | Project    | Write CRS success stories |
 | dune73            | Project    | Write technical blog posts |
-|                   | Project    | Create more exclusion profiles for popular CMS (Typo3?Joomla?) |
+| fzipi             | Project    | Create more exclusion profiles for popular CMS (Typo3?Joomla?) |
 | dune73            | Project    | Setup a CRS demo site where people can test their payloads |
 | dune73            | Project    | Status page where status of CRS unit tests executed against various CRS installations / containers / integrations like Azure, AWS is tested |
 |                   | Workshop   | Calls with / visits by existing sponsors |
