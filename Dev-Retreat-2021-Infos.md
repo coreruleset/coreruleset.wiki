@@ -95,7 +95,7 @@ We have 10 beds and 11 participants. @theseion will leave a few hours after @air
 | *Day* | *Beds* | *Breakfast 08:00* | *Lunch 12:30* | *Dinner 19:00* |
 |-------------|---------|------|---------|----------|
 | Saturday |  10/10 (10 of 10 beds used)       | 0 | 0 | 10 |
-| Sunday |  10/10 (Airween replacing theseion) | 10 | 10 | 10 |
+| Sunday |  10/10 (Airween replacing theseion) | 10 | 10 | 11 |
 | Monday |  10/10                              | 10 | 10 | 10 |
 | Tuesday |  10/10                             | 10 | 10 | 10 |
 | Wednesday |  8/10                            | 10 | 10 | 8 |
