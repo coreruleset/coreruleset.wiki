@@ -25,7 +25,7 @@ The table distinguishes between *Project* (-> big project) and *Workshop* (-> sm
 | dune73,fzipi         | Project    | Write technical blog posts |
 |                      | Project    | Create more exclusion profiles for popular CMS (Typo3?Joomla?) |
 | dune73,fzipi,airween | Project    | Setup a CRS demo site where people can test their payloads |
-| dune73               | Project    | Status page where status of CRS unit tests executed against various CRS installations / containers / integrations like Azure, AWS is tested |
+| dune73,airween       | Project    | Status page where status of CRS unit tests executed against various CRS installations / containers / integrations like Azure, AWS is tested |
 |                      | Workshop   | Calls with / visits by existing sponsors |
 | dune73               | Workshop   | Move existing rule exclusions to plugins |
 | dune73,fzipi,airween | Workshop   | How to avoid bypasses like the CVE we published in July - what is wrong with our development process? |
