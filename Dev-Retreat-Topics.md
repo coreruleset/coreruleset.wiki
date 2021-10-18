@@ -35,8 +35,8 @@ We distinguish between *Project* (-> big project) and *Workshop* (-> small proje
 | Votes                | Size       | Description |
 |----------------------|------------|-------------|
 |                      | Project    | Finalize Machine Learning Plugin |
-|                      | Project    | Prepare 3.4 / 4.0 release |
-|                      | Project    | Write a guide on options / best practices for setting up CRS with custom rules / rule exclusions and how to perform updates (bonus points for CI/CD setup) |
+| airween              | Workshop   | Prepare 3.4 / 4.0 release |
+| airween              | Workshop   | Write a guide on options / best practices for setting up CRS with custom rules / rule exclusions and how to perform updates (bonus points for CI/CD setup) |
 |                      | Project    | Cleanup open issues |
 |                      | Project    | Write CRS success stories |
 |                      | Project    | Create more exclusion profiles for popular CMS (Typo3?Joomla?) |
