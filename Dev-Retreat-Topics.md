@@ -5,38 +5,47 @@ CRS is doing a developer retreat in Switzerland from October 23 to October 30, 2
 This page is meant as a blackboard to add ideas 
 
 
-## Project topics
+## Project topics 
 
 We will need about 4-5 big projects (running 2-3 in parallel every day) plus about 8 workshop style tasks.
 
-The table distinguishes between *Project* (-> big project) and *Workshop* (-> small project or workshop).
+We distinguish between *Project* (-> big project) and *Workshop* (-> small project or workshop).
 
-
+### The proposal to the team from the preparation team
 
 | Votes                | Size       | Description |
 |----------------------|------------|-------------|
 | dune73,fzipi,airween | Project    | Integrating CRS into Coraza WAF |
-|                      | Project    | Finalize Machine Learning Plugin |
-|                      | Project    | Prepare 3.4 / 4.0 release |
-|                      | Project    | Write a guide on options / best practices for setting up CRS with custom rules / rule exclusions and how to perform updates (bonus points for CI/CD setup) |
-|                      | Project    | Cleanup open issues |
 | fzipi,airween        | Project    | Update CRS documentation |
-|                      | Project    | Write CRS success stories |
 | dune73,fzipi         | Project    | Write technical blog posts |
-|                      | Project    | Create more exclusion profiles for popular CMS (Typo3?Joomla?) |
 | dune73,fzipi,airween | Project    | Setup a CRS demo site where people can test their payloads |
-| dune73,airween       | Project    | Status page where status of CRS unit tests executed against various CRS installations / containers / integrations like Azure, AWS is tested |
-|                      | Workshop   | Calls with / visits by existing sponsors |
-| dune73               | Workshop   | Move existing rule exclusions to plugins |
+| dune73,airween       | Project    | Status page where we test CRS integrations like Azure / AWS with our test suite and then we give them scores |
 | dune73,fzipi,airween | Workshop   | How to avoid bypasses like the CVE we published in July - what is wrong with our development process? |
 | dune73,fzipi,airween | Workshop   | Planning workshop: Where do we want to go with the project |
 | dune73,fzipi,airween | Workshop   | How to cope with / profit from TW's announcement about ModSecurity's future |
 | dune73,redxanadu,airween | Workshop   | Workshop: template for rule documentation in the rules files. The descriptions are very chaotic and can't be used in a systematic way. If the docs would be systematic, tools / integrators could import them into their solution 1:1. |
 | dune73,fzipi,airween | Workshop   | Get down to business with request smuggling: We need to do a better job here. |
+| dune73,airween       | Workshop   | Talk about replacing existing *ModSec Recommended Rules* |
+
+
+
+
+### The topics without or with very little votes from the preparation team
+
+| Votes                | Size       | Description |
+|----------------------|------------|-------------|
+|                      | Project    | Finalize Machine Learning Plugin |
+|                      | Project    | Prepare 3.4 / 4.0 release |
+|                      | Project    | Write a guide on options / best practices for setting up CRS with custom rules / rule exclusions and how to perform updates (bonus points for CI/CD setup) |
+|                      | Project    | Cleanup open issues |
+|                      | Project    | Write CRS success stories |
+|                      | Project    | Create more exclusion profiles for popular CMS (Typo3?Joomla?) |
+|                      | Workshop   | Calls with / visits by existing sponsors |
 |                      | Workshop   | OWASP TOP 20 Automated Threats: rules or plugins idea for "anti automation" |
 |                      | Workshop   | Application Rule Set template (active rules based on application type, OS, etc...) |
-| dune73,airween       | Workshop   | Talk about replacing existing *ModSec Recommended Rules* |
 | dune73               | Workshop   | Improve Sponsoring Slidedeck |
+| dune73               | Workshop   | Move existing rule exclusions to plugins |
+
 
 ## Spare time plans
 
