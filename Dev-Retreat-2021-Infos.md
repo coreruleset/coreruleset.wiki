@@ -111,7 +111,7 @@ There is a plan to eat dinner outside at least two times during the week. Days n
 |----------------|-----------------------|-----------|
 | Single Room #1 | @lifeforms            |           |
 | Single Room #2 | @franbuehler          |           |
-| Double Room #1 |                       |           |
+| Double Room #1 | @theMiddle, @dune73   |           |
 | Double Room #2 |                       |           |
 | Double Room #3 |                       |           |
 | Double Room #4 |                       |           |
