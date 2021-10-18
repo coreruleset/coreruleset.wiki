@@ -1,14 +1,15 @@
-## Location
-https://ungleich.ch/u/projects/hacking-villa/ - Hauptstrasse 28 / 8777 Diesbach / Switzerland.
-
 ## Dates
 
 * Sat Oct 23 - Sat Oct 30
 * The first meal we'll serve will be dinner on Oct 23.
 * The last meal we'll serve will be breakfast on Oct 30.
 
+## The venue
 
-## Getting there
+### Location
+https://ungleich.ch/u/projects/hacking-villa/ - Hauptstrasse 28 / 8777 Diesbach / Switzerland.
+
+### Getting there
 https://map.search.ch/Diesbach,Hauptstr.28 - there is a direct train from Zurich Main station (-> S25)
 
 Every train from Zurich Airport going Westwards (direction Zurich) will stop at Zurich Main station. Every single one of them. Most of them next stop Zurich Main station, for other trains it's 2-3 hops.
@@ -17,15 +18,10 @@ At Zurich Main station there is a direct train to Diesbach, it's the S25 (direct
 
 Train timetable at https://sbb.ch/en.
 
-## Food and venue
+### Food 
 
 We are booking 3 meals per day. Not all meals in the Hacking Villa, sometimes we will be out for lunch or dinner. If we need additional stuff, we are renting a car together with the venue and there are shops close by.
 
-## Weather forecast
-
-https://www.landi.ch/wetter/lokalprognose -> then enter "Diesbach GL"
-
-Expect temperatures from 5 to 20C during the day. And rain. So be prepared. We might want to go hiking, so a raincoat and sturdy shoes are a smart move.
 
 ## COVID information
 
@@ -41,11 +37,18 @@ For Non-European vaccination certs, bring them in print. They should be accepted
 
 Entrance into Switzerland, namely by plane, you must fill the online form at https://swissplf.admin.ch/formular. Some people have to show the QR code this produces, some people don't...
 
+## Weather forecast
+
+https://www.landi.ch/wetter/lokalprognose -> then enter "Diesbach GL"
+
+Expect temperatures from 5 to 20C during the day. And rain. So be prepared. We might want to go hiking, so a raincoat and sturdy shoes are a smart move.
+
+
 ## Basic Daily Schedules
 
 There are two variants of the basic schedule. One variant where we stay in the venue all day. The 2nd variant is where we leave after lunch and spend the rest of the day incl dinner outside.
 
-## Schedule 1 : We work in the venue all day
+### Schedule 1 : We work in the venue all day
 
 | *Timeslot*  | *Topic* | *Remarks* |
 |-------------|---------|-----------|
@@ -58,7 +61,7 @@ There are two variants of the basic schedule. One variant where we stay in the v
 | 1830 - 2000 | Extended supper time | |
 | 2000 - open end | Internal fun activity | |
 
-## Schedule 2 : We do something fun outside
+### Schedule 2 : We do something fun outside
 
 | *Timeslot*  | *Topic* | *Remarks* |
 |-------------|---------|-----------|
@@ -71,7 +74,7 @@ There are two variants of the basic schedule. One variant where we stay in the v
 
 
 
-### Participants
+## Participants / Capacity
 
 | *Name*            | *Duration* |
 |-------------------|------------|
@@ -90,18 +93,23 @@ There are two variants of the basic schedule. One variant where we stay in the v
 We have 10 beds and 11 participants. @theseion will leave a few hours after @airween joins. So the only time where everybody is there is Sunday late afternoon and maybe @theseion stays for dinner.
 
 
-### Venue capacity 
+### Venue capacity / meal plan
 
 | *Day* | *Beds* | *Breakfast 08:00* | *Lunch 12:30* | *Dinner 19:00* |
 |-------------|---------|------|---------|----------|
 | Saturday |  10/10 (10 of 10 beds used)       | 0 | 0 | 10 |
 | Sunday |  10/10 (Airween replacing theseion) | 10 | 10 | 11 |
-| Monday |  10/10                              | 10 | 10 | 10 |
+| Monday |  10/10                              | 10 | 10 | outside |
 | Tuesday |  10/10                             | 10 | 10 | 10 |
 | Wednesday |  8/10                            | 10 | 10 | 8 |
 | Thursday |  8/10                             | 8 | 8 | 8 |
 | Friday |  7/10                               | 8 | 8 | 7 |
 | Saturday | -                                 | 7 | - | - |
+
+Special diets:
+* 1 vegan from start to end
+* 1 vegetarian from start to end
+* 1 not-too-meat from start to Wednesday lunch
 
 There is a plan to eat dinner outside at least two times during the week. Days not yet fixed.
 
