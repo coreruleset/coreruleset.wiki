@@ -47,11 +47,21 @@ We distinguish between *Project* (-> big project) and *Workshop* (-> small proje
 | dune73               | Workshop   | Move existing rule exclusions to plugins |
 
 
+## Spare time activities
+
+This is the confirmed activities 
+
+* Monday Oct 25, 15:00: [Tolkien Museum](https://www.greisinger.museum/) in Jenins, 75min by car.
+* Monday Oct 25, dinner, Jenins, Restaurant Bündte, to be reserved.
+* Wednesday Oct 27, afternoon [Anna Göldi museum](https://annagoeldimuseum.ch), to be reserved.
+* Wednesday Oct 27, dinner, outside, to be reserved
+
+
 ## Spare time plans
 
 * Hiking
 * [Tolkien Museum](https://www.greisinger.museum/)
-* Anna Göldi museum (https://annagoeldimuseum.ch); the last witch burnt in Switzerland, modern museum around a very important case of Swiss history, open from Wednesday to Sunday
+*  the last witch burnt in Switzerland, modern museum around a very important case of Swiss history, open from Wednesday to Sunday
 * Swimming in a fun park (Alpamare)
 * Cinema / onsite movie night with beamer
 * Läderach Chocolate Museum
