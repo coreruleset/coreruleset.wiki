@@ -109,7 +109,7 @@ We have 10 beds and 11 participants. @theseion will leave a few hours after @air
 Special diets:
 * 1 vegan from start to end
 * 1 vegetarian from start to end
-* 1 not-too-meat from start to Wednesday lunch
+* 1 not-too-much-meat from start to Wednesday lunch
 
 There is a plan to eat dinner outside at least two times during the week. Days not yet fixed.
 
