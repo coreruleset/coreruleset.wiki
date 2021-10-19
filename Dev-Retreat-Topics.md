@@ -53,20 +53,18 @@ This is the confirmed activities
 
 * Monday Oct 25, 15:00: [Tolkien Museum](https://www.greisinger.museum/) in Jenins, 75min by car.
 * Monday Oct 25, dinner, Jenins, Restaurant Bündte, to be reserved.
-* Wednesday Oct 27, afternoon [Anna Göldi museum](https://annagoeldimuseum.ch), to be reserved.
+* Wednesday Oct 27, afternoon [Anna Göldi Museum](https://annagoeldimuseum.ch), to be reserved. (The last witch burnt in Switzerland, modern museum around a very important case of Swiss history)
 * Wednesday Oct 27, dinner, outside, to be reserved
 
 
 ## Spare time plans
 
 * Hiking
-* [Tolkien Museum](https://www.greisinger.museum/)
-*  the last witch burnt in Switzerland, modern museum around a very important case of Swiss history, open from Wednesday to Sunday
 * Swimming in a fun park (Alpamare)
 * Cinema / onsite movie night with beamer
 * Läderach Chocolate Museum
 * Fondue: hard to find in this region, but here with a trip of 40min: http://www.fischli-aeschen.ch/restaurant.html
 * Glarus Tourism: https://glarnerland.ch/en/year-round.html
-* Freuler Palace https://glarnerland.ch/en/map/detail/freulerpalast-museum-des-landes-glarus-740d67b0-0d50-429c-bc12-5ed05abcfe97.html
+* Freuler Palace https://glarnerland.ch/en/map/detail/freulerpalast-museum-des-landes-glarus-740d67b0-0d50-429c-bc12-5ed05abcfe97.html, closed from Oct 15.
 * UNESCO Nature World Heritage Sardona: hhttps://unesco-sardona.ch
 * Board games
