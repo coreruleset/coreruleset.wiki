@@ -101,7 +101,7 @@ We have 10 beds and 11 participants. @theseion will leave a few hours after @air
 | Sunday |  10/10 (Airween replacing theseion) | 10 | 10 | 11 |
 | Monday |  10/10                              | 10 | 10 | outside |
 | Tuesday |  10/10                             | 10 | 10 | 10 |
-| Wednesday |  8/10                            | 10 | 10 | 8 |
+| Wednesday |  8/10                            | 10 | 10 | outside |
 | Thursday |  8/10                             | 8 | 8 | 8 |
 | Friday |  7/10                               | 8 | 8 | 7 |
 | Saturday | -                                 | 7 | - | - |
