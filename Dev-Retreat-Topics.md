@@ -13,13 +13,13 @@ We distinguish between *Project* (-> big project) and *Workshop* (-> small proje
 
 ### The proposal to the team from the preparation team
 
-| Votes                | Size       | Description |
-|----------------------|------------|-------------|
-| dune73,fzipi,airween | Project    | Integrating CRS into Coraza WAF |
-| fzipi,airween        | Project    | Update CRS documentation |
-| dune73,fzipi         | Project    | Write technical blog posts |
-| dune73,fzipi,airween | Project    | Setup a CRS demo site where people can test their payloads |
-| dune73,airween       | Project    | Status page where we test CRS integrations like Azure / AWS with our test suite and then we give them scores |
+| Link                 | Size             | Description |
+|----------------------|------------------|-------------|
+| [[DevRetreat21CorazaIntegration]]       | Project    | Integrating CRS into Coraza WAF |
+| [[DevRetreat21UpdateDocumentation]]     | Project    | Update CRS documentation |
+| [[DevRetreat21WriteTechnicalBlogPosts]] | Project    | Write technical blog posts |
+| [[DevRetreat21DemoSite]]                | Project    | Setup a CRS demo site where people can test their payloads |
+| [[DevRetreat21StatusPage]]              | Project    | Status page where we test CRS integrations like Azure / AWS with our test suite and then we give them scores |
 | dune73,fzipi,airween | Workshop   | How to avoid bypasses like the CVE we published in July - what is wrong with our development process? |
 | dune73,fzipi,airween | Workshop   | Planning workshop: Where do we want to go with the project |
 | dune73,fzipi,airween | Workshop   | How to cope with / profit from TW's announcement about ModSecurity's future |
