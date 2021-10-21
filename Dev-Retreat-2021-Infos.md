@@ -82,7 +82,7 @@ There are two variants of the basic schedule. One variant where we stay in the v
 | @lifeforms        | full       |
 | @dune73           | full       |
 | @redXanadu        | full       |
-| @spartantri       | full       |
+| @53cur3M3         | full       |
 | @theMiddle        | full       |
 | Juan Pablo Tosso (guest) | full |
 | @franbuehler      | Sat to Wed  |
@@ -103,7 +103,7 @@ We have 10 beds and 11 participants. @theseion will leave a few hours after @air
 | Tuesday |  10/10                             | 10 | 10 | 10 |
 | Wednesday |  8/10                            | 10 | 10 | outside |
 | Thursday |  8/10                             | 8 | 8 | 8 |
-| Friday |  7/10                               | 8 | 8 | 7 |
+| Friday |  7/10                               | 8 | 7 | 7 |
 | Saturday | -                                 | 7 | - | - |
 
 Special diets:
