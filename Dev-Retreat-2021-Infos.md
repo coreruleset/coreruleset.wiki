@@ -14,7 +14,9 @@ https://map.search.ch/Diesbach,Hauptstr.28 - there is a direct train from Zurich
 
 Every train from Zurich Airport going Westwards (direction Zurich) will stop at Zurich Main station. Every single one of them. Most of them next stop Zurich Main station, for other trains it's 2-3 hops.
 
-At Zurich Main station there is a direct train to Diesbach, it's the S25 (direction Linthal), which is a regional train. You can use any different train and change train at some hard to pronounce station and then use a bus or what not. Might be faster, but the slow regional train is the dead sure bet. S25 is leaving Zurich in every hour at xx:43.
+At Zurich Main station there is a direct train to Diesbach*, it's the S25 (direction Linthal), which is a regional train. You can use any different train and change train at some hard to pronounce station and then use a bus or what not. Might be faster, but the slow regional train is the dead sure bet. S25 is leaving Zurich in every hour at xx:43.
+
+> \***Update**: Due to construction work, the S25 train does not currently leave from Zurich station. The S25 temporarily starts at Ziegelbrücke. The sbb.ch website recommends taking the S2 from Zurich to Ziegelbrücke and then changing to the S25 from Ziegelbrücke to Diesbach-Betschwanden.
 
 Train timetable at https://sbb.ch/en.
 
