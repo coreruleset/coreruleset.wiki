@@ -1,4 +1,6 @@
-## Goal of Task
+Project lead for this during the dev retreat: @lifeforms / @fzipi
+
+## Goal of Project
 
 The idea is to give users / researchers a simple way to test their payloads against CRS.
 
