@@ -41,6 +41,7 @@ Project lead for this during the dev retreat: @redXanadu
    * we care for SEO!
    * we might also want a search engine
    * Videos/links (this has a low priority and might be a thing for the future, also because this is something that fits nicely with the netnea tutorials)
+   * PDF version
 
 * The contents: Topics
    * Top level: What is CRS? Why is it useful? Where can you run it?
