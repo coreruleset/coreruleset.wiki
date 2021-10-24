@@ -27,12 +27,38 @@ Project lead for this during the dev retreat: @redXanadu
    * [Reference-Manual-(v2.x)](https://github.com/SpiderLabs/ModSecurity/wiki/Reference-Manual-(v2.x))
 * ModSecurity Handbook
 * [OWASP CRS page](https://owasp.org/www-project-modsecurity-core-rule-set/)
-* [FTW](https://github.com/coreruleset/ftw) / ftw-go
+* [FTW](https://github.com/coreruleset/ftw) / [ftw-go](https://github.com/fzipi/go-ftw)
 
 
 ## Where do we want to go?
 
-
+* Single source
+   * MD
+   * generate for website
+   * usage numbers
+   * SEO!
+   * search engine?
+   * Videos/links (future)
+* Topics
+   * what? / why? / where?
+   * Engine
+   * Integrations (-> status page)
+   * Key concepts
+      * Anomaly Scoring
+      * Paranoia Level
+      * False Positives Hunting
+      * Plugins
+   * Docker
+   * Naked CRS installation
+   * Basic operation (may link to netnea)
+   * Log consumption
+   * Dashboard / monitoring
+   * Dev info (contributing)
+   * Rules documentation
+* CIS Benchmark?
+* netnea (linked from operations)
+* Integration documentation via integrators (maybe supporting them)
+* Empty Wordpress -> static -> fill with doc
 
 
 
