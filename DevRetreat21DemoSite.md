@@ -2,11 +2,37 @@ Project lead for this during the dev retreat: @lifeforms / @fzipi
 
 ## Goal of Project
 
-The idea is to give users / researchers a simple way to test their payloads against CRS.
+The idea is to give users / researchers a simple way to test their payloads against CRS. The result should be a usable proof of concept.
 
 
 ## Architecture
 
+```
+ ┌─────────────┐              ┌──────────────┐
+ │             │   5: Response│              │
+ │             └◄─────────────┤              │  4: Log read using Unique Transaction
+Security Researcher           │              │◄──────────────────────┐
+ │             │   1: Request*│   HAProxy    │                       │
+ │             ├──────────────►              │                       │
+ │             │              │              │                       │
+ └─────────────┘              └───────┬──────┘                  ┌────┴────┐
+                                      │                         │         │
+                                      │                         │         │
+                                      │                         │         │
+  * using curl                        │                         │         │
+                            2: TCP forward                      │ Logs    │
+                                      │                         │         │
+                                      │                         │         │
+                                      │                         │         │
+                              ┌───────▼──────┐                  └────▲────┘
+                              │              │                       │
+                              │              │                       │
+                              │   Web Server │       3: Log written  │
+                              │              ├───────────────────────┘
+                              │              │
+                              │              │
+                              └──────────────┘
+```
 
 ### Variant 1
 
