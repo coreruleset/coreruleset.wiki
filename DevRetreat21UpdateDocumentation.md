@@ -32,33 +32,49 @@ Project lead for this during the dev retreat: @redXanadu
 
 ## Where do we want to go?
 
-* Single source
-   * MD
-   * generate for website
-   * usage numbers
-   * SEO!
-   * search engine?
-   * Videos/links (future)
-* Topics
-   * what? / why? / where?
-   * Engine
-   * Integrations (-> status page)
+### Our Documentation
+
+* The form: Single source
+   * Markdown
+   * Generated for website
+   * we need usage numbers
+   * we care for SEO!
+   * we might also want a search engine
+   * Videos/links (this has a low priority and might be a thing for the future, also because this is something that fits nicely with the netnea tutorials)
+
+* The contents: Topics
+   * Top level: What is CRS? Why is it useful? Where can you run it?
+   * Various Engine options
+   * Various existing integrations in cloud and CDNs (-> touches on the "status page" idea as well)
    * Key concepts
       * Anomaly Scoring
       * Paranoia Level
-      * False Positives tuning
+      * False Positives Tuning
       * Plugins
+      * Maybe sampling mode
    * Docker
    * Naked CRS installation
-   * Basic operation (may link to netnea)
+   * Naked docker CRS installation
+   * Basic operation 
+   * Detailed practical operation (-> link to netnea)
    * Log consumption
-   * Dashboard / monitoring
-   * Dev info (contributing)
-   * Rules documentation
-* CIS Benchmark?
-* netnea (linked from operations)
-* Integration documentation via integrators (maybe supporting them)
-* Empty Wordpress -> static -> fill with doc
+   * Best practice dashboard / monitoring
+   * Dev info (contributing, infos from the wiki like action ordering etc.)
+   * Rules documentation (every rule explained!)
+
+## External Documentation (things that we link)
+
+* netnea (linked from operations) <br/>
+  The idea is to leave the detailed practical advice to netnea and the tutorials there, while coreruleset.org would do the basics.
+* Think about the creation of a ModSecurity / CRS CIS Benchmark (make contact with CIS, who would write this, etc.?)
+* Integration documentation via integrators <br/>
+  We are not planning to write documentation how to run CRS on Azure / Cloudflare / AWS / etc. But we can think about supporting them, maybe coupled with sponsoring.
+  
+## Architecture 
+
+* We will display a static page under `/docs` that brings a hugo version of the documentation written in markdown.
+* The page will resemble the website
+* We get the doc template resembling the website by doing an empty website page, saving it and then doctoring this into a hugo template
 
 
 
