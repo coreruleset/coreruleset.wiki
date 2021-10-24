@@ -5,10 +5,10 @@ Project lead for this during the dev retreat: @redXanadu
 ## What do we currently have?
 
 * Website [coreruleset.org](https://coreruleset.org)
-   * FAQ
-   * Documentation
+   * [FAQ](https://coreruleset.org/faq/)
+   * [Documentation](https://coreruleset.org/documentation/)
    * [/docs](https://coreruleset.org/docs) from GitHub
-   * Blog posts
+   * [Blog posts](https://coreruleset.org/category/blog/)
 * [fzipi clone](https://github.com/fzipi/coreruleset-documentation/) - GH docs ported to Markdown (Hugo)
 * netnea
    * ModSec tutorial
