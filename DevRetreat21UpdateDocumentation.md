@@ -46,7 +46,7 @@ Project lead for this during the dev retreat: @redXanadu
    * Key concepts
       * Anomaly Scoring
       * Paranoia Level
-      * False Positives Hunting
+      * False Positives tuning
       * Plugins
    * Docker
    * Naked CRS installation
