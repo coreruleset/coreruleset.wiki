@@ -16,7 +16,7 @@ Project lead for this during the dev retreat: @redXanadu
    * FP tuning tutorial
 * GitHub CoreRuleSet
    * [Wiki](https://github.com/coreruleset/coreruleset/wiki)
-   * README.md (frontpage)
+   * [README.md](https://github.com/coreruleset/coreruleset/blob/v3.4/dev/README.md) (frontpage)
 * GitHub Core Rule Set Docker
    * [README.md](https://github.com/coreruleset/modsecurity-crs-docker/blob/master/README.md)
    * [Docker registry](https://hub.docker.com/r/owasp/modsecurity-crs/)
