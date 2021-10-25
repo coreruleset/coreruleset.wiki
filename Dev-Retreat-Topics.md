@@ -20,12 +20,12 @@ We distinguish between *Project* (-> big project) and *Workshop* (-> small proje
 | [[DevRetreat21WriteTechnicalBlogPosts]] | Project    | Write technical blog posts |
 | [[DevRetreat21DemoSite]]                | Project    | Setup a CRS demo site where people can test their payloads |
 | [[DevRetreat21StatusPage]]              | Project    | Status page where we test CRS integrations like Azure / AWS with our test suite and then we give them scores |
-| dune73,fzipi,airween | Workshop   | How to avoid bypasses like the CVE we published in July - what is wrong with our development process? |
-| dune73,fzipi,airween | Workshop   | Planning workshop: Where do we want to go with the project |
-| dune73,fzipi,airween | Workshop   | How to cope with / profit from TW's announcement about ModSecurity's future |
-| dune73,redxanadu,airween | Workshop   | Workshop: template for rule documentation in the rules files. The descriptions are very chaotic and can't be used in a systematic way. If the docs would be systematic, tools / integrators could import them into their solution 1:1. |
-| dune73,fzipi,airween | Workshop   | Get down to business with request smuggling: We need to do a better job here. |
-| dune73,airween       | Workshop   | Talk about replacing existing *ModSec Recommended Rules* |
+| [[DevRetreat21AvoidCVEs]] | Workshop   | How to avoid bypasses like the CVE we published in July - what is wrong with our development process? |
+| [[DevRetreat21PlanningWorkshop]] | Workshop   | Planning workshop: Where do we want to go with the project |
+| [[DevRetreat21TrustwaveModSecurity]] | Workshop   | How to cope with / profit from TW's announcement about ModSecurity's future |
+| [[DevRetreat21RuleDocTemplate]] | Workshop   | Workshop: template for rule documentation in the rules files. The descriptions are very chaotic and can't be used in a systematic way. If the docs would be systematic, tools / integrators could import them into their solution 1:1. |
+| [[DevRetreat21RequestSmugglingSSRF]] | Workshop   | Get down to business with request smuggling: We need to do a better job here. |
+| [[DevRetreat21ModSecRecommendedRules]]       | Workshop   | Talk about replacing existing *ModSec Recommended Rules* |
 
 
 
