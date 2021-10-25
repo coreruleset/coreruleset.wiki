@@ -23,6 +23,7 @@ Project lead for this during the dev retreat: @theMiddle
       * General
          * Trustworthy users
          * CRS <-> plugins
+         * Decode plugin (individual plugins deserve a blog post)
    * Major updates -> how to perform
    * Docker -> "How we did it"
    * Various stuff
