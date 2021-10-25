@@ -43,10 +43,16 @@ Project lead for this during the dev retreat: @redXanadu
    * Videos/links (this has a low priority and might be a thing for the future, also because this is something that fits nicely with the netnea tutorials)
    * PDF version
 
+|    | Key |
+| -- | -- |
+| ⭕ | Not checked / doesn't exist |
+| 🟧 | Section added but content needs writing |
+| ✅ | Complete |
+
 * The contents: Topics
    * ✅ Top level: What is CRS? Why is it useful? Where can you run it?
-   * ⭕ Various Engine options
-   * ⭕ Various existing integrations in cloud and CDNs (-> touches on the "status page" idea as well)
+   * 🟧 Various Engine options
+   * 🟧 Various existing integrations in cloud and CDNs (-> touches on the "status page" idea as well)
    * Key concepts
       * ⭕ Anomaly Scoring
       * ⭕ Paranoia Level
