@@ -44,24 +44,24 @@ Project lead for this during the dev retreat: @redXanadu
    * PDF version
 
 * The contents: Topics
-   * Top level: What is CRS? Why is it useful? Where can you run it?
-   * Various Engine options
-   * Various existing integrations in cloud and CDNs (-> touches on the "status page" idea as well)
+   * ⭕ Top level: What is CRS? Why is it useful? Where can you run it?
+   * ⭕ Various Engine options
+   * ⭕ Various existing integrations in cloud and CDNs (-> touches on the "status page" idea as well)
    * Key concepts
-      * Anomaly Scoring
-      * Paranoia Level
-      * False Positives Tuning
-      * Plugins
-      * Maybe sampling mode
-   * Docker
-   * Naked CRS installation
-   * Naked docker CRS installation
-   * Basic operation 
-   * Detailed practical operation (-> link to netnea)
-   * Log consumption
-   * Best practice dashboard / monitoring
-   * Dev info (contributing, infos from the wiki like action ordering etc.)
-   * Rules documentation (every rule explained!)
+      * ⭕ Anomaly Scoring
+      * ⭕ Paranoia Level
+      * ⭕ False Positives Tuning
+      * ⭕ Plugins
+      * ⭕ Maybe sampling mode
+   * ⭕ Docker
+   * ⭕ Naked CRS installation
+   * ⭕ Naked docker CRS installation
+   * ⭕ Basic operation 
+   * ⭕ Detailed practical operation (-> link to netnea)
+   * ⭕ Log consumption
+   * ⭕ Best practice dashboard / monitoring
+   * ⭕ Dev info (contributing, infos from the wiki like action ordering etc.)
+   * ⭕ Rules documentation (every rule explained!)
 
 ## External Documentation (things that we link)
 
