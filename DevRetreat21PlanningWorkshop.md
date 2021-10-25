@@ -3,6 +3,8 @@
 Date: 2021-10-24 <br/>
 Participants: 11 Dev Retreat participants
 
+This was a lose 90min discussion stressing the following points:
+
 * We are unsure about the future of ModSecurity. The idea to bring it under the umbrella of OWASP is promising. But bringing the project back on track again is a lot of work, several year's worth of work. Unlike CRS ModSecurity is not hobby project. 
 * Coraza on the other hand looks very promising and it's ability to integrate with modern containerized software is a big plus. ModSecurity is far form this on an architectural sense.
 * There is a strong feeling we need to think beyond the limits of ModSecurity. ModSecurity is deeply tied to HTTP, yet there are wrapping protocols, WebSockets, maybe even streaming things etc. that we could branch out to if the engine would allow it.
