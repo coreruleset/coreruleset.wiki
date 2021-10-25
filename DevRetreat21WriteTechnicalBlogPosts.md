@@ -14,7 +14,7 @@ Project lead for this during the dev retreat: @theMiddle
       * Elastic
       * Logrhythm
       * Grader
-      * Intellisence
+      * Intellisense
       * Grafana / Loki
       * Telegraph
    * rulectl Script
