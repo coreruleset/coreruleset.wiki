@@ -47,6 +47,7 @@ Project lead for this during the dev retreat: @redXanadu
 | -- | -- |
 | ⭕ | Not checked / doesn't exist |
 | 🟧 | Section added but content needs writing |
+| 🟪 | Section exists but needs checking/reading |
 | ✅ | Complete |
 
 * The contents: Topics
@@ -54,7 +55,7 @@ Project lead for this during the dev retreat: @redXanadu
    * 🟧 Various Engine options
    * 🟧 Various existing integrations in cloud and CDNs (-> touches on the "status page" idea as well)
    * Key concepts
-      * ⭕ Anomaly Scoring
+      * 🟪 Anomaly Scoring
       * ⭕ Paranoia Level
       * ⭕ False Positives Tuning
       * ⭕ Plugins
