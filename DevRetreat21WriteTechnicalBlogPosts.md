@@ -24,6 +24,7 @@ Project lead for this during the dev retreat: @theMiddle
          * Trustworthy users
          * CRS <-> plugins
          * Decode plugin (individual plugins deserve a blog post)
+         * Decode known encoded parameters and integrate this into the CRS as plugin
    * Major updates -> how to perform
    * Docker -> "How we did it"
    * Various stuff
