@@ -24,6 +24,6 @@ Project lead for this during the dev retreat: @theMiddle
          * Trustworthy users
          * CRS <-> plugins
    * Major updates -> how to perform
-   * Docker - "How we did it"
+   * Docker -> "How we did it"
    * Various stuff
       * Honeypot
