@@ -1,6 +1,29 @@
 Project lead for this during the dev retreat: @theMiddle
 
 
-## Goal of Project
+## Blog Posts
 
-...
+* Paranoia Levels
+* Logs
+   * Format / Parsing
+   * Monitoring
+   * Reporting
+   * Dashboard
+   * Logging Platforms
+      * Splunk
+      * Elastic
+      * Logrhythm
+      * Grader
+      * Intellisence
+      * Grafana / Loki
+      * Telegraph
+   * rulectl Script
+   * Plugins
+      * Example plugin
+      * General
+         * Trustworthy users
+         * CRS <-> plugins
+   * Major updates -> how to perform
+   * Docker - "How we did it"
+   * Various stuff
+      * Honeypot
