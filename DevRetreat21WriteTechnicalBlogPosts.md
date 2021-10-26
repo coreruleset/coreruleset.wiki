@@ -30,3 +30,4 @@ Project lead for this during the dev retreat: @theMiddle
 * Architecture of the demo site / sandbox
 * Various stuff
    * Honeypot
+   * CAPEC reports
