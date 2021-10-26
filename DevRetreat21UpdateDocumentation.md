@@ -56,7 +56,7 @@ Project lead for this during the dev retreat: @redXanadu
    * 🟧 Various existing integrations in cloud and CDNs (-> touches on the "status page" idea as well)
    * Key concepts
       * 🟪 Anomaly Scoring
-      * ⭕ Paranoia Level
+      * 🟧 Paranoia Level
       * ⭕ False Positives Tuning
       * ⭕ Plugins
       * ⭕ Maybe sampling mode
