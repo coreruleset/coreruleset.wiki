@@ -17,15 +17,16 @@ Project lead for this during the dev retreat: @theMiddle
       * Intellisense
       * Grafana / Loki
       * Telegraph
-   * rulectl Script
-   * Plugins
-      * Example plugin
-      * General
-         * Trustworthy users
-         * CRS <-> plugins
-         * Decode plugin (individual plugins deserve a blog post)
-         * Decode known encoded parameters and integrate this into the CRS as plugin
-   * Major updates -> how to perform
-   * Docker -> "How we did it"
-   * Various stuff
-      * Honeypot
+* rulectl Script
+* Plugins
+   * Example plugin
+   * General
+   * Trustworthy users
+   * CRS <-> plugins
+   * Decode plugin (individual plugins deserve a blog post)
+   * Decode known encoded parameters and integrate this into the CRS as plugin
+* Major updates -> how to perform
+* Docker -> "How we did it"
+* Architecture of the demo site / sandbox
+* Various stuff
+   * Honeypot
