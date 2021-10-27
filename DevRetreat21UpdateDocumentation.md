@@ -57,7 +57,7 @@ Project lead for this during the dev retreat: @redXanadu
    * Key concepts
       * 🟪 Anomaly Scoring
       * 🟧 Paranoia Level
-      * ⭕ False Positives Tuning
+      * 🟧 False Positives Tuning
       * ⭕ Plugins
       * ⭕ Maybe sampling mode
    * ⭕ Docker
