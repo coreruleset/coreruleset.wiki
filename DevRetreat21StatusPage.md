@@ -66,6 +66,9 @@ Develop a site with a live representation of the quality of various CRS integrat
 * Anomaly scoring
   1. The implementation must allow the use of anomaly scoring mode.
   2. It must be possible to set both the inbound and outbound anomaly score thresholds.
+* Body handling
+  1. The implementation must provide access to the request body for inspection by the CRS.
+  2. The implementation must provide access to the response body for inspection by the CRS.
 * Rule exclusions
   1. It must be possible to exclude rules at configure time (e.g. `SecRuleRemoveById`).
   2. It must be possible to exclude specific parameters from rules at configure time (e.g. `SecRuleUpdateTargetById`).
