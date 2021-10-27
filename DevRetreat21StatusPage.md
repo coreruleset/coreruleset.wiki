@@ -76,4 +76,7 @@ Develop a site with a live representation of the quality of various CRS integrat
   2. It must be possible to define which media types (`Content-Type` header values) are allowed.
   3. It must be possible to define which file extensions are allowed.
   4. It must be possible to define the maximum number of request arguments that are permitted.
-* Logs
+* Logging
+  1. The implementation must expose at least as much per-transaction logging information as a full error log entry from the reference ModSecurity with Apache platform
+  2. The implementation must provide access to audit logging functionality
+  3. The implementation must provide access to debug logging functionality
