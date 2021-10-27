@@ -10,25 +10,30 @@ This was a detailed 90 minute discussion covering two topics:
 
 ### How Rules Should be Documented
 
+|    | Key |
+| -- | -- |
+| 🟧 | Will need to be added by hand |
+| 🟦 | Will need to be added semi-by hand |
+
 - Rule
-  - Title
-  - Description
+  - 🟧 Title
+  - 🟧 Description
     - Formal rule description (character or word limited)
     - Extended remarks (no length limit)
     - Operator, pattern, and rule chains: just include a copy of the actual rule?
     - Exploit (??)
   - Per version
-  - References
+  - 🟧 References
     - General
     - CVE (?)
-  - Rule type
+  - 🟦 Rule type
     - Blocking
     - Detection
     - Admin/scaffold rule
     - Counting (??)
-  - Instructions to build the rule plus source files
+  - 🟧 Instructions to build the rule plus source files
   - Link to rule tests
-  - Example payloads
+  - 🟦 Example payloads
     - Positive example
     - Negative example (optional)
   - Characteristics
@@ -38,7 +43,7 @@ This was a detailed 90 minute discussion covering two topics:
     - Rule group and rule file
     - Tags
       - CAPEC
-    - Rule siblings/family
+    - 🟦 Rule siblings/family
     - Targets
     - Phase
 
