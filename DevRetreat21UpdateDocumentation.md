@@ -85,4 +85,13 @@ Project lead for this during the dev retreat: @redXanadu
 * We get the doc template resembling the website by doing an empty website page, saving it and then doctoring this into a hugo template
 
 
+### Potentially useful / interesting blog articles
+[Optimising Regular Expressions](https://coreruleset.org/20190826/optimizing-regular-expressions/)
+[Creating an OpenWAF](https://karlstoney.com/2018/02/23/nginx-ingress-modsecurity-and-secchatops/)
+[WAF Test Harness](https://www.fastly.com/blog/building-waf-test-harness)
+[WAF Tuning](https://www.oreilly.com/content/how-to-tune-your-waf-installation-to-reduce-false-positives/)
+[Practical FTW](https://coreruleset.org/20171214/practical-ftw-testing-the-core-rule-set-or-any-other-waf/)
+
+
+
 
