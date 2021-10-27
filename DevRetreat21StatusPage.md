@@ -57,3 +57,18 @@ Develop a site with a live representation of the quality of various CRS integrat
   * OWASP Top 10
   * CAPEC
   * Enterprise perspective
+
+## Criteria Proposal
+
+* Paranoia levels
+  1. It must be possible to set the paranoia level.
+  2. It must be possible to set the executing paranoia level.
+* Anomaly scoring
+  1. The implementation must allow the use of anomaly scoring mode.
+* Rule exclusions
+  1. It must be possible to exclude rules at configure time (e.g. `SecRuleRemoveById`)
+  2. It must be possible to exclude specific parameters from rules at configure time (e.g. `SecRuleUpdateTargetById`)
+  3. It must be possible to exclude rules at runtime (e.g. `ctl:ruleRemoveById`)
+  4. It must be possible to exclude specific parameters from rules at runtime (e.g. `ctl:ruleRemoveTargetById`)
+* Setting variables (crs-setup.conf)
+* Logs
