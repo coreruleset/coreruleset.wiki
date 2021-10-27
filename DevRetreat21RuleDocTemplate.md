@@ -7,3 +7,7 @@ This was a detailed 90 minute discussion covering two topics:
 
 - How rules should be documented in the future
 - The technical implementation of rule documentation
+
+### How Rules Should be Documented
+
+### Technical Implementation
