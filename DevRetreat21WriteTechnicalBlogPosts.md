@@ -17,7 +17,8 @@ Project lead for this during the dev retreat: @theMiddle
       * Intellisense
       * Grafana / Loki
       * Telegraph
-* rulectl Script
+* rule-ctl.py Script
+   * Bulk actions (add/remove/update: tags, transformation functions, setvar, rule variables, rule operator, rule actions, etc...)
 * Plugins
    * Example plugin
    * General
