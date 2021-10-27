@@ -64,7 +64,7 @@ Project lead for this during the dev retreat: @redXanadu
    * 🟪 Naked CRS installation
    * 🟧 Naked docker CRS installation
    * ⭕ Basic operation 
-   * ⭕ Detailed practical operation (-> link to [netnea efficient configuration & debugging](https://www.netnea.com/cms/apache-tutorial-10_efficient-configuration-and-debugging/))
+   * ⭕ Detailed practical operation (-> link to [netnea false positives](https://www.netnea.com/cms/apache-tutorial-8_handling-false-positives-modsecurity-core-rule-set/) [netnea efficient configuration & debugging](https://www.netnea.com/cms/apache-tutorial-10_efficient-configuration-and-debugging/))
    * ⭕ Log consumption
    * ⭕ Best practice dashboard / monitoring
    * ⭕ Dev info (contributing, infos from the wiki like action ordering etc.)
