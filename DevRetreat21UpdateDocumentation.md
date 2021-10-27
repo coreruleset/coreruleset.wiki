@@ -73,7 +73,7 @@ Project lead for this during the dev retreat: @redXanadu
 ## External Documentation (things that we link)
 
 * netnea (linked from operations) <br/>
-  The idea is to leave the detailed practical advice to netnea and the tutorials there, while coreruleset.org would do the basics.
+  The idea is to leave the detailed practical advice to netnea and the [tutorials](https://www.netnea.com/cms/apache-tutorials/) there, while coreruleset.org would do the basics.
 * Think about the creation of a ModSecurity / CRS CIS Benchmark (make contact with CIS, who would write this, etc.?)
 * Integration documentation via integrators <br/>
   We are not planning to write documentation how to run CRS on Azure / Cloudflare / AWS / etc. But we can think about supporting them, maybe coupled with sponsoring.
