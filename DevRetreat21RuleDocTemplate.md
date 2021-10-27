@@ -48,3 +48,10 @@ This was a detailed 90 minute discussion covering two topics:
     - Phase
 
 ### Technical Implementation
+
+- Repository: The rule documentation will live in the same repository as the rules, but as separate files.
+- Format: YAML will be used for rule documentation files.
+- There should be an option to enrich the rule files with the associated rule comments, for users who want/need rule documentation to exist in the same files as the rules (as is currently the case). It should be possible to add this functionality to the `rulectl` script.
+- Information should be automatically extracted from the rules, where possible.
+- The website should show rule documentation on a per-version/release basis, e.g. `v3.2.1`, `latest`, `v3.4/dev`.
+- It should be possible to download a PDF/HTML copy of the rule documentation for offline viewing (e.g. when deploying CRS on a secure/dark site.)
