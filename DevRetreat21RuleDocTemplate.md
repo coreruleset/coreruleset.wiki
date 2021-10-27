@@ -21,7 +21,7 @@ This was a detailed 90 minute discussion covering two topics:
     - Formal rule description (character or word limited)
     - Extended remarks (no length limit)
     - Operator, pattern, and rule chains: just include a copy of the actual rule?
-    - Exploit (??)
+    - Exploit
   - Per version
   - 🟧 References
     - General
@@ -30,7 +30,7 @@ This was a detailed 90 minute discussion covering two topics:
     - Blocking
     - Detection
     - Admin/scaffold rule
-    - Counting (??)
+    - Config
   - 🟧 Instructions to build the rule plus source files
   - Link to rule tests
   - 🟦 Example payloads
