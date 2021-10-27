@@ -58,7 +58,7 @@ Project lead for this during the dev retreat: @redXanadu
       * 🟪 Anomaly Scoring
       * 🟧 Paranoia Level
       * 🟪 False Positives Tuning
-      * ⭕ Plugins
+      * ⭕ Plugins (wiki documentation: [Plugin Creation & Integration](https://github.com/coreruleset/coreruleset/wiki/New-plugin-creation-and-integration), [Dummy Plugin](https://github.com/coreruleset/dummy-plugin))
       * ⭕ Maybe sampling mode (-> link to??? [netnea sampling mode](https://www.netnea.com/cms/2021/05/25/the-owasp-crs-sampling-mode/))
    * ⭕ Docker
    * 🟪 Naked CRS installation
