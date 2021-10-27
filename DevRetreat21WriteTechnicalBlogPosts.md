@@ -28,6 +28,7 @@ Project lead for this during the dev retreat: @theMiddle
 * Major updates -> how to perform
 * Docker -> "How we did it"
 * Architecture of the demo site / sandbox
+* Architecture of the status page
 * Various stuff
    * Honeypot
    * CAPEC reports
