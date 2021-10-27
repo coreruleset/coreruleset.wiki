@@ -1,6 +1,6 @@
 Welcome to the coreruleset wiki!
 
-## Descriptions od Procedures and Techniques
+## Descriptions of Procedures and Techniques
 
 * [[Release Policy]]
 * [[Release Procedure]]
