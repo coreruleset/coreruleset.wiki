@@ -59,7 +59,7 @@ Project lead for this during the dev retreat: @redXanadu
       * 🟧 Paranoia Level
       * 🟪 False Positives Tuning
       * ⭕ Plugins
-      * ⭕ Maybe sampling mode
+      * ⭕ Maybe sampling mode (-> link to??? [netnea sampling mode](https://www.netnea.com/cms/2021/05/25/the-owasp-crs-sampling-mode/))
    * ⭕ Docker
    * 🟪 Naked CRS installation
    * 🟧 Naked docker CRS installation
