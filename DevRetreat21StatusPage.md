@@ -54,6 +54,6 @@ Develop a site with a live representation of the quality of various CRS integrat
 * Perfect test cases with tests that can trigger every rule individually. 1 test for every rule that triggers only that rule (this has to include a way to filter our tests so we get a dynamic subset)
 * Additional exploit tests are actually issues for CRS and not the focus of the status page
 * Optimize the reporting for balanced view:
-  * OWASP TOp 10
+  * OWASP Top 10
   * CAPEC
   * Enterprise perspective
