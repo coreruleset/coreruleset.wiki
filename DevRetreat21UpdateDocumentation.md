@@ -68,7 +68,7 @@ Project lead for this during the dev retreat: @redXanadu
    * ⭕ Log consumption
    * ⭕ Best practice dashboard / monitoring
    * ⭕ Dev info (contributing, infos from the wiki like action ordering etc.)
-   * ⭕ Rules documentation (every rule explained!)
+   * 🟧 Rules documentation (every rule explained : [to be updated through automated process](https://github.com/coreruleset/coreruleset/wiki/DevRetreat21RuleDocTemplate))
 
 ## External Documentation (things that we link)
 
