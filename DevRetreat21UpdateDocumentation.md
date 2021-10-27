@@ -57,12 +57,12 @@ Project lead for this during the dev retreat: @redXanadu
    * Key concepts
       * 🟪 Anomaly Scoring
       * 🟧 Paranoia Level
-      * 🟧 False Positives Tuning
+      * 🟪 False Positives Tuning
       * ⭕ Plugins
       * ⭕ Maybe sampling mode
    * ⭕ Docker
-   * ⭕ Naked CRS installation
-   * ⭕ Naked docker CRS installation
+   * 🟪 Naked CRS installation
+   * 🟧 Naked docker CRS installation
    * ⭕ Basic operation 
    * ⭕ Detailed practical operation (-> link to netnea)
    * ⭕ Log consumption
