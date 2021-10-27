@@ -49,7 +49,7 @@ This was a detailed 90 minute discussion covering two topics:
 
 ### Technical Implementation
 
-- Repository: The rule documentation will live in the same repository as the rules, but as separate files.
+- Repository: The rule documentation will live in the same repository as the rules, but as separate files, e.g. `/docs/rules/{v3.3.2,dev,latest}/912345.html`.
 - Format: YAML will be used for rule documentation files.
 - There should be an option to enrich the rule files with the associated rule comments, for users who want/need rule documentation to exist in the same files as the rules (as is currently the case). It should be possible to add this functionality to the `rulectl` script.
 - Information should be automatically extracted from the rules, where possible.
