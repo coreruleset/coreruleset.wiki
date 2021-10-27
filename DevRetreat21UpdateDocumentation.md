@@ -45,7 +45,7 @@ Project lead for this during the dev retreat: @redXanadu
 
 |    | Key |
 | -- | -- |
-| ⭕ | Not checked / doesn't exist |
+| ⭕ | Doesn't exist in /docs, blogs to be checked|
 | 🟧 | Section added but content needs writing |
 | 🟪 | Section exists but needs checking/reading |
 | ✅ | Complete |
