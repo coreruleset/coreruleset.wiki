@@ -19,6 +19,9 @@ Project lead for this during the dev retreat: @theMiddle
       * Telegraph
 * rule-ctl.py Script
    * Bulk actions (add/remove/update: tags, transformation functions, setvar, rule variables, rule operator, rule actions, etc...)
+   * Use cases
+       * update one or more rules exclusion by adding a new `ctl:ruleRemoveTargetByTag=OWASP_CRS;ARGS:pwd` action
+       * update one or more rules replacing the `block` action to `pass`
 * Plugins
    * Example plugin
    * General
