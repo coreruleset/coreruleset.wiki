@@ -42,7 +42,7 @@ Develop a site with a live representation of the quality of various CRS integrat
   * All 4 types of rule exclusions
 * Create the single backend on AWS (OWASP Account)
 * Create the test-runner based on go-ftw plus extensions
-* Expand our test cases to obtain full coverage: https://github.com/coreruleset/coreruleset/issues/2256.
+* Expand our test cases to obtain full coverage: [#2256](https://github.com/coreruleset/coreruleset/issues/2256).
 * Display the results
 * Setup the WAFs (Proxies) with the first vendor(s)
 * Setup the WAFs (Proxies) with the naked Apache / NGINX / Coraza
