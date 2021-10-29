@@ -76,7 +76,7 @@ Develop a site with a live representation of the quality of various CRS integrat
     1. It must be possible to exclude specific parameters from rules at runtime (e.g. `ctl:ruleRemoveTargetById`).
 1. Setting variables (`crs-setup.conf`)
     1. It must be possible to define which HTTP methods are allowed (`tx.allowed_methods`).
-    1. It must be possible to define which media types (`Content-Type` header values) are allowed ().
+    1. It must be possible to define which media types (`Content-Type` header values) are allowed (?).
     1. It must be possible to define which file extensions are allowed (`tx.restricted_extensions`).
     1. It must be possible to define `tx.arg_name_length`.
     1. It must be possible to define `tx.arg_length`.
