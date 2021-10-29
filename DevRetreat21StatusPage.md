@@ -60,26 +60,26 @@ Develop a site with a live representation of the quality of various CRS integrat
 
 ## Criteria Proposal
 
-* Paranoia levels
-  1. It must be possible to set the paranoia level.
-  2. It must be possible to set the executing paranoia level.
-* Anomaly scoring
-  1. The implementation must allow the use of anomaly scoring mode.
-  2. It must be possible to set both the inbound and outbound anomaly score thresholds.
-* Body handling
-  1. The implementation must provide access to the request body for inspection by the CRS.
-  2. The implementation must provide access to the response body for inspection by the CRS.
-* Rule exclusions
-  1. It must be possible to exclude rules at configure time (e.g. `SecRuleRemoveById`).
-  2. It must be possible to exclude specific parameters from rules at configure time (e.g. `SecRuleUpdateTargetById`).
-  3. It must be possible to exclude rules at runtime (e.g. `ctl:ruleRemoveById`).
-  4. It must be possible to exclude specific parameters from rules at runtime (e.g. `ctl:ruleRemoveTargetById`).
-* Setting variables (`crs-setup.conf`)
-  1. It must be possible to define which HTTP methods are allowed.
-  2. It must be possible to define which media types (`Content-Type` header values) are allowed.
-  3. It must be possible to define which file extensions are allowed.
-  4. It must be possible to define the maximum number of request arguments that are permitted.
-* Logging
-  1. The implementation must expose at least as much per-transaction logging information as a full error log entry from the reference ModSecurity with Apache platform.
-  2. The implementation must provide access to audit logging functionality.
-  3. The implementation must provide access to debug logging functionality.
+1. Paranoia levels
+    1. It must be possible to set the paranoia level.
+    1. It must be possible to set the executing paranoia level.
+1. Anomaly scoring
+    1. The implementation must allow the use of anomaly scoring mode.
+    1. It must be possible to set both the inbound and outbound anomaly score thresholds.
+1. Body handling
+    1. The implementation must provide access to the request body for inspection by the CRS.
+    1. The implementation must provide access to the response body for inspection by the CRS.
+1. Rule exclusions
+    1. It must be possible to exclude rules at configure time (e.g. `SecRuleRemoveById`).
+    1. It must be possible to exclude specific parameters from rules at configure time (e.g. `SecRuleUpdateTargetById`).
+    1. It must be possible to exclude rules at runtime (e.g. `ctl:ruleRemoveById`).
+    1. It must be possible to exclude specific parameters from rules at runtime (e.g. `ctl:ruleRemoveTargetById`).
+1. Setting variables (`crs-setup.conf`)
+    1. It must be possible to define which HTTP methods are allowed.
+    1. It must be possible to define which media types (`Content-Type` header values) are allowed.
+    1. It must be possible to define which file extensions are allowed.
+    1. It must be possible to define the maximum number of request arguments that are permitted.
+1. Logging
+    1. The implementation must expose at least as much per-transaction logging information as a full error log entry from the reference ModSecurity with Apache platform.
+    1. The implementation must provide access to audit logging functionality.
+    1. The implementation must provide access to debug logging functionality.
