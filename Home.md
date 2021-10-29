@@ -11,8 +11,22 @@ Welcome to the coreruleset wiki!
 * [[Developer Links]]
 * [[Dev-on-Duty]]
 * [[Onboarding of Developers]]
-* [[Dev Retreat Topics]]
-* [[Dev-Retreat-2021-Infos]]
+
+### CRS Dev Retreat Diesbach 2021
+
+* Project: [[DevRetreat21CorazaIntegration]]
+* Project: [[DevRetreat21UpdateDocumentation]]
+* Project: [[DevRetreat21WriteTechnicalBlogPosts]]
+* Project: [[DevRetreat21DemoSite]]
+* Project: [[DevRetreat21StatusPage]]
+* Workshop: [[DevRetreat21AvoidCVEs]]
+* Workshop: [[DevRetreat21PlanningWorkshop]]
+* Workshop: [[DevRetreat21TrustwaveModSecurity]]
+* Workshop: [[DevRetreat21RuleDocTemplate]]
+* Workshop: [[DevRetreat21RequestSmugglingSSRF]]
+* Workshop: [[DevRetreat21ModSecRecommendedRules]]
+* Retreat Infos: [[Dev Retreat Topics]]
+* Retreat Infos: [[Dev-Retreat-2021-Infos]]
 
 
 ## Other stuff
