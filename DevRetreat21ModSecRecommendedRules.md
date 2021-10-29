@@ -26,5 +26,7 @@ Add our own rules, probably in `crs-setup.conf`:
 - 200001: Add our own, better JSON rule
 - 200004: Remove it due to lots of false positives
 - 200003: Replace it with a better construct
+    - Maybe it can be broken up into separate rules: the false positive-prone parts could then be individually excluded
+    - Maybe the false positive-prone parts could be broken off into their own rule
 - 200005: Leave it intact and add new, second internal error (PCRE match limit) detection rule in the 949xxx range/file
     - Maybe add a new internal error detection rule to handle PCRE match limits with response bodies, maybe in PL 3/4
