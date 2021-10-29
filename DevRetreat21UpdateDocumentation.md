@@ -65,7 +65,7 @@ Project lead for this during the dev retreat: @redXanadu
    * 🟧 Naked docker CRS installation
    * ⭕ Basic operation 
    * ⭕ Detailed practical operation (-> link to [netnea false positives](https://www.netnea.com/cms/apache-tutorial-8_handling-false-positives-modsecurity-core-rule-set/), [netnea efficient configuration & debugging](https://www.netnea.com/cms/apache-tutorial-10_efficient-configuration-and-debugging/))
-   * ⭕ Log consumption
+   * 🟧 Log consumption
    * ⭕ Best practice dashboard / monitoring
    * ⭕ Dev info (contributing (see `CONTRIBUTING.md`), infos from the wiki)
       * Writing Rules (CRS conventions, RuleIDs, [Action Order](https://github.com/coreruleset/coreruleset/wiki/Order-of-ModSecurity-Actions-in-CRS-rules))
