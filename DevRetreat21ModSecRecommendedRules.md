@@ -17,9 +17,9 @@ Discussing the problems with the existing recommended rules:
 - 200005 - block on PCRE errors
     - Rule runs too early and never triggers if the recommended rules come before the CRS include directives
 
-Leave the present `modsecurity.conf-recommended` file intact (i.e. don't tell people to remove it)
-
 ### Our Plan
+
+Leave the present `modsecurity.conf-recommended` file intact (i.e. don't tell people to remove it)
 
 Add our own rules, probably in `crs-setup.conf`:
 
