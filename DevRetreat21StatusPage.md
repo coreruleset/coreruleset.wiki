@@ -75,10 +75,19 @@ Develop a site with a live representation of the quality of various CRS integrat
     1. It must be possible to exclude rules at runtime (e.g. `ctl:ruleRemoveById`).
     1. It must be possible to exclude specific parameters from rules at runtime (e.g. `ctl:ruleRemoveTargetById`).
 1. Setting variables (`crs-setup.conf`)
-    1. It must be possible to define which HTTP methods are allowed.
-    1. It must be possible to define which media types (`Content-Type` header values) are allowed.
-    1. It must be possible to define which file extensions are allowed.
-    1. It must be possible to define the maximum number of request arguments that are permitted.
+    1. It must be possible to define which HTTP methods are allowed (`tx.allowed_methods`).
+    1. It must be possible to define which media types (`Content-Type` header values) are allowed ().
+    1. It must be possible to define which file extensions are allowed (`tx.restricted_extensions`).
+    1. It must be possible to define `tx.arg_name_length`.
+    1. It must be possible to define `tx.arg_length`.
+    1. It must be possible to define `tx.max_num_args`.
+    1. It must be possible to define `tx.total_arg_length`.
+    1. It must be possible to define `tx.max_file_size`.
+    1. It must be possible to define `tx.combined_file_sizes`.
+    1. It must be possible to define `tx.allowed_request_content_type`.
+    1. It must be possible to define `tx.allowed_http_versions`.
+    1. It must be possible to define `tx.restricted_headers`.
+    1. It must be possible to define `tx.allowed_request_content_type_charset`.
 1. Logging
     1. The implementation must expose at least as much per-transaction logging information as a full error log entry from the reference ModSecurity with Apache platform.
     1. The implementation must provide access to audit logging functionality.
