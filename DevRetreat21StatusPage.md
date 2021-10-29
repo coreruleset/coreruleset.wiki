@@ -60,6 +60,9 @@ Develop a site with a live representation of the quality of various CRS integrat
 
 ## Criteria Proposal
 
+The following is a list of possible criterias. In a 2nd step, we would then map these criteria on a score map.
+
+1. Coverage of the CRS test suite per category (How many attack requestsof the test suite that CRS blocks are blocked by the installation)
 1. Paranoia levels
     1. It must be possible to set the paranoia level.
     1. It must be possible to set the executing paranoia level.
