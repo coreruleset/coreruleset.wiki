@@ -26,7 +26,7 @@ Welcome to the coreruleset wiki!
 * Workshop: [New rules to defend against Request Smuggling and Server Side Request Forgery](DevRetreat21RequestSmugglingSSRF)
 * Workshop: [What to do with ModSecurity Recommended Rules](DevRetreat21ModSecRecommendedRules)
 * Retreat Infos: [Infos for Participants](Dev-Retreat-2021-Infos)
-* Retreat Infos: [Topics at the Dev Retreat](Dev Retreat Topics)
+* Retreat Topics: [Dev Retreat Topics]]
 
 
 ## Other stuff
