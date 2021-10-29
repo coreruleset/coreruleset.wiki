@@ -14,19 +14,19 @@ Welcome to the coreruleset wiki!
 
 ### CRS Dev Retreat Diesbach 2021
 
-* Project: [[DevRetreat21CorazaIntegration]]
-* Project: [[DevRetreat21UpdateDocumentation]]
-* Project: [[DevRetreat21WriteTechnicalBlogPosts]]
-* Project: [[DevRetreat21DemoSite]]
-* Project: [[DevRetreat21StatusPage]]
-* Workshop: [[DevRetreat21AvoidCVEs]]
-* Workshop: [[DevRetreat21PlanningWorkshop]]
-* Workshop: [[DevRetreat21TrustwaveModSecurity]]
-* Workshop: [[DevRetreat21RuleDocTemplate]]
-* Workshop: [[DevRetreat21RequestSmugglingSSRF]]
-* Workshop: [[DevRetreat21ModSecRecommendedRules]]
-* Retreat Infos: [[Dev Retreat Topics]]
-* Retreat Infos: [[Dev-Retreat-2021-Infos]]
+* Project: [Coraza Integration](DevRetreat21CorazaIntegration)
+* Project: [Update CRS Documentation](DevRetreat21UpdateDocumentation)
+* Project: [Write Technical Blog Posts](DevRetreat21WriteTechnicalBlogPosts)
+* Project: [CRS Demo / Sandbox Site](DevRetreat21DemoSite)
+* Project: [CRS Status Page](DevRetreat21StatusPage)
+* Workshop: [How to Avoid CVEs in the Future](DevRetreat21AvoidCVEs)
+* Workshop: [Project Planning Workshop](DevRetreat21PlanningWorkshop)
+* Workshop: [Trustwave Announcement about ModSecurity](DevRetreat21TrustwaveModSecurity)
+* Workshop: [Creating a Template to Document CRS Rules](DevRetreat21RuleDocTemplate)
+* Workshop: [New rules to defend against Request Smuggling and Server Side Request Forgery](DevRetreat21RequestSmugglingSSRF)
+* Workshop: [What to do with ModSecurity Recommended Rules](DevRetreat21ModSecRecommendedRules)
+* Retreat Infos: [Infos for Participants](Dev-Retreat-2021-Infos)
+* Retreat Infos: [Topics at the Dev Retreat](Dev Retreat Topics)
 
 
 ## Other stuff
