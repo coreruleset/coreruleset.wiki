@@ -1,5 +1,7 @@
 Project lead for this during the dev retreat: @lifeforms / @fzipi
 
+Project lead for this after the dev retreat: @theMiddle
+
 ## Goal of Project
 
 The idea is to give users / researchers a simple way to test their payloads against CRS. The result should be a usable proof of concept.
