@@ -1,5 +1,7 @@
 Project lead for this during the dev retreat: @dune73 / @fzipi
 
+Project lead for this after the dev retreat: No real leader, but @fzipi and @airween are working on this and @dune73 is also eager to contribute
+
 ## Goal of Project
 
 Develop a site with a live representation of the quality of various CRS integrations including native CRS deployments and big integrators like CDNs and cloud providers in a simple scoring system (A to F).
