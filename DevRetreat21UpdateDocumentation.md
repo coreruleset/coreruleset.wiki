@@ -1,4 +1,4 @@
-Project lead for this during the dev retreat: @redXanadu
+Project lead for this during the dev retreat any beyond: @redXanadu
 
 ## Goal of Project
 
