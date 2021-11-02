@@ -6,7 +6,7 @@ Project lead for this after the dev retreat: @dune73
 
 ## Blog Posts
 
-* Paranoia Levels
+* ✅ Paranoia Levels
 * Logs
    * Format / Parsing
    * Monitoring
