@@ -39,3 +39,4 @@ Project lead for this after the dev retreat: @dune73
 * Various stuff
    * Honeypot
    * CAPEC reports
+   * Regexp-Assemble
