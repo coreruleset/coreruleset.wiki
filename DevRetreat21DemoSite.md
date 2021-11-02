@@ -17,16 +17,16 @@ Basic documentation on this page here below.
  ┌─────────────┐              ┌──────────────┐
  │             │   5: Response│              │
  │             └◄─────────────┤              │  4: Log read using Unique Transaction
-Security Researcher           │              │◄──────────────────────┐
- │             │   1: Request*│   HAProxy    │                       │
+Security Researcher           │   OpenResty  │◄──────────────────────┐
+ │             │   1: Request*│              │                       │
  │             ├──────────────►              │                       │
  │             │              │              │                       │
  └─────────────┘              └───────┬──────┘                  ┌────┴────┐
                                       │                         │         │
                                       │                         │         │
                                       │                         │         │
-  * using curl                        │                         │         │
-                            2: TCP forward                      │ Logs    │
+                                      │                         │         │
+                               2: HTTP│Proxy                    │ Logs    │
                                       │                         │         │
                                       │                         │         │
                                       │                         │         │
