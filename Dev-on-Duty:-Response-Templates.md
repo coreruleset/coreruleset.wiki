@@ -1,3 +1,9 @@
+[1](#Twitter:-Not-enough-space)
+[2](#Missing-Info)
+[3](#False-positive-at-higher-PL-(->-Won't-fix))
+[4](#False-Positive-with-LibInjection-(->-Won't-fix))
+[5](#False-Positive-that-can-be-solved-via-Rule-Exclusion-Package)
+
 This is a list of templates meant to cover 80% of questions the dev on duty has to respond to. Expand as needed.
 
 **ATTENTION: These are templates. You are supposed to copy & paste and THEN EDIT THEM BEFORE SUBMITTING.**
@@ -5,6 +11,8 @@ This is a list of templates meant to cover 80% of questions the dev on duty has 
 **What to edit:**
 * Don't ask for things that were submitted
 * No need to thank for the submission when on StackOverflow / Twitter
+
+---
 
 ## Twitter: Not enough space
 
