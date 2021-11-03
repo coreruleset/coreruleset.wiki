@@ -57,7 +57,7 @@ You are submitting a false positive at a higher paranoia level. While we strive 
 
 Instead, you need to help yourself by writing one or more rule exclusions that are specific to your setup.
 
-If you are not familiar with this technique then take a look at the [tutorial at netnea](https://www.netnea.com/cms/apache-tutorials/) which covers handling false positives.
+If you are not familiar with this technique then take a look at the [tutorial at netnea](https://www.netnea.com/cms/apache-tutorials/) that covers handling false positives.
 
 Please note that we also provide rule exclusion packages for selected off-the-shelf software at Paranoia Level 1 and Paranoia Level 2. These can be activated by editing `crs-setup.conf` or by enabling them on the platform you are using.
 
@@ -77,7 +77,7 @@ Unfortunately, you are facing a false positive in the LibInjection library that 
 
 Instead, you need to help yourself by writing one or more rule exclusions that are specific to your setup.
 
-If you are not familiar with this technique then take a look at the [tutorial at netnea](https://www.netnea.com/cms/apache-tutorials/) which covers handling false positives.
+If you are not familiar with this technique then take a look at the [tutorial at netnea](https://www.netnea.com/cms/apache-tutorials/) that covers handling false positives.
 
 Please note that we also provide rule exclusion packages for selected off-the-shelf software at Paranoia Level 1 and Paranoia Level 2. These can be activated by editing `crs-setup.conf` or by enabling them on the platform you are using.
 
