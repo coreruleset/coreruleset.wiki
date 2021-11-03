@@ -47,12 +47,12 @@
 
 ## Duties
 
-* Being a first responder to inquiries coming in as github issues.
-* Being a first responder to inquiries coming in via the CRS Google Group Mailing list.
-* Being a first responder to inquiries coming in via the ModSecurity Mailing list if they touch on CRS.
-* Being a first responder to inquiries coming in via the #coreruleset channel on Slack.
-* Being a first responder to inquiries coming in via Stack Overflow if the touch on CRS.
-* Being a first responder to inquiries (!) appearing on twitter. See below for a list of queries. And no need to respond on links and what not. All we want to really address is support questions.
+* Being a first responder to inquiries coming in as **GitHub** issues.
+* Being a first responder to inquiries coming in via the **CRS Google Group Mailing list**.
+* Being a first responder to inquiries coming in via the **ModSecurity Mailing list** if they touch on CRS.
+* Being a first responder to inquiries coming in via the **#coreruleset channel on Slack**.
+* Being a first responder to inquiries coming in via **Stack Overflow / Stack Exchange** if they touch on CRS.
+* Being a first responder to inquiries (!) appearing on **Twitter**. See below for a list of queries. And no need to respond on links and what not. All we want to really address is support questions.
 
 First response means to respond within 24 hours and cover the following items:
 
