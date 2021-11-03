@@ -36,7 +36,7 @@
 | Week 42 - 18-Oct - 24-Oct  | @azurit       | Oct 18, 07:15 CEST |                        | GH: [#2235](https://github.com/coreruleset/coreruleset/issues/2235), [#2](https://github.com/coreruleset/antivirus-plugin/issues/2)<br/> SO: [#1](https://stackoverflow.com/questions/69648813/ban-ip-address-using-modsecurity)<br/> ML: |
 | Week 43 - 25-Oct - 31-Oct  | *ALLSTARS*    | Oct 26, 09:00 CEST |                        | GH:  <br/> SO:  <br/> ML: [#1](https://sourceforge.net/p/mod-security/mailman/message/37375239/), [#2](https://sourceforge.net/p/mod-security/mailman/message/37371961/)|
 | Week 44 - 01-Nov - 07-Nov  | @spartantri   |                    |                        | GH:  <br/> SO:  <br/> ML: |
-| Week 45 - 08-Nov - 14-Nov  | @lifeforms    |                    |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 45 - 08-Nov - 14-Nov  | @fzipi        |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 46 - 15-Nov - 21-Nov  | @airween      |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 47 - 22-Nov - 28-Nov  | @franbuehler  |                    |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 48 - 29-Nov - 05-Dec  | @azurit       |                    |                        | GH:  <br/> SO:  <br/> ML: |
