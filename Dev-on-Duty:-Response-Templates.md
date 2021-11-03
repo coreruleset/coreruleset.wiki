@@ -1,8 +1,10 @@
-[1](#Twitter:-Not-enough-space)
-[2](#Missing-Info)
-[3](#False-positive-at-higher-PL-(->-Won't-fix))
-[4](#False-Positive-with-LibInjection-(->-Won't-fix))
-[5](#False-Positive-that-can-be-solved-via-Rule-Exclusion-Package)
+**The templates:**
+
+* [Twitter: Not enough space](#twitter-not-enough-space)
+* [Missing Info](#missing-info)
+* [False positive at higher PL (-> Won't fix)](#false-positive-at-higher-pl---wont-fix)
+* [False Positive with LibInjection (-> Won't fix)](#false-positive-with-libinjection---wont-fix)
+* [False Positive that can be solved via Rule Exclusion Package](#false-positive-that-can-be-solved-via-rule-exclusion-package)
 
 This is a list of templates meant to cover 80% of questions the dev on duty has to respond to. Expand as needed.
 
