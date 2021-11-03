@@ -102,3 +102,6 @@ We need to make sure we get the hand-over correct.
 
 We agreed on 100 USD per week of duty. Payment will be organized by the project leads via OWASP HQ. This may take a bit of time in the beginning until the process works.
 
+### Response Templates
+
+-> [[Dev-on-Duty:-Response-Templates]]
