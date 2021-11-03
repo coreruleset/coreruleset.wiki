@@ -1,5 +1,3 @@
-## Dev on Duty Response Templates
-
 This is a list of templates meant to cover 80% of questions the dev on duty has to respond to.
 
 **ATTENTION: These are templates. You are supposed to copy&paste and THEN EDIT THEM BEFORE SUBMITTING.**
