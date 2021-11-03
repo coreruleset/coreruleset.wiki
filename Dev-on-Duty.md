@@ -62,7 +62,6 @@ First response means to respond within 24 hours and cover the following items:
 * Tagging original authors or people where you think they can help in comments on github would be helpful. Actively approach people to make sure we find a solution quickly!
 * If you do not see anybody jumping on the issue and you can not easily solve it, then make sure the issue is scheduled for the next issue chat.
 
-
 All combined: Try to think for yourself, we are not providing paid support but we try to be helpful. This is best effort.
 
 ## First steps
@@ -95,7 +94,7 @@ It is also possible to search for questions created only during your duty using 
 
 _Hint: Log in to bypass captcha checks._
 
-### Keeping Track of Twitter
+## Keeping Track of Twitter
 
 * Feel free to use your own twitter account and sign with `#CRSDevOnDuty`
 * If you prefer, you can also ask for the @CoreRuleSet twitter account
@@ -110,7 +109,7 @@ Please cover the following hashtags / queries:
 Queries for CRS3, ModSec and the like brings too much noise.
 
 
-### Hand-over : Assumed Duty column
+## Hand-over : Assumed Duty column
 
 We need to make sure we get the hand-over correct. 
 
@@ -118,10 +117,10 @@ We need to make sure we get the hand-over correct.
 * The new period starts when the new dev-on-duty fills out the "assumed duty" column above. Of course this is meant to happen on the day indicated above, but you can not silently assume the new dev-on-duty has taken over without formal confirmation.
 * Please indicate the date and the rough time of the hand-over
 
-### Payment
+## Payment
 
 We agreed on 100 USD per week of duty. Payment will be organized by the project leads via OWASP HQ. This may take a bit of time in the beginning until the process works.
 
-### Response Templates
+## Response Templates
 
 -> [[Dev-on-Duty:-Response-Templates]]
