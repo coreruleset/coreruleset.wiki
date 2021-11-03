@@ -26,7 +26,7 @@ Good question. But Twitter is not the right place for a nuanced answer.
 
 Please ask via issue @CoreRuleSet GitHub or on Stack Overflow (tag: #CoreRuleSet)
 
-https://github.com/coreruleset/coreruleset/issues
+https://github.com/coreruleset/coreruleset/issues/new/choose
 
 #CRSDevOnDuty
 ```
@@ -101,7 +101,7 @@ Hello!
 
 Thanks for submitting and sorry for your inconvenience.
 
-The false positive you are reporting should actually be covered by one of our standard rule exclusion (RE) packages. These can be activated by editing `crs-setup.conf` or by enabling them on the platform you are using.
+The false positive you are reporting should actually be covered by one of our standard rule exclusion packages. These can be activated by editing `crs-setup.conf` or by enabling them on the platform you are using.
 
 If the problem persists, then please speak up.
 
