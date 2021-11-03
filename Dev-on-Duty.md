@@ -103,7 +103,7 @@ _Hint: Log in to bypass captcha checks._
 Please cover the following hashtags / queries:
 
 * [ModSecurity](https://twitter.com/search?q=ModSecurity&f=live) (covers #ModSecurity hashtag + account @ModSecurity as well)
-* [CoreRuleSet](https://twitter.com/search?q=%23CoreRuleSet&f=live) (covers #CoreRuleSet hashtag + account @CoreRuleSet as well)
+* [CoreRuleSet](https://twitter.com/search?q=CoreRuleSet&f=live) (covers #CoreRuleSet hashtag + account @CoreRuleSet as well)
 * [Core Rule Set](https://twitter.com/search?q=%22Core%20Rule%20Set%22&f=live)
 
 Queries for CRS3, ModSec and the like brings too much noise.
