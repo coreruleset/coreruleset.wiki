@@ -1,4 +1,4 @@
-This is a list of templates meant to cover 80% of questions the dev on duty has to respond to.
+This is a list of templates meant to cover 80% of questions the dev on duty has to respond to. Expand as needed.
 
 **ATTENTION: These are templates. You are supposed to copy&paste and THEN EDIT THEM BEFORE SUBMITTING.**
 
