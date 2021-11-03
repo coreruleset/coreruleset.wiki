@@ -1,11 +1,10 @@
 This is a list of templates meant to cover 80% of questions the dev on duty has to respond to. Expand as needed.
 
-**ATTENTION: These are templates. You are supposed to copy&paste and THEN EDIT THEM BEFORE SUBMITTING.**
+**ATTENTION: These are templates. You are supposed to copy & paste and THEN EDIT THEM BEFORE SUBMITTING.**
 
 **What to edit:**
 * Don't ask for things that were submitted
 * No need to thank for the submission when on StackOverflow / Twitter
-
 
 ## Twitter: Not enough space
 
@@ -22,17 +21,14 @@ https://github.com/coreruleset/coreruleset/issues
 #CRSDevOnDuty
 ```
 
-
-
 ## Missing Info
 
 ```
-
 Hello!
 
 Thanks for submitting and sorry for your inconvenience.
 
-I'd like to support you here, yet unfortunately, you did not include enough information for us to actually help you.
+I'd like to support you here, but unfortunately, you did not include enough information for us to actually help you.
 
 Please provide the following if possible:
 
@@ -41,12 +37,11 @@ Please provide the following if possible:
 * ModSecurity version
 * CRS version
 
-ATTENTION: When submitting logs, please remove all personal information like IPs, hostnames, password, etc.
+ATTENTION: When submitting logs, please remove all personal information like IP addresses, hostnames, passwords, etc.
 
 We'll be happy to have a look afterwards.
 
 CRS Dev-on-Duty
-
 ```
 
 ## False positive at higher PL (-> Won't fix)
@@ -58,16 +53,15 @@ Hello!
 
 Thanks for submitting and sorry for your inconvenience.
 
-You are submitting a false positive at a higher paranoia level. While we strive to provide a default installation that is free of false positives at paranoia level 1, we can not do this at higher paranoia levels for a variety of reasons.
+You are submitting a false positive at a higher paranoia level. While we strive to provide a default installation that is free of false positives at paranoia level 1, we cannot do this at higher paranoia levels for a variety of reasons.
 
 Instead, you need to help yourself by writing one or more rule exclusions that are specific to your setup.
 
-If you are not familiar with this technique, then take a look at the [tutorial at netnea](https://www.netnea.com/cms/apache-tutorials/), that covers handling false positives.
+If you are not familiar with this technique then take a look at the [tutorial at netnea](https://www.netnea.com/cms/apache-tutorials/) which covers handling false positives.
 
-Please note that we also provide rule exclusion packages for selected off-the-shelf software at Paranoia Level 1 and Paranoia Level 2. Activate that via editing `crs-setup.conf` or enabling on the platform you are using.
+Please note that we also provide rule exclusion packages for selected off-the-shelf software at Paranoia Level 1 and Paranoia Level 2. These can be activated by editing `crs-setup.conf` or by enabling them on the platform you are using.
 
 CRS Dev-on-Duty
-
 ```
 
 ## False Positive with LibInjection (-> Won't fix)
@@ -79,16 +73,15 @@ Hello!
 
 Thanks for submitting and sorry for your inconvenience.
 
-Unfortunately, you are facing a false positive in the LibInjection library that we are leveraging. You are not the first to report and we are also aware that LibInjection has become largely unmaintained. So you are a bit at a loss here.
+Unfortunately, you are facing a false positive in the LibInjection library that we are leveraging. You are not the first to report such an issue and we are also aware that LibInjection has become largely unmaintained, so you are a bit at a loss here.
 
 Instead, you need to help yourself by writing one or more rule exclusions that are specific to your setup.
 
-If you are not familiar with this technique, then take a look at the [tutorial at netnea](https://www.netnea.com/cms/apache-tutorials/), that covers handling false positives.
+If you are not familiar with this technique then take a look at the [tutorial at netnea](https://www.netnea.com/cms/apache-tutorials/) which covers handling false positives.
 
-Please note that we also provide rule exclusion packages for selected off-the-shelf software at Paranoia Level 1 and Paranoia Level 2. Activate that via editing `crs-setup.conf` or enabling on the platform you are using.
+Please note that we also provide rule exclusion packages for selected off-the-shelf software at Paranoia Level 1 and Paranoia Level 2. These can be activated by editing `crs-setup.conf` or by enabling them on the platform you are using.
 
 CRS Dev-on-Duty
-
 ```
 
 ## False Positive that can be solved via Rule Exclusion Package
@@ -98,10 +91,9 @@ Hello!
 
 Thanks for submitting and sorry for your inconvenience.
 
-The false positive you are reporting should actually be covered by one of our standard rule exclusion (RE) packages. Activate via editing `crs-setup.conf` or enabling on the platform you are using.
+The false positive you are reporting should actually be covered by one of our standard rule exclusion (RE) packages. These can be activated by editing `crs-setup.conf` or by enabling them on the platform you are using.
 
 If the problem persists, then please speak up.
 
 CRS Dev-on-Duty
-
 ```
