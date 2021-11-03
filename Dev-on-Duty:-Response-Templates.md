@@ -41,6 +41,8 @@ Please provide the following if possible:
 * ModSecurity version
 * CRS version
 
+ATTENTION: When submitting logs, please remove all personal information like IPs, hostnames, password, etc.
+
 We'll be happy to have a look afterwards.
 
 CRS Dev-on-Duty
