@@ -10,6 +10,7 @@ Welcome to the coreruleset wiki!
 ## Developers and Development
 * [[Developer Links]]
 * [[Dev-on-Duty]]
+* [Dev-on-Duty Response Templates](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty:-Response-Templates)
 * [[Onboarding of Developers]]
 
 ### CRS Dev Retreat Diesbach 2021
