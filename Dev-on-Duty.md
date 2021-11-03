@@ -49,16 +49,19 @@
 
 * Being a first responder to inquiries coming in as github issues.
 * Being a first responder to inquiries coming in via the CRS Google Group Mailing list.
+* Being a first responder to inquiries coming in via the ModSecurity Mailing list.
 * Being a first responder to inquiries coming in via the #coreruleset channel on Slack.
 * Being a first responder to inquiries coming in via Stack Overflow: [mod-security](https://stackoverflow.com/questions/tagged/?tagnames=mod-security&sort=active) and [mod-security2](https://stackoverflow.com/questions/tagged/?tagnames=mod-security2&sort=active) have RSS feeds. For more SO searches, see below. Users sometimes do not tag correctly.
 
 First response means to respond within 24 hours and cover the following items:
+* Check out the [response templates](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty:-Response-Templates) to see if there one available for this question.
 * Is the issue complete or do we need additional infos.
 * If there is a simple answer, then respond and close the issue (obviously closing on github)
 * If it is a real issue, then test it and confirm if possible.
-* If it is a real issue and it's on the Google Group Mailinglist, Slack or Stack Overflow, then ask the reporter to open an issue on GH. If that does not work, then open the issue yourself.
-* Tagging original authors or people where you think they can help in comments on github would be helpful.
+* If it is a real issue and it's on the Google Group Mailinglist, ModSecurity mailinglist, Slack or Stack Overflow, then ask the reporter to open an issue on GH. If that does not work, then open the issue yourself.
+* Tagging original authors or people where you think they can help in comments on github would be helpful. Actively approach people to make sure we find a solution quickly!
 * If you do not see anybody jumping on the issue and you can not easily solve it, then make sure the issue is scheduled for the next issue chat.
+
 
 All combined: Try to think for yourself, we are not providing paid support but we try to be helpful. This is best effort.
 
@@ -67,6 +70,7 @@ All combined: Try to think for yourself, we are not providing paid support but w
 Before you can start your duty for the first time, you need to do following steps:
 * Sign up for [GitHub](https://github.com/join) and watch, at least, issues in [coreruleset](https://github.com/coreruleset/coreruleset) repository.
 * Create a [Google account](https://accounts.google.com/signup) and join [CRS Google Group Mailing list](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project).
+* Join the [ModSecurity Mailinglist](https://sourceforge.net/projects/mod-security/lists/mod-security-users)
 * Sign up for [OWASP on Slack](https://owasp.slack.com/signup) and join _#coreruleset_ channel.
 * Sign up for [Stack Overflow](https://stackoverflow.com/users/signup).
 
