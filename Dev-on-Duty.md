@@ -49,17 +49,18 @@
 
 * Being a first responder to inquiries coming in as github issues.
 * Being a first responder to inquiries coming in via the CRS Google Group Mailing list.
-* Being a first responder to inquiries coming in via the ModSecurity Mailing list.
+* Being a first responder to inquiries coming in via the ModSecurity Mailing list if they touch on CRS.
 * Being a first responder to inquiries coming in via the #coreruleset channel on Slack.
-* Being a first responder to inquiries coming in via Stack Overflow.
+* Being a first responder to inquiries coming in via Stack Overflow if the touch on CRS.
 * Being a first responder to inquiries (!) appearing on twitter. See below for a list of queries. And no need to respond on links and what not. All we want to really address is support questions.
 
 First response means to respond within 24 hours and cover the following items:
-* Check out the [response templates](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty:-Response-Templates) to see if there one available for this question.
-* Is the issue complete or do we need additional infos.
+
+* Check out the [response templates](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty:-Response-Templates) to see if there one available for this question. If yes: copy&paste, **edit** and respond.
 * If there is a simple answer, then respond and close the issue (obviously closing on github)
-* If it is a real issue, then test it and confirm if possible.
-* If it is a real issue and it's on the Google Group Mailinglist, ModSecurity mailinglist, Slack or Stack Overflow, then ask the reporter to open an issue on GH. If that does not work, then open the issue yourself.
+* If the issues is incomplete and we need additional infos, then there is a response template for that.
+* If it is a real issue, then test it (-> demo/sandbox!) and confirm if possible.
+* If it is a real issue and it's on the Google Group Mailinglist, ModSecurity mailinglist, Slack, Twitter or Stack Overflow, then ask the reporter to open an issue on GH. If that does not work, then open the issue yourself.
 * Tagging original authors or people where you think they can help in comments on github would be helpful. Actively approach people to make sure we find a solution quickly!
 * If you do not see anybody jumping on the issue and you can not easily solve it, then make sure the issue is scheduled for the next issue chat.
 
