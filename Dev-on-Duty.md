@@ -51,7 +51,8 @@
 * Being a first responder to inquiries coming in via the CRS Google Group Mailing list.
 * Being a first responder to inquiries coming in via the ModSecurity Mailing list.
 * Being a first responder to inquiries coming in via the #coreruleset channel on Slack.
-* Being a first responder to inquiries coming in via Stack Overflow: [mod-security](https://stackoverflow.com/questions/tagged/?tagnames=mod-security&sort=active) and [mod-security2](https://stackoverflow.com/questions/tagged/?tagnames=mod-security2&sort=active) have RSS feeds. For more SO searches, see below. Users sometimes do not tag correctly.
+* Being a first responder to inquiries coming in via Stack Overflow.
+* Being a first responder to inquiries (!) appearing on twitter. See below for a list of queries. And no need to respond on links and what not. All we want to really address is support questions.
 
 First response means to respond within 24 hours and cover the following items:
 * Check out the [response templates](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty:-Response-Templates) to see if there one available for this question.
@@ -76,19 +77,19 @@ Before you can start your duty for the first time, you need to do following step
 
 ## Keeping track of Stack Overflow
 
-We cover the following keywords:
-* [Core Rule Set](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22core%20rule%20set%22)
-* [CoreRuleSet](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+coreruleset)
 
-Sometimes CRS questions are hidden in ModSecurity questions. That is why we also cover the following searches and answer them if they are CRS related:
-* [Mod Security](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22mod%20security%22)
-* [ModSecurity](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+modsecurity)
-* [Mod-Security](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22mod-security%22)
-* [Mod-Security2](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22mod-security2%22)
+We cover the following keywords / queries on Stack Overflow and Security Stack Exchange. Feel free to concentrate on CRS related questions and skip the ModSecurity stuff if it gets too much:
 
-and https://security.stackexchange.com tags:
-* [OWASP](https://security.stackexchange.com/questions/tagged/owasp)
-* [mod-security](https://security.stackexchange.com/questions/tagged/mod-security)
+* [SO: Core Rule Set](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22core%20rule%20set%22)
+* [SO: CoreRuleSet](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+coreruleset)
+* [SO: Mod Security](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22mod%20security%22)
+* [SO: ModSecurity](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+modsecurity)
+* [SO: Mod-Security](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22mod-security%22)
+* [SO: Mod-Security2](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22mod-security2%22)
+* [SO RSS mod-security(https://stackoverflow.com/questions/tagged/?tagnames=mod-security&sort=active) 
+* [SO RSS mod-security2](https://stackoverflow.com/questions/tagged/?tagnames=mod-security2&sort=active)
+* [SE: OWASP](https://security.stackexchange.com/questions/tagged/owasp)
+* [SE: mod-security](https://security.stackexchange.com/questions/tagged/mod-security)
 
 It is also possible to search for questions created only during your duty using date filtering. Example search for keyword _CoreRuleSet_ is [here](https://stackoverflow.com/search?tab=newest&q=created:2021-04-12..2021-04-18+is:question+coreruleset).
 
