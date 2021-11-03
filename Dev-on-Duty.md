@@ -73,6 +73,7 @@ Before you can start your duty for the first time, you need to do following step
 * Join the [ModSecurity Mailinglist](https://sourceforge.net/projects/mod-security/lists/mod-security-users)
 * Sign up for [OWASP on Slack](https://owasp.slack.com/signup) and join _#coreruleset_ channel.
 * Sign up for [Stack Overflow](https://stackoverflow.com/users/signup).
+* Sign up on twitter or ask for the [@CoreRuleSet](https://twitter.com/CoreRuleSet) twitter account (-> @lifeforms / @dune73)
 
 ## Keeping track of Stack Overflow
 
@@ -93,6 +94,21 @@ and https://security.stackexchange.com tags:
 It is also possible to search for questions created only during your duty using date filtering. Example search for keyword _CoreRuleSet_ is [here](https://stackoverflow.com/search?tab=newest&q=created:2021-04-12..2021-04-18+is:question+coreruleset).
 
 _Hint: Log in to bypass captcha checks._
+
+### Keeping Track of Twitter
+
+* Feel free to use your own twitter account and sign with `#CRSDevOnDuty`
+* If you prefer, you can also ask for the @CoreRuleSet twitter account
+* There is a response template for twitter for everything that does not fit into 240 chars.
+
+Please cover the following hashtags / queries:
+
+* [ModSecurity](https://twitter.com/search?q=ModSecurity&f=live) (covers #ModSecurity hashtag + account @ModSecurity as well)
+* [CoreRuleSet](https://twitter.com/search?q=%23CoreRuleSet&f=live) (covers #CoreRuleSet hashtag + account @CoreRuleSet as well)
+* [Core Rule Set](https://twitter.com/search?q=%22Core%20Rule%20Set%22&f=live)
+
+Queries for CRS3, ModSec and the like brings too much noise.
+
 
 ### Hand-over : Assumed Duty column
 
