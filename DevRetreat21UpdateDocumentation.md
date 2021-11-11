@@ -56,7 +56,7 @@ Project lead for this during the dev retreat any beyond: @redXanadu
    * 🟧 Various existing integrations in cloud and CDNs (-> touches on the "status page" idea as well)
    * Key concepts
       * 🟪 Anomaly Scoring
-      * 🟧 Paranoia Level
+      * ✅ Paranoia Level
       * 🟪 False Positives Tuning
       * 🟧 Plugins (wiki documentation: [Plugin Creation & Integration](https://github.com/coreruleset/coreruleset/wiki/New-plugin-creation-and-integration), [Dummy Plugin](https://github.com/coreruleset/dummy-plugin))
       * ⭕ Maybe sampling mode (-> link to??? [netnea sampling mode](https://www.netnea.com/cms/2021/05/25/the-owasp-crs-sampling-mode/))
