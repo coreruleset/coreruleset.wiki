@@ -57,6 +57,8 @@ We merged FIXME PRs since the last monthly project chat.
 
 ### This month's issues
 
+There are FIXME open issues at the beginning of the issue chat.
+
 We generally cover 10 issues per month in a separate issue meeting. Add them as you see fit.
 
 * Issue slot 1: #FIXME
