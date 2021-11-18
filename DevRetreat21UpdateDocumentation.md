@@ -8,7 +8,7 @@ Project lead for this during the dev retreat any beyond: @redXanadu
    * [FAQ](https://coreruleset.org/faq/)
    * [Documentation](https://coreruleset.org/documentation/)
    * ~~[/docs](https://coreruleset.org/docs) from GitHub~~ (Old documentation gone; new documentation lives at this URL, now)
-   * [Blog posts](https://coreruleset.org/category/blog/)
+   * [Blog posts](https://coreruleset.org/category/blog/) - TODO: go back through all of the old blog posts and link to them from the documentation (considering adding a "Further Reading" section for this)
 * ~~[fzipi clone](https://github.com/fzipi/coreruleset-documentation/) - GH docs ported to Markdown (Hugo)~~ (Now merged into the official documentation)
 * netnea
    * ModSec tutorial
