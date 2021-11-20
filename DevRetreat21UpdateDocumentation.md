@@ -68,7 +68,7 @@ Project lead for this during the dev retreat any beyond: @redXanadu
    * 🟧 Log consumption
    * ⭕ Best practice dashboard / monitoring
    * ⭕ Dev info (contributing (see `CONTRIBUTING.md`), infos from the wiki)
-      * 🟧 Writing Rules (CRS conventions, RuleIDs, [Action Order](https://github.com/coreruleset/coreruleset/wiki/Order-of-ModSecurity-Actions-in-CRS-rules))
+      * 🟧 Writing Rules (CRS conventions, American English, RuleIDs, [Action Order](https://github.com/coreruleset/coreruleset/wiki/Order-of-ModSecurity-Actions-in-CRS-rules))
       * 🟧 Writing a plugin
          * [New Plugin creation](https://github.com/coreruleset/coreruleset/wiki/New-plugin-creation-and-integration)
          * [Dummy plugin](https://github.com/coreruleset/dummy-plugin)
