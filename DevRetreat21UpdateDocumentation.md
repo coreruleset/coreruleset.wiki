@@ -74,7 +74,7 @@ Project lead for this during the dev retreat any beyond: @redXanadu
          * [Dummy plugin](https://github.com/coreruleset/dummy-plugin)
       * [Testing](https://github.com/coreruleset/coreruleset/wiki/Testing-the-ruleset)
       * [Go-FTW](https://github.com/fzipi/go-ftw)
-      * ⭕ (AH 2021-11-20) Links to useful tools, e.g. msc_retest, msc_pyparser, that tool that checks for ReDoS vulns., etc.)
+      * ⭕ (AH 2021-11-20) Links to useful tools, e.g. msc_retest, msc_pyparser, that tool that checks for ReDoS vulns., etc., and "How to write a regular expression for the CRS" including the preferred style, e.g. `[a-zA-Z0-9_-]`
    * 🟧 Rules documentation (every rule explained : [to be updated through automated process](https://github.com/coreruleset/coreruleset/wiki/DevRetreat21RuleDocTemplate))
 
 ## External Documentation (things that we link)
