@@ -33,7 +33,7 @@ gh pr list --repo coreruleset/coreruleset --search "is:pr is:merged sort:updated
 ```
 gh pr list --repo coreruleset/coreruleset --search "is:pr is:open draft:true sort:updated-desc" --json number --template '{{range .}}{{printf "* #%v\n" .number}}{{end}}'
 ```
-- getting all PRs with label "needs action":
+- getting all PRs with label "needs action" or "work in progress" ordered by number of interactions (comments, reactions):
 ```
-gh pr list --repo coreruleset/coreruleset --search "is:pr is:open label:\"needs action\" sort:updated-desc" --json number --template '{{range .}}{{printf "* #%v\n" .number}}{{end}}'
+gh pr list --repo coreruleset/coreruleset --search "is:pr is:open label:\"needs action\",\"work in progress\" sort:interactions-desc" --json number --template '{{range .}}{{printf "* #%v\n" .number}}{{end}}'
 ```
