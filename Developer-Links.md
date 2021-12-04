@@ -22,9 +22,18 @@
 
 ## Using github cli (gh)
 
-Github's own [cli tool](https://cli.github.com/) is useful to get information we use in our meeting agendas. Examples:
+Github's own [cli tool](https://cli.github.com/) is useful to get information we use in our meeting agendas. Help on search syntax for issues and PRs can be found [here](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests)
+
+Examples:
 - getting all merged PRs since last meeting sorted by date:
 ```
-gh pr list --repo coreruleset/coreruleset --search "is:pr is:merged sort:updated-desc updated:>=2021-11-15" --json number --template \
-  '{{range .}}{{printf "* #%v\n" .number}}{{end}}'
+gh pr list --repo coreruleset/coreruleset --search "is:pr is:merged sort:updated-desc updated:>=2021-11-15" --json number --template '{{range .}}{{printf "* #%v\n" .number}}{{end}}'
+```
+- getting all PRs in _draft_:
+```
+gh pr list --repo coreruleset/coreruleset --search "is:pr is:open draft:true sort:updated-desc" --json number --template '{{range .}}{{printf "* #%v\n" .number}}{{end}}'
+```
+- getting all PRs with label "needs action":
+```
+gh pr list --repo coreruleset/coreruleset --search "is:pr is:open label:\"needs action\" sort:updated-desc" --json number --template '{{range .}}{{printf "* #%v\n" .number}}{{end}}'
 ```
