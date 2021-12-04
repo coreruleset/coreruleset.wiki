@@ -19,3 +19,12 @@
 
 * [Merged PRs, ordered by "recently updated" desc](https://github.com/coreruleset/coreruleset/pulls?q=is%3Apr+is%3Amerged+sort%3Aupdated-desc)
 * [Label "Meeting Agenda"](https://github.com/coreruleset/coreruleset/labels/Meeting%20Agenda)
+
+## Using github cli (gh)
+
+Github's own [cli tool](https://cli.github.com/) is useful to get information we use in our meeting agendas. Examples:
+- getting all merged PRs since last meeting sorted by date:
+```
+gh pr list --repo coreruleset/coreruleset --search "is:pr is:merged sort:updated-desc updated:>=2021-11-15" --json number --template \
+  '{{range .}}{{printf "* #%v\n" .number}}{{end}}'
+```
