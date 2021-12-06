@@ -74,7 +74,7 @@ We generally cover 10 issues per month in a separate issue meeting. Add them as 
 
 ## How to get to our slack and join the meeting?
 
-If you are not yet on the OWASP Slack, here is your invite: https://owasp-slack.herokuapp.com/ .
+If you are not yet on the OWASP Slack, here is your invite: https://owasp.org/slack/invite .
 
 Everybody is welcome to join our community chat.
 
