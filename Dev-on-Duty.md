@@ -1,6 +1,5 @@
 *Dev on Duty* is a program where the CRS project assigns a team member the role to be a first responder for incoming new issues.
 
-
 ## Schedule
 
 | *Period*                  | *Dev-on-duty* | *Assumed duty*      | *Payment*              | *Remarks* |
@@ -44,6 +43,19 @@
 | Week 50 - 13-Dec - 19-Dec | @airween      |                     |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 51 - 20-Dec - 26-Dec | @azurit       |                     |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 52 - 27-Dec - 02-Jan | ...           |                     |                        | GH:  <br/> SO:  <br/> ML: |
+
+## Schedule 2022
+
+| *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*              | *Remarks*             |
+| --------------------------- | ------------- | ------------------- | ---------------------- | --------------------- |
+| Week 1<br/>3 Jan - 9 Jan    | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 2<br/>10 Jan - 16 Jan  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 3<br/>17 Jan - 23 Jan  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 4<br/>24 Jan - 30 Jan  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 5<br/>31 Jan - 6 Feb   | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 6<br/>7 Feb - 13 Feb   | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 7<br/>14 Feb - 20 Feb  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 8<br/>21 Feb - 27 Feb  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
 
 ## Duties
 
