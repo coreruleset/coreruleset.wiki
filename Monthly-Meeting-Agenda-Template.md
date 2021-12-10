@@ -1,11 +1,11 @@
-## Title:  Monthly Chat Agenda FIXME (2021-FIXME and 2021-FIXME)
+## Title:  Monthly Chat Agenda FIXME (2022-FIXME and 2022-FIXME)
 
 ## Template
 
 ```
 This is the Agenda for the Monthly CRS Chat.
 
-The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2021-FIXME, at 20:30 CET. That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2021-FIXME. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2022-FIXME, at 20:30 CET. That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2022-FIXME. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Items on the Agenda:  (see previous meetings decisions: [here](FIXME))
 
