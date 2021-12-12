@@ -81,7 +81,7 @@ crs_version: Relevant CRS version, as rules are documented per-version
 references:
   - https://www.example.com/reference.html
 
-rule_type: blocking / detection / admin / config (pick one)
+rule_type: blocking / detection / admin-scaffolding / config (pick one)
 
 build_instructions: |
   Instructions on how to build the rule plus any necessary source files.
