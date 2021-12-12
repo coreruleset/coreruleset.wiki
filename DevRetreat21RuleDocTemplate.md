@@ -55,3 +55,134 @@ This was a detailed 90 minute discussion covering two topics:
 - Information should be automatically extracted from the rules, where possible.
 - The website should show rule documentation on a per-version/release basis, e.g. `v3.2.1`, `latest`, `v3.4/dev`.
 - It should be possible to download a PDF/HTML copy of the rule documentation for offline viewing (e.g. when deploying CRS on a secure/dark site.)
+
+### YAML Rule Documentation Draft Proposal (AH, Dec 2021)
+
+#### Rule Documentation Template
+
+```yaml
+---
+title: Rule title
+
+description:
+  short: Character or word limited formal rule description
+  extended: |
+    Extended remarks with no length limit.
+    Can be multi-line.
+  exploit: |
+    Description of the exploit the rule detects.
+    Can be multi-line.
+  rule: |
+    Text copy of the rule itself.
+    Can be multi-line.
+
+crs_version: Relevant CRS version, as rules are documented per-version
+
+references:
+  - https://www.example.com/reference.html
+
+rule_type: blocking / detection / admin / config (pick one)
+
+build_instructions: |
+  Instructions on how to build the rule plus any necessary source files.
+  Can be multi-line.
+
+link_to_rule_tests: ???
+
+example_payloads:
+  positive:
+    - Positive payload which should cause the rule to match
+  negative:
+    - Negative payload which should not cause the rule to match
+
+characteristics:
+  id: Rule ID number
+  phase: Rule phase: 1 / 2 / 3 / 4 / 5
+  paranoia_level: Rule paranoia level
+  severity: Rule severity: critical / error / warning / notice
+  file: Which file/group the rule is in
+  tags:
+    -
+  siblings:
+    -
+  targets:
+    -
+...
+```
+
+#### Rule Documentation Example
+
+```yaml
+---
+title: Invalid HTTP request line
+
+description:
+  short: Validate request line against the format specified in the HTTP RFC
+  extended: |
+    Uses rule negation against the regex for positive security. The regex specifies the proper construction of URI request lines such as:
+      "http:" "//" host [ ":" port ] [ abs_path [ "?" query ]]
+    It also outlines proper construction for CONNECT, OPTIONS and GET requests.
+  exploit: |
+  rule: |
+    SecRule REQUEST_LINE "!@rx (?i)^(?:(?:[a-z]{3,10}\s+(?:\w{3,7}?://[\w\-\./]*(?::\d+)?)?\/[^?#]*(?:\?[^#\s]*)?(?:#[\S]*)?|connect (?:(?:\d{1,3}\.){3}\d{1,3}\.?(?::\d+)?|[\w\-\./]+:\d+)|options \*)\s+[\w\./]+|get \/[^?#]*(?:\?[^#\s]*)?(?:#[\S]*)?)$" \
+        "id:920100,\
+        phase:1,\
+        block,\
+        t:none,\
+        msg:'Invalid HTTP Request Line',\
+        logdata:'%{request_line}',\
+        tag:'application-multi',\
+        tag:'language-multi',\
+        tag:'platform-multi',\
+        tag:'attack-protocol',\
+        tag:'paranoia-level/1',\
+        tag:'OWASP_CRS',\
+        tag:'capec/1000/210/272',\
+        ver:'OWASP_CRS/3.4.0-dev',\
+        severity:'WARNING',\
+        setvar:'tx.anomaly_score_pl1=+%{tx.warning_anomaly_score}'"
+
+crs_version: v3.4/dev
+
+references:
+  - https://www.w3.org/Protocols/rfc2616/rfc2616-sec3.html#sec3.2.1
+  - http://capec.mitre.org/data/definitions/272.html
+
+rule_type: detection
+
+build_instructions: |
+  Regexp generated from util/regexp-assemble/920100.data using Regexp::Assemble.
+  To rebuild the regexp:
+    cd util/regexp-assemble
+    ./regexp-assemble.py 920100
+
+link_to_rule_tests: ???
+
+example_payloads:
+  positive:
+    - \tGET / HTTP/1.1
+    - LONGIMAGINARYMETHOD / HTTP/1.1
+  negative:
+    - OPTIONS * HTTP/1.1
+    - CONNECT www.example.com:80 HTTP/1.1
+
+characteristics:
+  id: 920100
+  phase: 1
+  paranoia_level: 1
+  severity: warning
+  file: REQUEST-920-PROTOCOL-ENFORCEMENT
+  tags:
+    - application-multi
+    - language-multi
+    - platform-multi
+    - attack-protocol
+    - paranoia-level/1
+    - OWASP_CRS
+    - capec/1000/210/2
+  siblings:
+    -
+  targets:
+    - REQUEST_LINE
+...
+```
