@@ -40,7 +40,7 @@
 | Week 47 - 22-Nov - 28-Nov | @franbuehler  | Nov 21, 08:55 CET   |                        | GH: - <br/> SO: - <br/> ML: - |
 | Week 48 - 29-Nov - 05-Dec | @azurit       | Nov 29, 07:45 CET   |                        | GH:  <br/> SO: [#1](https://stackoverflow.com/questions/70175312/modsecurity-access-denied-with-code-403-when-using-nginx-module-ngx-http-auth-re), [#2](https://stackoverflow.com/questions/70169020/iredmail-on-google-compute-modsecurity-and-phpbb3), [#3](https://stackoverflow.com/questions/70210442/modsecurity-whitelisting-for-specific-uri)<br/> ML: |
 | Week 49 - 06-Dec - 12-Dec | @redxanadu    | Dec 06, 11:30 UTC   |                        | GH: [#2326](https://github.com/coreruleset/coreruleset/issues/2326) <br/> SO: [#1](https://stackoverflow.com/questions/69622727/problem-with-aws-web-application-firewall), [#2](https://stackoverflow.com/questions/70155464/block-country-by-geoip-with-nginx-ingress-controller-and-modsecurity)  <br/> ML: <br/>TW: [#1](https://twitter.com/AndrewXanadu/status/1470026291160170509) |
-| Week 50 - 13-Dec - 19-Dec | @airween      |                     |                        | GH:  <br/> SO:  <br/> ML: |
+| Week 50 - 13-Dec - 19-Dec | @airween      | Dec 13, 09:26 CET   |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 51 - 20-Dec - 26-Dec | @azurit       |                     |                        | GH:  <br/> SO:  <br/> ML: |
 | Week 52 - 27-Dec - 02-Jan | ...           |                     |                        | GH:  <br/> SO:  <br/> ML: |
 
