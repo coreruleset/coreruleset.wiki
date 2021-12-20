@@ -51,7 +51,7 @@
 | Week 1<br/>3 Jan - 9 Jan    | @airween      |                     |                        | GH: <br/>SO: <br/>ML: |
 | Week 2<br/>10 Jan - 16 Jan  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
 | Week 3<br/>17 Jan - 23 Jan  | @franbuehler  |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 4<br/>24 Jan - 30 Jan  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 4<br/>24 Jan - 30 Jan  | @lifeforms    |                     |                        | GH: <br/>SO: <br/>ML: |
 | Week 5<br/>31 Jan - 6 Feb   | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
 | Week 6<br/>7 Feb - 13 Feb   | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
 | Week 7<br/>14 Feb - 20 Feb  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
