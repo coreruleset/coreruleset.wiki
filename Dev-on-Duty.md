@@ -48,7 +48,7 @@
 
 | *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*              | *Remarks*             |
 | --------------------------- | ------------- | ------------------- | ---------------------- | --------------------- |
-| Week 1<br/>3 Jan - 9 Jan    | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 1<br/>3 Jan - 9 Jan    | @airween      |                     |                        | GH: <br/>SO: <br/>ML: |
 | Week 2<br/>10 Jan - 16 Jan  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
 | Week 3<br/>17 Jan - 23 Jan  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
 | Week 4<br/>24 Jan - 30 Jan  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
