@@ -35,5 +35,6 @@ Welcome to the coreruleset wiki!
 * [[Rule Exclusion Pkg Wishlist]]
 * [[Monthly Meeting Agenda Template]]
 * [[CRS Expense Policy]]
+* [[Log4J Lessons Learnt]]
 
 
