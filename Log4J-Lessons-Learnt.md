@@ -13,7 +13,7 @@ Our coverage basically consisted of the following elements
 
 * Coverage is welcome and people are really looking for orientation with massive vulnerabilities the moment they hit main stream media
 * People do not know about CRS. And when they learn about us, they still think it's the ModSecurity project
-* People bypassing AWS WAF will get hundreds of upvotes on twitter: [keywords #waf #bypass](https://twitter.com/search?q=%23waf%20%23bypass&src=typed_query&f=live)
+* People bypassing AWS WAF will get hundreds of upvotes on twitter: [e.g. keywords waf bypass](https://twitter.com/search?q=waf%20bypass&src=typed_query&f=live)
 * There might be some potential in covering these keywords on twitter with an off-the-shelf response like _"Don't call it a #bypass unless you bypass a real #WAF like the #OWASP #ModSecurity @CoreRuleSet."_ and then an image of the sandbox call and its response. Ideally also with a link to the Sandbox call (via unique ID; we've discussed this).
 * Initiatives like the log4j sandbox really got positive feedback all around
 * Seemingly every WAF vendor ran a blog post how they protect from log4j. But unlike CRS none provided any transparency as to the rules.
