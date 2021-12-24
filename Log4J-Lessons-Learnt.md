@@ -5,8 +5,8 @@ This is a lose list of lessons learned during our coverage of the log4j / log4sh
 Our coverage basically consisted of the following elements
 * Discussions on slack
 * Discussions on [github issue 2331](https://github.com/coreruleset/coreruleset/issues/2331)
-* [Blog post about CRS and Log4j](https://coreruleset.org/20211213/crs-and-log4j-log4shell-cve-2021-44228/) (about 8K views)
-* [Blog post about public hunt for bypasses / false negatives](https://coreruleset.org/20211216/public-hunt-for-log4j-log4shell-evasions-waf-bypasses/) - a hunt based on a new CRS Sanbox instance with our experimental rules (about 2.5K views)
+* [Blog post about CRS and Log4j](https://coreruleset.org/20211213/crs-and-log4j-log4shell-cve-2021-44228/) (about 8K views in 2 weeks)
+* [Blog post about public hunt for bypasses / false negatives](https://coreruleset.org/20211216/public-hunt-for-log4j-log4shell-evasions-waf-bypasses/) - a hunt based on a new CRS Sanbox instance with our experimental rules (about 2.5K views in 10 days)
 * And then a few tweets with the CRS twitter account
 
 ## Lessons learnt
