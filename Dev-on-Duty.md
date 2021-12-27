@@ -133,7 +133,7 @@ We need to make sure we get the hand-over correct.
 
 ## Payment
 
-Starting Oct 2021, we agreed on 100 USD per week of duty. Payment will be organized by the project leads via OWASP HQ. This may take a bit of time in the beginning until the process works.
+Starting Oct 2021, we agreed on 200 USD per week of duty. Payment will be organized by the project leads via OWASP HQ. This may take a bit of time in the beginning until the process works.
 
 ## Response Templates
 
