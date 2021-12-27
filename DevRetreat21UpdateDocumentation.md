@@ -57,7 +57,7 @@ Project lead for this during the dev retreat any beyond: @redXanadu
    * Key concepts
       * 🟪 Anomaly Scoring
       * ✅ Paranoia Level
-      * 🟪 False Positives Tuning
+      * ✅ False Positives Tuning
       * 🟧 Plugins (wiki documentation: [Plugin Creation & Integration](https://github.com/coreruleset/coreruleset/wiki/New-plugin-creation-and-integration), [Dummy Plugin](https://github.com/coreruleset/dummy-plugin))
       * ⭕ Maybe sampling mode (-> @dune73 is happy for the [netnea sampling mode blog](https://www.netnea.com/cms/2021/05/25/the-owasp-crs-sampling-mode/) to be refactored to create this page)
    * 🟧 Docker
