@@ -23,6 +23,7 @@ Project lead for this during the dev retreat any beyond: @redXanadu
 * GitHub ModSecurity Docker
    * [README.md](https://github.com/coreruleset/modsecurity-docker/blob/master/README.md)
    * [Docker registry](https://hub.docker.com/r/owasp/modsecurity)
+* [CRS Docker blog post](https://coreruleset.org/20181212/core-rule-set-docker-image/) (AH 2021-12-29)
 * GitHub Spiderlabs
    * [Reference-Manual-(v2.x)](https://github.com/SpiderLabs/ModSecurity/wiki/Reference-Manual-(v2.x))
 * ModSecurity Handbook
