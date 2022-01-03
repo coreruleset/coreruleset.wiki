@@ -1,6 +1,20 @@
 *Dev on Duty* is a program where the CRS project assigns a team member the role to be a first responder for incoming new issues.
 
-## Schedule
+## Schedule 2022
+
+| *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*              | *Remarks*             |
+| --------------------------- | ------------- | ------------------- | ---------------------- | --------------------- |
+| Week 1<br/>3 Jan - 9 Jan    | @airween      | Jan 03, 11:17 CET   |                        | GH: <br/>SO: <br/>ML: |
+| Week 2<br/>10 Jan - 16 Jan  | @redxanadu    |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 3<br/>17 Jan - 23 Jan  | @franbuehler  |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 4<br/>24 Jan - 30 Jan  | @lifeforms    |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 5<br/>31 Jan - 6 Feb   | @azurit       |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 6<br/>7 Feb - 13 Feb   | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 7<br/>14 Feb - 20 Feb  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 8<br/>21 Feb - 27 Feb  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+
+
+## Schedule 2021
 
 | *Period*                  | *Dev-on-duty* | *Assumed duty*      | *Payment*              | *Remarks* |
 | ------------------------- | ------------- | ------------------- | ---------------------- | --------- |
@@ -43,19 +57,6 @@
 | Week 50 - 13-Dec - 19-Dec | @airween      | Dec 13, 09:26 CET   | pending with CRS       | GH: [#2337](https://github.com/coreruleset/coreruleset/issues/2337)<br/> SO: [#1](https://stackoverflow.com/questions/70343689/how-can-i-use-modsecurity-with-another-server), [#2](https://stackoverflow.com/questions/70374500/i-am-running-a-web-scraping-program-in-python-using-bs4-and-requests-lib-i-am-ge), [#3](https://security.stackexchange.com/questions/258065/azure-waf-support-for-odata) <br/> ML: [#1](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project/c/H-veMGBvkos/m/C6K9beyzCQAJ?utm_medium=email&utm_source=footer), [#2](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project/c/2YM3yJawmMA/m/LZrCiq-aDAAJ?utm_medium=email&utm_source=footer), [#3](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project/c/0_MCx_D7O70/m/S00FAIcLDQAJ?utm_medium=email&utm_source=footer)<br /> SLACK: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1639809728159100) |
 | Week 51 - 20-Dec - 26-Dec | @azurit       | Dec 20, 17:23 CET   |                        | GH: [#2341](https://github.com/coreruleset/coreruleset/issues/2341)<br/> SO: -<br /> ML: -<br/>TW: [#1](https://twitter.com/devzero2000/status/1473173965988417537)|
 | Week 52 - 27-Dec - 02-Jan | @azurit       | Dec 27, 08:30 CET   |                        | GH: [#2342](https://github.com/coreruleset/coreruleset/issues/2342)<br/> SO: [#1](https://stackoverflow.com/questions/70551655/apache-mod-security-blocking-rewrite-http-to-https-and-www-to-non-www)<br/> ML: - |
-
-## Schedule 2022
-
-| *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*              | *Remarks*             |
-| --------------------------- | ------------- | ------------------- | ---------------------- | --------------------- |
-| Week 1<br/>3 Jan - 9 Jan    | @airween      |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 2<br/>10 Jan - 16 Jan  | @redxanadu    |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 3<br/>17 Jan - 23 Jan  | @franbuehler  |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 4<br/>24 Jan - 30 Jan  | @lifeforms    |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 5<br/>31 Jan - 6 Feb   | @azurit       |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 6<br/>7 Feb - 13 Feb   | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 7<br/>14 Feb - 20 Feb  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 8<br/>21 Feb - 27 Feb  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
 
 ## Duties
 
