@@ -211,7 +211,7 @@ It should be possible anyone to integrate this Markdown output into their own do
 
 #### Markdown Rule Documentation Example
 
-**Note:** The escaped backticks surrounding the rule code block, \```, are only to stop GitHub from interpreting the three backticks as a special mark. The backslash should not be present in real output.
+**Note:** The escaped backticks surrounding the rule code block, \\\```, are only to stop GitHub from interpreting the three backticks as a special mark. The backslash should not be present in real output: it _should_ look like so: \```
 
 ```markdown
 # Rule 920100: Invalid HTTP request line
