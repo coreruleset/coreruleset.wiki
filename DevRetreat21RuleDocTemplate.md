@@ -186,3 +186,128 @@ characteristics:
     - REQUEST_LINE
 ...
 ```
+
+### Markdown Output Proposal (AH, Jan 2022)
+
+#### Rationale
+
+Basic Markdown serves as a lingua franca between documentation systems. It can be used to generate:
+
+* Plain HTML, for integration into HTML-based documentation systems:
+
+  `pandoc 920100.md -o 920100.html`
+
+* reStructuredText (e.g. for Sphinx):
+
+  `pandoc 920100.md -o 920100.rst`
+
+* AsciiDoc (e.g. for AsciiDoctor):
+
+  `pandoc 920100.md -o 920100.adoc`
+
+as well as PDF, ODT, DOCX output, and more
+
+It should be possible anyone to integrate this Markdown output into their own documentation pipeline.
+
+#### Markdown Rule Documentation Example
+
+**Note:** The escaped backticks surrounding the rule code block, \```, are only to stop GitHub from interpreting the three backticks as a special mark. The backslash should not be present in real output.
+
+```markdown
+# Rule 920100: Invalid HTTP request line
+
+## Description
+
+Validate request line against the format specified in the HTTP RFC
+
+## Explanation
+
+Uses rule negation against the regex for positive security. The regex specifies the proper construction of URI request lines such as:
+
+"http:" "//" host [ ":" port ] [ abs_path [ "?" query ]]
+
+It also outlines proper construction for CONNECT, OPTIONS and GET requests.
+
+## Exploit Details
+
+## Build Instructions
+
+Regexp generated from util/regexp-assemble/920100.data using Regexp::Assemble.
+
+To rebuild the regexp:
+
+cd util/regexp-assemble
+
+./regexp-assemble.py 920100
+
+## Example Payloads
+
+### Positive
+
+- ``\tGET / HTTP/1.1``
+- ``LONGIMAGINARYMETHOD / HTTP/1.1``
+
+### Negative
+
+- ``OPTIONS * HTTP/1.1``
+- ``CONNECT www.example.com:80 HTTP/1.1``
+
+## References
+
+- <https://www.w3.org/Protocols/rfc2616/rfc2616-sec3.html#sec3.2.1>
+- <http://capec.mitre.org/data/definitions/272.html>
+
+## Rule Code
+
+\```
+SecRule REQUEST_LINE "!@rx (?i)^(?:(?:[a-z]{3,10}\s+(?:\w{3,7}?://[\w\-\./]*(?::\d+)?)?\/[^?#]*(?:\?[^#\s]*)?(?:#[\S]*)?|connect (?:(?:\d{1,3}\.){3}\d{1,3}\.?(?::\d+)?|[\w\-\./]+:\d+)|options \*)\s+[\w\./]+|get \/[^?#]*(?:\?[^#\s]*)?(?:#[\S]*)?)$" \
+    "id:920100,\
+    phase:1,\
+    block,\
+    t:none,\
+    msg:'Invalid HTTP Request Line',\
+    logdata:'%{request_line}',\
+    tag:'application-multi',\
+    tag:'language-multi',\
+    tag:'platform-multi',\
+    tag:'attack-protocol',\
+    tag:'paranoia-level/1',\
+    tag:'OWASP_CRS',\
+    tag:'capec/1000/210/272',\
+    ver:'OWASP_CRS/3.4.0-dev',\
+    severity:'WARNING',\
+    setvar:'tx.anomaly_score_pl1=+%{tx.warning_anomaly_score}'"
+\```
+
+## Rule Characteristics
+
+**CRS Version:** v3.4/dev
+
+**Rule Type:** Detection
+
+**Rule ID:** 920100
+
+**Phase:** 1
+
+**Paranoia Level:** 1
+
+**Severity:** Warning
+
+**File:** REQUEST-920-PROTOCOL-ENFORCEMENT
+
+**Tags:**
+
+- application-multi
+- language-multi
+- platform-multi
+- attack-protocol
+- paranoia-level/1
+- OWASP_CRS
+- capec/1000/210/2
+
+**Siblings:**
+
+**Targets:**
+
+- REQUEST_LINE
+```
