@@ -5,7 +5,7 @@
 | *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*              | *Remarks*             |
 | --------------------------- | ------------- | ------------------- | ---------------------- | --------------------- |
 | Week 1<br/>3 Jan - 9 Jan    | @airween      | Jan 03, 11:17 CET   |                        | GH: [#2346](https://github.com/coreruleset/coreruleset/issues/2346)<br/>SO: <br/>ML: [#1](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project/c/KXc3lLZ8oMc/m/lQHbBUo5BQAJ?utm_medium=email&utm_source=footer) |
-| Week 2<br/>10 Jan - 16 Jan  | @redxanadu    |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 2<br/>10 Jan - 16 Jan  | @redxanadu    | 10 Jan, 10:45 UTC   |                        | GH: <br/>SO: <br/>ML: |
 | Week 3<br/>17 Jan - 23 Jan  | @franbuehler  |                     |                        | GH: <br/>SO: <br/>ML: |
 | Week 4<br/>24 Jan - 30 Jan  | @lifeforms    |                     |                        | GH: <br/>SO: <br/>ML: |
 | Week 5<br/>31 Jan - 6 Feb   | @azurit       |                     |                        | GH: <br/>SO: <br/>ML: |
