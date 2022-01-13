@@ -17,6 +17,7 @@ Project lead for this during the dev retreat any beyond: @redXanadu
 * GitHub CoreRuleSet
    * [Wiki](https://github.com/coreruleset/coreruleset/wiki)
    * [README.md](https://github.com/coreruleset/coreruleset/blob/v3.4/dev/README.md) (frontpage)
+   * [INSTALL](https://github.com/coreruleset/coreruleset/blob/v3.4/dev/INSTALL) (AH 2022-01-13)
 * GitHub Core Rule Set Docker
    * [README.md](https://github.com/coreruleset/modsecurity-crs-docker/blob/master/README.md)
    * [Docker registry](https://hub.docker.com/r/owasp/modsecurity-crs/)
