@@ -9,11 +9,16 @@
 | Week 3<br/>17 Jan - 23 Jan  | @franbuehler  | Jan 17, 09:15 CET   |                        | GH: <br/>SO: [#1](https://stackoverflow.com/questions/66222656/modsecurity-in-detectiononly-mode-is-not-giving-useful-logs-warnings/70777966#70777966) <br/>ML: |
 | Week 4<br/>24 Jan - 30 Jan  | @lifeforms    |                     |                        | GH: <br/>SO: <br/>ML: |
 | Week 5<br/>31 Jan - 6 Feb   | @azurit       |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 6<br/>7 Feb - 13 Feb   | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 6<br/>7 Feb - 13 Feb   | @fzipi           |                     |                        | GH: <br/>SO: <br/>ML: |
 | Week 7<br/>14 Feb - 20 Feb  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
 | Week 8<br/>21 Feb - 27 Feb  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
 | Week 9<br/>28 Feb - 6 Mar   | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
 | Week 10<br/>7 Mar - 13 Mar  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 11<br/>14 Mar - 20 Mar  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 12<br/>21 Mar - 27 Mar  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 13<br/>28 Mar - 3 Apr  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 14<br/>4 Apr - 10 Apr  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 15<br/>11 Apr - 17 Apr  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
 
 ## Schedule 2021
 
