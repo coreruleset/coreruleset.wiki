@@ -6,19 +6,19 @@
 | --------------------------- | ------------- | ------------------- | ---------------------- | --------------------- |
 | Week 1<br/>3 Jan - 9 Jan    | @airween      | Jan 03, 11:17 CET   | Pending with CRS       | GH: [#2346](https://github.com/coreruleset/coreruleset/issues/2346)<br/>SO: <br/>ML: [#1](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project/c/KXc3lLZ8oMc/m/lQHbBUo5BQAJ?utm_medium=email&utm_source=footer) |
 | Week 2<br/>10 Jan - 16 Jan  | @redxanadu    | 10 Jan, 10:45 UTC   |                        | GH: <br/>SO: [#1](https://stackoverflow.com/questions/70551655/apache-mod-security-blocking-rewrite-http-to-https-and-www-to-non-www/), [#2](https://stackoverflow.com/questions/70679542/mod-security-rule-exception-for-url-arg), [#3](https://stackoverflow.com/questions/70687169/correct-syntax-for-modsecurity-rules-for-wordpress-elementor-false-positives) <br/>ML: [#1](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project/c/dAvi23eYmtA) |
-| Week 3<br/>17 Jan - 23 Jan  | @franbuehler  | Jan 17, 09:15 CET   |                        | GH: <br/>SO: [#1](https://stackoverflow.com/questions/66222656/modsecurity-in-detectiononly-mode-is-not-giving-useful-logs-warnings/70777966#70777966) <br/>ML: <br/> TW: [#1](https://twitter.com/bufrasch/status/1484520866310496256?t=PgH4irTMesvlEZnETvajVA&s=19) <br/> Slack: [#1](https://owasp.slack.com/archives/G01K88J8SDB/p1642644661027600) -> [PR](https://github.com/coreruleset/coreruleset/pull/2357)|
-| Week 4<br/>24 Jan - 30 Jan  | @lifeforms    |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 5<br/>31 Jan - 6 Feb   | @azurit       |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 6<br/>7 Feb - 13 Feb   | @fzipi           |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 7<br/>14 Feb - 20 Feb  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 8<br/>21 Feb - 27 Feb  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 9<br/>28 Feb - 6 Mar   | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 10<br/>7 Mar - 13 Mar  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 11<br/>14 Mar - 20 Mar  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 12<br/>21 Mar - 27 Mar  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 13<br/>28 Mar - 3 Apr  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 14<br/>4 Apr - 10 Apr  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
-| Week 15<br/>11 Apr - 17 Apr  | ...           |                     |                        | GH: <br/>SO: <br/>ML: |
+| Week 3<br/>17 Jan - 23 Jan  | @franbuehler  | Jan 17, 09:15 CET   |                        | GH: <br/>SO: [#1](https://stackoverflow.com/questions/66222656/modsecurity-in-detectiononly-mode-is-not-giving-useful-logs-warnings/70777966#70777966) <br/>ML: <br/> TW: [#1](https://twitter.com/bufrasch/status/1484520866310496256?t=PgH4irTMesvlEZnETvajVA&s=19), [#2](https://twitter.com/CoreRuleSet/status/1484557398144651267?t=RWL6OyU05Z8rxaDZRGPijQ&s=19) <br/> Slack: [#1](https://owasp.slack.com/archives/G01K88J8SDB/p1642644661027600) -> [PR](https://github.com/coreruleset/coreruleset/pull/2357)|
+| Week 4<br/>24 Jan - 30 Jan  | @lifeforms    |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 5<br/>31 Jan - 6 Feb   | @azurit       |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 6<br/>7 Feb - 13 Feb   | @fzipi           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 7<br/>14 Feb - 20 Feb  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 8<br/>21 Feb - 27 Feb  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 9<br/>28 Feb - 6 Mar   | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 10<br/>7 Mar - 13 Mar  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 11<br/>14 Mar - 20 Mar  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 12<br/>21 Mar - 27 Mar  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack:  |
+| Week 13<br/>28 Mar - 3 Apr  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack:  |
+| Week 14<br/>4 Apr - 10 Apr  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack:  |
+| Week 15<br/>11 Apr - 17 Apr  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack:  |
 
 ## Schedule 2021
 
