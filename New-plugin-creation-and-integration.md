@@ -5,6 +5,7 @@ This page is supposed to summarise steps needed to create and integrate a new pl
 3. Someone with sufficiet permissions (probably dune73 or lifeforms) will create a new repository and give full access to it to the author of the new plugin.
 4. Author of the new plugin can start development (see notes below).
 5. After the plugin is complete and review is done, pull reguest from the first step will be merged.
+6. Add plugin to list of plugins in documentation (`content/configuring/plugins.md`)
 
 
 
