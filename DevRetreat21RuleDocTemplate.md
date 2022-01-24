@@ -26,7 +26,7 @@ This was a detailed 90 minute discussion covering two topics:
   - 🟧 References
     - General
     - CVE (?)
-  - 🟦 Rule type
+  - 🟦 Rule type (see below for detailed definition)
     - Blocking
     - Detection
     - Admin/scaffold rule
@@ -46,6 +46,15 @@ This was a detailed 90 minute discussion covering two topics:
     - 🟦 Rule siblings/family
     - Targets
     - Phase
+
+### Rule types
+
+| *Type* | *Description* |
+| -------- | ------- |
+| Blocking | Disruptive action `deny` |
+| Detection | Rule ID from 910,000 - to 948999 and from 950,000 to 958,000, not including 9xx0xx block |
+| Admin/scaffold rule | 901xxx - 909xxx block, 9xx0xx rule blocks, 980xxx rule block |
+| Config | 900xxx rule block |
 
 ### Technical Implementation
 
