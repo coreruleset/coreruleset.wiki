@@ -13,7 +13,7 @@ Welcome to the coreruleset wiki!
 * [Dev-on-Duty Response Templates](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty:-Response-Templates)
 * [[Onboarding of Developers]]
 * [[CRS Bug Bounty]]
-* [[Technical Decisions and Best Practices
+* [[Technical Decisions and Best Practices]]
 
 ### CRS Dev Retreat Diesbach 2021
 
