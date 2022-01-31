@@ -11,7 +11,7 @@
 | Week 5<br/>31 Jan - 6 Feb   | @azurit       |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 6<br/>7 Feb - 13 Feb   | @fzipi        |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 7<br/>14 Feb - 20 Feb  | @redxanadu    |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 8<br/>21 Feb - 27 Feb  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 8<br/>21 Feb - 27 Feb  | @airween      |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 9<br/>28 Feb - 6 Mar   | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 10<br/>7 Mar - 13 Mar  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 11<br/>14 Mar - 20 Mar | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
