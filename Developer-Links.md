@@ -27,7 +27,7 @@ Github's own [cli tool](https://cli.github.com/) is useful to get information we
 Examples:
 - getting all merged PRs since last meeting sorted by date:
 ```
-gh pr list --repo coreruleset/coreruleset --search "is:pr is:merged sort:updated-desc updated:>=2021-12-01" --json number --template '{{range .}}{{printf "* #%v\n" .number}}{{end}}We merged {{ len . }} PRs'
+gh pr list --repo coreruleset/coreruleset --search "is:pr is:merged sort:updated-desc closed:>=2021-12-01" --json number --template '{{range .}}{{printf "* #%v\n" .number}}{{end}}We merged {{ len . }} PRs'
 ```
 - getting all PRs not in _draft_ and without label "needs action" or "work in progress":
 ```
