@@ -29,6 +29,10 @@ Examples:
 ```
 gh pr list --repo coreruleset/coreruleset --search "is:pr is:merged sort:updated-desc updated:>=2021-12-01" --json number --template '{{range .}}{{printf "* #%v\n" .number}}{{end}}We merged {{ len . }} PRs'
 ```
+- getting all PRs not in _draft_ and without label "needs action" or "work in progress":
+```
+gh pr list --repo coreruleset/coreruleset --search "is:pr is:open draft:false -label:\"needs action\",\"work in progress\" sort:updated-desc" --json number --template '{{range .}}{{printf "* #%v\n" .number}}{{end}}'
+```
 - getting all PRs in _draft_:
 ```
 gh pr list --repo coreruleset/coreruleset --search "is:pr is:open draft:true sort:updated-desc" --json number --template '{{range .}}{{printf "* #%v\n" .number}}{{end}}'
