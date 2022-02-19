@@ -38,5 +38,6 @@ Welcome to the coreruleset wiki!
 * [[Monthly Meeting Agenda Template]]
 * [[CRS Expense Policy]]
 * [[Log4J Lessons Learnt]]
+* [[Google Summer of Code 2022]]
 
 
