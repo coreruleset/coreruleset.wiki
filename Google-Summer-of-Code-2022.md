@@ -21,4 +21,4 @@ Much of the content is awaiting review/rewriting, but the following documentatio
 
 ### ModSecurity-specific Resources
 
-For ModSecurity-specific documentation, the [Reference Manual](https://github.com/SpiderLabs/ModSecurity/wiki/Reference-Manual-(v2.x)) is an invaluable resource.
+For ModSecurity-specific documentation (the usual WAF / rule engine used with CRS), the [Reference Manual](https://github.com/SpiderLabs/ModSecurity/wiki/Reference-Manual-(v2.x)) is an invaluable resource.
