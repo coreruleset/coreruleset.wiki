@@ -29,6 +29,15 @@ We merged FIXME PRs since the last monthly project chat.
 
 * #FIXME
 
+## Dev retreat topics
+
+* **[Demo / Sandbox site](https://github.com/coreruleset/coreruleset/wiki/DevRetreat21DemoSite)**: FIXME
+* **[Documentation](https://github.com/coreruleset/coreruleset/wiki/DevRetreat21UpdateDocumentation)**: FIXME
+* **[Technical Blog Posts](https://github.com/coreruleset/coreruleset/wiki/DevRetreat21WriteTechnicalBlogPosts)**: FIXME
+* **[Status page](https://github.com/coreruleset/coreruleset/wiki/DevRetreat21StatusPage)**: FIXME
+* **[Coraza](https://github.com/coreruleset/coreruleset/wiki/DevRetreat21CorazaIntegration)**: FIXME
+
+
 ## Other items
 
 * FIXME
