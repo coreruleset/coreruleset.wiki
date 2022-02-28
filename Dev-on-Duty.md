@@ -12,8 +12,8 @@
 | Week 6<br/>7 Feb - 13 Feb   | @fzipi        | Feb 7, 08:12 GMT-3  |                        | GH: <br/> [#1](https://github.com/coreruleset/modsecurity-docker/pull/106) [#2](https://github.com/coreruleset/modsecurity-docker/pull/103) [#3](https://github.com/coreruleset/coreruleset/pull/2357) [#4](https://github.com/coreruleset/coreruleset/pull/2388) [#5](https://github.com/coreruleset/coreruleset/pull/2372) SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 7<br/>14 Feb - 20 Feb  | @redxanadu    | 14 Feb, 10:15 UTC   |                        | GH: [#2392](https://github.com/coreruleset/coreruleset/issues/2392), [#2396](https://github.com/coreruleset/coreruleset/issues/2396), [#2398](https://github.com/coreruleset/coreruleset/issues/2398)<br/>SO: [#1](https://stackoverflow.com/questions/71147022/issue-with-resourcespace-app-and-mod-security)<br/>ML: [#1](https://sourceforge.net/p/mod-security/mailman/message/37610827/)<br/> TW: [#1](https://twitter.com/AndrewXanadu/status/1494018034310299652)<br/> Slack: |
 | Week 8<br/>21 Feb - 27 Feb  | @airween      | 20 Feb, 07:01 CET   |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 9<br/>28 Feb - 6 Mar   | @azurit       |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 10<br/>7 Mar - 13 Mar  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 9<br/>28 Feb - 6 Mar   | @azurit       | 28 Feb, 07:07 CET   |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 10<br/>7 Mar - 13 Mar  | @azurit       |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 11<br/>14 Mar - 20 Mar | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 12<br/>21 Mar - 27 Mar | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 13<br/>28 Mar - 3 Apr  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
