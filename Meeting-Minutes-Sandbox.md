@@ -14,7 +14,7 @@
 
 **dune73** <span style="color:grey; font-size: -1pt;">19:32:02 UTC</span>
 
-&nbsp;&nbsp;Hi @airween, hello @xanadu. Good to see you!
+&nbsp;&nbsp;Hi _@airween_, hello _@xanadu_. Good to see you!
 
 **Paul Beckett** <span style="color:grey; font-size: -1pt;">19:32:09 UTC</span>
 
