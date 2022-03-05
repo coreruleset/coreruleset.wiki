@@ -9,3 +9,4 @@ List of Rule Exclusion Packages that would be Desirable
 * Prestashop (@azurit has done lots of work here)
 * Sharepoint
 * WooCommerce (maybe an addon on our WordPress exclusion?)
+* GitLab
