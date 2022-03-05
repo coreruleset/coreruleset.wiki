@@ -1,4 +1,4 @@
-List of Rule Exclusion Packages that would be Desirable
+List of Rule Exclusion Plugins that would be Desirable
 
 
 * BigCommerce
