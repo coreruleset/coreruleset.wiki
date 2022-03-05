@@ -34,7 +34,7 @@ Welcome to the coreruleset wiki!
 
 ## Other stuff
 * [[Feature Request Library]]
-* [[Rule Exclusion Pkg Wishlist]]
+* [[Rule Exclusion Plugin Wishlist]]
 * [[Monthly Meeting Agenda Template]]
 * [[CRS Expense Policy]]
 * [[Log4J Lessons Learnt]]
