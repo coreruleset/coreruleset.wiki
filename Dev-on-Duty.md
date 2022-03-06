@@ -16,7 +16,7 @@
 | Week 10<br/>7 Mar - 13 Mar  | @azurit       |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 11<br/>14 Mar - 20 Mar | @airween      |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 12<br/>21 Mar - 27 Mar | @franbuehler           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 13<br/>28 Mar - 3 Apr  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 13<br/>28 Mar - 3 Apr  | @fzipi        |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 14<br/>4 Apr - 10 Apr  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 15<br/>11 Apr - 17 Apr | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 
