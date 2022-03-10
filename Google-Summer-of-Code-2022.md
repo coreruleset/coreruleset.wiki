@@ -29,7 +29,46 @@ For ModSecurity-specific documentation (the usual WAF / rule engine used with CR
 Listed on the [GSoC project page](https://owasp.org/www-community/initiatives/gsoc/gsoc2022ideas).
 
 #### CRS #1: Machine Learning plugin integration
-#### CRS #1: Machine Learning plugin integration
-#### CRS #1: Machine Learning plugin integration
-#### CRS #1: Machine Learning plugin integration
-#### CRS #1: Machine Learning plugin integration
+
+#### CRS #2: Transformations review
+
+#### CRS #3: SecLanguage platforms performance analysis
+
+#### CRS #4: WAF Performance Testing Framework
+
+**Summary**
+
+Create a performance testing framework i. e. something like regression tests but for performance, so we can see impact on performance of every pull request.
+
+**Description**
+
+A frequent problem when developing new rules is their performance impact. Experience shows you do not really know the performance of a rule until you have tried it out. If you want to test it against a variety of payloads it’s quite a lot of manual work and since we do not have a documented test procedure, it’s all a bit random.
+
+So the idea is to design a facility (typically a docker container) that is being configured with a rule and then used to test this rule with a variety of payloads and returns a standard report about the performance of the rule. Bonus points if multiple engines are covered (ModSecurity 2, libModSecurity 3, Coraza, …)
+
+
+**Expected Outcomes**
+
+* Define a framework for testing performance for a generic WAF
+* Implement the framework in a way that can be run in a pipeline for testing changes on configuratios/rules
+* Write documentation on usage and techniques used to measure performance
+
+**Skills required/preferred**
+
+* Good writing skills
+* Some performance testing knowledge would be useful
+* Basic programming language skills to implement the proposed framework
+
+**Mentors**
+
+The CRS team will assign a mentor to contributors. In the meantime, the following two CRS project leaders will be your contacts:
+
+* Christian Folini / @dune73
+* Felipe Zipitría / @fzipi
+
+
+
+
+#### CRS #5: New plugin for <enter-your-cool-idea>
+
+#### CRS #6: Automated WAF CVE testing and reporting
