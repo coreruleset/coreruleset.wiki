@@ -66,7 +66,21 @@ The CRS team will assign a mentor to contributors. In the meantime, the followin
 * Christian Folini / @dune73
 * Felipe Zipitría / @fzipi
 
+**Questions**
 
+_Can I know tasks involved in this project?_
+
+Response: We have a very clear idea of what we need in terms or performance testing. But we do not really know how to get there. So listing the tasks / developing a concept together with coaches is part of this project.
+
+We have a decent testing infrastructure in place that runs thousands of integration tests.However, we have zero performance tests. That is tests that tell us about the performance of an individual rule (on different engines).What we need is $SOMETHING that looks at a rule (in a pull request typically) and states this rule will perform as follows in different situations.
+
+This breaks down to
+* Design a few simple request scenarios (or simply different requests) that would be used as example requests
+* Design a setup that is able to execute the test requests
+* Build the setup and integrate it into existing test infrastructure (we can support you here of course)
+* Implement a report that displays the results in a comprehensible format
+
+If you have prior experience with performance testing, this might be a big plus. We discussed about Kong yesterday, but maybe it can be much simpler. Not sure. It's a new field for us, and we would be thrilled to find somebody interested to explore it for our project.
 
 
 #### CRS #5: New plugin for <enter-your-cool-idea>
