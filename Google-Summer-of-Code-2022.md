@@ -1,4 +1,4 @@
-**FIXME: To be written**
+**FIXME: To be extended**
 
 ## Communication Methods
 
@@ -7,6 +7,12 @@
 * 2nd priority: Mailing list at https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project
 
 ## Useful Resources
+
+### GSoC Application page by OWASP with potential CRS projects
+
+https://owasp.org/www-community/initiatives/gsoc/gsoc2022ideas
+
+More info on these projects also below (to be expanded).
 
 ### Official Project Documentation
 
