@@ -18,7 +18,7 @@
 | Week 12<br/>21 Mar - 27 Mar | @franbuehler  | 21 Mar, 08:15 CET                    |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 13<br/>28 Mar - 3 Apr  | @fzipi        |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 14<br/>4 Apr - 10 Apr  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 15<br/>11 Apr - 17 Apr | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 15<br/>11 Apr - 17 Apr | @lifeforms    |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 16<br/>18 Apr - 24 Apr | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 17<br/>25 Apr - 1 May  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 
