@@ -98,6 +98,17 @@ The CRS team will assign a mentor to contributors. In the meantime, the followin
 * Christian Folini / @dune73
 * Felipe Zipitría / @fzipi
 
+**Questions**
+
+_Is this an encryption project?_
+
+Somebody with an interest in encoding is something CRS really needs. However, this project idea has nothing to do with Cryptography. Crypto is handled on the transport layer and we do not even see it. The moment the WAF gets the application traffic into its hands, it's already decrypted. However, it can be encoded, and we need to make sure we apply the right decoding. And this is relatively tricky since we do not have any functionality to test the encoding. So we can not know how the parameters look like, we just need to pre-define the decodings we are going to apply beforehand.
+
+We're already doing this, but not in a consistent and certainly not in a successful way.So this idea indeed means to look at existing attacks, make the right conclusions based on the transformation (= decoding) options we have, write a guide for various parts of the requests (URIs have to be handled differently from POST forms parameters, I guess) and then execute the pull requests to put this into practice.
+
+If you are interested in encoding, this can be fun. For everybody else: Very boring work.
+
+
 
 
 #### CRS #3: SecLanguage platforms performance analysis
@@ -247,6 +258,12 @@ The CRS team will assign a mentor to contributors. In the meantime, the followin
 
 * Christian Folini / @dune73
 * Felipe Zipitría / @fzipi
+
+**Questions**
+
+_What is the role of the sandbox in this?_
+
+We are only interested in detecting / blocking the attack. We are in no position to judge whether it would work, how to patch the applications etc. But our role as a WAF is to detect malicious payloads. We're pretty good, but not perfect. Assessing the bleeding edge trickiest PoC would allow us to learn where we have to adjust our rule set (usually we cover all the new stuff as well) and it would also help us with marketing: "Look this is a new CVE and we're already protecting you. Chances are the new CVE of tomorrow will also be blocked by CRS!"
 
 
 ### Application Template
