@@ -259,6 +259,8 @@ The CRS team will assign a mentor to contributors. In the meantime, the followin
 * Christian Folini / @dune73
 * Felipe Zipitría / @fzipi
 
+CRS has also established contact with the maintainers of the Trickest repository. They are eager to support this project / integration.
+
 **Questions**
 
 _What is the role of the sandbox in this?_
