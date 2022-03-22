@@ -36,9 +36,101 @@ Listed on the [GSoC project page](https://owasp.org/www-community/initiatives/gs
 
 #### CRS #1: Machine Learning plugin integration
 
+**Summary**
+
+* Enhance / finish / develop / integrate the machine learning plugin, including the documentation and showcase project for people to reproduce.
+
+**Description**
+
+There have been a few diploma or master thesis working with ModSecurity / CRS and machine learning. Most of the students really struggled to understand ModSecurity and were hardly able to concentrate on the more interesting ML research. The idea of this project is to finish / polish the existing proposal (existing as pull request [2067](https://github.com/coreruleset/coreruleset/pull/2067) for a ML framework for CRS, so that future students have an easier time getting started with ML and ModSecurity / CRS.
+
+**Expected Outcomes*** 
+
+* Move the approach to the new plugin framework
+* Review the current approach and see if the information sent works for all cases.
+* Define the configuration vars needed for the plugin to work
+* Write tests to test that the plugin works with a mocked ML server/service that will receive the parameters
+* Document all changes and usage, ideally in form of a step by step intro with a real ML proof of concept
+
+**Skills required/preferred**
+
+* Good writing skills
+* Basic knowledge of programming languages
+
+
+**Mentors**
+
+The CRS team will assign a mentor to contributors. In the meantime, the following two CRS project leaders will be your contacts:
+
+* Christian Folini / @dune73
+* Felipe Zipitría / @fzipi
+
+
 #### CRS #2: Transformations review
 
+
+**Summary**
+
+Systematic review of transformations, develop a guideline how to transform which parameters and in which order, implement the necessary changes.
+
+
+**Description**
+
+This is one for the nerds, or for somebody who is not afraid to dig into the hairy details of language encodings and their implementation. The ModSecurity SecLang rule language that CRS uses comes with a few dozen of transformation that can help to simplify payloads that make it easier to detect attacks. Think of removing white space or perform base64 decoding. CRS uses this, but we have to admit in an not overly systematic way. So what we would need is somebody who looks at the various options, looks at frequent attacks and tells us which transformations / decodings should be used and in which situation, so we can follow this guideline in a systematic way.
+
+
+**Expected Outcomes**
+
+* A written guideline on how to transform which parameters
+  * include the corresponding attacks if needed
+  * and the precise order for all combinations based on the attack
+* After discussion and approval, implement the necessary changes in the CRS
+
+**Skills required/preferred**
+
+* Good writing skills
+* Basic knowledge about text conversion functions and Web encodings
+
+**Mentors**
+
+The CRS team will assign a mentor to contributors. In the meantime, the following two CRS project leaders will be your contacts:
+
+* Christian Folini / @dune73
+* Felipe Zipitría / @fzipi
+
+
+
 #### CRS #3: SecLanguage platforms performance analysis
+
+**Summary**
+
+Systematic performance analysis on various SecLanguage platforms: Costs of operators, transformations and variables (depending on size of payload / varname+value and number of variables)
+
+
+**Description**
+
+This is a research project aiming to do a written report about the performance of the essential part of the SecRule language on various implementations, namely ModSecurity 2, libModSecurity 3, Coraza. The ModSecurity Handbook does not really go into enough detail of the performance impact of those constructs that CRS uses as its work horses. So we kind of depend on a gut feeling and a proper base and guideline would be very beneficial.
+
+Without exaggerating too much, you need to keep in mind that CRS is running on millions of servers, some of them with hundreds of millions of requests per day (or more). If you now imagine that we could save some CPU cycles when we optimize the rules, then there is a big, big potential to good. Also for the planet in resource consumption.
+
+**Expected Outcomes**
+
+* Define a framework for testing performance for SecLanguage platforms
+* Implement the framework so it can be used for testing
+* Write documentation on usage and techniques used to measure performance for the various constructs
+
+**Skills required/preferred**
+
+* Good writing skills
+* Performance testing knowledge
+* Basic programming language skills to implement the proposed framework
+
+**Mentors**
+
+The CRS team will assign a mentor to contributors. In the meantime, the following two CRS project leaders will be your contacts:
+
+* Christian Folini / @dune73
+* Felipe Zipitría / @fzipi
 
 #### CRS #4: WAF Performance Testing Framework
 
@@ -91,7 +183,71 @@ If you have prior experience with performance testing, this might be a big plus.
 
 #### CRS #5: New plugin for <enter-your-cool-idea>
 
+
+**Summary** 
+
+Write a new CRS plugin.
+
+**Description**
+
+We have recently added plugin functionality to CRS. The Plugin Registry has a decent overview of existing plugins and this blog post does a good job describing a very cool plugin for inspiration.
+
+Think about writing another cool plugin to complement the repository.
+
+**Expected Outcomes**
+
+* Expose your need for a new plugin that complements existing work in the CRS
+* Create the plugin and document it
+
+**Skills required/preferred**
+
+* Good writing skills
+* Knowledge about the problem your are trying to solve with this plugin ;)
+
+**Mentors**
+
+The CRS team will assign a mentor to contributors. In the meantime, the following two CRS project leaders will be your contacts:
+
+* Christian Folini / @dune73
+* Felipe Zipitría / @fzipi
+
+
 #### CRS #6: Automated WAF CVE testing and reporting
+
+**Summary**
+
+Setup automatic workflow to scan existing CVE PoC repository and run PoCs against sandbox
+
+**Description**
+
+This takes threat intelligence and threat analysis to the next level. The idea is to hook up on the Trickest GitHub Repo with Proof of Concept exploits of CVEs, extract them automatically, run them against our sandbox and report; namely if we do not catch the exploit.
+
+If you manage to pull this off, this would be real milestone for the WAF / security industry. On top, this looks like a lot of fun.
+
+
+**Expected Outcomes**
+
+* Define and implemente a process for automating extraction of web attacks from CVE exploits
+* Scaffolding for testing against existing WAF testing implementations
+* Once the test is executed, write reports on the result
+* Reports in SARIF format or equivalent are a plus
+* Automation should be the primary focus (e.g. CI/CD)
+
+**Skills required/preferred**
+
+* Knowledge of Programming Languages (e.g Python)
+* Knowledge of testing frameworks (e.g. pytest or similar)
+* Knowledge on pipelines execution (e.g. Github Actions or similar)
+* Basic knowledge on CVE and the ecosystem around it
+
+
+**Mentors**
+
+The CRS team will assign a mentor to contributors. In the meantime, the following two CRS project leaders will be your contacts:
+
+* Christian Folini / @dune73
+* Felipe Zipitría / @fzipi
+
 
 ### Application Template
 
