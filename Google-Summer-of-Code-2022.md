@@ -95,7 +95,7 @@ If you have prior experience with performance testing, this might be a big plus.
 
 ### Application Template
 
-_Google wants us to pick the contributors we want to work with based on a formal application. Here is an adopted template based on the template by [OWASP](https://owasp.org/www-community/initiatives/gsoc/gsoc_sat).
+_Google wants us to pick the contributors we want to work with based on a formal application. Here is an adopted template based on the template by [OWASP](https://owasp.org/www-community/initiatives/gsoc/gsoc_sat)._
 
 
 **You**
