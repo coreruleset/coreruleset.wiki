@@ -92,3 +92,37 @@ If you have prior experience with performance testing, this might be a big plus.
 #### CRS #5: New plugin for <enter-your-cool-idea>
 
 #### CRS #6: Automated WAF CVE testing and reporting
+
+### Application Template
+
+_Google wants us to pick the contributors we want to work with based on a formal application. Here is an adopted template based on the template by [OWASP](https://owasp.org/www-community/initiatives/gsoc/gsoc_sat).
+
+
+**You**
+
+* Full Name
+* Contact (email address, OWASP slack handle, github handle)
+* Affiliation like University, current enrollment
+* Short bio / background (link or attachment welcome)
+
+**Previous Work**
+
+* Examples of prior work, code or report written (ideally both and please show us your best side)
+* If you have done previous work for open source projects, please list (also in what function)
+
+**You and Us**
+
+* Describe what you have done to make yourself familiar with CRS
+* Have you contributed a pull request since you got in touch? Please list.
+* Have you provided feedback to a pull request? Please list.
+
+**Your project**
+
+* Which proposed CRS project are you aiming to implement? Feel free to propose your own idea, though.
+* Why did you chose this project?
+* Please outline your plan (Our ideas have been laid down in a very superficial manner. We need you to connect the dots and come up with a believable concept. This will take some time to write.)
+* What tools / languages etc. do you plan to use.
+* Why do you think you are the right person to do / implement this?
+* How much time do you plan to invest in the project before, during and after the Summer of Code? Please break it down into hours you can do per month.
+* Please provide a rough and preliminary schedule for your implementation.
+
