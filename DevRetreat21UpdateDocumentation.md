@@ -74,7 +74,7 @@ Project lead for this during the dev retreat any beyond: @redXanadu
       * 🟧 Writing a plugin
          * [New Plugin creation](https://github.com/coreruleset/coreruleset/wiki/New-plugin-creation-and-integration)
          * [Dummy plugin](https://github.com/coreruleset/dummy-plugin)
-      * [Testing](https://github.com/coreruleset/coreruleset/wiki/Testing-the-ruleset)
+      * 🟪 [Testing](https://github.com/coreruleset/coreruleset/wiki/Testing-the-ruleset)
       * [Go-FTW](https://github.com/fzipi/go-ftw)
       * 🟧 (AH 2022-03-16) Links to useful tools, e.g. msc_retest, msc_pyparser, that tool that checks for ReDoS vulns., etc., and "How to write a regular expression for the CRS" including the preferred style, e.g. `[a-zA-Z0-9_-]`, portable backslash representation, when and why to anchor regular expressions, lazy matching, using RE2 compatible regular expressions (avoid "lookbehind" and "lookafter")
       * 🟧 [Verifying release artefacts](https://github.com/coreruleset/coreruleset/issues/2435)
