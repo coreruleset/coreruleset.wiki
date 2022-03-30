@@ -62,6 +62,7 @@ Project lead for this during the dev retreat any beyond: @redXanadu
       * ✅ False Positives Tuning
       * ✅ Plugins (wiki documentation: [Plugin Creation & Integration](https://github.com/coreruleset/coreruleset/wiki/New-plugin-creation-and-integration), [Dummy Plugin](https://github.com/coreruleset/dummy-plugin))
       * ✅ Maybe sampling mode (-> @dune73 is happy for the [netnea sampling mode blog](https://www.netnea.com/cms/2021/05/25/the-owasp-crs-sampling-mode/) to be refactored to create this page)
+   * 🟧 [Verifying release artefacts](https://github.com/coreruleset/coreruleset/issues/2435) (part of installation instructions)
    * 🟧 Docker
    * 🟪 Naked CRS installation
    * 🟧 Naked docker CRS installation
@@ -69,15 +70,15 @@ Project lead for this during the dev retreat any beyond: @redXanadu
    * ⭕ Detailed practical operation (-> link to [netnea false positives](https://www.netnea.com/cms/apache-tutorial-8_handling-false-positives-modsecurity-core-rule-set/), [netnea efficient configuration & debugging](https://www.netnea.com/cms/apache-tutorial-10_efficient-configuration-and-debugging/))
    * 🟧 Log consumption
    * ⭕ Best practice dashboard / monitoring
-   * ⭕ Dev info (contributing (see `CONTRIBUTING.md`), infos from the wiki)
-      * 🟧 Writing Rules (CRS conventions, American English, RuleIDs, [Action Order](https://github.com/coreruleset/coreruleset/wiki/Order-of-ModSecurity-Actions-in-CRS-rules))
+   * Dev info
+      * 🟧 Writing Rules (this became "Contribution Guidelines") (CONTRIBUTING.md contents, CRS conventions, American English, RuleIDs, [Action Order](https://github.com/coreruleset/coreruleset/wiki/Order-of-ModSecurity-Actions-in-CRS-rules))
       * 🟧 Writing a plugin
          * [New Plugin creation](https://github.com/coreruleset/coreruleset/wiki/New-plugin-creation-and-integration)
          * [Dummy plugin](https://github.com/coreruleset/dummy-plugin)
       * 🟪 [Testing](https://github.com/coreruleset/coreruleset/wiki/Testing-the-ruleset)
       * [Go-FTW](https://github.com/fzipi/go-ftw)
       * 🟧 (AH 2022-03-16) Links to useful tools, e.g. msc_retest, msc_pyparser, that tool that checks for ReDoS vulns., etc., and "How to write a regular expression for the CRS" including the preferred style, e.g. `[a-zA-Z0-9_-]`, portable backslash representation, when and why to anchor regular expressions, lazy matching, using RE2 compatible regular expressions (avoid "lookbehind" and "lookafter")
-      * 🟧 [Verifying release artefacts](https://github.com/coreruleset/coreruleset/issues/2435)
+      * Check the project wiki for any outstanding information to be ported over to the documentation site
    * 🟧 Rules documentation (every rule explained : [to be updated through automated process](https://github.com/coreruleset/coreruleset/wiki/DevRetreat21RuleDocTemplate))
 
 ## External Documentation (things that we link)
