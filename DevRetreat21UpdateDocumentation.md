@@ -62,7 +62,7 @@ Project lead for this during the dev retreat any beyond: @redXanadu
       * ✅ False Positives Tuning
       * ✅ Plugins (wiki documentation: [Plugin Creation & Integration](https://github.com/coreruleset/coreruleset/wiki/New-plugin-creation-and-integration), [Dummy Plugin](https://github.com/coreruleset/dummy-plugin))
       * ✅ Maybe sampling mode (-> @dune73 is happy for the [netnea sampling mode blog](https://www.netnea.com/cms/2021/05/25/the-owasp-crs-sampling-mode/) to be refactored to create this page)
-   * 🟧 [Verifying release artefacts](https://github.com/coreruleset/coreruleset/issues/2435) (part of installation instructions)
+   * ✅ [Verifying release artefacts](https://github.com/coreruleset/coreruleset/issues/2435) (part of installation instructions)
    * 🟧 Docker
    * 🟪 Naked CRS installation
    * 🟧 Naked docker CRS installation
