@@ -19,7 +19,7 @@
 | Week 13<br/>28 Mar - 3 Apr  | @fzipi        | 28 Mar, 10:05 GMT-3                   |                        | GH: [#1](https://github.com/coreruleset/coreruleset/pull/2459) [#2](https://github.com/coreruleset/coreruleset/pull/2465)<br/>SO: [1](https://stackoverflow.com/questions/71703540/modsecurity-block-all-ips-except-for-a-list-of-defined-ips/71736781#71736781)<br/>ML: <br/> TW: <br/> Slack: |
 | Week 14<br/>4 Apr - 10 Apr  | @azurit       | 4 Apr, 07:25 CET    |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 15<br/>11 Apr - 17 Apr | @lifeforms    |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 16<br/>18 Apr - 24 Apr | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 16<br/>18 Apr - 24 Apr | @dune73       |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 17<br/>25 Apr - 1 May  | @franbuehler  |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 18<br/>2 May - 8 May   | ...  |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 19<br/>9 May - 15 May  | ...  |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
