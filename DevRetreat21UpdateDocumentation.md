@@ -54,10 +54,10 @@ Project lead for this during the dev retreat any beyond: @redXanadu
 
 * The contents: Topics
    * ✅ Top level: What is CRS? Why is it useful? Where can you run it?
-   * 🟧 Various Engine options
-   * 🟧 Various existing integrations in cloud and CDNs (-> touches on the "status page" idea as well)
+   * ✅ Various Engine options
+   * ✅ Various existing integrations in cloud and CDNs (-> touches on the "status page" idea as well)
    * Key concepts
-      * 🟪 Anomaly Scoring
+      * ✅ Anomaly Scoring
       * ✅ Paranoia Level
       * ✅ False Positives Tuning
       * ✅ Plugins (wiki documentation: [Plugin Creation & Integration](https://github.com/coreruleset/coreruleset/wiki/New-plugin-creation-and-integration), [Dummy Plugin](https://github.com/coreruleset/dummy-plugin))
