@@ -63,7 +63,8 @@ gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
 
 * Create a new branch `v3.2/main` forked off v3.2/dev. Bug fixes will go here.
 * Create a new branch `v3.3/dev` forked off v3.2/dev. New development will continue here.
-* Update CRS version to next version `xyz` (y=y+1) in `crs-setup.conf.example` (tx.crs_setup_version) 
+* Update CRS version to next version `xyz` (y=y+1) in `crs-setup.conf.example` (tx.crs_setup_version)
+* Update CRS version to next version `vx.y/dev` in `CONTRIBUTING.MD` (see the line: "Base any changes on the latest dev branch (e.g., `v3.4/dev`)."
 * Update CRS version to next version `x.y.z-dev` (y=y+1) in rules using [python script by airween](https://github.com/coreruleset/coreruleset/tree/v3.4/dev/util/change-version)
 ```
 python3 -m pip install --user --upgrade msc_pyparser
