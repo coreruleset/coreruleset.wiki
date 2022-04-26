@@ -7,6 +7,7 @@ Ensure that you make the GitHub releases in order from _oldest branch_ (ex. 3.1)
 ## Preparation
 
 * Update `CHANGES` file
+* Check `SPONSORS.md` file
 * Add new contributors to `CONTRIBUTORS.md` sorted by last name, or username if the real name is unknown (e.g. `git shortlog -s v3.0.1..v3.0/dev`)
 * Update copyright in all the files if there is a new year
 
