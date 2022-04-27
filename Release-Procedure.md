@@ -94,9 +94,11 @@ gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
 
 ## In case of release candidate
 
-Install the new version on some sites and watch for showstoppers. Also give the developers a day to try it out.
+* Install the new version on some sites and watch for showstoppers. 
+* Give the developers a day to try it out.
+* Post to OWASP slack channel.
 
-## Communication
+## In case of release
 
 * Finish release message
 * Post to OWASP slack channel
