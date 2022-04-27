@@ -87,11 +87,10 @@ gpg --armor --detach-sign coreruleset-3.3.0.zip
 gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
 ```
 
-* Edit the release
+* Edit the release. Attach the signatures:
 
-Attach the signatures:
-* coreruleset-4.0.0-rc1.zip.asc
-* coreruleset-4.0.0-rc1.tar.gz.asc
+- coreruleset-4.0.0-rc1.zip.asc
+- coreruleset-4.0.0-rc1.tar.gz.asc
 
 ## In case of release candidate
 
