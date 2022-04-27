@@ -93,6 +93,10 @@ Attach the signatures:
 * coreruleset-4.0.0-rc1.zip.asc
 * coreruleset-4.0.0-rc1.tar.gz.asc
 
+## In case of release candidate
+
+Give the dev team a day to try to install the new version and watch for showstoppers.
+
 ## Communication
 
 * Finish release message
