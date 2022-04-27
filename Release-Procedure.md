@@ -95,7 +95,7 @@ Attach the signatures:
 
 ## In case of release candidate
 
-Give the dev team a day to try to install the new version and watch for showstoppers.
+Install the new version on some sites and watch for showstoppers. Also give the developers a day to try it out.
 
 ## Communication
 
