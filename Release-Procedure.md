@@ -64,6 +64,14 @@ cd util/change-version
 
 ## Release (RC or final)
 
+* Create a tag:
+```
+cd ~/dev/coreruleset
+git co v4.0/dev
+git tag v4.0.0-rc1
+git push --tags
+```
+
 * [Create a new release draft](https://github.com/coreruleset/coreruleset/releases/new). 
 * Tag: Use format `v3.2.0-rc1` for a release candidate or `v3.2.0` for final; always use three digits.
 * Release title: v3.2.0-rc1
