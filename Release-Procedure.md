@@ -85,6 +85,11 @@ gpg --armor --detach-sign coreruleset-3.3.0.zip
 gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
 ```
 
+* Edit the release
+* Attach binaries: 
+** coreruleset-4.0.0-rc1.zip.asc
+** coreruleset-4.0.0-rc1.tar.gz.asc
+
 ## Security
 
 Upgrade `SECURITY.md` with the new supported version, and remove the oldest one.
