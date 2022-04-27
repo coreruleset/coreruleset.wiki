@@ -45,21 +45,6 @@ cd util/change-version
 
 * Run tests. Make sure that a vanilla request does not trigger any rules due to messup (problem with 3.0.1 release)
 
-## Release (RC or final)
-
-* [Create a new release draft](https://github.com/coreruleset/coreruleset/releases/new). 
-* Tag: Use format `v3.2.0-rc1` for a release candidate or `v3.2.0` for final; always use three digits.
-* Release title: v3.2.0-rc1
-* Write: This is the OWASP ModSecurity Core Rule Set version 3.2 RC1
-* In case of a RC, enable the 'pre-release' checkbox.
-* Press Publish on the release; GitHub will automatically create .tar.gz and .zip files of the source and add it to the release.
-* [Sign the zip and tar.gz files with the CRS PGP key](https://wiki.debian.org/Creating%20signed%20GitHub%20releases):
-
-```sh
-gpg --armor --detach-sign coreruleset-3.3.0.zip
-gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
-```
-
 ## New branch
 
 * Create a new branch `v3.2/main` forked off v3.2/dev. Bug fixes will go here.
@@ -76,6 +61,21 @@ cd util/change-version
 ```
 * In [GitHub branches settings](https://github.com/coreruleset/coreruleset/settings/branches), set the new dev branch as the default branch.
 * Change the nightly builds to use the new branch in: `.github/workflows/nightly.yml`
+
+## Release (RC or final)
+
+* [Create a new release draft](https://github.com/coreruleset/coreruleset/releases/new). 
+* Tag: Use format `v3.2.0-rc1` for a release candidate or `v3.2.0` for final; always use three digits.
+* Release title: v3.2.0-rc1
+* Write: This is the OWASP ModSecurity Core Rule Set version 3.2 RC1
+* In case of a RC, enable the 'pre-release' checkbox.
+* Press Publish on the release; GitHub will automatically create .tar.gz and .zip files of the source and add it to the release.
+* [Sign the zip and tar.gz files with the CRS PGP key](https://wiki.debian.org/Creating%20signed%20GitHub%20releases):
+
+```sh
+gpg --armor --detach-sign coreruleset-3.3.0.zip
+gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
+```
 
 ## Security
 
