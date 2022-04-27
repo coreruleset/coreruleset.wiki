@@ -9,6 +9,8 @@ Ensure that you make the GitHub releases in order from _oldest branch_ (ex. 3.1)
 * Update `CHANGES` file
 * Check `SPONSORS.md` file
 * Add new contributors to `CONTRIBUTORS.md` sorted by last name, or username if the real name is unknown (e.g. `git shortlog -s v3.0.1..v3.0/dev`)
+* Upgrade `SECURITY.md` with the new supported version, and remove the oldest one.
+
 * Update copyright in all the files if there is a new year
 
 ```
@@ -90,10 +92,6 @@ gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
 Attach the signatures:
 * coreruleset-4.0.0-rc1.zip.asc
 * coreruleset-4.0.0-rc1.tar.gz.asc
-
-## Security
-
-Upgrade `SECURITY.md` with the new supported version, and remove the oldest one.
 
 ## Communication
 
