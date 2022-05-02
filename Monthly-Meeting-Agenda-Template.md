@@ -1,5 +1,9 @@
 ## Title:  Monthly Chat Agenda FIXME (2022-FIXME and 2022-FIXME)
 
+## Generator Script
+
+Script to fill the links to PRs etc: https://gist.github.com/fzipi/212a31996a955238b070f3cbdcf828cb
+
 ## Template
 
 ```
