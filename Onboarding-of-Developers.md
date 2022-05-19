@@ -9,3 +9,4 @@ This is a list of steps to onboard new CRS project developers.
 * Ask for phone number and add to signal group "CRS"
 * Add to list of developer links at [[Developer Links]]
 * Update email addresslist of project and send addresslist to everybody via email.
+* Invite to goggle shared folder.
