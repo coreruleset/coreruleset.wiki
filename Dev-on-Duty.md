@@ -35,8 +35,15 @@
 | Week 29<br/>18 Jul - 24 Jul | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 30<br/>25 Jul - 31 Jul | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 31<br/>1 Aug - 7 Aug   | @franbuehler  |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 32<br/>8 Aug - 14 Aug  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 32<br/>8 Aug - 14 Aug  | @airween      |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 33<br/>15 Aug - 21 Aug | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 34<br/>22 Aug - 28 Aug | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 35<br/>29 Aug - 4 Sep  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 36<br/>5 Sep - 11 Sep  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 37<br/>12 Sep - 18 Sep | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 38<br/>19 Sep - 26 Sep | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 39<br/>27 Sep - 2 Oct  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 40<br/>3 Oct - 9 Oct   | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 
 ## Schedule 2021
 
