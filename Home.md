@@ -40,6 +40,7 @@ Welcome to the coreruleset wiki!
 * [[CRS Expense Policy]]
 * [[Log4J Lessons Learnt]]
 * [[Google Summer of Code 2022]]
+* [[Paid project coordination]]
 
 
 
