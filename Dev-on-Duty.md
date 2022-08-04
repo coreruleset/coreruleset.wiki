@@ -34,7 +34,7 @@
 | Week 28<br/>11 Jul - 17 Jul | @azurit       | 11 Jul, 07:17 CET   |                        | GH: [#13](https://github.com/coreruleset/fake-bot-plugin/pull/13), [#12](https://github.com/coreruleset/fake-bot-plugin/issues/12), [#2415](https://github.com/coreruleset/coreruleset/issues/2415)<br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 29<br/>18 Jul - 24 Jul | @fzipi           |  18 Jul, 9:30 UYT                    |                        | GH: [#2650](https://github.com/coreruleset/coreruleset/issues/2650) [#2695](https://github.com/coreruleset/coreruleset/issues/2695) [#2658](https://github.com/coreruleset/coreruleset/issues/2658)<br />SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 30<br/>25 Jul - 31 Jul | @airween      | 25 Jul, 07:00 CEST  |                        | GH: -<br/>SO: -<br/>ML: -<br/> TW: -<br/> Slack: -|
-| Week 31<br/>1 Aug - 7 Aug   | @franbuehler  | 1 Aug, 08:00 CEST   |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 31<br/>1 Aug - 7 Aug   | @franbuehler  | 1 Aug, 08:00 CEST   |                        | GH: <br/>SO: [#1](https://stackoverflow.com/questions/73223052/high-risk-country-codes-ignored-for-http-2-requests-in-crs-3-3-0) <br/>ML: <br/> TW: <br/> Slack: |
 | Week 32<br/>8 Aug - 14 Aug  | @airween      |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 33<br/>15 Aug - 21 Aug | @azurit       |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 34<br/>22 Aug - 28 Aug | @dune73       |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
