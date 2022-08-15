@@ -36,7 +36,7 @@
 | Week 30<br/>25 Jul - 31 Jul | @airween      | 25 Jul, 07:00 CEST  |                        | GH: -<br/>SO: -<br/>ML: -<br/> TW: -<br/> Slack: -|
 | Week 31<br/>1 Aug - 7 Aug   | @franbuehler  | 1 Aug, 08:00 CEST   |                        | GH: <br/>SO: [#1](https://stackoverflow.com/questions/73223052/high-risk-country-codes-ignored-for-http-2-requests-in-crs-3-3-0), [#2](https://stackoverflow.com/questions/73264472/administer-wordpress-despite-406-blocks-from-modsecurity) <br/>ML: [#1](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project/c/MGIz6uQgCnA) <br/> TW: <br/> Slack: |
 | Week 32<br/>8 Aug - 14 Aug  | @airween      | 8 Aug, 10:12 CEST   |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 33<br/>15 Aug - 21 Aug | @azurit       |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 33<br/>15 Aug - 21 Aug | @azurit       | 15 Aug, 07:35 CET   |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 34<br/>22 Aug - 28 Aug | @dune73       |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 35<br/>29 Aug - 4 Sep  | @fzipi        |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 36<br/>5 Sep - 11 Sep  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
