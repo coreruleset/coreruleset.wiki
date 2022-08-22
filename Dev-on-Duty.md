@@ -40,7 +40,7 @@
 | Week 34<br/>22 Aug - 28 Aug | @dune73       | 22 Aug, 08:00 CET   |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 35<br/>29 Aug - 4 Sep  | @fzipi        |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 36<br/>5 Sep - 11 Sep  | @airween      |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 37<br/>12 Sep - 18 Sep | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 37<br/>12 Sep - 18 Sep | @azurit       |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 38<br/>19 Sep - 26 Sep | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 39<br/>27 Sep - 2 Oct  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 40<br/>3 Oct - 9 Oct   | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
