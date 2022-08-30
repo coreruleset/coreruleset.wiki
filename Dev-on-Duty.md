@@ -43,7 +43,7 @@
 | Week 37<br/>12 Sep - 18 Sep | @azurit       |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 38<br/>19 Sep - 26 Sep | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 39<br/>27 Sep - 2 Oct  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 40<br/>3 Oct - 9 Oct   | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 40<br/>3 Oct - 9 Oct   | @franbuehler          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 
 ## Schedule 2021
 
