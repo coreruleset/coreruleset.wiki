@@ -39,7 +39,7 @@
 | Week 33<br/>15 Aug - 21 Aug | @azurit       | 15 Aug, 07:35 CET   | Pending with CRS       | GH: [2452](https://github.com/coreruleset/coreruleset/issues/2452), [2752](https://github.com/coreruleset/coreruleset/issues/2752)<br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 34<br/>22 Aug - 28 Aug | @dune73       | 22 Aug, 08:00 CET   |                        | GH: [#2759](https://github.com/coreruleset/coreruleset/issues/2759), [#2762](https://github.com/coreruleset/coreruleset/issues/2762)<br/>SO: [#1](https://stackoverflow.com/questions/73433285/modsecurity-v3-0-openlitespped-how-to-block-cookie/73447003#73447003), [#2](https://stackoverflow.com/questions/73486403/how-to-use-time-in-modsecurity-secrule-to-match-exact-time)<br/>ML: <br/> TW: [#1](https://twitter.com/CoreRuleSet/status/1561724829958635520) <br/> Slack: |
 | Week 35<br/>29 Aug - 4 Sep  | @fzipi        | 29 Aug, 10:00 UYT   |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 36<br/>5 Sep - 11 Sep  | @airween      |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 36<br/>5 Sep - 11 Sep  | @airween      | 5 Aug, 08:50 CEST   |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 37<br/>12 Sep - 18 Sep | @azurit       |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 38<br/>19 Sep - 26 Sep | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 39<br/>27 Sep - 2 Oct  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
