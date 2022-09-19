@@ -69,8 +69,11 @@ cd util/change-version
 * Create a tag:
 ```
 cd ~/dev/coreruleset
-git co v4.0/dev
-git tag v4.0.0-rc1
+git co v3.4/dev
+git pull
+git co v3.4/master
+git merge v3.4/dev
+git tag v3.4.1
 git push --tags
 ```
 
