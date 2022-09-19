@@ -14,6 +14,11 @@ https://g.page/VillaCagnola?share
 
 *insert here information about car/trains*?
 
+#### Airports
+
+- **Milan Malpensa Airport** (MXP) (Aeroporto di Milano Malpensa): Closer to the venue, but fewer flights from some locations.
+- **Milan Linate Airport** (LIN) (Aeroporto di Milano Linate): Further from the venue, smaller airport, but more regular flights from some locations.
+
 ### Food 
 
 We are booking 3 meals per day. Not all meals in the Villa Cagnola, sometimes we will be out for lunch or dinner. If we need additional stuff.
