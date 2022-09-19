@@ -54,24 +54,24 @@ There are two variants of the basic schedule. One variant where we stay in the v
 
 | *Timeslot*  | *Topic* | *Remarks* |
 |-------------|---------|-----------|
-| 0800 - 0900 | Breakfast |     |
-| 0900 - 1230 | Big Projects | |
-| 1230 - 1400 | Extended lunch time | |
-| 1400 - 1600 | Small projects / workshops |  | |
-| 1600 - 1630 | Afternoon break | |
-| 1630 - 1830 | Small projects / workshops | |
-| 1830 - 2000 | Extended supper time | |
-| 2000 - open end | Internal fun activity | |
+| 08:00–09:00 | Breakfast |     |
+| 09:00–12:30 | Big Projects | |
+| 12:30–14:00 | Extended lunch time | |
+| 14:00–16:00 | Small projects / workshops |  | |
+| 16:00–16:30 | Afternoon break | |
+| 16:30–18:30 | Small projects / workshops | |
+| 18:30–20:00 | Extended supper time | |
+| 20:00– open end | Internal fun activity | |
 
 ### Schedule 2 : We do something fun outside
 
 | *Timeslot*  | *Topic* | *Remarks* |
 |-------------|---------|-----------|
-| 0800 - 0900 | Breakfast |     |
-| 0900 - 1230 | Big Projects | |
-| 1230 - 1330 | Lunch time | |
-| 1330 - 2000 or open end | External fun activity | Mybe returning before 2000, or afterwards |
-| 2000 - open end | Small projects / workshops | If returning before 2000 |
+| 08:00–09:00 | Breakfast |     |
+| 09:00–12:30 | Big Projects | |
+| 12:30–13:30 | Lunch time | |
+| 13:30–20:00 or open end | External fun activity | Mybe returning before 2000, or afterwards |
+| 20:00– open end | Small projects / workshops | If returning before 2000 |
 
 
 ## Participants / Capacity
