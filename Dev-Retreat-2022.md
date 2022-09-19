@@ -25,6 +25,10 @@ https://g.page/VillaCagnola?share
 - **Milan Malpensa Airport** (MXP) (Aeroporto di Milano Malpensa) ([Map](https://www.openstreetmap.org/way/240969735)): Closer to the venue, but fewer flights from some locations.
 - **Milan Linate Airport** (LIN) (Aeroporto di Milano Linate) ([Map](https://www.openstreetmap.org/way/144321937)): Further from the venue, smaller airport, but more regular flights from some locations.
 
+#### Train :bullettrain_front:
+
+- **Gazzada-Schianno-Morazzone Station** ([Map](https://www.openstreetmap.org/node/793765655)): 250 metres from the venue.
+
 ### Food 
 
 We are booking 3 meals per day. Not all meals in the Villa Cagnola, sometimes we will be out for lunch or dinner. If we need additional stuff.
