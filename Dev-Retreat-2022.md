@@ -81,7 +81,7 @@ There are two variants of the basic schedule. One variant where we stay in the v
 | @fzipi            | full       |
 | @lifeforms        |        |
 | @dune73           | full       |
-| @redXanadu        |        |
+| @redXanadu        | Sun-Sat (TBC) |
 | @53cur3M3         |        |
 | @theMiddle        | full       |
 | Juan Pablo Tosso (guest) |  |
