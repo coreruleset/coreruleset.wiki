@@ -73,7 +73,10 @@ There are two variants of the basic schedule. One variant where we stay in the v
 | @franbuehler      |   |
 | @emphazer         |  |
 | @airween          |  |
-| @theseion         |  | 
+| @theseion         |  |
+| @studersi         |  |
+| @spartantri       |  |
+| @fgsch            |  |
 
 We have 14 beds
 * update with other devs and info *
