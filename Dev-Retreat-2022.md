@@ -70,8 +70,8 @@ There are two variants of the basic schedule. One variant where we stay in the v
 | 08:00–09:00 | Breakfast |     |
 | 09:00–12:30 | Big Projects | |
 | 12:30–13:30 | Lunch time | |
-| 13:30–20:00 or open end | External fun activity | Mybe returning before 2000, or afterwards |
-| 20:00– open end | Small projects / workshops | If returning before 2000 |
+| 13:30–20:00 or open end | External fun activity | Maybe returning before 20:00, or afterwards |
+| 20:00– open end | Small projects / workshops | If returning before 20:00 |
 
 
 ## Participants / Capacity
