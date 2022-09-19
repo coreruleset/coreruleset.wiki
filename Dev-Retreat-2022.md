@@ -14,7 +14,7 @@ https://g.page/VillaCagnola?share
 
 *insert here information about car/trains*?
 
-#### Airports
+#### Airports :airplane:
 
 - **Milan Malpensa Airport** (MXP) (Aeroporto di Milano Malpensa) ([Map](https://www.openstreetmap.org/way/240969735)): Closer to the venue, but fewer flights from some locations.
 - **Milan Linate Airport** (LIN) (Aeroporto di Milano Linate) ([Map](https://www.openstreetmap.org/way/144321937)): Further from the venue, smaller airport, but more regular flights from some locations.
