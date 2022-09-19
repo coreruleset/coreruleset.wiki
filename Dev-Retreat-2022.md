@@ -7,9 +7,15 @@
 ## The venue
 
 ### Location
-https://villacagnola.com/ - Via Guido Cagnola, 21 21045 Gazzada Schianno (VA, Italy)
+
+[Villa Cagnola](https://villacagnola.com/)<br>
+Via Guido Cagnola<br>
+21 21045 Gazzada Schianno<br>
+(VA, Italy)<br>
+([Map](https://www.openstreetmap.org/way/182067994))
 
 ### Getting there
+
 https://g.page/VillaCagnola?share
 
 *insert here information about car/trains*?
