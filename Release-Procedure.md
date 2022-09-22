@@ -95,21 +95,33 @@ gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
 - coreruleset-4.0.0-rc1.zip.asc
 - coreruleset-4.0.0-rc1.tar.gz.asc
 
-## In case of release candidate
+## Quality Assurance before release
 
 * Install the new version on some sites and watch for showstoppers. 
 * Give the developers a day to try it out.
-* Post to OWASP slack channel.
+* Ask devs for active reports of their usage, reviews, etc.
 
-## In case of release
+## Announcement
 
-* Finish release message
+* Prepare blogpost
+
+### Release Candidate
+
 * Post to OWASP slack channel
+* Tweet
+* Linkedin
+* Inform sponsors
+
+## Full release
+
+* Update OWASP page with new version 
 * Update CRS homepage with new version and release date
 * Update CRS installation page (versions, zip, tar.gz, SHA sums, CHANGES, INSTALL, KNOWN_BUGS)
-* Publish blog post on CRS site
-* Send release message to crs mailinglist - modsecurity-core-rule-set-project@owasp.org
+* Publish blog post on CRS website
+* Inform sponsors
+* Announce blog post on OWASP #coreruleset slack channel
+* Announce blog post on twitter with CoreRuleSet account
+* Announce blog post on LinkedIn with CoreRuleSet account
+* Ask for retweets via the OWASP #amplify slack channel
+* Send release message to CRS mailinglist - modsecurity-core-rule-set-project@owasp.org
 * Crosspost release message to modsec mailinglist - mod-security-users@lists.sourceforge.net
-* Announce blog post on twitter with CoreRuleSet twitter account
-* Ask Trustwave to tweet about release with ModSecurity twitter account
-* Make sure release is mentioned in monthly OWASP connector
