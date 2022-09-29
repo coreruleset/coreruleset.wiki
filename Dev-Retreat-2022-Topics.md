@@ -32,6 +32,16 @@ We distinguish between *Project* (-> big project) and *Workshop* (-> small proje
 |                      | Workshop   | Application Rule Set template (active rules based on application type, OS, etc...) |
 
 
+### Topics from chat meeting
+| Reference | Description |
+|-----------|-------------|
+| dune / walter | talk about release cadence and how far back we are willing to support old versions |
+| dune      | We may have to take a more formal approach to security topics. Either way, I think it a good plan to talk project structure during the retreat. |
+| dune / fzipitria | We are also expanding the project to dev that are not attending our sync chats anymore. So it's harder to keep everybody on the same page. We will need to evolve without risking the good things that we have. |
+| walter | I think we should discuss at the retreat how we will deal with the natural flow of developers coming and going, and also the project governance (likely it won’t be us 3 until our pension date) |
+| dune | we agree a 4.0 is not imminent and we have to use the dev retreat to work on it. |
+| walter | work on BB issues |
+
 ## Spare time activities
 
 These are the confirmed activities 
