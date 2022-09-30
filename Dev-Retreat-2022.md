@@ -87,7 +87,7 @@ There are two variants of the basic schedule. One variant where we stay in the v
 | Juan Pablo Tosso (guest) |  |
 | @franbuehler      | Sat-Wed |
 | @emphazer         |  |
-| @airween          |  |
+| @airween          | Sun-Thu |
 | @theseion         |  |
 | @studersi         |  |
 | @spartantri       |  |
