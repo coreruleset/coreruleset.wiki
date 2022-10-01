@@ -12,38 +12,18 @@ We distinguish between *Project* (-> big project) and *Workshop* (-> small proje
 
 ### The proposal to the team from the preparation team
 
-| Link                 | Size             | Description |
+| Name | Type | Description |
 |----------------------|------------------|-------------|
-| [[DevRetreat2240Release]]              | Workshop   | Prepare 4.0 release |
-| [[DevRetreat22StatusPage]]              | Project    | Status page where we test CRS integrations like Azure / AWS with our test suite and then we give them scores |
-| [[DevRetreat22PlanningWorkshop]] | Workshop   | Planning workshop: Where do we want to go with the project |
-
-
-
-
-### The topics without or with very little votes from the preparation team
-
-| Who                | Size       | Description |
-|----------------------|------------|-------------|
-|                      | Workshop   | Write a guide on options / best practices for setting up CRS with custom rules / rule exclusions and how to perform updates (bonus points for CI/CD setup) |
-|                      | Project    | Cleanup open issues |
-|                      | Project    | Write CRS success stories |
-|                      | Workshop   | OWASP TOP 20 Automated Threats: rules or plugins idea for "anti automation" |
-|                      | Workshop   | Application Rule Set template (active rules based on application type, OS, etc...) |
-
-
-### Topics from chat meeting
-| Reference | Description |
-|-----------|-------------|
-| dune / walter | talk about release cadence and how far back we are willing to support old versions |
-| dune      | We may have to take a more formal approach to security topics. Either way, I think it a good plan to talk project structure during the retreat. |
-| dune / fzipitria | We are also expanding the project to dev that are not attending our sync chats anymore. So it's harder to keep everybody on the same page. We will need to evolve without risking the good things that we have. |
-| walter | I think we should discuss at the retreat how we will deal with the natural flow of developers coming and going, and also the project governance (likely it won’t be us 3 until our pension date) |
-| dune | we agree a 4.0 is not imminent and we have to use the dev retreat to work on it. |
-| walter | work on BB issues |
+| [4.0 Release](DevRetreat2240Release) | Workshop   | Prepare 4.0 release |
+| [Status Page](DevRetreat22StatusPage) | Project    | Status page where we test CRS integrations like Azure / AWS / Cloudflare with our test suite and then we give them scores |
+| [Regexp-Assemble workshop](DevRetreat22RegexpAssembleWorkshop) | Workshop   | Deep dive on a core tool: Regexp-Assemble! |
+| [List update](DevRetreat22ListUpdateWorkshop) | Project   | Update them all: tools and ideas for keeping our list up to date |
+| [Planning](DevRetreat22PlanningWorkshop) | Workshop   | Planning workshop: Where do we want to go with the project |
+| Finish BB issues | Workshop | There should be one rule at least corresponding to each finding before releasing v4 |
+| Release process and supported versions | Workshop | Discuss release process and cadence. How far back we are willing to support old versions? |
+| Formal approach to security topics | Project | Plan to talk project structure during the retreat |
+| Project-Dev relationship | Discussion | Project growth means that some devs are not attending our sync chats anymore. So it's harder to keep everybody on the same page. We will need to evolve without risking the good things that we have. How to deal with the natural flow of developers coming and going, and also the project governance (likely it won’t be us 3 until our pension date)|
 
 ## Spare time activities
 
-These are the confirmed activities 
-
-## Spare time plans
+These are the confirmed activities: TBD
