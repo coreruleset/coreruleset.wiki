@@ -27,7 +27,23 @@ https://g.page/VillaCagnola?share
 
 #### Train :bullettrain_front:
 
-- **Gazzada-Schianno-Morazzone Station** ([Map](https://www.openstreetmap.org/node/793765655)): 250 metres from the venue.
+**Gazzada-Schianno-Morazzone Station** ([Map](https://www.openstreetmap.org/node/793765655)): 250 metres from the venue.
+
+##### Train journey from Milan Malpensa Airport (according to Google Maps)
+
+- Depart from **Aéroport de Milan Malpensa** station
+  - :train2: **S50** train to Stabio (25 min)
+- :arrows_counterclockwise: Change at **Gallarate** station
+  - :train2: **S5** train to Varese (20 min)
+- Arrive at **Gazzada Schianno Morazzone** station
+
+##### Train journey to Milan Malpensa Airport (according to Google Maps)
+
+- Depart from **Gazzada Schianno Morazzone** station
+  - :train2: **S5** train to Treviglio (19 min)
+- :arrows_counterclockwise: Change at **Gallarate** station
+  - :train2: **S50** train to Malpensa Aeroporto T1 (25 min)
+- Arrive at **Aéroport de Milan Malpensa** station
 
 ### Food 
 
