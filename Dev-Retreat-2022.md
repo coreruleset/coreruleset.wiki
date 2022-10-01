@@ -27,7 +27,7 @@ https://g.page/VillaCagnola?share
 
 #### Train :bullettrain_front:
 
-**Gazzada-Schianno-Morazzone Station** ([Map](https://www.openstreetmap.org/node/793765655)): 250 metres from the venue.
+- **Gazzada-Schianno-Morazzone Station** ([Map](https://www.openstreetmap.org/node/793765655)): 250 metres from the venue.
 
 ##### Train journey from Milan Malpensa Airport (according to Google Maps)
 
