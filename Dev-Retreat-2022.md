@@ -109,7 +109,7 @@ There are two variants of the basic schedule. One variant where we stay in the v
 | Ervin Hegedüs @airween        | dev   | Sun-Thu    |
 | Christoph Hansen @emphazer    | dev   | unsure     |
 | Max Leske @theseion           | dev   | unsure     |
-| Jozef Sudoslky                | dev   | unsure     |
+| Jozef Sudolsky                | dev   | unsure     |
 
 We have 14 beds
 
