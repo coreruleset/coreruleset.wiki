@@ -50,19 +50,19 @@ Project lead for this during the dev retreat any beyond: @redXanadu
 | ⭕ | Doesn't exist in /docs, blogs to be checked|
 | 🟧 | Section added but content needs writing |
 | 🟪 | Section exists but needs checking/reading |
-| ✅ | Complete |
+| :heavy_check_mark: | Complete |
 
 * The contents: Topics
-   * ✅ Top level: What is CRS? Why is it useful? Where can you run it?
-   * ✅ Various Engine options
-   * ✅ Various existing integrations in cloud and CDNs (-> touches on the "status page" idea as well)
+   * :heavy_check_mark: Top level: What is CRS? Why is it useful? Where can you run it?
+   * :heavy_check_mark: Various Engine options
+   * :heavy_check_mark: Various existing integrations in cloud and CDNs (-> touches on the "status page" idea as well)
    * Key concepts
-      * ✅ Anomaly Scoring
-      * ✅ Paranoia Level
-      * ✅ False Positives Tuning
-      * ✅ Plugins (wiki documentation: [Plugin Creation & Integration](https://github.com/coreruleset/coreruleset/wiki/New-plugin-creation-and-integration), [Dummy Plugin](https://github.com/coreruleset/dummy-plugin))
-      * ✅ Maybe sampling mode (-> @dune73 is happy for the [netnea sampling mode blog](https://www.netnea.com/cms/2021/05/25/the-owasp-crs-sampling-mode/) to be refactored to create this page)
-   * ✅ [Verifying release artefacts](https://github.com/coreruleset/coreruleset/issues/2435) (part of installation instructions)
+      * :heavy_check_mark: Anomaly Scoring
+      * :heavy_check_mark: Paranoia Level
+      * :heavy_check_mark: False Positives Tuning
+      * :heavy_check_mark: Plugins (wiki documentation: [Plugin Creation & Integration](https://github.com/coreruleset/coreruleset/wiki/New-plugin-creation-and-integration), [Dummy Plugin](https://github.com/coreruleset/dummy-plugin))
+      * :heavy_check_mark: Maybe sampling mode (-> @dune73 is happy for the [netnea sampling mode blog](https://www.netnea.com/cms/2021/05/25/the-owasp-crs-sampling-mode/) to be refactored to create this page)
+   * :heavy_check_mark: [Verifying release artefacts](https://github.com/coreruleset/coreruleset/issues/2435) (part of installation instructions)
    * 🟧 Docker
    * 🟪 Naked CRS installation
    * 🟧 Naked docker CRS installation
@@ -71,13 +71,13 @@ Project lead for this during the dev retreat any beyond: @redXanadu
    * 🟧 Log consumption
    * ⭕ Best practice dashboard / monitoring
    * Dev info
-      * ✅ Writing Rules (this became "Contribution Guidelines") (CONTRIBUTING.md contents, CRS conventions, American English, RuleIDs, [Action Order](https://github.com/coreruleset/coreruleset/wiki/Order-of-ModSecurity-Actions-in-CRS-rules))
+      * :heavy_check_mark: Writing Rules (this became "Contribution Guidelines") (CONTRIBUTING.md contents, CRS conventions, American English, RuleIDs, [Action Order](https://github.com/coreruleset/coreruleset/wiki/Order-of-ModSecurity-Actions-in-CRS-rules))
       * 🟧 Writing a plugin
          * [New Plugin creation](https://github.com/coreruleset/coreruleset/wiki/New-plugin-creation-and-integration)
          * [Dummy plugin](https://github.com/coreruleset/dummy-plugin)
       * 🟪 [Testing](https://github.com/coreruleset/coreruleset/wiki/Testing-the-ruleset)
       * [Go-FTW](https://github.com/fzipi/go-ftw)
-      * ✅ (AH 2022-03-16) Links to useful tools, e.g. msc_retest, msc_pyparser, that tool that checks for ReDoS vulns., etc., and "How to write a regular expression for the CRS" including the preferred style, e.g. `[a-zA-Z0-9_-]`, portable backslash representation, when and why to anchor regular expressions, lazy matching, using RE2 compatible regular expressions (avoid "lookbehind" and "lookafter")
+      * :heavy_check_mark: (AH 2022-03-16) Links to useful tools, e.g. msc_retest, msc_pyparser, that tool that checks for ReDoS vulns., etc., and "How to write a regular expression for the CRS" including the preferred style, e.g. `[a-zA-Z0-9_-]`, portable backslash representation, when and why to anchor regular expressions, lazy matching, using RE2 compatible regular expressions (avoid "lookbehind" and "lookafter")
       * Check the project wiki for any outstanding information to be ported over to the documentation site
    * 🟧 Rules documentation (every rule explained : [to be updated through automated process](https://github.com/coreruleset/coreruleset/wiki/DevRetreat21RuleDocTemplate))
 
@@ -95,14 +95,9 @@ Project lead for this during the dev retreat any beyond: @redXanadu
 * The page will resemble the website
 * We get the doc template resembling the website by doing an empty website page, saving it and then doctoring this into a hugo template
 
-
 ## Potentially useful / interesting blog articles
 * [Optimising Regular Expressions](https://coreruleset.org/20190826/optimizing-regular-expressions/)
 * [Creating an OpenWAF](https://karlstoney.com/2018/02/23/nginx-ingress-modsecurity-and-secchatops/)
 * [WAF Test Harness](https://www.fastly.com/blog/building-waf-test-harness)
 * [WAF Tuning](https://www.oreilly.com/content/how-to-tune-your-waf-installation-to-reduce-false-positives/)
 * [Practical FTW](https://coreruleset.org/20171214/practical-ftw-testing-the-core-rule-set-or-any-other-waf/)
-
-
-
-
