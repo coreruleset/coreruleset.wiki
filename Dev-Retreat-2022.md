@@ -92,25 +92,21 @@ There are two variants of the basic schedule. One variant where we stay in the v
 
 ## Participants / Capacity
 
-| *Name*            | *Duration* |
-|-------------------|------------|
-| @fzipi            | full       |
-| @lifeforms        |        |
-| @dune73           | full       |
-| @redXanadu        | Sun-Sat (TBC) |
-| @53cur3M3         |        |
-| @theMiddle        | full       |
-| Juan Pablo Tosso (guest) |  |
-| @franbuehler      | Sat-Wed |
-| @emphazer         |  |
-| @airween          | Sun-Thu |
-| @theseion         |  |
-| @studersi         |  |
-| @spartantri       |  |
-| @fgsch            |  |
+| *Name*            | *Role* | *Duration* |
+|-------------------|--------|------------|
+| Felipe Zipitria @fzipi        | dev   | full       |
+| Walter Hoch @lifeforms        | dev   | full       |
+| Christian Folini @dune73      | dev   | full       |
+| Paul Beckett @53cur3M3        | dev   | full       |
+| Andrea Menin @theMiddle       | dev   | full       |
+| Andrew Howe @redXanadu        | dev   | Sun-Sat (TBC) |
+| Franziska Bühler @franbuehler | dev   | Sat-Wed    |
+| Ervin Hegedüs @airween        | dev   | Sun-Thu    |
+| Christoph Hansen @emphazer    | dev   | unsure     |
+| Max Leske @theseion           | dev   | unsure     |
+| Jozef Sudoslky                | dev   | unsure     |
 
 We have 14 beds
-* update with other devs and info *
 
 
 ### Venue capacity / meal plan
