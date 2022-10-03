@@ -15,6 +15,20 @@ Welcome to the coreruleset wiki!
 * [[CRS Bug Bounty]]
 * [[Technical Decisions and Best Practices]]
 
+## Dev-Retreat-2022
+* [Dev Retreat in Varese Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2022)
+* [Dev Retreat Topics](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2022-Topics)
+
+## Other stuff
+* [[Feature Request Library]]
+* [[Rule Exclusion Plugin Wishlist]]
+* [[Monthly Meeting Agenda Template]]
+* [Monthly Meeting Archive](https://github.com/coreruleset/project-chat-archive/blob/master/README.md)
+* [[CRS Expense Policy]]
+* [[Log4J Lessons Learnt]]
+* [[Google Summer of Code 2022]]
+* [[Paid project coordination]]
+
 ### CRS Dev Retreat Diesbach 2021
 
 * Project: [Coraza Integration](DevRetreat21CorazaIntegration)
@@ -30,17 +44,6 @@ Welcome to the coreruleset wiki!
 * Workshop: [What to do with ModSecurity Recommended Rules](DevRetreat21ModSecRecommendedRules)
 * Retreat Infos: [Infos for Participants](Dev-Retreat-2021-Infos)
 * Retreat Topics: [[Dev Retreat Topics]]
-
-
-## Other stuff
-* [[Feature Request Library]]
-* [[Rule Exclusion Plugin Wishlist]]
-* [[Monthly Meeting Agenda Template]]
-* [Monthly Meeting Archive](https://github.com/coreruleset/project-chat-archive/blob/master/README.md)
-* [[CRS Expense Policy]]
-* [[Log4J Lessons Learnt]]
-* [[Google Summer of Code 2022]]
-* [[Paid project coordination]]
 
 
 
