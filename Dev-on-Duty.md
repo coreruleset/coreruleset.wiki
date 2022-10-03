@@ -43,13 +43,13 @@
 | Week 37<br/>12 Sep - 18 Sep | @azurit       | 12 Sep, 07:14 CET   |                        | GH: [#2778](https://github.com/coreruleset/coreruleset/issues/2778), [#2787](https://github.com/coreruleset/coreruleset/issues/2787), [#2788](https://github.com/coreruleset/coreruleset/issues/2788)<br/>SO: [#1](https://stackoverflow.com/questions/73756891/enable-modsecurity-error-nginx-emerg-try-files-directive-rule-id-254-is-du)<br/>ML: <br/> TW: <br/> Slack: |
 | Week 38<br/>19 Sep - 25 Sep | @azurit       | 19 Sep, 07:18 CET   |                        | GH: <br/>SO: [#1](https://stackoverflow.com/questions/73771972/regex-test-tool-for-waf-rule/73782590#73782590), [#2](https://stackoverflow.com/questions/73817038/define-custom-rule-to-allow-traffic-based-on-querystring-value)<br/>ML: <br/> TW: <br/> Slack: |
 | Week 39<br/>26 Sep - 2 Oct  | @dune73       | 26 Sep, 09:00 CET   |                        | GH: [#1](https://github.com/coreruleset/coreruleset/issues/2822)<br/>SO: [#1](https://stackoverflow.com/questions/73847817/posting-large-amounts-of-data-using-ajax-and-php-and-doing-so-in-order-if-possib), [#2](https://stackoverflow.com/questions/73851168/modsecurity-bruteforce-detection-distinguishes-between-browsers)<br/>ML: <br/> TW: [#1](https://twitter.com/gcpweekly/status/1575266875960877061)<br/> Slack: |
-| Week 40<br/>3 Oct - 9 Oct   | @airween      |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 41<br/>10 Oct - 16 Oct  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 42<br/>17 Oct - 23 Oct  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 43<br/>24 Sep - 30 Oct  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 44<br/>31 Oct - 6 Nov  | *ALLSTARS*           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 45<br/>7 Nov - 13 Nov  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 46<br/>14 Nov - 20 Nov  | ...           |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 40<br/>3 Oct - 9 Oct   | @airween      | 03 Oct, 08:30 CEST  |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 41<br/>10 Oct - 16 Oct  | ...          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 42<br/>17 Oct - 23 Oct  | @airween     |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 43<br/>24 Sep - 30 Oct  | ...          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 44<br/>31 Oct - 6 Nov   | *ALLSTARS*   |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 45<br/>7 Nov - 13 Nov   | ...          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 46<br/>14 Nov - 20 Nov  | ...          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 
 ## Schedule 2021
 
