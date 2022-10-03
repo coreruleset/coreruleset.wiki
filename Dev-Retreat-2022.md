@@ -45,6 +45,11 @@ https://g.page/VillaCagnola?share
   - :train2: **S50** train to Malpensa Aeroporto T1 (25 min)
 - Arrive at **Aéroport de Milan Malpensa** station
 
+##### Train journey from Switzerland
+
+- https://sbb.ch covers train to **Gazzada-Schianno-Morazzone**, 250m from location ([map](https://www.openstreetmap.org/node/793765655))
+- That's 4h - 4.5h from Bern, somewhat closer from Zurich
+
 ### Food 
 
 We are booking 3 meals per day. Not all meals in the Villa Cagnola, sometimes we will be out for lunch or dinner. If we need additional stuff.
