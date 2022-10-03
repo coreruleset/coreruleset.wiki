@@ -63,6 +63,7 @@ Project lead for this during the dev retreat any beyond: @redXanadu
       * :heavy_check_mark: Plugins (wiki documentation: [Plugin Creation & Integration](https://github.com/coreruleset/coreruleset/wiki/New-plugin-creation-and-integration), [Dummy Plugin](https://github.com/coreruleset/dummy-plugin))
       * :heavy_check_mark: Maybe sampling mode (-> @dune73 is happy for the [netnea sampling mode blog](https://www.netnea.com/cms/2021/05/25/the-owasp-crs-sampling-mode/) to be refactored to create this page)
    * :heavy_check_mark: [Verifying release artefacts](https://github.com/coreruleset/coreruleset/issues/2435) (part of installation instructions)
+   * ⭕ Use of CRS in Apache VirtualHost and container contexts (blog post?)
    * 🟧 Docker
    * 🟪 Naked CRS installation
    * 🟧 Naked docker CRS installation
