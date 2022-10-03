@@ -25,6 +25,8 @@ We distinguish between *Project* (-> big project) and *Workshop* (-> small proje
 | Project-Dev relationship | Discussion | Project growth means that some devs are not attending our sync chats anymore. So it's harder to keep everybody on the same page. We will need to evolve without risking the good things that we have. How to deal with the natural flow of developers coming and going, and also the project governance (likely it won’t be us 3 until our pension date)|
 | Wikipedia Corpus testing regexes | Project | Add a test to get an idea of FP percentage with regular expression in the English language. |
 | Ideas for GSoC 2023 | Discussion | Brainstorming ideas for next years edition of the GSoC. |
+| Future of libinjection | Discussion | Libinjection is stalled and we are suffering |
+| Pushing Project Seaweed | Project | This is the GSoC automatic processing of CVE proof of concepts |
 
 ## Spare time activities
 
