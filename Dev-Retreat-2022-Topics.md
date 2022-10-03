@@ -27,6 +27,7 @@ We distinguish between *Project* (-> big project) and *Workshop* (-> small proje
 | Ideas for GSoC 2023 | Discussion | Brainstorming ideas for next years edition of the GSoC. |
 | Future of libinjection | Discussion | Libinjection is stalled and we are suffering |
 | Pushing Project Seaweed | Project | This is the GSoC automatic processing of CVE proof of concepts |
+| 365 Days of Documentation | Workshop | Where are we at with the documentation plan we wrote in Diesbach in 2021? What is outstanding on our list? What material do we still want to write? Is there anything _new_ we want to write in the next year? |
 
 ## Spare time activities
 
