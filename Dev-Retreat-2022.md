@@ -1,3 +1,7 @@
+## Topics
+
+See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2022
+
 ## Dates
 
 * Sat Oct 29 - Sat Nov 5
