@@ -29,6 +29,9 @@ We distinguish between *Project* (-> big project) and *Workshop* (-> small proje
 | Pushing Project Seaweed | Project | This is the GSoC automatic processing of CVE proof of concepts |
 | 365 Days of Documentation | Workshop | Where are we at with the documentation plan we wrote in Diesbach in 2021? What is outstanding on our list? What material do we still want to write? Is there anything _new_ we want to write over the next year? |
 
+To be determined, if enough interest:
+- `git` tips, tricks and usage in the project.
+
 ## Spare time activities
 
 These are the confirmed activities: TBD
