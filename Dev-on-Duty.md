@@ -46,7 +46,7 @@
 | Week 40<br/>3 Oct - 9 Oct   | @airween      | 03 Oct, 08:30 CEST  |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 41<br/>10 Oct - 16 Oct  | @azurit      |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 42<br/>17 Oct - 23 Oct  | @airween     |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 43<br/>24 Sep - 30 Oct  | ...          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 43<br/>24 Sep - 30 Oct  | @franbuehler         |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 44<br/>31 Oct - 6 Nov   | *ALLSTARS*   |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 45<br/>7 Nov - 13 Nov   | ...          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 46<br/>14 Nov - 20 Nov  | ...          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
