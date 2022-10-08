@@ -109,10 +109,10 @@ There are two variants of the basic schedule. One variant where we stay in the v
 | Paul Beckett @53cur3M3        | dev   | full       |
 | Andrea Menin @theMiddle       | dev   | full       |
 | Max Leske @theseion           | dev   | full       |
+| Christoph Hansen @emphazer    | dev   | full       |
 | Andrew Howe @redXanadu        | dev   | Sun-Sat (TBC) |
 | Franziska Bühler @franbuehler | dev   | Sat-Wed    |
 | Ervin Hegedüs @airween        | dev   | Sun-Thu    |
-| Christoph Hansen @emphazer    | dev   | unsure     |
 | Jozef Sudolsky @azurit        | dev   | unsure     |
 | @karel_origin                 | guest | unsure     |
 | Alessandro Monachesi          | guest | Sun-Mon?   |
