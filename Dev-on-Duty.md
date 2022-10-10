@@ -44,7 +44,7 @@
 | Week 38<br/>19 Sep - 25 Sep | @azurit       | 19 Sep, 07:18 CET   |  Pending with CRS      | GH: <br/>SO: [#1](https://stackoverflow.com/questions/73771972/regex-test-tool-for-waf-rule/73782590#73782590), [#2](https://stackoverflow.com/questions/73817038/define-custom-rule-to-allow-traffic-based-on-querystring-value)<br/>ML: <br/> TW: <br/> Slack: |
 | Week 39<br/>26 Sep - 2 Oct  | @dune73       | 26 Sep, 09:00 CET   |  Pending with CRS      | GH: [#1](https://github.com/coreruleset/coreruleset/issues/2822)<br/>SO: [#1](https://stackoverflow.com/questions/73847817/posting-large-amounts-of-data-using-ajax-and-php-and-doing-so-in-order-if-possib), [#2](https://stackoverflow.com/questions/73851168/modsecurity-bruteforce-detection-distinguishes-between-browsers)<br/>ML: <br/> TW: [#1](https://twitter.com/gcpweekly/status/1575266875960877061)<br/> Slack: |
 | Week 40<br/>3 Oct - 9 Oct   | @airween      | 03 Oct, 08:30 CEST  |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 41<br/>10 Oct - 16 Oct  | @azurit      |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 41<br/>10 Oct - 16 Oct  | @azurit      | 10 Oct, 08:17 CET   |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 42<br/>17 Oct - 23 Oct  | @airween     |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 43<br/>24 Sep - 30 Oct  | @franbuehler         |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 44<br/>31 Oct - 6 Nov   | *ALLSTARS*   |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
