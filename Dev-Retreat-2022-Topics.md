@@ -19,7 +19,7 @@ We distinguish between *Project* (-> big project) and *Workshop* (-> small proje
 | [Regexp-Assemble workshop](DevRetreat22RegexpAssembleWorkshop) | Workshop   | Deep dive on a core tool: Regexp-Assemble! Learn to use the tool and help move some of our older regexes to this new format. |
 | [List update](DevRetreat22ListUpdateWorkshop) | Project   | Update them all: tools and ideas for keeping our list up to date |
 | [Planning](DevRetreat22PlanningWorkshop) / Roadmap | Workshop   | Planning workshop: Where do we want to go with the project |
-| Finish BB issues | Workshop | There should be one rule at least corresponding to each finding before releasing v4 |
+| Finish BB issues | Project | There should be one rule at least corresponding to each finding before releasing v4 |
 | Release process and supported versions | Workshop | Discuss release process and cadence. How far back we are willing to support old versions? |
 | Formal approach to security topics | Project | Plan to talk project structure during the retreat |
 | Project-Dev relationship | Discussion | Project growth means that some devs are not attending our sync chats anymore. So it's harder to keep everybody on the same page. We will need to evolve without risking the good things that we have. How to deal with the natural flow of developers coming and going, and also the project governance (likely it won’t be us 3 until our pension date)|
