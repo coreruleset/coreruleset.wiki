@@ -28,6 +28,9 @@ We distinguish between *Project* (-> big project) and *Workshop* (-> small proje
 | Future of libinjection | Discussion | Libinjection is stalled and we are suffering |
 | Pushing Project Seaweed | Project | This is the GSoC automatic processing of CVE proof of concepts |
 | 365 Days of Documentation | Workshop | Where are we at with the documentation plan we wrote in Diesbach in 2021? What is outstanding on our list? What material do we still want to write? Is there anything _new_ we want to write over the next year? |
+| Project Organisation | Workshop / Discussion | We have a lot of sub-projects now, plus plugins and initiatives and it's hard to keep it all together with our work of collaboration. But formally introducing sub-projects risks splitting our project |
+
+
 
 To be determined, if enough interest:
 - `git` tips, tricks and usage in the project.
