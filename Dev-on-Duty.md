@@ -24,7 +24,7 @@
 | Week 44<br/>31 Oct - 6 Nov   | *ALLSTARS*   |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 45<br/>7 Nov - 13 Nov   | ...          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 46<br/>14 Nov - 20 Nov  | @franbuehler |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 47<br/>21 Nov - 27 Nov  | ...          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 47<br/>21 Nov - 27 Nov  | @fzipi          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 48<br/>28 Nov - 4 Dec  | ...          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 49<br/>5 Dec - 11 Dec  | ...          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 50<br/>12 Dec - 18 Dec  | ...          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
