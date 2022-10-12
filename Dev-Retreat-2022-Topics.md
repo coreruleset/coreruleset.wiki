@@ -17,7 +17,7 @@ We distinguish between *Project* (-> big project) and *Workshop* (-> small proje
 | [4.0 Release](DevRetreat2240Release) | Workshop   | Prepare 4.0 release |
 | [Status Page](DevRetreat22StatusPage) | Project    | Status page where we test CRS integrations like Azure / AWS / Cloudflare with our test suite and then we give them scores |
 | [Regexp-Assemble workshop](DevRetreat22RegexpAssembleWorkshop) | Workshop   | Deep dive on a core tool: Regexp-Assemble! Learn to use the tool and help move some of our older regexes to this new format. |
-| [List update](DevRetreat22ListUpdateWorkshop) | Project   | Update them all: tools and ideas for keeping our list up to date |
+| [List update](DevRetreat22ListUpdateWorkshop) | Workshop   | Update them all: tools and ideas for keeping our list up to date |
 | [Planning](DevRetreat22PlanningWorkshop) / Roadmap | Workshop   | Planning workshop: Where do we want to go with the project |
 | Finish BB issues | Project | There should be one rule at least corresponding to each finding before releasing v4 |
 | Release process and supported versions | Workshop | Discuss release process and cadence. How far back we are willing to support old versions? |
