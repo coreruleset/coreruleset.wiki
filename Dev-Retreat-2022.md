@@ -113,7 +113,6 @@ There are two variants of the basic schedule. One variant where we stay in the v
 | Andrew Howe @redXanadu        | dev   | Sun-Sat    |
 | Franziska Bühler @franbuehler | dev   | Sat-Wed    |
 | Ervin Hegedüs @airween        | dev   | Sun-Thu    |
-| Jozef Sudolsky @azurit        | dev   | unsure     |
 | @karel_origin                 | guest | unsure     |
 | Alessandro Monachesi          | guest | Sun-Mon?   |
 
