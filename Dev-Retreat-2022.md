@@ -124,7 +124,7 @@ We have 14 beds
 | *Day* | *Beds* | *Breakfast 08:00* | *Lunch 12:30* | *Dinner 19:00* | *Remarks* |
 |-------|--------|-------------------|---------------|----------------|-----------|
 | Sat   | 9      | none              | none          | 9              |           |
-| Sun   | 12     | 9                 | 9             | 11             | Ervin arriving towards midnight; Andrew arriving ~18:00 |
+| Sun   | 12     | 9                 | 9             | 11             | Ervin arriving towards midnight;<br>Andrew arriving ~18:00 |
 | Mon   | 12     | 12                | 12            | none           |           |
 | Tue   | 11     | 12                | 11            | 11             | Alessandro leaving before lunch |
 | Wed   | 10     | 11                | 11            | 10             | Franziska leaving after lunch? |
