@@ -126,7 +126,7 @@ We have 14 beds
 | Sat   | 9      | none              | none          | 9              |           |
 | Sun   | 12     | 9                 | 9             | 11             | Ervin arriving towards midnight |
 | Mon   | 12     | 12                | 12            | none           |           |
-| Tue   | 11     | 12                | 11            | 11             | Alessandro leaving before lunch? |
+| Tue   | 11     | 12                | 11            | 11             | Alessandro leaving before lunch |
 | Wed   | 10     | 11                | 11            | 10             | Franziska leaving after lunch? |
 | Thu   | 9      | 10                | 10            | 9              | Ervin leaving before dinner |
 | Fri   | 9      | 9                 | 9             | none           |           |
