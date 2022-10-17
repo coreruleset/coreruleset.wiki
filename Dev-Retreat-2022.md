@@ -110,10 +110,10 @@ There are two variants of the basic schedule. One variant where we stay in the v
 | Andrea Menin @theMiddle       | dev   | full       |
 | Max Leske @theseion           | dev   | full       |
 | Christoph Hansen @emphazer    | dev   | full       |
-| Andrew Howe @redXanadu        | dev   | Sun-Sat    |
+| @karel_origin                 | guest | full       |
 | Franziska Bühler @franbuehler | dev   | Sat-Wed    |
+| Andrew Howe @redXanadu        | dev   | Sun-Sat    |
 | Ervin Hegedüs @airween        | dev   | Sun-Thu    |
-| @karel_origin                 | guest | unsure     |
 | Alessandro Monachesi          | guest | Sun-Mon?   |
 
 We have 14 beds
@@ -121,8 +121,16 @@ We have 14 beds
 
 ### Venue capacity / meal plan
 
-| *Day* | *Beds* | *Breakfast 08:00* | *Lunch 12:30* | *Dinner 19:00* |
-|-------------|---------|------|---------|----------|
+| *Day* | *Beds* | *Breakfast 08:00* | *Lunch 12:30* | *Dinner 19:00* | *Remarks* |
+|-------|--------|-------------------|---------------|----------------|-----------|
+| Sat   | 9      | none              | none          | 9              |           |
+| Sun   | 12     | 9                 | 9             | 11             | Ervin arriving towards midnight |
+| Mon   | 12     | 12                | 12            | none           |           |
+| Tue   | 11     | 12                | 11            | 11             | Alessandro leaving before lunch? |
+| Wed   | 10     | 11                | 11            | 10             | Franziska leaving after lunch? |
+| Thu   | 9      | 10                | 10            | 9              | Ervin leaving after lunch? |
+| Fri   | 9      | 9                 | 9             | none           |           |
+| Sat   | 9      | 9                 | none          | none           |           |
 
 * to be updated *
 
