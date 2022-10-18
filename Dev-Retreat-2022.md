@@ -114,7 +114,8 @@ There are two variants of the basic schedule. One variant where we stay in the v
 | Franziska Bühler @franbuehler | dev   | Sat-Wed    |
 | Andrew Howe @redXanadu        | dev   | Sun-Sat    |
 | Ervin Hegedüs @airween        | dev   | Sun-Thu    |
-| Alessandro Monachesi          | guest | Sun-Mon?   |
+| Alessandro Monachesi          | guest | Sun-Tue    |
+| Matteo Pace                   | guest | FIXME      |
 
 We have 14 beds
 
