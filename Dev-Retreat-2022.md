@@ -110,12 +110,12 @@ There are two variants of the basic schedule. One variant where we stay in the v
 | Andrea Menin @theMiddle       | dev   | full       |
 | Max Leske @theseion           | dev   | full       |
 | Christoph Hansen @emphazer    | dev   | full       |
-| @karel_origin                 | guest | full       |
+| Karel Knibbe @karel_origin    | guest | full       |
 | Franziska Bühler @franbuehler | dev   | Sat-Wed    |
 | Andrew Howe @redXanadu        | dev   | Sun-Sat    |
 | Ervin Hegedüs @airween        | dev   | Sun-Thu    |
 | Alessandro Monachesi          | guest | Sun-Tue    |
-| Matteo Pace                   | guest | FIXME      |
+| Matteo Pace                   | guest | Sun-Tue    |
 
 We have 14 beds
 
@@ -125,9 +125,9 @@ We have 14 beds
 | *Day* | *Beds* | *Breakfast 08:00* | *Lunch 12:30* | *Dinner 19:00* | *Remarks* |
 |-------|--------|-------------------|---------------|----------------|-----------|
 | Sat   | 9      | none              | none          | 9              |           |
-| Sun   | 12     | 9                 | 9             | 11             | Ervin arriving towards midnight;<br>Andrew arriving ~18:00 |
-| Mon   | 12     | 12                | 12            | none           |           |
-| Tue   | 11     | 12                | 11            | 11             | Alessandro leaving before lunch |
+| Sun   | 13     | 9                 | 10            | 12             | Ervin arriving towards midnight;<br>Andrew arriving ~18:00 |
+| Mon   | 13     | 13                | 13            | none           |           |
+| Tue   | 11     | 13                | 11            | 11             | Alessandro leaving before lunch, Matteo leaving, unclear when |
 | Wed   | 10     | 11                | 11            | 10             | Franziska leaving during afternoon |
 | Thu   | 9      | 10                | 10            | 9              | Ervin leaving before dinner |
 | Fri   | 9      | 9                 | 9             | none           |           |
