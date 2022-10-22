@@ -133,7 +133,7 @@ We have 14 beds
 | Fri   | 9      | 9                 | 9             | none           |           |
 | Sat   | 9      | 9                 | none          | none           |           |
 
-* to be updated *
+*FINAL*
 
 Special diets:
 * 1 vegan from start to end
