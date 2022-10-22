@@ -137,7 +137,8 @@ We have 14 beds
 
 Special diets:
 * 1 vegan from start to end
-* 1 vegetarian from start to end, 1 vegetarian Sun–Sat
+* 1 vegetarian from start to end
+* 1 vegetarian Sun–Sat
 
 There is a plan to eat dinner outside at least two times during the week. Days not yet fixed.
 
