@@ -15,6 +15,9 @@ Below is the proposal of the preparation team.
 
 **Schedule**: Starting Tuesday
 
+**Volunteers**:
+* FIXME
+
 ### Close remaining Bug Bounty Issues
 
 * There should be one rule at least corresponding to each finding before releasing v4
@@ -22,12 +25,18 @@ Below is the proposal of the preparation team.
 
 **Schedule**: Saturday evening, Sunday all day, during the week as needed
 
+**Volunteers**:
+* FIXME
+
 ### Fix open issues on [Regexp-Assemble](DevRetreat22RegexpAssembleWorkshop)
 
 * There are a few issues in regexp-assemble that ought to be fixed for 4.0
 * Move our older regexes to new format.
 
 **Schedule**: Starting Tuesday
+
+**Volunteers**:
+* FIXME
 
 ### [Status Page](DevRetreat22StatusPage)
 
@@ -37,6 +46,9 @@ Below is the proposal of the preparation team.
 
 **Schedule**: Starting Tuesday
 
+**Volunteers**:
+* FIXME
+
 ### Improve WordPress plugin to include WP-plugins
 
 * Add exclusions for most popular WordPress plugins to our WP plugins / modules.
@@ -44,6 +56,9 @@ Below is the proposal of the preparation team.
 * Ideas including automatic testing of WP with the most important modules, maybe using Selenium or something similar to simulate real application usage to gather false positives.
 
 **Schedule**: Starting Tuesday
+
+**Volunteers**:
+* FIXME
 
 ## Workshops / Discussions
 
