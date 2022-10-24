@@ -20,7 +20,7 @@
 | Week 40<br/>3 Oct - 9 Oct   | @airween      | 03 Oct, 08:30 CEST  |  Pending with CRS      | GH: [#2836](https://github.com/coreruleset/coreruleset/issues/2836), [#2838](https://github.com/coreruleset/coreruleset/issues/2838), [#2839](https://github.com/coreruleset/coreruleset/issues/2839), [#2840](https://github.com/coreruleset/coreruleset/issues/2840)<br/>SO: [#1](https://security.stackexchange.com/questions/265255/string-in-json-message-body-blocked-by-azure-waf-with-owasp-3-1-returning-403), [#2](https://stackoverflow.com/questions/73977963/nginx-php-fpm-502-bad-gateway-resource-temporarily-unavailable)<br/>ML: -<br/> TW: -<br/> Slack: - |
 | Week 41<br/>10 Oct - 16 Oct  | @azurit      | 10 Oct, 08:17 CET   |                        | GH: [#2852](https://github.com/coreruleset/coreruleset/issues/2852)<br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 42<br/>17 Oct - 23 Oct  | @airween     | 17 Oct, 09:08 CET   |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 43<br/>24 Sep - 30 Oct  | @franbuehler |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 43<br/>24 Sep - 30 Oct  | @franbuehler | 24 Oct, 08:45 CEST  |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 44<br/>31 Oct - 6 Nov   | *ALLSTARS*   |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 45<br/>7 Nov - 13 Nov   | ...          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 46<br/>14 Nov - 20 Nov  | @franbuehler |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
