@@ -8,7 +8,7 @@ Below is the proposal of the preparation team.
 
 ## Projects - The big stuff running all week
 
-### [4.0 Release](DevRetreat2240Release)
+### [4.0 Release](DevRetreat22Project40Release)
 
 * Prepare 4.0 release 
 * Update all the keyword lists + tools + ideas for keeping our list up to date
@@ -18,7 +18,7 @@ Below is the proposal of the preparation team.
 **Volunteers**:
 * FIXME
 
-### Close remaining Bug Bounty Issues
+### [Close remaining Bug Bounty Issues](DevRetreat22ProjectBugBounty)
 
 * There should be one rule at least corresponding to each finding before releasing v4
 * This includes separate report with SQLi findings
@@ -28,7 +28,7 @@ Below is the proposal of the preparation team.
 **Volunteers**:
 * Everybody present
 
-### Fix open issues on [Regexp-Assemble](DevRetreat22RegexpAssembleWorkshop)
+### [Fix open issues on Regexp-Assemble](DevRetreat22ProjectRegexpAssemble)
 
 * There are a few issues in regexp-assemble that ought to be fixed for 4.0
 * Move our older regexes to new format.
@@ -38,7 +38,7 @@ Below is the proposal of the preparation team.
 **Volunteers**:
 * FIXME
 
-### [Status Page](DevRetreat22StatusPage)
+### [Status Page](DevRetreat22ProjectStatusPage)
 
 * Status page where we test CRS integrations like Azure / AWS / Cloudflare with our test suite and then we give them scores
 * We've done a good start at the dev-retreat in 2021, then some advances during the year, then it came to a halt when the dev retreat took over
@@ -50,7 +50,7 @@ Below is the proposal of the preparation team.
 * Christian
 * FIXME
 
-### Improve WordPress plugin to include WP-plugins
+### [Improve WordPress plugin to include WP-plugins](DevRetreat22ProjectWordPress)
 
 * Add exclusions for most popular WordPress plugins to our WP plugins / modules.
 * Focus on this rule exclusion plugin since it's the most widespread CMS and we can really make a difference here.
@@ -70,14 +70,14 @@ Below is the proposal of the preparation team.
 
 **Schedule**: Monday morning
 
-## [RegEx-Assembly Presentation](DevRetreat22RegexpAssembleWorkshop)
+## RegEx-Assembly Presentation
 
 * Crash course in Regexp-Assembly
 * Learn to use the tool
 
 **Schedule**: Tuesday afternoon
 
-## [How-To Release](DevRetreat2240Release)
+## How-To Release
 
 * All our releases are performed by Walter
 * We need to share the workload and we need to automate more of it
