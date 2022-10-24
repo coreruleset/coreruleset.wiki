@@ -26,7 +26,7 @@ Below is the proposal of the preparation team.
 **Schedule**: Saturday evening, Sunday all day, during the week as needed
 
 **Volunteers**:
-* FIXME
+* Everybody present
 
 ### Fix open issues on [Regexp-Assemble](DevRetreat22RegexpAssembleWorkshop)
 
@@ -47,6 +47,7 @@ Below is the proposal of the preparation team.
 **Schedule**: Starting Tuesday
 
 **Volunteers**:
+* Christian
 * FIXME
 
 ### Improve WordPress plugin to include WP-plugins
