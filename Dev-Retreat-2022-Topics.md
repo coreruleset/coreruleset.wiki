@@ -1,34 +1,120 @@
-## Developer Retreat 2022 Topics
+# Developer Retreat 2022 Topics
 
-CRS is doing a developer retreat in Italy from October 29th to November 5th, 2022.
+We distinguish between *Project* (-> big project running multiple days) and *Workshop* (-> Brainstorming sessions).
 
-This page is meant as a blackboard to add ideas 
+Below is the proposal of the preparation team.
 
-## Project topics 
+*ATTENTION*: We will look through the open bug bounty findings Saturday (-> grouping!) and then all hands working on them all through Sunday. This will then allow us to reassess the situation Sunday night and decide just how much more work this takes.
 
-We will need about 4-5 big projects (running 2-3 in parallel every day) plus about 8 workshop style tasks.
+## Projects - The big stuff running all week
 
-We distinguish between *Project* (-> big project) and *Workshop* (-> small project or workshop).
+### [4.0 Release](DevRetreat2240Release)
 
-### The proposal to the team from the preparation team
+* Prepare 4.0 release 
+* Update all the keyword lists + tools + ideas for keeping our list up to date
 
-| Name | Type | Description |
-|----------------------|------------------|-------------|
-| [4.0 Release](DevRetreat2240Release)                              | Project    | Prepare 4.0 release (includes: Update all the keyword lists + tools and ideas for keeping our list up to date) |
-| Finish BB issues                                                  | Project    | There should be one rule at least corresponding to each finding before releasing v4 |
-| [Fixing Regexp-Assemble](DevRetreat22RegexpAssembleWorkshop)      | Project    | Deep dive on a core tool: Regexp-Assemble! Learn to use the tool and help move some of our older regexes to this new format. |
-| [Status Page](DevRetreat22StatusPage)                             | Project    | Status page where we test CRS integrations like Azure / AWS / Cloudflare with our test suite and then we give them scores |
-| Improve WordPress plugin to include WP-plugins                    | Project    | Add exclusions for most popular WordPress plugins to our WP plugin |
-| [Roadmap Discussion](DevRetreat22PlanningWorkshop) / Roadmap      | Workshop Prio 1   | Planning workshop: Where do we want to go with the project, includes planning for more documentation, closing holes in our list |
-| [RegEx-Assembly Presentation](DevRetreat22RegexpAssembleWorkshop) | Workshop Prio 1   | Deep dive on a core tool: Regexp-Assemble! Learn to use the tool and help move some of our older regexes to this new format. |
-| [How-To Release Preparation](DevRetreat2240Release)               | Workshop Prio 1   | Refine Release process, write it down, share the knowledge; define supported versions |
-| Project organization and project-dev relationship                 | Workshop Prio 1   | Project growth means that some devs are not attending our sync chats anymore. So it's harder to keep everybody on the same page. We will need to evolve without risking the good things that we have. How to deal with the natural flow of developers coming and going, and also the project governance (likely it won’t be us 3 until our pension date); We have a lot of sub-projects now, plus plugins and initiatives and it's hard to keep it all together with our work of collaboration. But formally introducing sub-projects risks splitting our |
-| Dev on duty: Status and plans                                     | Workshop Prio Small | Share experience about dev-on-duty, talk about an update to the program, look ahead |
-| Ideas for GSoC 2023                                               | Workshop Prio Small | Brainstorming ideas for next years edition of the GSoC. |
-| Wikipedia Corpus testing regexes                                  | Workshop Prio 2   | Talk about add a test to get an idea of FP percentage with regular expression in the English language |
-| Formal approach to security topics                                | Workshop Prio 2   | Plan to talk project structure during the retreat |
-| Future of libinjection                                            | Workshop Prio 2   | Libinjection is stalled and we are suffering |
-| git tips, tricks and usage in the project                         | Workshop Prio 2   |  |
+**Schedule**: Starting Tuesday
+
+### Close remaining Bug Bounty Issues
+
+* There should be one rule at least corresponding to each finding before releasing v4
+* This includes separate report with SQLi findings
+
+**Schedule**: Saturday evening, Sunday all day, during the week as needed
+
+### Fix open issues on [Regexp-Assemble](DevRetreat22RegexpAssembleWorkshop)
+
+* There are a few issues in regexp-assemble that ought to be fixed for 4.0
+* Move our older regexes to new format.
+
+**Schedule**: Starting Tuesday
+
+### [Status Page](DevRetreat22StatusPage)
+
+* Status page where we test CRS integrations like Azure / AWS / Cloudflare with our test suite and then we give them scores
+* We've done a good start at the dev-retreat in 2021, then some advances during the year, then it came to a halt when the dev retreat took over
+* We want to push this forward during the retreat
+
+**Schedule**: Starting Tuesday
+
+### Improve WordPress plugin to include WP-plugins
+
+* Add exclusions for most popular WordPress plugins to our WP plugins / modules.
+* Focus on this rule exclusion plugin since it's the most widespread CMS and we can really make a difference here.
+* Ideas including automatic testing of WP with the most important modules, maybe using Selenium or something similar to simulate real application usage to gather false positives.
+
+**Schedule**: Starting Tuesday
+
+## Workshops / Discussions
+
+### Roadmap discussion / Project Plans
+
+* Planning workshop: Where do we want to go with the project
+* Includes planning for more documentation, closing holes in our list
+
+**Schedule**: Monday morning
+
+## [RegEx-Assembly Presentation](DevRetreat22RegexpAssembleWorkshop)
+
+* Crash course in Regexp-Assembly
+* Learn to use the tool
+
+**Schedule**: Tuesday afternoon
+
+## [How-To Release](DevRetreat2240Release)
+
+* All our releases are performed by Walter
+* We need to share the workload and we need to automate more of it
+* Major pain point: Backporting of rule updates
+* We also need to define the supported versions
+
+**Schedule**: Wednesday afternoon
+
+## Project organization and project-dev relationship
+
+* Project growth means that some devs are not attending our sync chats anymore. So it's harder to keep everybody on the same page. We will need to evolve without risking the good things that we have.
+* How to deal with the natural flow of developers coming and going?
+* Project governance (likely it won’t be Christian/Felipe/Walter until their pension date)
+* We have a lot of sub-projects now, plus plugins and initiatives and it's hard to keep it all together with our work of collaboration. But formally introducing sub-projects risks splitting our project.
+
+**Schedule**: Thursday afternoon
+
+## Brainstorming on a Flipchart
+
+### GSoC Ideas for 2023
+
+**Schedule**: We'll put up a flipchart somewhere and people can add their ideas during the week.
+
+## Small Sessions to squeeze in somewhere
+
+### Dev on Duty: Status and Plans
+
+* Share experience about dev-on-duty
+* talk about an update to the program
+* look ahead
+
+## Formal approach to security topics
+
+* Plan to talk project structure during the retreat
+* During the Bug Bounty resolution, we lacked a formal security incident lead and it showed
+* We are also not documenting the process formally enough, so it is hard to reproduce results and decisions
+* We have a very lean approach to security reports, but it feels like we need more administrative overhead
+
+## Wikipedia Corpus testing regexes  
+
+* Formally running a big corpus of random prose payload against our rules to gauge the FP rate of individual rules.
+* Think about sources beyond wikipedia
+* Think about the huge amount of data and CPU power this would consume
+* English or more than English?
+
+## Future of libinjection
+
+* Libinjection is stalled and we are suffering
+* What can / should / want we to do about it
+
+## git tips, tricks and usage in the project
+
+...
 
 
 ### The topics without or with very little votes from the preparation team
@@ -36,6 +122,8 @@ We distinguish between *Project* (-> big project) and *Workshop* (-> small proje
 | Name | Type | Description |
 |----------------------|------------------|-------------|
 | Pushing Project Seaweed                                           | Project    | This is the GSoC automatic processing of CVE proof of concepts |
+
+We need to solve the bug bounty stuff first. GSoC student is also transitioning into a new job, we'll pick this up after 4.0 comes out and integrate it into our tool box.
 
 
 ## Spare time activities
