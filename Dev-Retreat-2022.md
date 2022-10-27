@@ -151,4 +151,4 @@ There is a plan to eat dinner outside at least two times during the week. Days n
 
 ## The weather
 
-[Accuweather.com](https://www.accuweather.com/en/it/gazzada-schianno/2277927/daily-weather-forecast/2277927)
+[Accuweather.com - Gazzada Schianno, Lombardy](https://www.accuweather.com/en/it/gazzada-schianno/2277927/daily-weather-forecast/2277927)
