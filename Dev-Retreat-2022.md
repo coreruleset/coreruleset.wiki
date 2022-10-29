@@ -36,10 +36,12 @@ https://g.page/VillaCagnola?share
 ##### Train journey from Milan Malpensa Airport (according to Google Maps)
 
 - Depart from **Aéroport de Milan Malpensa** station
-  - :train2: **S50** train to Stabio (25 min)
+  - :train2: **S50** train to Biasca* (25 min)
 - :arrows_counterclockwise: Change at **Gallarate** station
   - :train2: **S5** train to Varese (20 min)
 - Arrive at **Gazzada Schianno Morazzone** station
+
+\***Note:** If you're using Google Maps, it thinks this should be the train service to _Stabio_, but it is in fact the service to **Biasca**. Google Maps may be using outdated information.
 
 ##### Train journey to Milan Malpensa Airport (according to Google Maps)
 
