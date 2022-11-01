@@ -17,6 +17,7 @@ Below is the proposal of the preparation team.
 
 **Volunteers**:
 * theseion
+* Felipe
 
 ### [Close remaining Bug Bounty Issues](DevRetreat22ProjectBugBounty)
 
@@ -37,6 +38,7 @@ Below is the proposal of the preparation team.
 
 **Volunteers**:
 * theseion
+* Felipe
 
 ### [Status Page](DevRetreat22ProjectStatusPage)
 
@@ -49,7 +51,7 @@ Below is the proposal of the preparation team.
 **Volunteers**:
 * Christian
 * Andrew
-* FIXME
+* Felipe
 
 ### [Improve WordPress plugin to include WP-plugins](DevRetreat22ProjectWordPress)
 
