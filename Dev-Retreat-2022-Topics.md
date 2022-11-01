@@ -18,6 +18,7 @@ Below is the proposal of the preparation team.
 **Volunteers**:
 * theseion
 * Felipe
+* Franziska
 
 ### [Close remaining Bug Bounty Issues](DevRetreat22ProjectBugBounty)
 
