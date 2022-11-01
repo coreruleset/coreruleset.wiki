@@ -31,7 +31,7 @@ Below is the proposal of the preparation team.
 ### [Fix open issues on Regexp-Assemble](DevRetreat22ProjectRegexpAssemble)
 
 * There are a few issues in regexp-assemble that ought to be fixed for 4.0
-* Move our older regexes to new format.
+* Move our older regexes to new format: https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+sort%3Aupdated-desc+label%3A%22%3Amage%3A+regexp-assembly%22+
 
 **Schedule**: Starting Tuesday
 
