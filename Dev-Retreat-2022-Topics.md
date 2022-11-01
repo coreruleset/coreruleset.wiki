@@ -48,6 +48,7 @@ Below is the proposal of the preparation team.
 
 **Volunteers**:
 * Christian
+* Andrew
 * FIXME
 
 ### [Improve WordPress plugin to include WP-plugins](DevRetreat22ProjectWordPress)
