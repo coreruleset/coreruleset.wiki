@@ -19,6 +19,7 @@ Below is the proposal of the preparation team.
 * theseion
 * Felipe
 * Franziska
+* theMiddle
 
 ### [Close remaining Bug Bounty Issues](DevRetreat22ProjectBugBounty)
 
@@ -63,7 +64,7 @@ Below is the proposal of the preparation team.
 **Schedule**: Starting Tuesday
 
 **Volunteers**:
-* FIXME
+* theMiddle
 
 ## Workshops / Discussions
 
