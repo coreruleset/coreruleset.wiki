@@ -102,7 +102,7 @@ git push --tags
 * [Create a new release draft](https://github.com/coreruleset/coreruleset/releases/new). 
 * Tag: Use format `v3.2.0-rc1` for a release candidate or `v3.2.0` for final; always use three digits.
 * Release title: v3.2.0-rc1
-* Write: This is the OWASP ModSecurity Core Rule Set version 3.2 RC1
+* Write: This is the OWASP ModSecurity Core Rule Set version 3.2 RC1. **In case there is really important news, such as dependency on a new ModSecurity/Coraza version, then please add a blurb about this in the release description.** [See for instance this one] (https://github.com/coreruleset/coreruleset/releases/tag/v3.3.4)
 * In case of a RC, enable the 'pre-release' checkbox.
 * Press Publish on the release; GitHub will automatically create .tar.gz and .zip files of the source and add it to the release.
 * [Sign the zip and tar.gz files with the CRS PGP private key](https://wiki.debian.org/Creating%20signed%20GitHub%20releases):
