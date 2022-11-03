@@ -6,8 +6,8 @@ Ensure that you make the GitHub releases in order from _oldest branch_ (ex. 3.1)
 
 ## Preparation
 
-* Update `CHANGES` file
-* Check `SPONSORS.md` file
+* Update `CHANGES` file (TODO: create a script that lists all the PRs since the last release?)
+* Check if `SPONSORS.md` file is still current
 * Add new contributors to `CONTRIBUTORS.md` sorted by last name, or username if the real name is unknown (e.g. `git shortlog -s v3.0.1..v3.0/dev`)
 * Upgrade `SECURITY.md` with the new supported version, and remove the oldest one.
 
@@ -49,11 +49,13 @@ cd util/change-version
 
 ## New branch
 
+Here we are assuming that we are creating a major release for v3.2, and moving development to v3.3.
+
 * Create a new branch `v3.2/main` forked off v3.2/dev. Bug fixes will go here.
 * Create a new branch `v3.3/dev` forked off v3.2/dev. New development will continue here.
-* Update CRS version to next version `xyz` (y=y+1) in `crs-setup.conf.example` (tx.crs_setup_version)
-* Update CRS version to next version `vx.y/dev` in `CONTRIBUTING.MD` (see the line: "Base any changes on the latest dev branch (e.g., `v3.4/dev`)."
-* Update CRS version to next version `x.y.z-dev` (y=y+1) in rules using [python script by airween](https://github.com/coreruleset/coreruleset/tree/v3.4/dev/util/change-version)
+* In `crs-setup.conf.example` (tx.crs_setup_version), update CRS version to next version `xyz` (y=y+1)
+* In `CONTRIBUTING.MD`, update CRS version to next version `vx.y/dev` (see the line: "Base any changes on the latest dev branch (e.g., `v3.4/dev`)."
+* In rules, update CRS version to next version `x.y.z-dev` (y=y+1) using [change-version python script by airween](https://github.com/coreruleset/coreruleset/tree/v3.4/dev/util/change-version)
 ```
 python3 -m pip install --user --upgrade msc_pyparser
 cd util/change-version
@@ -62,7 +64,7 @@ cd util/change-version
 ./change-version.py "../../crs-setup.conf.example" ../../ "OWASP_CRS/3.4.0-dev" "3.4.0-dev"
 ```
 * In [GitHub branches settings](https://github.com/coreruleset/coreruleset/settings/branches), set the new dev branch as the default branch.
-* Change the nightly builds to use the new branch in: `.github/workflows/nightly.yml`
+* In `.github/workflows/nightly.yml`, change the nightly builds to use the new branch
 
 ## Release (RC or final)
 
@@ -83,27 +85,27 @@ git push --tags
 * Write: This is the OWASP ModSecurity Core Rule Set version 3.2 RC1
 * In case of a RC, enable the 'pre-release' checkbox.
 * Press Publish on the release; GitHub will automatically create .tar.gz and .zip files of the source and add it to the release.
-* [Sign the zip and tar.gz files with the CRS PGP key](https://wiki.debian.org/Creating%20signed%20GitHub%20releases):
+* [Sign the zip and tar.gz files with the CRS PGP private key](https://wiki.debian.org/Creating%20signed%20GitHub%20releases):
 
 ```sh
 gpg --armor --detach-sign coreruleset-3.3.0.zip
 gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
 ```
 
-* Edit the release. Attach the signatures:
+* Edit the release. Attach the PGP signatures:
 
 - coreruleset-4.0.0-rc1.zip.asc
 - coreruleset-4.0.0-rc1.tar.gz.asc
 
-## Quality Assurance before release
+# Quality assurance before publishing
 
 * Install the new version on some sites and watch for showstoppers. 
-* Give the developers a day to try it out.
+* Give the developers a few days to try it out. Ideally get some commitments from multiple people that they will run the new version.
 * Ask devs for active reports of their usage, reviews, etc.
 
 ## Announcement
 
-* Prepare blogpost
+* Prepare blog post (use the last release blog post as a template)
 
 ### Release Candidate
 
@@ -112,7 +114,7 @@ gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
 * Linkedin
 * Inform sponsors
 
-## Full release
+## Publications and announcements
 
 * Update OWASP page with new version 
 * Update CRS homepage with new version and release date
