@@ -58,7 +58,7 @@ Here we are assuming that we are creating a major release for v3.2, and moving d
 * **Work on the new `v3.3/dev` branch from now on**, and ensure that the versions are new here as well.
 * In `crs-setup.conf.example` (tx.crs_setup_version), update CRS version to next version `xyz` (y=y+1)
 * In `CONTRIBUTING.MD`, update CRS version to next version `vx.y/dev` (see the line: "Base any changes on the latest dev branch (e.g., `v3.4/dev`)."
-* In rules, update CRS version to next version `x.y.z-dev` (y=y+1) using [change-version python script by airween](https://github.com/coreruleset/coreruleset/tree/v3.4/dev/util/change-version)
+* In rules, update CRS version to next version `x.y.z-dev` (usually y=y+1 unless major version change), using [change-version python script by airween](https://github.com/coreruleset/coreruleset/tree/v3.4/dev/util/change-version)
 ```
 python3 -m pip install --user --upgrade msc_pyparser
 cd util/change-version
