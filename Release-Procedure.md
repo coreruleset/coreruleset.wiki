@@ -55,6 +55,7 @@ Here we are assuming that we are creating a major release for v3.2, and moving d
 
 * Create a new branch `v3.2/main` forked off v3.2/dev. Bug fixes will go here.
 * Create a new branch `v3.3/dev` forked off v3.2/dev. New development will continue here.
+* **Work on the new `v3.3/dev` branch from now on**, and ensure that the versions are new here as well.
 * In `crs-setup.conf.example` (tx.crs_setup_version), update CRS version to next version `xyz` (y=y+1)
 * In `CONTRIBUTING.MD`, update CRS version to next version `vx.y/dev` (see the line: "Base any changes on the latest dev branch (e.g., `v3.4/dev`)."
 * In rules, update CRS version to next version `x.y.z-dev` (y=y+1) using [change-version python script by airween](https://github.com/coreruleset/coreruleset/tree/v3.4/dev/util/change-version)
