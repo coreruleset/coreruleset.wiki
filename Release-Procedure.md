@@ -70,7 +70,7 @@ cd util/change-version
 ```
 * In [GitHub branches settings](https://github.com/coreruleset/coreruleset/settings/branches), set the new dev branch as the default branch.
 * In [GitHub branches settings](https://github.com/coreruleset/coreruleset/settings/branches), add the same protections to the new branch as the old branch.
-* In `.github/workflows/nightly.yml`, change the nightly builds to use the new branch
+* In `.github/workflows/nightly.yml`, change the nightly builds to use the new branch: `commit: v3.4/dev`
 * Always do a `git diff` before you push and look for anomalies.
 
 ## Release (RC or final)
