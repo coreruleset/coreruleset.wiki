@@ -55,6 +55,7 @@ Below is the proposal of the preparation team.
 * Andrew
 * Felipe
 * Ervin
+* Franziska
 
 ### [Improve WordPress plugin to include WP-plugins](DevRetreat22ProjectWordPress)
 
