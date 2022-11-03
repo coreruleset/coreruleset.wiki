@@ -8,7 +8,7 @@ If you have made a mistake, you must make a new dummy commit to the latest relea
 
 ## Preparation
 
-* Update `CHANGES` file (TODO: create a script that lists all the PRs + authors since the last release?). Sort them for importance. Partly a manual editing process.
+* Update `CHANGES.md` file. You can get input from this by going to the [GitHub release page](https://github.com/coreruleset/coreruleset/releases/new), create a draft release, click on "Generate Changelog". This will produce a list of PRs with authors and PR numbers which is what we need for the CHANGES.md file. Sort them in categories, and within categories for importance. Partly a manual editing process.
 * Check if `SPONSORS.md` file is still current
 * Add new contributors to `CONTRIBUTORS.md` sorted by last name, or username if the real name is unknown (e.g. `git shortlog -s v3.0.1..v3.0/dev`) Go to new contributors' GitHub profile pages and see if they have a real name.
 * Upgrade `SECURITY.md` with the new supported version, and remove the oldest one.
