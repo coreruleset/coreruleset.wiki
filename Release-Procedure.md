@@ -147,12 +147,12 @@ In case of release candidates:
 
 * OWASP page: update with new version 
 * CRS WordPress: update home page with new version and release date
-* CRS WordPressL update CRS installation page (versions, zip, tar.gz, SHA sums, CHANGES, INSTALL, KNOWN_BUGS)
-* Publish blog post on CRS website
-* Inform sponsors
+* CRS WordPress: update CRS installation page (versions, zip, tar.gz, SHA sums, CHANGES, INSTALL, KNOWN_BUGS)
+* CRS WordPress: Publish blog post
+* Inform sponsors (@dune73)
 * Announce blog post on OWASP #coreruleset slack channel
-* Announce blog post on twitter with CoreRuleSet account
+* Announce blog post on Twitter with CoreRuleSet account
 * Announce blog post on LinkedIn with CoreRuleSet account
 * Ask for retweets via the OWASP #amplify slack channel
 * Send release message to CRS mailinglist - modsecurity-core-rule-set-project@owasp.org
-* Crosspost release message to modsec mailinglist - mod-security-users@lists.sourceforge.net
+* Crosspost release message to ModSecurity mailinglist - mod-security-users@lists.sourceforge.net
