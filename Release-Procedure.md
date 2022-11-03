@@ -112,7 +112,7 @@ gpg --armor --detach-sign coreruleset-3.3.0.zip
 gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
 ```
 
-* Edit the release. Attach the PGP signatures:
+* "Edit" the release on GitHub. Attach the PGP signatures by dropping them on the upload field:
 
 - coreruleset-4.0.0-rc1.zip.asc
 - coreruleset-4.0.0-rc1.tar.gz.asc
