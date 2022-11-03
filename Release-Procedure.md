@@ -119,7 +119,7 @@ gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
 
 # Quality assurance before publishing
 
-* Download the zip file from GitHub and run and test it locally (for instance using Docker, or if you have a local testing webserver) to ensure that the release is viable and does not contain fatal errors.
+* Download the zip file from GitHub and run and test it locally (using Docker + Go-FTW) and ideally install it on a real Apache and Nginx webserver to ensure that the release is viable and does not contain fatal errors. **If a fatal error happens, abort and delete the release from GitHub.**
 * **TODO: we currently do not do enough testing.**
 * Testers should install the new version on some sites and watch for showstoppers, such as fatal errors or unacceptable false positives. @lifeforms has some servers such as coreruleset.org and some close customers who will accept some instability in return for getting the latest protection. Ideally get some commitments from multiple people that they will run the new version. 
 * Give the testing a month, so that there is time for our developers to react to errors, false positives, etc. This development should go on in the dev branch of the version to be released.
