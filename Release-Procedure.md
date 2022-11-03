@@ -1,6 +1,6 @@
 # Step by Step Guide Through CRS release
 
-## Important: Doing fixes in multiple versions at once
+## Doing multiple version releases at once?
 
 Ensure that you make the GitHub releases in order from _oldest version_ (ex. 3.1) to _newest version_ (ex. 3.3). Then, the newest version will be shown by GitHub as the "latest release" on the repository page.
 
