@@ -69,6 +69,7 @@ cd util/change-version
 ./change-version.py "../../crs-setup.conf.example" ../../ "OWASP_CRS/3.4.0-dev" "3.4.0-dev"
 ```
 * In [GitHub branches settings](https://github.com/coreruleset/coreruleset/settings/branches), set the new dev branch as the default branch.
+* In [GitHub branches settings](https://github.com/coreruleset/coreruleset/settings/branches), add the same protections to the new branch as the old branch.
 * In `.github/workflows/nightly.yml`, change the nightly builds to use the new branch
 * Always do a `git diff` before you push and look for anomalies.
 
