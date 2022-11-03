@@ -78,11 +78,11 @@ cd util/change-version
 * Create a tag:
 ```
 cd ~/dev/coreruleset
-git co v3.4/dev
+git checkout v3.4/dev
 git pull
-git co v3.4/master
-git merge v3.4/dev
-git tag v3.4.1
+git checkout v3.4/main  # main is always what we release.
+git merge v3.4/dev      # main follows dev 100% so this should not give conflicts.
+git tag v3.4.1          # this is the version you are going to release.
 git push --tags
 ```
 
