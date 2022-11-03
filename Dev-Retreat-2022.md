@@ -68,7 +68,8 @@ https://www.salute.gov.it/portale/nuovocoronavirus/dettaglioContenutiNuovoCorona
 
 ## Weather forecast
 
-https://www.3bmeteo.com/meteo/varese
+* https://www.3bmeteo.com/meteo/varese
+* [Accuweather.com - Gazzada Schianno, Lombardy](https://www.accuweather.com/en/it/gazzada-schianno/2277927/daily-weather-forecast/2277927)
 
 *to be updated*
 
@@ -151,6 +152,3 @@ There is a plan to eat dinner outside at least two times during the week. Days n
 
 * to be updated *
 
-## The weather
-
-[Accuweather.com - Gazzada Schianno, Lombardy](https://www.accuweather.com/en/it/gazzada-schianno/2277927/daily-weather-forecast/2277927)
