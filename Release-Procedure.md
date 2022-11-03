@@ -4,11 +4,14 @@
 
 Ensure that you make the GitHub releases in order from _oldest version_ (ex. 3.1) to _newest version_ (ex. 3.3). Then, the newest version will be shown by GitHub as the "latest release" on the repository page.
 
-If you have made a mistake, you must make a new dummy commit to the latest release, otherwise Github will ignore the re-release of the newest version.
+If you have made a mistake, you can still edit any release and select it as the "Latest release".
 
 ## Preparation
 
-* Update `CHANGES.md` file. You can get input from this by going to the [GitHub release page](https://github.com/coreruleset/coreruleset/releases/new), create a draft release, click on "Generate Changelog". This will produce a list of PRs with authors and PR numbers which is what we need for the CHANGES.md file. Sort them in categories, and within categories for importance. Partly a manual editing process.
+* Update `CHANGES.md` file. **TODO: This is not scalable. Investigate GitHub changelog generators.** Get input for this by going to the [GitHub release page](https://github.com/coreruleset/coreruleset/releases/new), create a draft release, click on "Generate Changelog". This will produce a list of PRs with authors and PR numbers which is what we need for the CHANGES.md file. Sort them in categories, and within categories for importance. Partly a manual editing process. I generally click on every PR to look for other important commenters and committers to the PR. Ialso want to credit the reporter of the original issue, and people who materially contributed to the outcome. The categories are (in this order):
+** Important changes
+** New functionality and detections
+
 * Check if `SPONSORS.md` file is still current
 * Add new contributors to `CONTRIBUTORS.md` sorted by last name, or username if the real name is unknown (e.g. `git shortlog -s v3.0.1..v3.0/dev`) Go to new contributors' GitHub profile pages and see if they have a real name.
 * Upgrade `SECURITY.md` with the new supported version, and remove the oldest one.
