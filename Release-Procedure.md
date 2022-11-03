@@ -126,7 +126,10 @@ gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
 In case of release candidates:
 
 * **TODO: we currently do not do enough testing.**
-* Testers should install the new version on some sites and watch for showstoppers, such as fatal errors or unacceptable false positives. @lifeforms has some servers such as coreruleset.org and some close customers who will accept some instability in return for getting the latest protection. Ideally get some commitments from multiple people that they will run the new version. 
+* Testers should install the new version on some sites and watch for showstoppers, such as fatal errors or unacceptable false positives. 
+** @lifeforms has some servers such as coreruleset.org and some close customers who will accept some instability in return for getting the latest protection. But all running in PL2.
+** @airween can run the webserver with releases in PL4.
+** Ideally get some commitments from multiple people that they will run the new version. 
 * Give the testing a month, so that there is time for our developers to react to errors, false positives, etc. This development should go on in the dev branch of the version to be released.
 
 ## Announcement
@@ -142,9 +145,9 @@ In case of release candidates:
 
 ## Publications and announcements
 
-* Update OWASP page with new version 
-* Update CRS homepage with new version and release date
-* Update CRS installation page (versions, zip, tar.gz, SHA sums, CHANGES, INSTALL, KNOWN_BUGS)
+* OWASP page: update with new version 
+* CRS WordPress: update home page with new version and release date
+* CRS WordPressL update CRS installation page (versions, zip, tar.gz, SHA sums, CHANGES, INSTALL, KNOWN_BUGS)
 * Publish blog post on CRS website
 * Inform sponsors
 * Announce blog post on OWASP #coreruleset slack channel
