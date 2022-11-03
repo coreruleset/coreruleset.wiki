@@ -1,14 +1,16 @@
 # Step by Step Guide Through CRS release
 
-## Doing fixes in multiple versions at once
+## Important: Doing fixes in multiple versions at once
 
 Ensure that you make the GitHub releases in order from _oldest version_ (ex. 3.1) to _newest version_ (ex. 3.3). Then, the newest version will be shown by GitHub as the "latest release" on the repository page.
 
+If you have made a mistake, you must make a new dummy commit to the latest release, otherwise Github will ignore the re-release of the newest version.
+
 ## Preparation
 
-* Update `CHANGES` file (TODO: create a script that lists all the PRs since the last release?)
+* Update `CHANGES` file (TODO: create a script that lists all the PRs + authors since the last release?). Sort them for importance. Partly a manual editing process.
 * Check if `SPONSORS.md` file is still current
-* Add new contributors to `CONTRIBUTORS.md` sorted by last name, or username if the real name is unknown (e.g. `git shortlog -s v3.0.1..v3.0/dev`)
+* Add new contributors to `CONTRIBUTORS.md` sorted by last name, or username if the real name is unknown (e.g. `git shortlog -s v3.0.1..v3.0/dev`) Go to new contributors' GitHub profile pages and see if they have a real name.
 * Upgrade `SECURITY.md` with the new supported version, and remove the oldest one.
 
 * Update copyright in all the files if there is a new year
@@ -45,7 +47,7 @@ cd util/change-version
 ./change-version.py "../../crs-setup.conf.example" ../../ "OWASP_CRS/3.4.0" "3.4.0"
 ```
 
-* Run tests. Make sure that a vanilla request does not trigger any rules due to messup (problem with 3.0.1 release)
+* Now the code is 'final' for the release. Run tests. Make sure that a vanilla request does not trigger any rules due to messup (problem with 3.0.1 release)
 
 ## New branch
 
