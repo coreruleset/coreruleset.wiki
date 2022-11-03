@@ -6,6 +6,16 @@ Ensure that you make the GitHub releases in order from _oldest version_ (ex. 3.1
 
 If you have made a mistake, you can still edit any release and select it as the "Latest release".
 
+## Backporting
+
+In case of security backports, we can only go by commits. The PRs that need to be backported, need to be inspected to generate a list of commit hashes.
+
+Then these commit hashes must be backported one-by-one in chronological order (to minimize risk of merge conflicts).
+
+Go to the old dev branch and do: `git cherry-pick -x abcdef` replacing this by the commit hash.
+
+Then test and push the old release.
+
 ## Preparation
 
 * Update `CHANGES.md` file. **TODO: This is not scalable. Investigate GitHub changelog generators.** Get input for this by going to the [GitHub release page](https://github.com/coreruleset/coreruleset/releases/new), create a draft release, click on "Generate Changelog". This will produce a list of PRs with authors and PR numbers which is what we need for the CHANGES.md file. Sort them in categories, and within categories for importance. Partly a manual editing process. I generally click on every PR to look for other important commenters and committers to the PR. Ialso want to credit the reporter of the original issue, and people who materially contributed to the outcome. The categories are (in this order):
