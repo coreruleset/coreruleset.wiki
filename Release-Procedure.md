@@ -47,7 +47,9 @@ cd util/change-version
 ./change-version.py "../../crs-setup.conf.example" ../../ "OWASP_CRS/3.4.0" "3.4.0"
 ```
 
-* Now the code is 'final' for the release. Run tests. Make sure that a vanilla request does not trigger any rules due to messup (problem with 3.0.1 release)
+* Always do a `git diff` before you push and look for anomalies.
+* Now the code is 'final' for the release. 
+* Run tests. Make sure that a vanilla request does not trigger any rules due to messup (problem with 3.0.1 release)
 
 ## New branch
 
@@ -68,6 +70,7 @@ cd util/change-version
 ```
 * In [GitHub branches settings](https://github.com/coreruleset/coreruleset/settings/branches), set the new dev branch as the default branch.
 * In `.github/workflows/nightly.yml`, change the nightly builds to use the new branch
+* Always do a `git diff` before you push and look for anomalies.
 
 ## Release (RC or final)
 
