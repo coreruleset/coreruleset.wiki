@@ -61,7 +61,7 @@ This list includes those devs that are interested in a certain area. They are as
 * CRS Sandbox
   * theMiddle
   * fzipi
-* CRS Bug Bounty
+* CRS Bug Bounty and Security
   * FIXME: Not defined
 * Plugins
   * Azurit
@@ -105,5 +105,3 @@ This list includes those devs that are interested in a certain area. They are as
   * fzipi
   * RedXanadu
   * franbuehler
-* Security
-  * FIXME
