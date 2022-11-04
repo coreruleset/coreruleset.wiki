@@ -80,16 +80,17 @@ This list includes those devs that are interested in a certain area. They are as
   * lifeforms
   * fzipi
 * Tools
-  * ftw / go-ftw
-  * msc_pyparser
-  * github actions
-  * regex assemble
-  * ...
+  * **include**
+    * ftw / go-ftw
+    * msc_pyparser
+    * github actions
+    * crs-toolchain
+    * ...
   * **participants**
-  * airween
-  * theseion
-  * fzipi
-  * karelorigin
+    * airween
+    * theseion
+    * fzipi
+    * karelorigin
 * Testing incl. Seaweed and many future plans
   * fzipi
   * Matteo
