@@ -23,7 +23,7 @@ This was a lose 90min discussion stressing the following points:
 See https://github.com/coreruleset/coreruleset/wiki/DevRetreat21PlanningWorkshop
 
 * We are still unsure about the future of ModSecurity. Our proposal to bring ModSecurity under the OWASP umbrella before the announced EOL by owner Trustwave was rejected. We are unwilling to fork, but we are confident somebody will keep the ModSecurity project running after EOL.
-* The weaker ModSecurity becomes, the bigger the importance of Coraza. Coraza has moved to become an OWASP project and an NGINX port is in the making, yet nowhere near production level.
+* The weaker ModSecurity becomes, the bigger the importance of Coraza. Coraza has moved to become an OWASP project and an NGINX port is in the making, yet nowhere near production level. 
 * We still want to look beyond ModSecurity and namely ModSec's rule languge, but with the bug bounty findings and the big amound of work into CRS4, we did not take any actions in this regard.
 * Confirmation: The intelligence of CRS is all in the rules. And the rules should become more independent from the rule language.
 * Move away from PCRE is complete.
@@ -35,7 +35,75 @@ See https://github.com/coreruleset/coreruleset/wiki/DevRetreat21PlanningWorkshop
 * We still do not want to do video meetings and continue to do chats.
 * We did not explore GitHub projects so far, but we see a growing need.
 
+## More about Coraza
+
+* There is a big risk for memory leaks on Coraza->NGINX. Stabilizing this will be difficult and takes dedication.
+* CRS sees a potential in paying for an interested party / dev to polish this port to production use.
+* If that scheme is successful, we want to try the same approach to Coraza->Apache.
+
 ## Basic project organization
 
-CRS is growing beyond the rule set and we listed the various aspects / areas / subprojects
+* CRS is growing beyond the rule set and we listed the various aspects / areas / subprojects.
+* We are weary of a project that is losing cohesion because of people no longer identifying with the central goal.
+* One way this might happen is if we create a 3-level organization (overall lead, subproject lead, dev). We want to avoid this.
+* Instead, sub-projects are meant to organize themselves without a formal leader.
+* The monthly meeting will evolve. Sub-projects are meant to report a brief status and open questions of general interest to this central monthly meeting.
+* The monthly meeting will discuss open questions of general interests.
+* The monthly meeting will usually not discuss status messages. But they are part of the agenda so everybody sees them.
+* CRS rules / PR discussions will get less room in the meeting. So we only discuss those PRs that need to be discussed. The rest is handled outside the general meeting. 
 
+**List of subprojects**
+
+This list includes those devs that are interested in a certain area. They are asked to work together to report back to the monthly main project agenda from now on.
+
+* Rules
+  * Every CRS dev
+* CRS Sandbox
+  * theMiddle
+  * fzipi
+* CRS Bug Bounty
+  * FIXME: Not defined
+* Plugins
+  * Azurit
+  * dune73
+  * lifeforms
+  * theMiddle
+  * theseion
+* Documentation and Public Relations
+  * RedXanadu
+  * Alessandro
+  * dune73
+  * fzipi
+  * theseion
+* Project Administration and Sponsor relationships
+  * dune73
+  * lifeforms
+  * fzipi
+* Tools
+  * ftw / go-ftw
+  * msc_pyparser
+  * github actions
+  * regex assemble
+  * ...
+  * **participants**
+  * airween
+  * theseion
+  * fzipi
+  * karelorigin
+* Testing incl. Seaweed and many future plans
+  * fzipi
+  * Matteo
+  * 53cur3M3
+* Containers
+  * fzipi
+  * theseion
+  * franbuehler
+  * 53cur3M3
+* CRS Status Page
+  * dune73
+  * airween
+  * fzipi
+  * RedXanadu
+  * franbuehler
+* Security
+  * FIXME
