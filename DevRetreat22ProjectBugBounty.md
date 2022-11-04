@@ -10,4 +10,6 @@ We started the week with 38 open issues and got down to 1 open issue. This remai
 
 ## Running the bug bounty payloads against CRS v4/dev
 
+The bug bounty payloads are in the private repository https://github.com/coreruleset/bug-bounty-tests/
+
 FIXME
