@@ -64,7 +64,7 @@ This list includes those devs that are interested in a certain area. They are as
 * CRS Bug Bounty and Security
   * FIXME: Not defined
 * Plugins
-  * Azurit
+  * azurit
   * dune73
   * lifeforms
   * theMiddle
