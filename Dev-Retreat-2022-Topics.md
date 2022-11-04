@@ -70,7 +70,7 @@ Below is the proposal of the preparation team.
 
 ## Workshops / Discussions
 
-### Roadmap discussion / Project Plans
+### [Roadmap discussion / Project Plans](DevRetreat22WorkshopRoadmap)
 
 * Planning workshop: Where do we want to go with the project
 * Includes planning for more documentation, closing holes in our list
