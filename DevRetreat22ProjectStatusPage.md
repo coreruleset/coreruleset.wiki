@@ -15,7 +15,7 @@ Repository: https://github.com/coreruleset/status-page.git
 
 ## Status of the test coverage
 
-About 67% of PL1 rules have a test that is not triggering any additional rules.
+Around 2/3 of PL1 rules have a test that is not triggering any additional rules.
 
 Script to determine test coverage: https://github.com/coreruleset/status-page/blob/main/tests/baseline/bin/baseline-test.sh
 
