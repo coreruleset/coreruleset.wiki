@@ -44,7 +44,7 @@ See https://github.com/coreruleset/coreruleset/wiki/DevRetreat21PlanningWorkshop
 ## Basic project organization
 
 * CRS is growing beyond the rule set and we listed the various aspects / areas / subprojects.
-* We are weary of a project that is losing cohesion because of people no longer identifying with the central goal.
+* We want to avoid losing cohesion within the project because of people no longer identifying with the central goal.
 * One way this might happen is if we create a 3-level organization (overall lead, subproject lead, dev). We want to avoid this.
 * Instead, sub-projects are meant to organize themselves without a formal leader.
 * The monthly meeting will evolve. Sub-projects are meant to report a brief status and open questions of general interest to this central monthly meeting.
