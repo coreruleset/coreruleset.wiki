@@ -26,7 +26,7 @@ Issue tracking the writing of missing tests: https://github.com/coreruleset/core
 ```
 $ date
 We 02 Nov 2022 18:36:34 CET
-$ ./baseline-test.sh
+$ ./baseline-test.sh | tee /tmp/tmp
 911100 ok  (911100-6)
 913100 ok  (913100-1)
 913110 ok  (913110-1)
@@ -174,5 +174,13 @@ $ ./baseline-test.sh
 944130 ok  (944130-0)
 944140 ok  (944140-2)
 944150 ok  (944150-1)
+$ cat /tmp/tmp | col2 | sucspercent
+                         Entry        Count Percent
+---------------------------------------------------
+                           NOK           50  34.01%
+                            ok           97  65.99%
+---------------------------------------------------
+                         Total          147 100.00%
 ```
 
+_Aliases from netnea.com -> .apache-modsec.alias package_
