@@ -1,6 +1,6 @@
 ## Topics
 
-See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2022
+See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2022-Topics
 
 ## Dates
 
