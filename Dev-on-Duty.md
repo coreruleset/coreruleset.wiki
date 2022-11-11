@@ -26,7 +26,7 @@
 | Week 46<br/>14 Nov - 20 Nov  | @franbuehler |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 47<br/>21 Nov - 27 Nov  | @fzipi       |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 48<br/>28 Nov - 4 Dec  | @airween      |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 49<br/>5 Dec - 11 Dec  | ...          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 49<br/>5 Dec - 11 Dec  | @azurit       |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 50<br/>12 Dec - 18 Dec  | @franbuehler          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 51<br/>19 Dec - 25 Dec  | ...          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 52<br/>26 Dec - 1 Jan  | ...          |                     |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
