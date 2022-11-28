@@ -35,7 +35,7 @@
 
 | *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*             |
 | --------------------------- | ------------- | ------------------- | ------------------ | --------------------- |
-| Week 1<br/>2 Jan - 8 Jan    | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 1<br/>2 Jan - 8 Jan    | @redxanadu    |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 2<br/>9 Jan - 15 Jan   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 3<br/>16 Jan - 22 Jan  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 4<br/>23 Jan - 29 Jan  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
