@@ -19,71 +19,69 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * [FIXME](FIXME)
 
+### Inside development
+
+#### Rules
+
+* FIXME: Please fill in
+
+#### CRS Sandbox
+
+* FIXME: Please fill in
+
+#### CRS Bug Bounty and Security
+
+* FIXME: Please fill in
+
+#### Plugins
+
+* FIXME: Please fill in
+
+#### Documentation and Public Relations
+
+* FIXME: Please fill in
+
+#### Project Administration and Sponsor relationships
+
+* FIXME: Please fill in
+
+#### Tools
+
+* FIXME: Please fill in
+
+#### Testing incl. Seaweed and many future plans
+
+* FIXME: Please fill in
+
+#### Containers
+
+* FIXME: Please fill in
+
+#### CRS Status Page
+
+* FIXME: Please fill in
+
+
+## Project Decisions
+
+* FIXME: Please fill in
+
+## Rules development, key project numbers
+
 ### PRs that have been merged since the last meeting
 
 * #FIXME
 
 We merged FIXME PRs since the last monthly project chat.
 
-## Open PRs
+### Open issues and PRs
 
-* #FIXME
- 
-## Open PRs marked *DRAFT* or *work in progress* or *needs action*
+* As of Monday, we have FIXME open issues.
+* As of Monday, we have FIXME open pull requests.
 
-* #FIXME
+## Separate 2nd Meeting (Monday, FIXME)
 
-## Dev retreat topics
-
-* **[Demo / Sandbox site](https://github.com/coreruleset/coreruleset/wiki/DevRetreat21DemoSite)**: FIXME
-* **[Documentation](https://github.com/coreruleset/coreruleset/wiki/DevRetreat21UpdateDocumentation)**: FIXME
-* **[Technical Blog Posts](https://github.com/coreruleset/coreruleset/wiki/DevRetreat21WriteTechnicalBlogPosts)**: FIXME
-* **[Status page](https://github.com/coreruleset/coreruleset/wiki/DevRetreat21StatusPage)**: FIXME
-* **[Coraza](https://github.com/coreruleset/coreruleset/wiki/DevRetreat21CorazaIntegration)**: FIXME
-
-
-## Other items
-
-* FIXME
-
-## Open Issues - Separate Issues Meeting (Monday, FIXME)
-
-### Status of issues covered last month
-
-* Issue slot 1: #FIXME
-* Issue slot 2: #FIXME
-* Issue slot 3: #FIXME
-* Issue slot 4: #FIXME
-* Issue slot 5: #FIXME
-* Issue slot 6: #FIXME
-* Issue slot 7: #FIXME
-* Issue slot 8: #FIXME
-* Issue slot 9: #FIXME
-* Issue slot 10: #FIXME
-
-**Stats**
-
-* Covered in chat: FIXME
-* Closed: FIXME
-* Pending: FIXME
-
-
-### This month's issues
-
-There are FIXME open issues at the beginning of the issue chat.
-
-We generally cover 10 issues per month in a separate issue meeting. Add them as you see fit.
-
-* Issue slot 1: #FIXME
-* Issue slot 2: #FIXME
-* Issue slot 3: #FIXME
-* Issue slot 4: #FIXME
-* Issue slot 5: #FIXME
-* Issue slot 6: #FIXME
-* Issue slot 7: #FIXME
-* Issue slot 8: #FIXME
-* Issue slot 9: #FIXME
-* Issue slot 10: #FIXME
+* FIXME: Agenda to be defined
 
 ## How to get to our slack and join the meeting?
 
