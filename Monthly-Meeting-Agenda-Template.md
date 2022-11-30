@@ -7,7 +7,7 @@ Script to fill the links to PRs etc: https://gist.github.com/fzipi/212a31996a955
 ## Template
 
 ```
-This is the Agenda for the Monthly CRS Chat.
+This is the Agenda for the two Monthly CRS Chats.
 
 The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2022-FIXME, at 20:30 CET. That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2022-FIXME. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
