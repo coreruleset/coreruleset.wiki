@@ -39,6 +39,8 @@
 | Week 2<br/>9 Jan - 15 Jan   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 3<br/>16 Jan - 22 Jan  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 4<br/>23 Jan - 29 Jan  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 5<br/>30 Jan - 5 Feb   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 6<br/>6 Feb - 12 Feb   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 
 ## Schedule 2021
 
