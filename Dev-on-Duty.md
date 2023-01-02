@@ -1,5 +1,16 @@
 *Dev on Duty* is a program where the CRS project assigns a team member the role to be a first responder for incoming new issues.
 
+## Schedule 2023
+
+| *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*             |
+| --------------------------- | ------------- | ------------------- | ------------------ | --------------------- |
+| Week 1<br/>2 Jan - 8 Jan    | @redxanadu    | 2 Jan, 12:15 UTC    |                    | GH: <br/>SO: <br/>ML: [#1](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project/c/Q-_7v82y9cQ) <br/> TW: <br/> Slack: |
+| Week 2<br/>9 Jan - 15 Jan   | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 3<br/>16 Jan - 22 Jan  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 4<br/>23 Jan - 29 Jan  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 5<br/>30 Jan - 5 Feb   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 6<br/>6 Feb - 12 Feb   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+
 ## Schedule 2022
 
 | *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*              | *Remarks*             |
@@ -30,17 +41,6 @@
 | Week 50<br/>12 Dec - 18 Dec | @franbuehler | 12 Dec, 09:15 CET  |                        | GH: <br/>SO: [#1](https://security.stackexchange.com/questions/266975/modsecurity-how-to-whitelist-specific-cookie-name/266985#266985), [#2](https://stackoverflow.com/questions/74771075/how-to-whitelist-htacess-rules-for-pages-slug-contain-or) <br/>ML: <br/> TW: <br/> Slack: |
 | Week 51<br/>19 Dec - 25 Dec | @airween     | 19 Dec, 08:23 CET  |                        | GH: [#3060](https://github.com/coreruleset/coreruleset/issues/3060), [#3062](https://github.com/coreruleset/coreruleset/issues/3062), [#3069](https://github.com/coreruleset/coreruleset/issues/3069)<br />SO: <br />ML: <br />TW: [#1](https://twitter.com/nouslesdevs/status/1605930281701089283)<br />Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1671866020671489?thread_ts=1671792122.379399&cid=CBKGH8A5P) |
 | Week 52<br/>26 Dec - 1 Jan  | @dune73      |                    |                        | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-
-## Schedule 2023
-
-| *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*             |
-| --------------------------- | ------------- | ------------------- | ------------------ | --------------------- |
-| Week 1<br/>2 Jan - 8 Jan    | @redxanadu    | 2 Jan, 12:15 UTC    |                    | GH: <br/>SO: <br/>ML: [#1](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project/c/Q-_7v82y9cQ) <br/> TW: <br/> Slack: |
-| Week 2<br/>9 Jan - 15 Jan   | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 3<br/>16 Jan - 22 Jan  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 4<br/>23 Jan - 29 Jan  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 5<br/>30 Jan - 5 Feb   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 6<br/>6 Feb - 12 Feb   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 
 ## Schedule 2021
 
