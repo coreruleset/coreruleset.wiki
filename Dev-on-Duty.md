@@ -4,7 +4,7 @@
 
 | *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*             |
 | --------------------------- | ------------- | ------------------- | ------------------ | --------------------- |
-| Week 1<br/>2 Jan - 8 Jan    | @redxanadu    | 2 Jan, 12:15 UTC    |                    | GH: #3073<br/>SO: <br/>ML: [#1](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project/c/Q-_7v82y9cQ) <br/> TW: <br/> Slack: |
+| Week 1<br/>2 Jan - 8 Jan    | @redxanadu    | 2 Jan, 12:15 UTC    |                    | GH: [#3073](https://github.com/coreruleset/coreruleset/issues/3073)<br/>SO: <br/>ML: [#1](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project/c/Q-_7v82y9cQ) <br/> TW: <br/> Slack: |
 | Week 2<br/>9 Jan - 15 Jan   | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 3<br/>16 Jan - 22 Jan  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 4<br/>23 Jan - 29 Jan  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
