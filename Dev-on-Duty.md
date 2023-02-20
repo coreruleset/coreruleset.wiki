@@ -11,7 +11,7 @@
 | Week 5<br/>30 Jan - 5 Feb   | @azurit       | Jan 30, 08:31 CET   |                    | GH: [#3116](https://github.com/coreruleset/coreruleset/issues/3116), [#3117](https://github.com/coreruleset/coreruleset/issues/3117)<br/>SO: <br/>ML: <br/> TW: <br/> Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1675417499761089) |
 | Week 6<br/>6 Feb - 12 Feb   | @redxanadu    | 6 Feb, 09:30 UTC    |                    | GH: [#3117](https://github.com/coreruleset/coreruleset/issues/3117), [#3125](https://github.com/coreruleset/coreruleset/issues/3125)<br/>SO: [#1](https://stackoverflow.com/questions/75399887/keycloak-with-mod-security/75421427)<br/>ML: <br/> TW: <br/> Slack: |
 | Week 7<br/>13 Feb - 19 Feb  | @franbuehler  | Feb 13, 10:00 CET   |                    | GH: <br/>SO: [#1](https://stackoverflow.com/questions/75457821/owas-core-rules-break-phpmyadmin-modsecurity-ignores-exception-rule) <br/>ML: <br/> TW: <br/> Slack: |
-| Week 8<br/>20 Feb - 26 Feb  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 8<br/>20 Feb - 26 Feb  | @airween      | Feb 20, 15:00 CET   |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 9<br/>27 Feb - 5 Mar   | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 10<br/>6 Mar - 12 Mar  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 11<br/>13 Mar - 19 Mar | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
