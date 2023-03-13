@@ -14,7 +14,7 @@
 | Week 8<br/>20 Feb - 26 Feb  | @airween      | Feb 20, 15:00 CET   |                    | GH: [#3139](https://github.com/coreruleset/coreruleset/issues/3139)<br/>SO: [#1](https://stackoverflow.com/questions/75533894/waf-modsecurity-crs-rule-not-deduct-html-tags/75536818)<br/>ML: <br/> TW: <br/> Slack: |
 | Week 9<br/>27 Feb - 5 Mar   | @azurit       | Feb 27, 07:00 CET   |                    | GH: [#3146](https://github.com/coreruleset/coreruleset/issues/3146)<br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 10<br/>6 Mar - 12 Mar  | @azurit          |   Mar 6, 09:00 CET                  |                    | GH: [#3155](https://github.com/coreruleset/coreruleset/pull/3155), [#12](https://github.com/coreruleset/nextcloud-rule-exclusions-plugin/pull/12)<br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 11<br/>13 Mar - 19 Mar | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 11<br/>13 Mar - 19 Mar | @franbuehler  | Mar 13, 09:15 CET |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 12<br/>20 Mar - 26 Mar | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 13<br/>27 Mar - 2 Apr  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 14<br/>3 Apr - 9 Apr  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
