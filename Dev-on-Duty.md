@@ -17,7 +17,7 @@
 | Week 11<br/>13 Mar - 19 Mar | @franbuehler  | Mar 13, 09:15 CET |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 12<br/>20 Mar - 26 Mar | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 13<br/>27 Mar - 2 Apr  | @redxanadu    |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 14<br/>3 Apr - 9 Apr   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 14<br/>3 Apr - 9 Apr   | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 15<br/>10 Apr - 16 Apr | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 16<br/>17 Apr - 23 Apr | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 17<br/>24 Apr - 1 May  | @franbuehler           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
