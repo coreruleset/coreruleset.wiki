@@ -21,7 +21,7 @@
 | Week 15<br/>10 Apr - 16 Apr | @airween      | Apr 10, 09:14 CET   |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 16<br/>17 Apr - 23 Apr | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 17<br/>24 Apr - 30 Apr | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 18<br/>1 May - 7 May   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 18<br/>1 May - 7 May   | @fzipi        |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 19<br/>8 May - 14 May  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 20<br/>15 May - 21 May | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 21<br/>22 May - 28 May | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
