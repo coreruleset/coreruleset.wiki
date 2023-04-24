@@ -24,7 +24,7 @@
 | Week 18<br/>1 May - 7 May   | @fzipi        |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 19<br/>8 May - 14 May  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 20<br/>15 May - 21 May | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 21<br/>22 May - 28 May | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 21<br/>22 May - 28 May | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 
 ## Schedule 2022
 
