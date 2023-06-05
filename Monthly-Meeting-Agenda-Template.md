@@ -29,7 +29,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * FIXME: Please fill in
 
-#### CRS Bug Bounty and Security
+#### Security
 
 * FIXME: Please fill in
 
