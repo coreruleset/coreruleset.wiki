@@ -28,10 +28,19 @@
 | Week 22<br/>29 May - 4 Jun  | @airween      | May 29, 09:50 CEST  |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 23<br/>5 Jun - 11 Jun  | @redxanadu    |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 24<br/>12 Jun - 18 Jun | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 25<br/>19 Jun - 25 Jun | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 25<br/>19 Jun - 25 Jun | @dune73       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 26<br/>26 Jun - 2 Jul  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 27<br/>3 Jul - 9 Jul   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 28<br/>10 Jul - 16 Jul | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 29<br/>17 Jul - 23 Jul | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 30<br/>24 Jul - 30 Jul | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 30<br/>31 Jul - 6 Aug | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 32<br/>7 Aug - 13 Aug | @dune73           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 33<br/>14 Aug - 20 Aug | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 34<br/>21 Aug - 27 Aug | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 35<br/>28 Aug - 3 Sep | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 36<br/>4 Sep -  10 Sep| ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 37<br/>11 Sep - 17 Sep | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 
 ## Schedule 2022
 
