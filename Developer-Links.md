@@ -12,6 +12,7 @@
 | Franziska Bühler / franbuehler | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Afranbuehler) |
 | Karel Knibbe / karelorigin     | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Akarelorigin) |
 | Manuel Spartan / spartantri    | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Aspartantri) |
+| Matteo Pace / M4tteoP         | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3AM4tteoP) 
 | Max Leske / theseion           | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Atheseion) |
 | Paul Beckett / 53cur3M3        | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3A53cur3M3) |
 | Simon Studer / studersi        | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Astudersi) |
