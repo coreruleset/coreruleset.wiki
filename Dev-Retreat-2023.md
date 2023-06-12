@@ -16,6 +16,8 @@ TBD
 
 #### Airports :airplane:
 
+* Budapest Liszt Ferenc International(BUD)
+
 #### Train :bullettrain_front:
 
 ##### Train journey from 
