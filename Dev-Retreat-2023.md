@@ -58,6 +58,7 @@ TBD
 | Andrew Howe @redXanadu        | dev   | ?    |
 | Ervin Hegedüs @airween        | dev   | ?    |
 | Matteo Pace @M4tteoP          | dev   | ?    |
+| Jozef Sudolsky @azurit        | dev   | ?    |
 | Alessandro Monachesi          | guest | ?    |
 
 ### Venue capacity / meal plan
