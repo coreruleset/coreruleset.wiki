@@ -20,6 +20,8 @@ TBD
 
 #### Train :bullettrain_front:
 
+There are three railway stations in Budapest: South, West and East Railway Station. The international trains arrive onto East Railway station, [eg.](https://www.omio.hu/app/search-frontend/results/LAF3C08E459BC48A2A79A8E757B6A87E3/train?locale=hu). All railway station has a very good transportation into the city.
+
 ##### Train journey from 
 
 ##### Train journey to 
@@ -30,7 +32,11 @@ TBD
 
 ## COVID information
 
+https://konzinfo.mfa.gov.hu/en/covid19-information-travel-restrictions
+
 ## Weather forecast
+
+[Accuweather](https://www.accuweather.com/hu/hu/budapest/187423/november-weather/187423)'s prediction based on last few years.
 
 ## Basic Daily Schedules
 
@@ -40,18 +46,18 @@ TBD
 
 | *Name*            | *Role* | *Duration* |
 |-------------------|--------|------------|
-| Felipe Zipitria @fzipi        | dev   | ?       |
-| Walter Hoch @lifeforms        | dev   | ?       |
-| Christian Folini @dune73      | dev   | ?       |
-| Paul Beckett @53cur3M3        | dev   | ?       |
-| Andrea Menin @theMiddle       | dev   | ?       |
-| Max Leske @theseion           | dev   | ?       |
-| Christoph Hansen @emphazer    | dev   | ?       |
-| Karel Knibbe @karel_origin    | guest | ?       |
+| Felipe Zipitria @fzipi        | dev   | ?    |
+| Walter Hop @lifeforms         | dev   | ?    |
+| Christian Folini @dune73      | dev   | ?    |
+| Paul Beckett @53cur3M3        | dev   | ?    |
+| Andrea Menin @theMiddle       | dev   | ?    |
+| Max Leske @theseion           | dev   | ?    |
+| Christoph Hansen @emphazer    | dev   | ?    |
+| Karel Knibbe @karel_origin    | dev   | ?    |
 | Franziska Bühler @franbuehler | dev   | ?    |
 | Andrew Howe @redXanadu        | dev   | ?    |
 | Ervin Hegedüs @airween        | dev   | ?    |
-| Matteo Pace                   | dev | ?    |
+| Matteo Pace @M4tteoP          | dev   | ?    |
 | Alessandro Monachesi          | guest | ?    |
 
 ### Venue capacity / meal plan
