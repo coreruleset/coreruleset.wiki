@@ -30,7 +30,7 @@
 | Week 24<br/>12 Jun - 18 Jun | @azurit       | Jun 12, 10:40 CET   |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 25<br/>19 Jun - 25 Jun | @dune73       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 26<br/>26 Jun - 2 Jul  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 27<br/>3 Jul - 9 Jul   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 27<br/>3 Jul - 9 Jul   | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 28<br/>10 Jul - 16 Jul | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 29<br/>17 Jul - 23 Jul | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 30<br/>24 Jul - 30 Jul | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
