@@ -29,12 +29,12 @@
 | Week 23<br/>5 Jun - 11 Jun  | @redxanadu    | 5 Jun, 12:30 BST    |                    | GH: [#94](https://github.com/coreruleset/documentation/issues/94)<br/>SO: <br/>ML: [#1](https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project/c/h7eJoGkrNrs)<br/> TW: <br/> Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1686504189669589?thread_ts=1686486151.328539&cid=CBKGH8A5P) |
 | Week 24<br/>12 Jun - 18 Jun | @azurit       | Jun 12, 10:40 CET   |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 25<br/>19 Jun - 25 Jun | @dune73       | Jun 19, 09:00 CET   |                    | GH: <br/>SO: <br/>ML: <br/> TW: [#1](https://twitter.com/Loran750/status/1671436885070159874) <br/> Slack: |
-| Week 26<br/>26 Jun - 2 Jul  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 26<br/>26 Jun - 2 Jul  | @airween      | Jun 26, 08:51 CET   |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 27<br/>3 Jul - 9 Jul   | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 28<br/>10 Jul - 16 Jul | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 29<br/>17 Jul - 23 Jul | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 30<br/>24 Jul - 30 Jul | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 31<br/>31 Jul - 6 Aug | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 31<br/>31 Jul - 6 Aug | @airween       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 32<br/>7 Aug - 13 Aug | @dune73           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 33<br/>14 Aug - 20 Aug | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 34<br/>21 Aug - 27 Aug | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
