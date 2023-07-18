@@ -25,6 +25,7 @@ Then test and push the old release.
 ** New functionality and detections
 
 * Check if `SPONSORS.md` file is still current
+* Check if `SECURITY.md` file points to latest security policy version, in the latest branch. Check also if the security policy must be updated.
 * Add new contributors to `CONTRIBUTORS.md` sorted by last name, or username if the real name is unknown (e.g. `git shortlog -s v3.0.1..v3.0/dev`) Go to new contributors' GitHub profile pages and see if they have a real name.
 * Upgrade `SECURITY.md` with the new supported version, and remove the oldest one.
 
