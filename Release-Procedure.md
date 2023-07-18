@@ -12,7 +12,9 @@ In case of security backports, we can only go by commits. The PRs that need to b
 
 Then these commit hashes must be backported one-by-one in chronological order (to minimize risk of merge conflicts).
 
-Go to the old dev branch and do: `git cherry-pick -x abcdef` replacing this by the commit hash.
+Go to the old dev branch and do: `git cherry-pick -x abcdef` replacing this by the commit hash. If there is a PR that has more than one commit, you can use the range syntax on cherry-pick: `git cherry-pick <start>..<end>`.
+
+⚠️ If you are cherry picking from future or previous versions, changes might be necessary to preserve the major release you are targeting. E.g. changes in the crs version, or changes in a variable name, most notably the anomaly scoring rename from v4.x -> v3.x.
 
 Then test and push the old release.
 
