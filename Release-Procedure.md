@@ -49,6 +49,14 @@ cd util/change-version
 * Now the code is 'final' for the release. 
 * Run tests. Make sure that a vanilla request does not trigger any rules due to messup (problem with 3.0.1 release)
 
+⚠️ Releasing implies changing the versions twice. One for release, and one for dev afterward. Example:
+- there is a new release that will be tagged `v3.3.5`.
+- the branch used should be already have the version `v3.3.5-dev`
+- when merged to master on that branch, we need to change master to have the release number. so we rename in master to `v3.3.5`.
+- after merging to master, you can release in the github interface as the new version from master.
+- then you need to merge back master to dev, which will change versions in dev again.
+- after merging, change back the version to the next minor number, in this case dev will be `v3.3.6-dev`.
+
 ## New branch
 
 Here we are assuming that we are creating a major release for v3.2, and moving development to v3.3.
