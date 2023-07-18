@@ -28,30 +28,13 @@ Then test and push the old release.
 * Add new contributors to `CONTRIBUTORS.md` sorted by last name, or username if the real name is unknown (e.g. `git shortlog -s v3.0.1..v3.0/dev`) Go to new contributors' GitHub profile pages and see if they have a real name.
 * Upgrade `SECURITY.md` with the new supported version, and remove the oldest one.
 
-* Update copyright in all the files if there is a new year
+* Update copyright in all the files if there is a new year. This can be done automatically using `crs-toolchain`:
 
 ```
- import os
-  excluded = ['.git']
-  directory = "coreruleset/"
-  # Iterate over over all files in the directory
-  for root, dirs, files in os.walk(directory):
-      for name in files:
-          found = False
-          # if our path contains an excluded name mark it as found
-          for exclude_term in excluded:
-              if root.find(exclude_term) != -1:
-                  found = True
-          # if we have an excluded path, skip
-          if found is True:
-              continue
-          file_name = os.path.join(root, name)
-          with open(file_name, 'r') as fil:
-              filedata = fil.read()
-S>            filedata = filedata.replace('# Copyright (c) 2006-2017', '# Copyright (c) 2006-2018')
-          with open(file_name, 'w') as fil:
-              fil.write(filedata)
+crs-toolchain chore update-copyright -y 2023 -v 3.3.5-dev
 ```
+
+(This part below surely must be updated if crs-toolchain supports this already)
 * Update CRS version to `xyz` in `crs-setup.conf.example` (tx.crs_setup_version) 
 * Update CRS version in rules and comments from `x.y.z-dev` to `x.y.z` using [python script by airween](https://github.com/coreruleset/coreruleset/tree/v3.4/dev/util/change-version)
 ```
