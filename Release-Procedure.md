@@ -101,8 +101,9 @@ gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
 # Quality assurance before publishing
 
 * Download the zip file from GitHub and run and test it locally (using Docker + Go-FTW) and ideally install it on a real Apache and Nginx webserver to ensure that the release is viable and does not contain fatal errors. **If a fatal error happens, abort and delete the release from GitHub.**
+* The zipfile can be downloaded by adding `zipball` as prefix in the url. Example: `https://github.com/coreruleset/coreruleset/zipball/v3.3/master` will generate a zipfile from the `v3.3/master` branch.
 * @lifeforms should install it on coreruleset.org.
-* Sandbox should be updated to have this release, so that all of our developers can mess around with it.
+* Sandbox should be updated to have this release so that all of our developers can mess around with it.
 
 In case of release candidates:
 
