@@ -114,6 +114,13 @@ In case of release candidates:
 ** Ideally get some commitments from multiple people that they will run the new version. 
 * Give the testing a month, so that there is time for our developers to react to errors, false positives, etc. This development should go on in the dev branch of the version to be released.
 
+## After releasing
+
+We need to update also:
+- OWASP wiki/webpage with the latest release: https://github.com/OWASP/www-project-modsecurity-core-rule-set
+- The CRS container at https://github.com/coreruleset/modsecurity-crs-docker
+- The sandbox (after the previous step is done)
+
 ## Announcement
 
 * Prepare blog post (use the last release blog post as a template)
