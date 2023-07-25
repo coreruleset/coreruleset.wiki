@@ -143,5 +143,5 @@ We need to update also:
 * Announce blog post on Twitter with CoreRuleSet account (may require 2FA to log in: speak to Alessandro and/or @dune73 for help)
 * Announce blog post on LinkedIn with CoreRuleSet account
 * Ask for retweets via the OWASP #amplify slack channel
-* Send release message to CRS mailinglist - modsecurity-core-rule-set-project@owasp.org
-* Crosspost release message to ModSecurity mailinglist - mod-security-users@lists.sourceforge.net
+* Send release message to CRS mailing list: modsecurity-core-rule-set-project@owasp.org (typically just a plain text copy of the release blog post)
+* Crosspost release message to ModSecurity mailing list: mod-security-users@lists.sourceforge.net
