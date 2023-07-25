@@ -134,13 +134,13 @@ We need to update also:
 
 ## Publications and announcements
 
-* OWASP page: update with new version 
+* [OWASP page](https://owasp.org/www-project-modsecurity-core-rule-set/): update with new version: update the link and the link text in info.md ([GitHub repo](https://github.com/OWASP/www-project-modsecurity-core-rule-set))
 * CRS WordPress: update home page with new version and release date
-* CRS WordPress: update CRS installation page (versions, zip, tar.gz, SHA sums, CHANGES, INSTALL, KNOWN_BUGS)
+* CRS WordPress: update CRS installation page (versions, zip, tar.gz, SHA sums (`sha1sum`), CHANGES, INSTALL, KNOWN_BUGS)
 * CRS WordPress: Publish blog post
 * Inform sponsors (@dune73)
 * Announce blog post on OWASP #coreruleset slack channel
-* Announce blog post on Twitter with CoreRuleSet account
+* Announce blog post on Twitter with CoreRuleSet account (may require 2FA to log in: speak to Alessandro and/or @dune73 for help)
 * Announce blog post on LinkedIn with CoreRuleSet account
 * Ask for retweets via the OWASP #amplify slack channel
 * Send release message to CRS mailinglist - modsecurity-core-rule-set-project@owasp.org
