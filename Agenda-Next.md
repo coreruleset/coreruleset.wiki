@@ -30,7 +30,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Plugins
 
-* FIXME: Please fill in
+* :scroll: Do we need a policy or guidelines for when / how to create plugin releases?
 
 #### Documentation and Public Relations
 
@@ -76,7 +76,7 @@ We merged FIXME PRs since the last monthly project chat.
 
 # Separate 2nd Meeting (Monday, 2023-08-21)
 
-* FIXME: Agenda to be defined
+* https://github.com/coreruleset/coreruleset/issues/3272
 
 ## How to get to our slack and join the meeting?
 
