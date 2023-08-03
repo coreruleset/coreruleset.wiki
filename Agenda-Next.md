@@ -1,10 +1,10 @@
-## Title:  Monthly Chat Agenda FIXME (2023-FIXME and 2023-FIXME)
+## Title:  Monthly Chat Agenda August 2023 (2023-08-07 and 2023-08-21)
 
 ---
 
 This is the Agenda for the two Monthly CRS Chats.
 
-The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2023-FIXME, at 20:30 CET. That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2023-FIXME. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2023-08-07, at 20:30 CET. That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2023-08-21. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
@@ -74,7 +74,7 @@ We merged FIXME PRs since the last monthly project chat.
 * As of Monday, we have FIXME open issues.
 * As of Monday, we have FIXME open pull requests.
 
-## Separate 2nd Meeting (Monday, 2023-FIXME)
+# Separate 2nd Meeting (Monday, 2023-08-21)
 
 * FIXME: Agenda to be defined
 
