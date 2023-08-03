@@ -8,11 +8,12 @@ The general chat is going to happen on https://owasp.slack.com in the channel #c
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
-## What happend in the meantime since the chat last month
+## What happened in the meantime since the chat last month
 
 ### Outside development
 
-* [FIXME](FIXME)
+* :lady_beetle: Trustwave announced a [DoS vulnerability in ModSecurity v3](https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/modsecurity-v3-dos-vulnerability-in-four-transformations-cve-2023-38285/) (CVE-2023-38285).
+  * ModSecurity [v3.0.10 released](https://github.com/SpiderLabs/ModSecurity/releases/tag/v3.0.10) to fix the problem.
 
 ### Inside development
 
@@ -41,6 +42,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Project Administration and Sponsor relationships
 
+* Summer 2023 sponsoring newsletter went out (I think? @dune73 can maybe confirm or expand)
 * FIXME: Please fill in
 
 #### Tools
