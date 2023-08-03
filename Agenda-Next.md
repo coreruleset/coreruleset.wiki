@@ -26,7 +26,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Security
 
-* FIXME: Please fill in
+* libmodsecurity3, aka ModSecurity v3, issue in CVE-2023-38285 ([see our blog post for a full write-up](https://coreruleset.org/20230802/libmodsecurity3-cve-2023-38285-affecting-crs-users/))
 
 #### Plugins
 
