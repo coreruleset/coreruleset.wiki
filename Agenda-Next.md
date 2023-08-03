@@ -61,7 +61,9 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* FIXME: Please fill in
+* :sunrise_over_mountains: Do we want to formally sunset support for the CRS 3.2.x release line?
+  * We still [formally support 3.2.x](https://github.com/coreruleset/coreruleset/blob/v4.0/dev/SECURITY.md) but we elected *not* to do a 3.2.x release for the recent fix release.
+  * We need to either formally sunset 3.2.x or we need to actually support it! Currently, to say that we support it is misleading.
 
 ## Rules development, key project numbers
 
