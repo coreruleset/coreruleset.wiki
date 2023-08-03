@@ -51,7 +51,7 @@ TBD
 | Christian Folini @dune73      | dev   | ?    |
 | Paul Beckett @53cur3M3        | dev   | ?    |
 | Andrea Menin @theMiddle       | dev   | ?    |
-| Max Leske @theseion           | dev   | ?    |
+| Max Leske @theseion           | dev   | 7    |
 | Christoph Hansen @emphazer    | dev   | ?    |
 | Karel Knibbe @karel_origin    | dev   | ?    |
 | Franziska Bühler @franbuehler | dev   | ?    |
