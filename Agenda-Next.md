@@ -66,7 +66,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
   * We need to either formally sunset 3.2.x or we need to actually support it! Currently, to say that we support it is misleading.
 * :monocle_face: It's time to have the agreed [six-month review](https://github.com/coreruleset/coreruleset/issues/3037#issuecomment-1369168374) of https://github.com/coreruleset/coreruleset/pull/2948 (disabling auto-closure of inactive issues).
   * We currently have **109** open issues.
-  * December 2022 (last stats I could find), we had 109 open issues, so the situation has not noticeably improved or deteriorated, by the numbers.
+  * December 2022 (closest stats I could find to the January decision to disable auto-closure), we had 109 open issues, so the situation has not noticeably improved or deteriorated, by the numbers.
 
 ## Rules development, key project numbers
 
