@@ -27,6 +27,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Security
 
+* [CVE-2023-38199 – Multiple Content-Type Headers](https://coreruleset.org/20230717/cve-2023-38199-multiple-content-type-headers/) required a [CRS 3.3.5 release](https://coreruleset.org/20230724/crs-version-3-3-5-released/) to fix (security issue reference C9K).
 * As mentioned above, libmodsecurity3, aka ModSecurity v3, issue in CVE-2023-38285 ([see our blog post for a full write-up](https://coreruleset.org/20230802/libmodsecurity3-cve-2023-38285-affecting-crs-users/))
 
 #### Plugins
