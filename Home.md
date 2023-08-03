@@ -23,7 +23,8 @@ Welcome to the coreruleset wiki!
 * [[Feature Request Library]]
 * [[Rule Exclusion Plugin Wishlist]]
 * [[Monthly Meeting Agenda Template]]
-* [Monthly Meeting Archive](https://github.com/coreruleset/project-chat-archive/blob/master/README.md)
+  * [Agenda Next: Editable agenda for the upcoming project meetings](https://github.com/coreruleset/coreruleset/wiki/Agenda-Next)
+  * [Monthly Meeting Archive](https://github.com/coreruleset/project-chat-archive/blob/master/README.md)
 * [[CRS Expense Policy]]
 * [[Log4J Lessons Learnt]]
 * [[Google Summer of Code 2022]]
