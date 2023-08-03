@@ -18,7 +18,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Rules
 
-* FIXME: Please fill in
+* **New CRS release!** :tada: [v3.3.5 released](https://github.com/coreruleset/coreruleset/releases/tag/v3.3.5) (fix for CVE-2023-38199, PL scoring fix, tidying via linter, _big_ quality of life improvements with testing)
 
 #### CRS Sandbox
 
@@ -34,7 +34,10 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* FIXME: Please fill in
+* _Three_ blog posts in the last month! :fire:
+  * [CVE-2023-38199 – Multiple Content-Type Headers](https://coreruleset.org/20230717/cve-2023-38199-multiple-content-type-headers/)
+  * [CRS version 3.3.5 released](https://coreruleset.org/20230724/crs-version-3-3-5-released/)
+  * [libmodsecurity3 CVE-2023-38285 affecting CRS users](https://coreruleset.org/20230802/libmodsecurity3-cve-2023-38285-affecting-crs-users/)
 
 #### Project Administration and Sponsor relationships
 
@@ -55,7 +58,6 @@ Archived previous meetings and their decision are [here](https://github.com/core
 #### CRS Status Page
 
 * FIXME: Please fill in
-
 
 ## Project discussions and decisions
 
