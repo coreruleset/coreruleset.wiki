@@ -16,7 +16,7 @@ TBD
 
 #### Airports :airplane:
 
-* Budapest Liszt Ferenc International(BUD)
+* **Budapest Liszt Ferenc International** (BUD) (Budapest Liszt Ferenc Nemzetközi Repülőtér) ([Map](https://www.openstreetmap.org/relation/2798244))
 
 #### Train :bullettrain_front:
 
