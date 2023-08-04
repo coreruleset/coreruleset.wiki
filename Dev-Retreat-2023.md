@@ -44,27 +44,36 @@ TBD
 
 ## Participants / Capacity
 
-| *Name*            | *Role* | *Duration* |
-|-------------------|--------|------------|
-| Felipe Zipitria @fzipi        | dev   | ?    |
-| Walter Hop @lifeforms         | dev   | ?    |
-| Christian Folini @dune73      | dev   | ?    |
-| Paul Beckett @53cur3M3        | dev   | ?    |
-| Andrea Menin @theMiddle       | dev   | ?    |
-| Max Leske @theseion           | dev   | 7    |
-| Christoph Hansen @emphazer    | dev   | ?    |
-| Karel Knibbe @karel_origin    | dev   | ?    |
-| Franziska Bühler @franbuehler | dev   | ?    |
-| Andrew Howe @redXanadu        | dev   | ?    |
-| Ervin Hegedüs @airween        | dev   | ?    |
-| Matteo Pace @M4tteoP          | dev   | ?    |
-| Jozef Sudolsky @azurit        | dev   | ?    |
-| Alessandro Monachesi          | guest | ?    |
+| *Name*                        | *Role* | *Duration*    |
+|-------------------------------|--------|---------------|
+| Felipe Zipitria @fzipi        | dev    | ?             |
+| Walter Hop @lifeforms         | dev    | ?             |
+| Christian Folini @dune73      | dev    | ?             |
+| Paul Beckett @53cur3M3        | dev    | ?             |
+| Andrea Menin @theMiddle       | dev    | ?             |
+| Max Leske @theseion           | dev    | 11.05 - 11.12 |
+| Christoph Hansen @emphazer    | dev    | ?             |
+| Karel Knibbe @karel_origin    | dev    | ?             |
+| Franziska Bühler @franbuehler | dev    | ?             |
+| Andrew Howe @redXanadu        | dev    | ?             |
+| Ervin Hegedüs @airween        | dev    | 11.05 - 11.12 |
+| Matteo Pace @M4tteoP          | dev    | ?             |
+| Jozef Sudolsky @azurit        | dev    | ?             |
+| Alessandro Monachesi          | guest  | ?             |
 
 ### Venue capacity / meal plan
 
-| *Day* | *Beds* | *Breakfast 08:00* | *Lunch 12:30* | *Dinner 19:00* | *Remarks* |
-|-------|--------|-------------------|---------------|----------------|-----------|
+| *Day*       | *Beds* | *Breakfast 08:00* | *Lunch 12:30* | *Dinner 19:00* | *Remarks* |
+|-------------|--------|-------------------|---------------|----------------|-----------|
+| 11.05 - Sun |      2 |                 0 |             0 |              2 |           |
+| 11.06 - Mon |      2 |                 2 |             2 |              2 |           |
+| 11.07 - Tue |      2 |                 2 |             2 |              2 |           |
+| 11.08 - Wed |      2 |                 2 |             2 |              2 |           |
+| 11.09 - Thu |      2 |                 2 |             2 |              2 |           |
+| 11.10 - Fri |      2 |                 2 |             2 |              2 |           |
+| 11.11 - Sat |      2 |                 2 |             2 |              2 |           |
+| 11.12 - Sun |      0 |                 2 |             0 |              0 |           |
+
 
 **FINAL**
 
