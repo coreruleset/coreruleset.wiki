@@ -36,8 +36,8 @@
 | Week 30<br/>24 Jul - 30 Jul | @azurit       | Jul 24, 09:55 CET   |                    | GH: [#3268](https://github.com/coreruleset/coreruleset/issues/3268), [#3270](https://github.com/coreruleset/coreruleset/issues/3270), [#3271](https://github.com/coreruleset/coreruleset/issues/3271)<br/>SO: [#1](https://stackoverflow.com/questions/76778404/modsecurity-error-reading-request-body-connection-reset-by-peer), [#3272](https://github.com/coreruleset/coreruleset/issues/3272)<br/>ML: <br/> TW: <br/> Slack: |
 | Week 31<br/>31 Jul - 6 Aug | @airween       | Jul 31, 09:20 CEST  |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 32<br/>7 Aug - 13 Aug | @dune73           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 33<br/>14 Aug - 20 Aug | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 34<br/>21 Aug - 27 Aug | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 33<br/>14 Aug - 20 Aug | @azurit      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 34<br/>21 Aug - 27 Aug | ...          |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 35<br/>28 Aug - 3 Sep | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 36<br/>4 Sep -  10 Sep| ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 37<br/>11 Sep - 17 Sep | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
