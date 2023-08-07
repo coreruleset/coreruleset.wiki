@@ -63,6 +63,16 @@ TBD
 | José Carlos Chávez            | guest  | ?               |            | does not apply |
 | Juan Pable Tosso              | guest  | ?               |            | does not apply |
 
+### Minimal contribution to qualify for participation as developer
+
+In 2021 and 2021 we invited all the developers and no questions asked. But there was a discussion whether there should be a minimal contribution to qualify for the retreat. The discussion was not conclusive and we did not formally decide on anything outside of the widespread opinion that there needs to be some formal rule. The point is that we want to avoid devs feeling other devs are slacking and enjoying a free ride. I do not think the free ride is a financial problem for the project, but the feeling of slacking affects the commitment of other developers, so we need some minimal rule to underline the point we are keeping an eye on contributions. 
+
+We discussed the question again among the leaders (full transparency: @walter remained silent for this discussion) and we decided the following: We ask all devs participating to add a brief statement of their contribution to the project since the last dev retreat. There is a separate column for this.
+
+This is apparently the softest approach to this question and we are confident this is good enough. If we come to the conclusion it's not enough, we raise the bar next year. But for 2023 all we do is asking developers to state where they think they contributed to the project.
+
+One thing we would like to avoid is people feeling it's obvious they contributed a ton and they do not want to declare this themselves. It's important every writes a few items or the plan does not work and we need to become stricter. So please fill out said column.
+
 ### Venue capacity / meal plan
 
 | *Day*       | *Beds* | *Breakfast 08:00* | *Lunch 12:30* | *Dinner 19:00* | *Remarks* |
