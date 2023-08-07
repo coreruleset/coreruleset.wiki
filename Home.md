@@ -29,6 +29,7 @@ Welcome to the coreruleset wiki!
 
 ## Dev-Retreats
 
+### Dev-Retreat-2023 Budapest
 * [Dev Retreat in Budapest Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2023)
 * [Dev Retreat Topics](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2023-Topics)
 
