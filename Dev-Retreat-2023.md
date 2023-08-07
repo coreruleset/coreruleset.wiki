@@ -48,7 +48,7 @@ TBD
 |-------------------------------|--------|-----------------|------------|--------------------------------------------------------------------|
 | Felipe Zipitria @fzipi        | dev    | ?               |            |  |
 | Walter Hop @lifeforms         | dev    | ?               |            |  |
-| Christian Folini @dune73      | dev    | Nov 5 - 12      | standard   |  |
+| Christian Folini @dune73      | dev    | Nov 5 - 12      | standard   | Overhaul of scanner rules, new issue templates, several blog posts, etc. |
 | Paul Beckett @53cur3M3        | dev    | ?               |            |  |
 | Andrea Menin @theMiddle       | dev    |                 | vegan      |  |
 | Max Leske @theseion           | dev    | Nov 5 - 12      |            |  |
