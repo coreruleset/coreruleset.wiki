@@ -15,9 +15,6 @@ Welcome to the coreruleset wiki!
 * [[CRS Bug Bounty]]
 * [[Technical Decisions and Best Practices]]
 
-## Dev-Retreat-2022
-* [Dev Retreat in Varese Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2022)
-* [Dev Retreat Topics](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2022-Topics)
 
 ## Other stuff
 * [[Feature Request Library]]
@@ -29,6 +26,16 @@ Welcome to the coreruleset wiki!
 * [[Log4J Lessons Learnt]]
 * [[Google Summer of Code 2022]]
 * [[Paid project coordination]]
+
+## Dev-Retreats
+
+* [Dev Retreat in Budapest Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2023)
+* [Dev Retreat Topics](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2023-Topics)
+
+### Dev-Retreat-2022 Varese
+* [Dev Retreat in Varese Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2022)
+* [Dev Retreat Topics](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2022-Topics)
+
 
 ### CRS Dev Retreat Diesbach 2021
 
