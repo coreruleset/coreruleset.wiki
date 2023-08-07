@@ -79,6 +79,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * Do we need a policy or guidelines for when / how to create plugin releases?
 * [PR 3273 : PHP function names](https://github.com/coreruleset/coreruleset/pull/3273) - Several decisions need to be taken in order to finish this wordlist update PR
 * [Issue 3272 : 942140](https://github.com/coreruleset/coreruleset/issues/3272) - Adjust PL pf 942140
+* @m4tteoP: [Issue 3266](https://github.com/coreruleset/coreruleset/issues/3266) - Different `multiline` behaviours
 
 ## Rules development, key project numbers
 
