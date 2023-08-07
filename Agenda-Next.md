@@ -15,6 +15,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * :lady_beetle: Trustwave announced a [DoS vulnerability in ModSecurity v3](https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/modsecurity-v3-dos-vulnerability-in-four-transformations-cve-2023-38285/) (CVE-2023-38285) affecting several transitions.
   * ModSecurity [v3.0.10 released](https://github.com/SpiderLabs/ModSecurity/releases/tag/v3.0.10) to fix the problem.
   * We released a [blog post](https://coreruleset.org/20230802/libmodsecurity3-cve-2023-38285-affecting-crs-users/) advising our users to update if on the ModSec 3 release line. 
+* The CRS dev retreat 2023 subscription is on: https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2023
 
 ### Inside development
 
