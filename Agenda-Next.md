@@ -12,18 +12,20 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
-* :lady_beetle: Trustwave announced a [DoS vulnerability in ModSecurity v3](https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/modsecurity-v3-dos-vulnerability-in-four-transformations-cve-2023-38285/) (CVE-2023-38285).
+* :lady_beetle: Trustwave announced a [DoS vulnerability in ModSecurity v3](https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/modsecurity-v3-dos-vulnerability-in-four-transformations-cve-2023-38285/) (CVE-2023-38285) affecting several transitions.
   * ModSecurity [v3.0.10 released](https://github.com/SpiderLabs/ModSecurity/releases/tag/v3.0.10) to fix the problem.
+  * We released a [blog post](https://coreruleset.org/20230802/libmodsecurity3-cve-2023-38285-affecting-crs-users/) advising our users to update if on the ModSec 3 release line. 
 
 ### Inside development
 
 #### Rules
 
 * **New CRS release!** :tada: [v3.3.5 released](https://github.com/coreruleset/coreruleset/releases/tag/v3.3.5) (fix for CVE-2023-38199, PL scoring fix, tidying via linter, _big_ quality of life improvements with testing)
+* Wordlist updates are very close to being finished. 2-3 PRs and we're done
 
 #### CRS Sandbox
 
-* FIXME: Please fill in
+* Sandbox died unexpectedly. @theMiddle stated he is working on monitoring of availability.
 
 #### Security
 
@@ -32,7 +34,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Plugins
 
-* :scroll: Do we need a policy or guidelines for when / how to create plugin releases?
+* Nextcloud rule exclusion plugin continues to be improved
+* :scroll: Do we need a policy or guidelines for when / how to create plugin releases? -> Added to open discussions below
 
 #### Documentation and Public Relations
 
@@ -43,8 +46,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Project Administration and Sponsor relationships
 
-* Summer 2023 sponsoring newsletter went out (I think? @dune73 can maybe confirm or expand)
-* FIXME: Please fill in
+* Summer 2023 sponsoring newsletter went out. See shared drive
 
 #### Tools
 
@@ -53,7 +55,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Testing incl. Seaweed and many future plans
 
-* FIXME: Please fill in
+* GSoC project with a performance testing framework is coming along nicely
+* Seaweed etc on hold until CRS v4 is out
 
 #### Containers
 
@@ -61,7 +64,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Status Page
 
-* FIXME: Please fill in
+* On hold until CRS v4 is out
 
 ## Project discussions and decisions
 
@@ -72,6 +75,9 @@ Archived previous meetings and their decision are [here](https://github.com/core
   * We currently have **109** open issues.
   * December 2022 (closest stats I could find to the January decision to disable auto-closure), we had 109 open issues, so the situation has not noticeably improved or deteriorated, by the numbers.
 * @theseion: finally opened draft PR for last rule update task. Tests still need to be fixed and some cleanup is necessary, but I'd like some feedback at this stage (https://github.com/coreruleset/coreruleset/pull/3276).
+* Do we need a policy or guidelines for when / how to create plugin releases?
+* [PR 3273 : PHP function names](https://github.com/coreruleset/coreruleset/pull/3273) - Several decisions need to be taken in order to finish this wordlist update PR
+* [Issue 3272 : 942140](https://github.com/coreruleset/coreruleset/issues/3272) - Adjust PL pf 942140
 
 ## Rules development, key project numbers
 
@@ -83,8 +89,8 @@ We merged FIXME PRs since the last monthly project chat.
 
 ### Open issues and PRs
 
-* As of Monday, we have FIXME open issues.
-* As of Monday, we have FIXME open pull requests.
+* As of Monday, we have 105 open issues.
+* As of Monday, we have 11 open pull requests.
 
 # Separate 2nd Meeting (Monday, 2023-08-21)
 
