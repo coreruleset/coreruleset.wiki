@@ -44,22 +44,24 @@ TBD
 
 ## Participants / Capacity
 
-| *Name*                        | *Role* | *Duration*    |
-|-------------------------------|--------|---------------|
-| Felipe Zipitria @fzipi        | dev    | ?             |
-| Walter Hop @lifeforms         | dev    | ?             |
-| Christian Folini @dune73      | dev    | ?             |
-| Paul Beckett @53cur3M3        | dev    | ?             |
-| Andrea Menin @theMiddle       | dev    | ?             |
-| Max Leske @theseion           | dev    | 11.05 - 11.12 |
-| Christoph Hansen @emphazer    | dev    | ?             |
-| Karel Knibbe @karel_origin    | dev    | ?             |
-| Franziska Bühler @franbuehler | dev    | ?             |
-| Andrew Howe @redXanadu        | dev    | ?             |
-| Ervin Hegedüs @airween        | dev    | 11.05 - 11.12 |
-| Matteo Pace @M4tteoP          | dev    | ?             |
-| Jozef Sudolsky @azurit        | dev    | ?             |
-| Alessandro Monachesi          | guest  | ?             |
+| *Name*                        | *Role* | *Duration*      |
+|-------------------------------|--------|-----------------|
+| Felipe Zipitria @fzipi        | dev    | ?               |
+| Walter Hop @lifeforms         | dev    | ?               |
+| Christian Folini @dune73      | dev    | 05 Nov - 12 Nov |
+| Paul Beckett @53cur3M3        | dev    | ?               |
+| Andrea Menin @theMiddle       | dev    | ?               |
+| Max Leske @theseion           | dev    | 05 Nov - 12 Nov |
+| Christoph Hansen @emphazer    | dev    | ?               |
+| Karel Knibbe @karel_origin    | dev    | ?               |
+| Franziska Bühler @franbuehler | dev    | ?               |
+| Andrew Howe @redXanadu        | dev    | ?               |
+| Ervin Hegedüs @airween        | dev    | 05 Nov - 12 Nov |
+| Matteo Pace @M4tteoP          | dev    | ?               |
+| Jozef Sudolsky @azurit        | dev    | ?               |
+| Alessandro Monachesi          | guest  | ?               |
+| José Carlos Chávez            | guest  | ?               |
+| Juan Pable Tosso              | guest  | ?               |
 
 ### Venue capacity / meal plan
 
