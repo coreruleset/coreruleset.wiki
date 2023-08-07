@@ -71,7 +71,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * :monocle_face: It's time to have the agreed [six-month review](https://github.com/coreruleset/coreruleset/issues/3037#issuecomment-1369168374) of https://github.com/coreruleset/coreruleset/pull/2948 (disabling auto-closure of inactive issues).
   * We currently have **109** open issues.
   * December 2022 (closest stats I could find to the January decision to disable auto-closure), we had 109 open issues, so the situation has not noticeably improved or deteriorated, by the numbers.
-  * @theseion: finally opened draft PR for last rule update task. Tests still need to be fixed and some cleanup is necessary, but I'd like some feedback at this stage (https://github.com/coreruleset/coreruleset/pull/3276).
+* @theseion: finally opened draft PR for last rule update task. Tests still need to be fixed and some cleanup is necessary, but I'd like some feedback at this stage (https://github.com/coreruleset/coreruleset/pull/3276).
 
 ## Rules development, key project numbers
 
