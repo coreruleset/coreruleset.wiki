@@ -29,7 +29,10 @@ There are three railway stations in Budapest: South, West and East Railway Stati
 
 ##### Train journey from 
 
-##### Train journey to 
+##### Train journey to Monor, then bus
+
+* There is a direct train from Budapest West End (Nyugati Pályaudvar) to Monor.
+* From Monor, either take the bus or get into a taxi with https://monortaxi.hu
 
 
 
