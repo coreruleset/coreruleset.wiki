@@ -56,7 +56,7 @@ TBD
 | Karel Knibbe @karel_origin    | dev    | ?               |            |  |
 | Franziska Bühler @franbuehler | dev    | ?               |            |  |
 | Andrew Howe @redXanadu        | dev    | ?               | vegan      |  |
-| Ervin Hegedüs @airween        | dev    | Nov 5 - 12      |            |  |
+| Ervin Hegedüs @airween        | dev    | Nov 5 - 12      | standard   |  |
 | Matteo Pace @M4tteoP          | dev    | ?               |            |  |
 | Jozef Sudolsky @azurit        | dev    | ?               |            |  |
 | Alessandro Monachesi          | guest  | ?               |            | does not apply |
