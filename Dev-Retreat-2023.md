@@ -57,7 +57,7 @@ TBD
 | Name                          | Role   | Length of Stay  | Diet       | Self-declaration of contribution to project since last dev retreat | 
 |-------------------------------|--------|-----------------|------------|--------------------------------------------------------------------|
 | Felipe Zipitria @fzipi        | dev    | ?               |            |  |
-| Walter Hop @lifeforms         | dev    | ?               |            |  |
+| Walter Hop @lifeforms         | dev    | ?               |            | Participated in decision making & maintaining the website/docs builder box |
 | Christian Folini @dune73      | dev    | Nov 5 - 12      | standard   | Overhaul of scanner rules, new issue templates, several blog posts, etc. |
 | Paul Beckett @53cur3M3        | dev    | ?               |            |  |
 | Andrea Menin @theMiddle       | dev    |                 | vegan      |  |
