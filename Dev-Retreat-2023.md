@@ -56,7 +56,7 @@ TBD
 | Karel Knibbe @karel_origin    | dev    | ?               |            |  |
 | Franziska Bühler @franbuehler | dev    | ?               |            |  |
 | Andrew Howe @redXanadu        | dev    | ?               | vegan      |  |
-| Ervin Hegedüs @airween        | dev    | Nov 5 - 12      | standard   |  |
+| Ervin Hegedüs @airween        | dev    | Nov 5 - 12      | standard   |  tool maintenance and development; fix mod_security2 and libmodsecurity3 issues, mainly by CRS |
 | Matteo Pace @M4tteoP          | dev    | ?               |            |  |
 | Jozef Sudolsky @azurit        | dev    | ?               |            |  |
 | Alessandro Monachesi          | guest  | ?               |            | does not apply |
