@@ -56,7 +56,7 @@ TBD
 
 | Name                          | Role   | Length of Stay  | Diet       | Self-declaration of contribution to project since last dev retreat | 
 |-------------------------------|--------|-----------------|------------|--------------------------------------------------------------------|
-| Felipe Zipitria @fzipi        | dev    | ?               |            |  |
+| Felipe Zipitria @fzipi        | dev    | Nov 5 - 12      | standard   | Tool maintenance and development, sandbox, containers maintainer, rules overhaul, regex-assembly updates, website, docs. |
 | Walter Hop @lifeforms         | dev    | ?               |            | Participated in decision making & maintaining the website/docs builder box |
 | Christian Folini @dune73      | dev    | Nov 5 - 12      | standard   | Overhaul of scanner rules, new issue templates, several blog posts, etc. |
 | Paul Beckett @53cur3M3        | dev    | ?               |            |  |
@@ -71,7 +71,8 @@ TBD
 | Jozef Sudolsky @azurit        | dev    | ?               |            |  |
 | Alessandro Monachesi          | guest  | ?               |            | does not apply |
 | José Carlos Chávez            | guest  | ?               |            | does not apply |
-| Juan Pable Tosso              | guest  | ?               |            | does not apply |
+| Juan Pablo Tosso              | guest  | ?               |            | does not apply |
+| Dexter Chang @dextermallo     | guest  | ?               |            | does not apply |
 
 ### Minimal contribution to qualify for participation as developer
 
