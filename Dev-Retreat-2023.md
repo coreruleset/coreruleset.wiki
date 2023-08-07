@@ -50,7 +50,7 @@ TBD
 | Walter Hop @lifeforms         | dev    | ?               |            |  |
 | Christian Folini @dune73      | dev    | Nov 5 - 12      | standard   |  |
 | Paul Beckett @53cur3M3        | dev    | ?               |            |  |
-| Andrea Menin @theMiddle       | dev    | ?               |            |  |
+| Andrea Menin @theMiddle       | dev    |                 | vegan      |  |
 | Max Leske @theseion           | dev    | Nov 5 - 12      |            |  |
 | Christoph Hansen @emphazer    | dev    | ?               |            |  |
 | Karel Knibbe @karel_origin    | dev    | ?               |            |  |
