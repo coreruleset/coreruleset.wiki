@@ -48,15 +48,15 @@ TBD
 |-------------------------------|--------|-----------------|------------|---------------------------------------------------------------------|
 | Felipe Zipitria @fzipi        | dev    | ?               |            |  |
 | Walter Hop @lifeforms         | dev    | ?               |            |  |
-| Christian Folini @dune73      | dev    | 05 Nov - 12 Nov | standard   |  |
+| Christian Folini @dune73      | dev    | 5 - 12          | standard   |  |
 | Paul Beckett @53cur3M3        | dev    | ?               |            |  |
 | Andrea Menin @theMiddle       | dev    | ?               |            |  |
-| Max Leske @theseion           | dev    | 05 Nov - 12 Nov |            |  |
+| Max Leske @theseion           | dev    | 5 - 12          |            |  |
 | Christoph Hansen @emphazer    | dev    | ?               |            |  |
 | Karel Knibbe @karel_origin    | dev    | ?               |            |  |
 | Franziska Bühler @franbuehler | dev    | ?               |            |  |
 | Andrew Howe @redXanadu        | dev    | ?               | vegan      |  |
-| Ervin Hegedüs @airween        | dev    | 05 Nov - 12 Nov |            |  |
+| Ervin Hegedüs @airween        | dev    | 5 - 12          |            |  |
 | Matteo Pace @M4tteoP          | dev    | ?               |            |  |
 | Jozef Sudolsky @azurit        | dev    | ?               |            |  |
 | Alessandro Monachesi          | guest  | ?               |            | does not apply |
