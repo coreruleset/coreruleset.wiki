@@ -10,13 +10,18 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ### Location
 
-TBD
+Nádas Pihenőpark - https://nadaspihenopark.hu/en/
+
+A relatively new conference and wellness hotel with excellent group rooms and many options, some 40km from Budapest.
+
 
 ### Getting there
 
 #### Airports :airplane:
 
 * **Budapest Liszt Ferenc International** (BUD) (Budapest Liszt Ferenc Nemzetközi Repülőtér) ([Map](https://www.openstreetmap.org/relation/2798244))
+
+* There is a local taxi company connecting the airport and the hotel: https://monortaxi.hu
 
 #### Train :bullettrain_front:
 
@@ -25,6 +30,8 @@ There are three railway stations in Budapest: South, West and East Railway Stati
 ##### Train journey from 
 
 ##### Train journey to 
+
+
 
 ### Food 
 
