@@ -14,6 +14,7 @@ Welcome to the coreruleset wiki!
 * [[Onboarding of Developers]]
 * [[CRS Bug Bounty]]
 * [[Technical Decisions and Best Practices]]
+* [Agenda of next CRS meeting](https://github.com/coreruleset/coreruleset/wiki/Agenda-Next)
 
 
 ## Other stuff
