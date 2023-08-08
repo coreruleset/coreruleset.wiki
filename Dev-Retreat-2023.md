@@ -10,9 +10,12 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ### Location
 
-Nádas Pihenőpark - https://nadaspihenopark.hu/en/
+[Nádas Pihenőpark](https://nadaspihenopark.hu/en/)<br>
+2211 Vasad<br>
+Monori út 100<br>
+([Map](https://www.openstreetmap.org/way/188101141))
 
-A relatively new conference and wellness hotel with excellent group rooms and many options, some 40km from Budapest.
+A relatively new conference and wellness hotel with excellent group rooms and many options, some 40 km from Budapest.
 
 
 ### Getting there
