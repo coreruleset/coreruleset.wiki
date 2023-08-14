@@ -9,3 +9,6 @@
 * crs-toolchain update
   * What are the new features and how do you use them?
   * Review/walkthrough of constructs like 'unix-shell-upto3' etc. so we all understand what they mean and how they work, for when writing and updating rules etc.
+* CRS Status Page
+  * Finish writing the tests, including for any new rules added since last year! (Issue: #2953)
+  * Website, branding?
