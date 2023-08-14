@@ -6,4 +6,6 @@
 * Come up with a plan to address old and stale issues (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215))
 * Policy or at least advice and guide when and how to do plugin releases (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215))
 * Google Summer of Code: Potential project ideas etc. so we're slightly more ready for GSoC 2024
-* crs-toolchain update: what are the new features and how do you use them? Plus review/walkthrough of constructs like 'unix-shell-upto3' etc. so we all understand what they mean and how they work, for when writing and updating rules etc.
+* crs-toolchain update
+  * What are the new features and how do you use them?
+  * Review/walkthrough of constructs like 'unix-shell-upto3' etc. so we all understand what they mean and how they work, for when writing and updating rules etc.
