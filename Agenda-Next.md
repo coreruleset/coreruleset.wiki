@@ -8,7 +8,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
-* [FIXME](FIXME)
+* [25min Youtube video bypassing CRS, quite instructional](https://www.youtube.com/watch?v=LZqTeVuaIL4)
 
 ### Inside development
 
