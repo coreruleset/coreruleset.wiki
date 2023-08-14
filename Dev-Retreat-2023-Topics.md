@@ -6,3 +6,4 @@
 * Come up with a plan to address old and stale issues (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215))
 * Policy or at least advice and guide when and how to do plugin releases (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215))
 * Google Summer of Code: Potential project ideas etc. so we're slightly more ready for GSoC 2024
+* crs-toolchain update: what are the new features and how do you use them?
