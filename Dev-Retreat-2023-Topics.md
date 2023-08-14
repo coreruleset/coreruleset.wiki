@@ -1,8 +1,8 @@
 ## Freeform list of topics we want to address
 
 * Roadmap discussion
-* Projects: we earmark a certain amount of our annual budget to fund a few projects. What projects do we want to fund going forwards?
 * Review Project organization into sub-projects
+* Projects: we earmark a certain amount of our annual budget to fund a few projects. What projects do we want to fund going forwards?
 * Come up with a plan to address old and stale issues (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215))
 * Policy or at least advice and guide when and how to do plugin releases (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215))
 * Google Summer of Code: Potential project ideas etc. so we're slightly more ready for 2024
