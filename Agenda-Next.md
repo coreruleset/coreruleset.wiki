@@ -9,6 +9,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 ### Outside development
 
 * [25min Youtube video bypassing CRS, quite instructional](https://www.youtube.com/watch?v=LZqTeVuaIL4) Bypass visible from  13:00
+* Paper: [Adversarial ModSecurity: Countering Adversarial SQL Injections with Robust Machine Learning](https://ai.papers.bar/paper/d5f21eda372611eeb95839eec3084ddd)
 
 ### Inside development
 
