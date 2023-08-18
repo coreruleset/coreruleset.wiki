@@ -63,7 +63,7 @@ TBD
 | Walter Hop @lifeforms         | dev    | unsure          |            | Participated in decision making & maintaining the website/docs builder box |
 | Christian Folini @dune73      | dev    | Nov 5 - 12      | standard   | Overhaul of scanner rules, new issue templates, several blog posts, etc. |
 | Paul Beckett @53cur3M3        | dev    | ?               |            |  |
-| Andrea Menin @theMiddle       | dev    | ?               | vegan      | fixed some rules and added a couple of new ones, spell script, sandbox, updated wordpress plugin, help with private security issues from users |
+| Andrea Menin @theMiddle       | dev    | Nov 5 - 12      | vegan      | fixed some rules and added a couple of new ones, spell script, sandbox, updated wordpress plugin, help with private security issues from users |
 | Max Leske @theseion           | dev    | Nov 5 - 12      |            | tool maintenance and development; help with plugin PRs; worked on a couple of rules |
 | Christoph Hansen @emphazer    | dev    | ?               |            |  |
 | Karel Knibbe @karel_origin    | dev    | ?               |            |  |
