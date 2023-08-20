@@ -55,6 +55,31 @@ https://konzinfo.mfa.gov.hu/en/covid19-information-travel-restrictions
 
 TBD
 
+## Other programs
+
+We plan that on two days (Tuesday and Friday) will go for a social program.
+I (@airween) suggest that we should go to the Buda Castle for one, and a sightseeing for another day. The second day we should combine the program with some museum - see the list below, I suggest the House of Terror. If we have time, we can visit the Pinball Museum (it is in the list too).
+
+| URL                                                              | Type       | Sub-type                 | Note                             |
+|------------------------------------------------------------------|------------|--------------------------|----------------------------------|
+| https://www.ludwigmuseum.hu/en                                   | Art        |                          |                                  |
+| https://en.vasarely.hu/                                          | Art        |                          |                                  |
+| https://www.sziklakorhaz.eu/en                                   | Historical |                          |                                  |
+| http://www.aquincum.hu/en/                                       | Historical |                          |                                  |
+| https://www.penzmuzeum.hu/en/                                    | Thematic   | economy, finance         |                                  |
+| https://bpretro.com/en                                           | Thematic   | tech and general history |                                  |
+| http://www.museum.hu/museum/21/Underground_Railway_Museum/actual | Thematic   | traveling                |                                  |
+| https://aeropark.hu/                                             | Thematic   | aviation                 | site is available only Hungarian |
+| https://www.terrorhaza.hu/en                                     | Historical |                          | **suggested**                    |
+| https://flippermuzeum.hu/en/main-page/                           | Thematic   | Pinball                  | lots of pinball with unlimited games :) - **suggested** |
+| https://kozlekedesimuzeum.hu/en/                                 | Thematic   | science, technology and transport |                                  |
+| http://www.nhmus.hu/en                                           | Thematic   | natural history          |                                          |
+| https://www.mfab.hu/                                             | Art        |                          |                                  |
+| http://www.btm.hu/en/                                            | Thematic   | Budapest                 |                                  |
+| https://en.mng.hu/                                               | Art        |                          |                                  |
+|                                                                  |            |                          |                                   |
+| http://www.museum.hu/?lang=en                                    | General info |                        |                                    |
+
 ## Participants / Capacity
 
 | Name                          | Role   | Length of Stay  | Diet       | Self-declaration of contribution to project since last dev retreat | 
