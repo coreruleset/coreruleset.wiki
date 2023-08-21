@@ -14,7 +14,7 @@
 | Week 34<br/>21 Aug - 27 Aug | @redxanadu    | 21 Aug, 09:30 BST   |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 35<br/>28 Aug - 3 Sep  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 36<br/>4 Sep - 10 Sep  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 37<br/>11 Sep - 17 Sep | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 37<br/>11 Sep - 17 Sep | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 38<br/>18 Sep - 24 Sep | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 39<br/>25 Sep - 1 Oct  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 
