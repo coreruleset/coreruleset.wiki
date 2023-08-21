@@ -1,3 +1,7 @@
+## Retreat Info
+
+See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2023
+
 ## Freeform list of topics we want to address
 
 * Roadmap discussion
