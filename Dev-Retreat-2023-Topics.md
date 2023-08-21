@@ -12,3 +12,4 @@
 * CRS Status Page
   * Finish writing the tests, including for any new rules added since last year! (Issue: #2953)
   * Website, branding?
+* Quantitative approach to false positives by testing rules (transformations + regex / parallel match / etc.) against large bodies of examples of natural language (example corpora: https://wortschatz.uni-leipzig.de/en/download)
