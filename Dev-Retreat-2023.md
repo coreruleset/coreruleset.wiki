@@ -87,20 +87,20 @@ I (@airween) suggest that we should go to the Buda Castle for one, and a sightse
 | Felipe Zipitria @fzipi        | dev    | Nov 5 - 12      | standard   | Tool maintenance and development, sandbox, containers maintainer, rules overhaul, regex-assembly updates, website, docs. |
 | Walter Hop @lifeforms         | dev    | unsure          |            | Participated in decision making & maintaining the website/docs builder box |
 | Christian Folini @dune73      | dev    | Nov 5 - 12      | standard   | Overhaul of scanner rules, new issue templates, several blog posts, etc. |
-| Paul Beckett @53cur3M3        | dev    | ?               |            |  |
+| Paul Beckett @53cur3M3        | dev    | rather not      |            |  |
 | Andrea Menin @theMiddle       | dev    | Nov 5 - 12      | vegan      | fixed some rules and added a couple of new ones, spell script, sandbox, updated wordpress plugin, help with private security issues from users |
 | Max Leske @theseion           | dev    | Nov 5 - 12      |            | tool maintenance and development; help with plugin PRs; worked on a couple of rules |
 | Christoph Hansen @emphazer    | dev    | ?               |            |  |
-| Karel Knibbe @karel_origin    | dev    | ?               |            |  |
-| Franziska Bühler @franbuehler | dev    | Nov 5 -         |            | some PRs and reviews, Shivam Bathla's bypass list, dev-on-duty |
+| Karel Knibbe @karel_origin    | dev    | no response so far |            |  |
+| Franziska Bühler @franbuehler | dev    | Nov 5 - TBG     |            | some PRs and reviews, Shivam Bathla's bypass list, dev-on-duty |
 | Andrew Howe @redXanadu        | dev    | TBD             | vegan      | Documentation rewriting, proofreading; blog posts; comms for 3.3.5 release; Dev on Duty. |
 | Ervin Hegedüs @airween        | dev    | Nov 5 - 12      | standard   |  tool maintenance and development; fix mod_security2 and libmodsecurity3 issues, mainly by CRS |
-| Matteo Pace @M4tteoP          | dev    | ?               |            |  |
+| Matteo Pace @M4tteoP          | dev    | TBG             |            |  |
 | Jozef Sudolsky @azurit        | dev    | unsure          | Beer. Lots of beer. |  |
 | Alessandro Monachesi          | guest  | ?               |            | does not apply |
 | José Carlos Chávez            | guest  | ?               |            | does not apply |
 | Juan Pablo Tosso              | guest  | ?               |            | does not apply |
-| Dexter Chang @dextermallo     | guest  | ?               |            | does not apply |
+| Dexter Chang @dextermallo     | guest  | TBD             |            | does not apply |
 
 ### Minimal contribution to qualify for participation as developer
 
