@@ -92,7 +92,7 @@ I (@airween) suggest that we should go to the Buda Castle for one, and a sightse
 | Max Leske @theseion           | dev    | Nov 5 - 12      |            | tool maintenance and development; help with plugin PRs; worked on a couple of rules |
 | Christoph Hansen @emphazer    | dev    | ?               |            |  |
 | Karel Knibbe @karel_origin    | dev    | no response so far |            |  |
-| Franziska Bühler @franbuehler | dev    | Nov 5 - TBG     |            | some PRs and reviews, Shivam Bathla's bypass list, dev-on-duty |
+| Franziska Bühler @franbuehler | dev    | Nov 5 - 12     |            | some PRs and reviews, Shivam Bathla's bypass list, dev-on-duty |
 | Andrew Howe @redXanadu        | dev    | TBD             | vegan      | Documentation rewriting, proofreading; blog posts; comms for 3.3.5 release; Dev on Duty. |
 | Ervin Hegedüs @airween        | dev    | Nov 5 - 12      | standard   |  tool maintenance and development; fix mod_security2 and libmodsecurity3 issues, mainly by CRS |
 | Matteo Pace @M4tteoP          | dev    | Nov 5 - 12      | standard (no cheese) | Contributions to go-ftw, joined dev-on-duty, worked on PHP functions generator, incresed CRS/tests compatibility with Coraza Engine  |
