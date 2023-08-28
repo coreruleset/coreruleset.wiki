@@ -17,13 +17,13 @@
 | Week 37<br/>11 Sep - 17 Sep | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 38<br/>18 Sep - 24 Sep | @m4tteoP      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 39<br/>25 Sep - 1 Oct  | @dune73       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 40<br/>2 Oct - 8 Oct   | @airween       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 40<br/>2 Oct - 8 Oct   | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 41<br/>9 Oct - 15 Oct  |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 42<br/>16 Oct - 22 Oct  |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 43<br/>23 Oct - 29 Oct  |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 42<br/>16 Oct - 22 Oct |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 43<br/>23 Oct - 29 Oct |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 44<br/>30 Oct - 5 Nov  |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 45<br/>6 Nov - 12 Nov  | All-Stars      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 46<br/>13 Nov - 19 Nov  |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 45<br/>6 Nov - 12 Nov  | All-Stars     |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 46<br/>13 Nov - 19 Nov |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 
 ## Schedule 2023 1st and 2nd quarter
 
