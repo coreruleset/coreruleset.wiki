@@ -98,8 +98,8 @@ I (@airween) suggest that we should go to the Buda Castle for one, and a sightse
 | Matteo Pace @M4tteoP          | dev    | Nov 5 - 12      | standard (no cheese) | Contributions to go-ftw, joined dev-on-duty, worked on PHP functions generator, incresed CRS/tests compatibility with Coraza Engine  |
 | Jozef Sudolsky @azurit        | dev    | unsure          | Beer. Lots of beer. |  |
 | Alessandro Monachesi          | guest  | ?               |            | does not apply |
-| José Carlos Chávez            | guest  | ?               |            | does not apply |
-| Juan Pablo Tosso              | guest  | ?               |            | does not apply |
+| José Carlos Chávez            | guest  | Nov 5 - 6 (unsure) |            | does not apply |
+| Juan Pablo Tosso              | guest  | Nov 5 - 10 (unsure) |            | does not apply |
 | Dexter Chang @dextermallo     | guest  | TBD             |            | does not apply |
 
 ### Minimal contribution to qualify for participation as developer
