@@ -51,7 +51,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Containers
 
-* FIXME: Please fill in
+* Released container with CRS version 3.3.5.
 
 #### CRS Status Page
 
@@ -66,9 +66,23 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### PRs that have been merged since the last meeting
 
-* #FIXME
+* #3283
+* #2302
+* #3263
+* #3262
 
-We merged FIXME PRs since the last monthly project chat.
+We merged 4 PRs since the last monthly project chat.
+
+## Open PRs
+
+### Open PRs marked *DRAFT* or *work in progress* or *needs action*
+
+* #3201
+* #3290
+* #3282
+* #2637
+* #3190
+* #3184
 
 ### Open issues and PRs
 
