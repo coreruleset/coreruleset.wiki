@@ -95,6 +95,7 @@ We merged 4 PRs since the last monthly project chat.
 
 * As of Monday, we have 111 open issues.
 * As of Monday, we have 11 open pull requests.
+* we should discuss the issue [#3288](https://github.com/coreruleset/coreruleset/issues/3288) (_"Rule 932260 false positive with "scheduledAt" keyword"_)
 
 ## Separate 2nd Meeting (Monday, 2023-09-17)
 
