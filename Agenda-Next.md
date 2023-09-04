@@ -38,7 +38,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 #### Documentation and Public Relations
 
 * :memo: The project to rework the INSTALL documentation carries on slowly.
-* Priority dev portrait has been stuck for some time; 2nd one might get priority now
+* Blocked dev portraits are being finished as we speak
 * Draft project renaming document is being overhauled before presentation to devs
 * :repeat: A welcome proposal to sync the 'Contributing Guidelines' across repos using GitHub actions #3292.
 
