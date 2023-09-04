@@ -44,6 +44,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Project Administration and Sponsor relationships
 
+* Dev Retreat in Budapest (Nov 5 - Nov 12) preparations are coming along. Participants number around the same size.
 * One SILVER sponsor upgraded to GOLD, other sponsor talks are dragging along
 * Renewal talks are happening with existing sponsors
 
@@ -68,6 +69,9 @@ Archived previous meetings and their decision are [here](https://github.com/core
 ## Project discussions and decisions
 
 * CRS sandbox: Working with version numbers: unclear behavior, non-documented features etc. (Also https://github.com/coreruleset/crs-sandbox/issues/67)
+* We should discuss the issue [#3288](https://github.com/coreruleset/coreruleset/issues/3288) (_"Rule 932260 false positive with "scheduledAt" keyword"_)
+* Prepare dev retreat topics
+
 
 ## Rules development, key project numbers
 
@@ -95,7 +99,7 @@ We merged 4 PRs since the last monthly project chat.
 
 * As of Monday, we have 111 open issues.
 * As of Monday, we have 11 open pull requests.
-* we should discuss the issue [#3288](https://github.com/coreruleset/coreruleset/issues/3288) (_"Rule 932260 false positive with "scheduledAt" keyword"_)
+
 
 ## Separate 2nd Meeting (Monday, 2023-09-17)
 
