@@ -1,6 +1,6 @@
 _Link to the agenda issue: https://github.com/coreruleset/coreruleset/issues/3279_
 
-# Monthly Chat Agenda September 2023 (2023-09-04 and 2023-09-18) #3279
+# Monthly Chat Agenda September 2023 (2023-09-04 and 2023-09-18)
 
 This is the Agenda for the two Monthly CRS Chats.
 
