@@ -14,7 +14,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * [25min Youtube video bypassing CRS, quite instructional](https://www.youtube.com/watch?v=LZqTeVuaIL4) Bypass visible from  13:00
 * Paper: [Adversarial ModSecurity: Countering Adversarial SQL Injections with Robust Machine Learning](https://ai.papers.bar/paper/d5f21eda372611eeb95839eec3084ddd)
-* [OWASP Coraza WAF CVE-2023-40586](https://nvd.nist.gov/vuln/detail/CVE-2023-40586) - update to Coraza 3.0.1
+* [OWASP Coraza WAF CVE-2023-40586](https://nvd.nist.gov/vuln/detail/CVE-2023-40586) - update to at least Coraza 3.0.1 (current stable is 3.0.3)
 
 ### Inside development
 
