@@ -4,10 +4,10 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ## Freeform list of topics we want to address
 
-* Roadmap discussion
-* Review Project organization into sub-projects
+* Discussion: Roadmap discussion
+* Discussion(?): Review Project organization into sub-projects
 * Discussion: Projects - we earmark a certain amount of our annual budget to fund a few projects. What projects do we want to fund over the next year?
-* Come up with a plan to address old and stale issues (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215))
+* Discussion(?): Come up with a plan to address old and stale issues (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215))
 * Policy or at least advice and guide when and how to do plugin releases (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215))
 * Google Summer of Code: Potential project ideas etc. so we're slightly more ready for GSoC 2024
 * Workshop: crs-toolchain update
