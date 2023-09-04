@@ -13,6 +13,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * crs-toolchain update
   * What are the new features and how do you use them?
   * Review/walkthrough of constructs like 'unix-shell-upto3' etc. so we all understand what they mean and how they work, for when writing and updating rules etc.
+* Unix command rule set walkthrough (e.g. explanation of 932230, 932231, 932232, 932235… and friends and how they work, how they're linked, and how can we improve the documentation to better explain them to users?)
 * CRS Status Page
   * Finish writing the tests, including for any new rules added since last year! (Issue: #2953)
   * Website, branding?
