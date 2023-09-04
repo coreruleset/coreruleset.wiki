@@ -60,7 +60,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* FIXME: Please fill in
+* CRS sandbox: Working with version numbers: unclear behavior, non-documented features etc. (Also https://github.com/coreruleset/crs-sandbox/issues/67)
 
 ## Rules development, key project numbers
 
