@@ -37,7 +37,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* FIXME: Please fill in
+* The project to rework the INSTALL documentation carries on slowly.
 
 #### Project Administration and Sponsor relationships
 
