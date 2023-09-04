@@ -96,11 +96,11 @@ I (@airween) suggest that we should go to the Buda Castle for one, and a sightse
 | Andrew Howe @redXanadu        | dev    | TBD             | vegan      | Documentation rewriting, proofreading; blog posts; comms for 3.3.5 release; Dev on Duty. |
 | Ervin Hegedüs @airween        | dev    | Nov 5 - 12      | standard   |  tool maintenance and development; fix mod_security2 and libmodsecurity3 issues, mainly by CRS |
 | Matteo Pace @M4tteoP          | dev    | Nov 5 - 12      | standard (no cheese) | Contributions to go-ftw, joined dev-on-duty, worked on PHP functions generator, incresed CRS/tests compatibility with Coraza Engine  |
-| Jozef Sudolsky @azurit        | dev    | unsure          | Beer. Lots of beer. |  |
-| Alessandro Monachesi          | guest  | ?               |            | does not apply |
-| José Carlos Chávez            | guest  | Nov 5 - 6 (unsure) |            | does not apply |
-| Juan Pablo Tosso              | guest  | Nov 5 - 10 (unsure) |            | does not apply |
-| Dexter Chang @dextermallo     | guest  | TBD             |            | does not apply |
+| Jozef Sudolsky @azurit        | dev    | unsure          | Beer. Lots of beer. | Countless PRs, work on several plugins, dev-on-duty |
+| Alessandro Monachesi          | guest  | unsure          |            | does not apply (hired PR person) |
+| José Carlos Chávez            | guest  | Nov 5 - 6 (unsure) |         | does not apply |
+| Juan Pablo Tosso              | guest  | Nov 5 - 10 (unsure) |        | does not apply |
+| Dexter Chang @dextermallo     | guest  | TBD             |            | does not apply (GSoC student) |
 
 ### Minimal contribution to qualify for participation as developer
 
