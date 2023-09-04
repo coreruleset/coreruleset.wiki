@@ -92,8 +92,8 @@ We merged 4 PRs since the last monthly project chat.
 
 ### Open issues and PRs
 
-* As of Monday, we have FIXME open issues.
-* As of Monday, we have FIXME open pull requests.
+* As of Monday, we have 111 open issues.
+* As of Monday, we have 11 open pull requests.
 
 ## Separate 2nd Meeting (Monday, 2023-09-17)
 
