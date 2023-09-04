@@ -19,7 +19,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Rules
 
-* FIXME: Please fill in
+* Only a handful of rule fixes / keyword list updates remain for CRS v4 release candiate, but we have a hard time solving them
 
 #### CRS Sandbox
 
