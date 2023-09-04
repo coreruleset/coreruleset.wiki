@@ -24,6 +24,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 #### CRS Sandbox
 
 * FIXME: Please fill in
+* See discussion about supported version below
 
 #### Security
 
