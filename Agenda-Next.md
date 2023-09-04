@@ -29,7 +29,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Security
 
-* FIXME: Please fill in
+* 2 open security items. None of them is new.
 
 #### Plugins
 
@@ -38,10 +38,13 @@ Archived previous meetings and their decision are [here](https://github.com/core
 #### Documentation and Public Relations
 
 * :memo: The project to rework the INSTALL documentation carries on slowly.
+* Priority dev portrait has been stuck for some time; 2nd one might get priority now
+* Draft project renaming document is being overhauled before presentation to devs
 
 #### Project Administration and Sponsor relationships
 
-* FIXME: Please fill in
+* One SILVER sponsor upgraded to GOLD, other sponsor talks are dragging along
+* Renewal talks are happening with existing sponsors
 
 #### Tools
 
@@ -49,7 +52,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Testing incl. Seaweed and many future plans
 
-* Performance testing project for GSoC 2023 finished.
+* Performance testing project for GSoC 2023 finished and integrated at https://github.com/coreruleset/rules-performance-tests
+* Blog post explaining the new tool set is in the making
 
 #### Containers
 
@@ -57,7 +61,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Status Page
 
-* FIXME: Please fill in
+* Postponed until after CRSv4.
 
 
 ## Project discussions and decisions
