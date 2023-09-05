@@ -82,6 +82,7 @@ I (@airween) suggest that we should go to the Buda Castle for one, and a sightse
 | https://en.mng.hu/                                               | Art        |                          |                                  |
 |                                                                  |            |                          |                                   |
 | http://www.museum.hu/?lang=en                                    | General info |                        |                                    |
+| Orchestra / opera / Hungarian cinema?                            | Art / Idea |                        |                                    |
 
 ## Participants / Capacity
 
