@@ -4,17 +4,17 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ## Freeform list of topics we want to address
 
-* Discussion: Roadmap discussion
-* Discussion(?): Review Project organization into sub-projects
-* Discussion: Projects - we earmark a certain amount of our annual budget to fund a few projects. What projects do we want to fund over the next year?
-* Discussion(?): Come up with a plan to address old and stale issues (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215))
-* Policy or at least advice and guide when and how to do plugin releases (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215))
-* Discussion / ideas board(?): Google Summer of Code: Potential project ideas etc. so we're slightly more ready for GSoC 2024
-* Workshop: crs-toolchain update
+* **Discussion:** Roadmap discussion
+* **Discussion(?):** Review Project organization into sub-projects
+* **Discussion:** Projects - we earmark a certain amount of our annual budget to fund a few projects. What projects do we want to fund over the next year?
+* **Discussion(?):** Come up with a plan to address old and stale issues (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215))
+* **Discussion(?):** Policy or at least advice and guide when and how to do plugin releases (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215))
+* **Discussion / ideas board(?):** Google Summer of Code: Potential project ideas etc. so we're slightly more ready for GSoC 2024
+* **Workshop:** crs-toolchain update
   * What are the new features and how do you use them?
   * Review/walkthrough of constructs like 'unix-shell-upto3' etc. so we all understand what they mean and how they work, for when writing and updating rules etc.
-* Workshop: ‘Unix command’ rule set walkthrough (e.g. explanation of 932230, 932231, 932232, 932235… and friends and how they work, how they're linked, and how can we improve the documentation to better explain them to users?)
-* Project: CRS Status Page
+* **Workshop:** ‘Unix command’ rule set walkthrough (e.g. explanation of 932230, 932231, 932232, 932235… and friends and how they work, how they're linked, and how can we improve the documentation to better explain them to users?)
+* **Project:** CRS Status Page
   * Finish writing the tests, including for any new rules added since last year! (Issue: #2953)
   * Website, branding?
-* Project: Quantitative approach to false positives by testing rules (transformations + operator (regex, parallel match, etc.)) against large bodies of examples of natural language, e.g. Wikipedia, Reddit, news articles (example corpora: https://wortschatz.uni-leipzig.de/en/download)
+* **Project:** Quantitative approach to false positives by testing rules (transformations + operator (regex, parallel match, etc.)) against large bodies of examples of natural language, e.g. Wikipedia, Reddit, news articles (example corpora: https://wortschatz.uni-leipzig.de/en/download)
