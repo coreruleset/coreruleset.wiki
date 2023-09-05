@@ -74,7 +74,7 @@ We merged FIXME PRs since the last monthly project chat.
 * As of Monday, we have FIXME open issues.
 * As of Monday, we have FIXME open pull requests.
 
-## Separate 2nd Meeting (Monday, 2023-10-16)
+# Separate 2nd Meeting (Monday, 2023-10-16)
 
 * FIXME: Agenda to be defined
 
