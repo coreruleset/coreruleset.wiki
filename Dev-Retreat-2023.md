@@ -17,7 +17,6 @@ Monori út 100<br>
 
 A relatively new conference and wellness hotel with excellent group rooms and many options, some 40 km from Budapest.
 
-
 ### Getting there
 
 #### Airports :airplane:
@@ -26,9 +25,13 @@ A relatively new conference and wellness hotel with excellent group rooms and ma
 
 * There is a local taxi company connecting the airport and the hotel: https://monortaxi.hu
 
-#### Train :bullettrain_front:
+#### Trains :bullettrain_front:
 
-There are three railway stations in Budapest: South, West and East Railway Station. The international trains arrive onto East Railway station, [eg.](https://www.omio.hu/app/search-frontend/results/LAF3C08E459BC48A2A79A8E757B6A87E3/train?locale=hu). All railway station has a very good transportation into the city.
+There are three railway stations in Budapest. All three railway stations have very good transportation links into the city.
+
+- South: **Budapest Déli station** (Déli pályaudvar) ([Map](https://www.openstreetmap.org/node/748766808))
+- West: **Budapest Nyugati station** (Nyugati pályaudvar) ([Map](https://www.openstreetmap.org/node/3010560233))
+- East: **Budapest Keleti station** (Keleti pályaudvar) ([Map](https://www.openstreetmap.org/node/3141893115)) The international trains arrive here in the East Railway Station ([example](https://www.omio.hu/app/search-frontend/results/LAF3C08E459BC48A2A79A8E757B6A87E3/train?locale=en)).
 
 ##### Train journey from 
 
