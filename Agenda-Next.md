@@ -59,7 +59,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* FIXME: Please fill in
+* Do we want to set SecCollectionTimeout in crs-setup.conf even if only CRS plugins are using it? Alternatives: Drop it, leave it but comment it out. 
 
 ## Rules development, key project numbers
 
