@@ -60,7 +60,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 ## Project discussions and decisions
 
 * Do we want to set SecCollectionTimeout in crs-setup.conf even if only CRS plugins are using it? Alternatives: Drop it, leave it but comment it out.
-* We need to agree on a consistent way to reference multi-byte characters in regular expression patterns. Our current approach is not working as intended and causes false positives with non-Latin scripts (see #3284 for an example).
+* We need to agree on a consistent way to reference multi-byte characters in regular expression patterns (and we can enforce this via `rules-check.py`.) Our current approach is not working as intended and causes false positives with non-Latin scripts (see #3284 for an example).
   * E.g. if we want to match using the pattern `[abc’]` (that last character is Unicode character U+2019, "RIGHT SINGLE QUOTATION MARK"):
     * Approach 1: `SecRule ARGS "@rx (*UTF8)[abc\x{2019}]"`
       * Probably PCRE-specific? Coraza and other engines might hate it. Without the UTF8 'verb' it isn't possible to use `\x{2019}` (limited to max of `\x{ff}`).
