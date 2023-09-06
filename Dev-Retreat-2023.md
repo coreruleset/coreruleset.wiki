@@ -126,7 +126,7 @@ One thing we would like to avoid is people feeling it's obvious they contributed
 | 11.08 - Wed |      2 |                 2 |             2 |              2 |           |
 | 11.09 - Thu |      2 |                 2 |             2 |              2 |           |
 | 11.10 - Fri |      2 |                 2 |             2 |              2 |           |
-| 11.11 - Sat |      2 |                 2 |             2 |              2 |           |
+| 11.11 - Sat |      2 |                 2 |             2 |              2 | Andrew leaving after lunch |
 | 11.12 - Sun |      0 |                 2 |             0 |              0 |           |
 
 
