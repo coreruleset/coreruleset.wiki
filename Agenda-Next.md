@@ -66,7 +66,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
       * Probably PCRE-specific? Coraza and other engines might hate it. Without the UTF8 'verb' it isn't possible to use `\x{2019}` (limited to max of `\x{ff}`).
     * Approach 2: `SecRule ARGS "@rx [abc]|%u2019" ... t:none,t:utf8toUnicode...`
       * The portable option. We could agree to always use `t:utf8toUnicode` for any rules that need to match Unicode characters above `\xFF`.
-      * Coraza people: `t:utf8toUnicode` _should_ have been implemented, but verify that it has.
+      * Coraza people: `t:utf8toUnicode` _should_ have been implemented ([looks like it has been](https://coraza.io/docs/seclang/transformations/#utf8tounicode)), but verify that it has.
 
 ## Rules development, key project numbers
 
