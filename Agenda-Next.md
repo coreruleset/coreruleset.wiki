@@ -12,7 +12,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
-* [Bunkerweb](https://github.com/bunkerity/bunkerweb): Secure server with CRS integration and even a Coraza option
+* [Bunkerweb](https://github.com/bunkerity/bunkerweb): Open Source WAF with CRS integration, based on NGINX but Coraza option exists
 
 ### Inside development
 
