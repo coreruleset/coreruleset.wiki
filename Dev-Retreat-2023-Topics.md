@@ -18,3 +18,4 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
   * Finish writing the tests, including for any new rules added since last year! (Issue: #2953)
   * Website, branding?
 * **Project:** Quantitative approach to false positives by testing rules (transformations + operator (regex, parallel match, etc.)) against large bodies of examples of natural language, e.g. Wikipedia, Reddit, news articles (example corpora: https://wortschatz.uni-leipzig.de/en/download)
+* **Project:** Bringing the ModSecurity v3 + Nginx tests up to the same level as the ModSecurity v2 + Apache tests, so we can enable them for the automated GitHub testing.
