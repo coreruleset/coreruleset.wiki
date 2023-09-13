@@ -60,7 +60,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 ## Project discussions and decisions
 
 * **Handling SecCollectionTimeout.** Do we want to set SecCollectionTimeout in crs-setup.conf even if only CRS plugins are using it? Alternatives: Drop it, leave it but comment it out.
-* **Rule exclusion plugins using rule ranges.** It has become common knowledge / resurfaced that ModSecurity v3 cannot handle ruleRemoveById ctl actions that feature rule ranges (!!), e.g. `ctl:ruleRemoveById=930100-930110` does not work.How do we want to deal with this in rule exclusion plugins? _Can_ we even handle this in a graceful way? Or do we just say "sorry, you need to go and pester team ModSecurity to release v3.1 containing the fix"?
+* **Rule exclusion plugins using rule ranges.** It has become common knowledge / resurfaced that ModSecurity v3 cannot handle ruleRemoveById ctl actions that feature rule ranges (!!), e.g. `ctl:ruleRemoveById=930100-930110` does not work.
+  * How do we want to deal with this in rule exclusion plugins? _Can_ we even handle this in a graceful way? Or do we just say "sorry, you need to go and pester team ModSecurity to release v3.1 containing the fix"?
 * **Regex patterns containing multi-byte characters.** We need to agree on a consistent way to reference multi-byte characters in regular expression patterns (and we can enforce this via `rules-check.py`.) Our current approach is not working as intended and causes false positives with non-Latin scripts (see #3284 for an example).
   * E.g. if we want to match using the pattern `[abc’]` (that last character is Unicode character U+2019, "RIGHT SINGLE QUOTATION MARK"):
     * Approach 1: `SecRule ARGS "@rx (*UTF8)[abc\x{2019}]"`
