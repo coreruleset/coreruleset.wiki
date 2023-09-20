@@ -101,6 +101,7 @@ I (@airween) suggest that we should go to the Buda Castle for one, and a sightse
 | Ervin Hegedüs @airween        | dev    | Nov 5 - 12      | standard   |  tool maintenance and development; fix mod_security2 and libmodsecurity3 issues, mainly by CRS |
 | Matteo Pace @M4tteoP          | dev    | Nov 5 - 12      | standard (no cheese) | Contributions to go-ftw, joined dev-on-duty, worked on PHP functions generator, incresed CRS/tests compatibility with Coraza Engine  |
 | Jozef Sudolsky @azurit        | dev    | unsure          | Beer. Lots of beer. | Countless PRs, work on several plugins, dev-on-duty |
+| Christian Treutler, VMWare    | sponsor| Nov 5 - Nov 8   |            | does not apply (sponsor) |
 | Alessandro Monachesi          | guest  | unsure          |            | does not apply (hired PR person) |
 | José Carlos Chávez            | guest  | Nov 5 - 6       | Ginger beer and indian food | does not apply |
 | Juan Pablo Tosso              | guest  | Nov 5 - 10 (unsure) |        | does not apply |
