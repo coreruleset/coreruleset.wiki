@@ -15,7 +15,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * [Bunkerweb](https://github.com/bunkerity/bunkerweb): Open Source WAF with CRS integration, based on NGINX but Coraza option exists
 * Ingress-nginx maintainer Ricardo Katz stated they are looking to replace ModSec with Coraza and discussed some options (OWASP Slack, channel Coraza, Sep 18)
 * JC from Coraza did a [presentation](https://speakerdeck.com/jcchavezs/securing-modern-apps-with-zero-trust-and-next-gen-web-application-firewall) at the Linux Foundation Open Source summit
-* [Blog Post](https://coreruleset.org/20230921/crs-performance-framework-a-gsoc-2023-project/) covering the CRS performance framework (= CRS GSoC 2023 project) 
+* [Blog Post](https://coreruleset.org/20230921/crs-performance-framework-a-gsoc-2023-project/) covering the CRS performance framework (= CRS GSoC 2023 project)
+* [Very poor blog post](https://www.openappsec.io/post/how-to-switch-to-a-modsecurity-waf-alternative-before-it-is-eol-in-march-2024) calling for replacing ModSecurity / CRS with some next gen AI technology from Cisco under a seemingly open source brand.
 
 
 ### Inside development
