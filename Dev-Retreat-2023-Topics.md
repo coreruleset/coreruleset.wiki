@@ -21,3 +21,4 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * **Project:** Bringing the ModSecurity v3 + Nginx tests up to the same level as the ModSecurity v2 + Apache tests, so we can enable them for the automated GitHub testing.
 * **Project:** One parser to rule them all. Having one parser where we can join our efforts and can be used from multiple programming languages can be done.
 * **Workshop:** Walkthrough of all the GitHub Lang / GitHub Workflow / Actions we use on the CRS repo. Plus discussion of how can we document these for the knowledge/awareness of all CRS devs?
+* **Project:** Adding a Coraza container option to https://github.com/coreruleset/modsecurity-crs-docker
