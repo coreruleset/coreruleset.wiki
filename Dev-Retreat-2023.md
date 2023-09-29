@@ -132,13 +132,13 @@ One thing we would like to avoid is people feeling it's obvious they contributed
 | 11.12 - Sun |      0 |                 2 |             0 |              0 |           |
 
 
-**FINAL**
-
 ### Special diets
 
 *Collect from participation list above before the start of the event.*
 
-There is a plan to eat dinner outside at least two times during the week. Days not yet fixed.
+* There is a plan to eat dinner outside at least two times during the week.
+* Ginger beer on Sunday 5
+
 
 ### Room plan
 
