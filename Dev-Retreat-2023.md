@@ -89,7 +89,7 @@ I (@airween) suggest that we should go to the Buda Castle for one, and a sightse
 | Name                          | Role   | Length of Stay  | Diet       | Self-declaration of contribution to project since last dev retreat | 
 |-------------------------------|--------|-----------------|------------|--------------------------------------------------------------------|
 | Felipe Zipitria @fzipi        | dev    | Nov 5 - 12      | standard   | Tool maintenance and development, sandbox, containers maintainer, rules overhaul, regex-assembly updates, website, docs. |
-| Walter Hop @lifeforms         | dev    | unsure          |            | Participated in decision making & maintaining the website/docs builder box |
+| Walter Hop @lifeforms         | dev    | not attending   |            | Participated in decision making & maintaining the website/docs builder box |
 | Christian Folini @dune73      | dev    | Nov 5 - 12      | standard   | Overhaul of scanner rules, new issue templates, several blog posts, etc. |
 | Paul Beckett @53cur3M3        | dev    | rather not      |            |  |
 | Andrea Menin @theMiddle       | dev    | Nov 5 - 12      | vegan      | fixed some rules and added a couple of new ones, spell script, sandbox, updated wordpress plugin, help with private security issues from users |
@@ -101,11 +101,12 @@ I (@airween) suggest that we should go to the Buda Castle for one, and a sightse
 | Ervin Hegedüs @airween        | dev    | Nov 5 - 12      | standard   |  tool maintenance and development; fix mod_security2 and libmodsecurity3 issues, mainly by CRS |
 | Matteo Pace @M4tteoP          | dev    | Nov 5 - 12      | standard (no cheese) | Contributions to go-ftw, joined dev-on-duty, worked on PHP functions generator, incresed CRS/tests compatibility with Coraza Engine  |
 | Jozef Sudolský @azurit        | dev    | Nov 5 - 6       | Beer. Lots of beer. | Countless PRs, work on several plugins, dev-on-duty |
-| Christian Treutler, VMWare    | sponsor| Nov 5 - Nov 8   |            | does not apply (sponsor) |
+| Jitendra Patros               | guest  | not attending   |            |  |
+| Christian Treutler, VMWare    | sponsor| Nov 5 - 8       |            | does not apply (sponsor) |
 | Alessandro Monachesi          | guest  | unsure          |            | does not apply (hired PR person) |
 | José Carlos Chávez            | guest  | Nov 5 - 6       | Ginger beer and indian food | does not apply |
 | Juan Pablo Tosso              | guest  | Nov 5 - 10 (unsure) |        | does not apply |
-| Dexter Chang @dextermallo     | guest  | TBD             |            | does not apply (GSoC student) |
+| Dexter Chang @dextermallo     | guest  | not attending   |            | does not apply (GSoC student) |
 
 ### Minimal contribution to qualify for participation as developer
 
