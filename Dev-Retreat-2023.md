@@ -145,5 +145,5 @@ One thing we would like to avoid is people feeling it's obvious they contributed
 | *Room Number*  | *People*              | *Remarks* |
 |----------------|-----------------------|-----------|
 
-* to be updated *
+*to be updated*
 
