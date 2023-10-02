@@ -31,7 +31,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Security
 
-* FIXME: Please fill in
+* 2 new minor security reports, one about old ftw, one about DMARC von coreruleset.org
 
 #### Plugins
 
@@ -43,15 +43,16 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Project Administration and Sponsor relationships
 
-* @xhoenix has been promoted CRS dev
+* Jitendra Patros / @xhoenix has been promoted CRS dev
+* A GOLD sponsor we expected to retain in 2023 is pulling out, at least for 2023 
 
 #### Tools
 
-* FIXME: Please fill in
+* crs-toolchain 1.4.0 has been released
 
 #### Testing incl. Seaweed and many future plans
 
-* FIXME: Please fill in
+* GSoC project providing a performance testing framework has been completed (see above)
 
 #### Containers
 
@@ -59,7 +60,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Status Page
 
-* FIXME: Please fill in
+* On hold until CRS v4 is out
 
 
 ## Project discussions and decisions
