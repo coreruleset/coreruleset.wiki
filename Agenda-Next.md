@@ -48,7 +48,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Tools
 
-* crs-toolchain 1.4.0 has been released
+* crs-toolchain 1.4.0 has been released with new features
 
 #### Testing incl. Seaweed and many future plans
 
