@@ -43,7 +43,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Project Administration and Sponsor relationships
 
-* FIXME: Please fill in
+* @xhoenix has been promoted CRS dev
 
 #### Tools
 
