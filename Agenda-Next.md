@@ -39,7 +39,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* FIXME: Please fill in
+* All quiet on the documentation front this month.
 
 #### Project Administration and Sponsor relationships
 
