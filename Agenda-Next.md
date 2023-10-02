@@ -39,7 +39,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* All quiet on the documentation front this month.
+* Found a mistake and some omissions regarding when rule ranges can be used in rule exclusions, and the support in ModSecurity v2 vs v3. This will be corrected shortly.
 
 #### Project Administration and Sponsor relationships
 
