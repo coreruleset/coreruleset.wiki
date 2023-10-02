@@ -56,7 +56,13 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Containers
 
-* FIXME: Please fill in
+* 3 new configurable env variables for Apache container:
+
+```
+SERVER_TOKENS: This directive was already set in apache/Dockerfile, but not configurable. It was always set to Prod. Default now is Full so that SERVER_SIGNATURE works.
+SERVER_SIGNATURE: This new directive is configurable and allows to set server info in documents.
+MODSEC_SERVER_SIGNATURE: When SERVER_TOKENS is set to full, the server response header can be changed. 
+```
 
 #### CRS Status Page
 
@@ -81,14 +87,41 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### PRs that have been merged since the last meeting
 
-* #FIXME
+* #3322
+* #3316
+* #3320
+* #3319
+* #3317
+* #3315
+* #3314
+* #3313
+* #3308
+* #3276
+* #3309
+* #3298
+* #3303
+* #3307
+* #3305
+* #3300
+* #3301
+* #3282
+* #3293
+* #3296
+* #3295
+* #3273
+* #3290
 
-We merged FIXME PRs since the last monthly project chat.
+We merged 23 PRs since the last monthly project chat.
 
-### Open issues and PRs
+## Open PRs
 
-* As of Monday, we have FIXME open issues.
-* As of Monday, we have FIXME open pull requests.
+### Open PRs marked *DRAFT* or *work in progress* or *needs action*
+
+* #3318
+* #3201
+* #3302
+* #3292
+* #2637
 
 # Separate 2nd Meeting (Monday, 2023-10-16)
 
