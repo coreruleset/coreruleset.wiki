@@ -23,7 +23,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Rules
 
-* :chart_with_downwards_trend: The performance boost "skip" rule in REQUEST-941-APPLICATION-ATTACK-XSS.conf was discovered to be broken in ModSecurity v3 (as v3 cannot exclude a rule range in a ctl action!). This has been observed to have a **big** performance impact. #3302 will resolve this.
+* :chart_with_downwards_trend: The performance boost "skip" rule in REQUEST-941-APPLICATION-ATTACK-XSS.conf was discovered to be broken in ModSecurity v3 (as v3 cannot exclude a rule range in a `ctl:ruleRemoveTargetById` action!). This has been observed to have a **big** performance impact. #3302 will resolve this.
 
 #### CRS Sandbox
 
