@@ -1,6 +1,5 @@
 | **Dev**                        | **Issues and PRs assigned** |
 | ------------------------------ | ------------- |
-| azurit                         | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Aazurit) |
 | Andrea Menin / theMiddleBlue   | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3AtheMiddleBlue) |
 | Andrew Howe / RedXanadu        | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3ARedXanadu) |
 | Chaim Sanders / csanders-git   | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Acsanders-git) |
@@ -10,9 +9,11 @@
 | Federico Schwindt / fgsch      | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Afgsch) |
 | Felipe Zipitria / fzipi        | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Afzipi) |
 | Franziska Bühler / franbuehler | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Afranbuehler) |
+| Jitendra Patro / Xhoenix       | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3AXhoenix) |
+| Jozef Sudolsky / azurit        | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Aazurit) |
 | Karel Knibbe / karelorigin     | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Akarelorigin) |
 | Manuel Spartan / spartantri    | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Aspartantri) |
-| Matteo Pace / M4tteoP         | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3AM4tteoP) 
+| Matteo Pace / M4tteoP          | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3AM4tteoP) 
 | Max Leske / theseion           | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Atheseion) |
 | Paul Beckett / 53cur3M3        | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3A53cur3M3) |
 | Simon Studer / studersi        | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Astudersi) |
