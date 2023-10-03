@@ -14,6 +14,7 @@ Welcome to the coreruleset wiki!
 * [[Onboarding of Developers]]
 * [[CRS Bug Bounty]]
 * [[Technical Decisions and Best Practices]]
+* temporary [[CRSv4Changelog]
 
 
 ## Other stuff
