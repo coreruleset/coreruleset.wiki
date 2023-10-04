@@ -1,6 +1,26 @@
 **This is a working document to get the [CRS v4 Changelog](https://github.com/coreruleset/coreruleset/blob/v4.0/dev/CHANGES.md) into shape**
 
-We're at the first stage: Doing a few model transfers from `git log` to Changelog.
+We're currently trying out the procedure. So this is still a testrun.
+
+### Procedure
+
+* Pick a PR below in the _Pull request list_ below
+* Open the commits in a separate tab
+* Look through PR and commits
+* Update separate Changelog document in the wiki ([here](...))
+* Tick checkbox of PR in the _Pull request list_ below
+* Repeat for next PR
+
+### Changelog entry rules
+* Only enter stuff for rules that still exist. (A lot of updates were later removed during the rule overhaul, regex-assembly removal etc.)
+* Always name an author: If we know the real world name (especially CRS devs) we use real world name, otherwise github name
+* Prefix with `fix:`, `feat:`, `tests:`, `update:`. **Not sure about this, feedback welcome**
+* Always list the PR number
+* Always name the rule IDs affected **Not sure about this, feedback welcome**
+  
+
+
+### Pull request list
 
 | *Status*               | *PR*  | *Tree*                      | *Commits* |
 |------------------------|-------|-----------------------------|-----------|
