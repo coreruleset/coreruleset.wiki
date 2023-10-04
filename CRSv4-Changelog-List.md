@@ -9,7 +9,7 @@ We're currently trying out the procedure. So this is still a testrun.
 * Pick a PR below in the _Pull request list_ below
 * Open the commits in a separate tab
 * Look commits, also look through conversation of PR if necessary
-* Update separate Changelog document in the wiki [here](CRSv4 Changelog) (see below for policy) 
+* Update separate Changelog document in the wiki [here](https://github.com/coreruleset/coreruleset/wiki/CRSv4-Changelog) (see below for policy) 
 * Tick checkbox of PR in the _Pull request list_ below
 * Repeat for next PR
 
