@@ -1,5 +1,7 @@
 This is a temporary master CHANGES.md for CRS v4. This is currently in the wiki for easier edits.
 
+See [CRSv4-Changelog-List](https://github.com/coreruleset/coreruleset/wiki/CRSv4-Changelog-List) for the list of PRs we need to transfer into the file below.
+
 ```
 
 # OWASP ModSecurity Core Rule Set (CRS) CHANGES
