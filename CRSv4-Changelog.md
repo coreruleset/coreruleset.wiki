@@ -9,6 +9,8 @@ This is a temporary master CHANGES.md for CRS v4. This is currently in the wiki 
   or the CRS Google Group at
 * https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project
 
+## Version 4.0.0-rc2 - 2023-10-??
+
 ## Version 4.0.0 - 2022-06-??
 
 Important changes:
