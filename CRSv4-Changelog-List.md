@@ -26,7 +26,7 @@ We're currently trying out the procedure. So this is still a testrun.
 
 
 ### Pull request list
-| *Status*               | *PR*  | *Commits                    | *Tree* |
+| *Status*               | *PR*  | *Commits*                   | *Tree* |
 |------------------------|-------|-----------------------------|--------|
 | <ul><li>[ ] </li></ul> | [#2952](https://github.com/coreruleset/coreruleset/pull/2952) | [commits](https://github.com/coreruleset/coreruleset/pull/2952/commits) | coreruleset/status_page_test_920100 |
 | <ul><li>[ ] </li></ul> | [#3274](https://github.com/coreruleset/coreruleset/pull/3274) | [commits](https://github.com/coreruleset/coreruleset/pull/3274/commits) | franbuehler/fix-fp-932236 |
