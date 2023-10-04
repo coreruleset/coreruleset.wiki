@@ -42,7 +42,7 @@ We're currently trying out the procedure. So this is still a testrun.
 | <ul><li>[ ] </li></ul> | [#2958](https://github.com/coreruleset/coreruleset/pull/2958) | [commits](https://github.com/coreruleset/coreruleset/pull/2958/commits) | karelorigin/add-dev |  |
 | <ul><li>[ ] </li></ul> | [#3135](https://github.com/coreruleset/coreruleset/pull/3135) | [commits](https://github.com/coreruleset/coreruleset/pull/3135/commits) | dune73/ask-for-curl-call-in-issues |  |
 | <ul><li>[ ] </li></ul> | [#3102](https://github.com/coreruleset/coreruleset/pull/3102) | [commits](https://github.com/coreruleset/coreruleset/pull/3102/commits) | franbuehler/bypass-list-pl2-headers |  |
-| <ul><li>[ ] </li></ul> | [#3089](https://github.com/coreruleset/coreruleset/pull/3089) | [commits](https://github.com/coreruleset/coreruleset/pull/3089/commits) | dune73/remove-test-920340-2 |  |
+| <ul><li>[x] </li></ul> | [#3089](https://github.com/coreruleset/coreruleset/pull/3089) | [commits](https://github.com/coreruleset/coreruleset/pull/3089/commits) | dune73/remove-test-920340-2 |  |
 
 
 This list was generated as follows (above is a random sample, below is the full list generator):
