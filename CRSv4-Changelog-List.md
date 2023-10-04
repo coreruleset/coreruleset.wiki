@@ -19,7 +19,7 @@
   * `Improved compatibility`
   * `Fixes and improvements`
 * Always name an author: If we know the real world name (especially CRS devs) we use real world name, otherwise github name
-* Prefix with `fix:`, `feat:`, `tests:`, `update:`
+* Prefix with `fix:`, `feat:`, `tests:`, `update:`, `docs`
 * Fixes and feature changes can also contain tests. No need to list them in that situation.
 * Always list the PR number at the end (e.g. end the line with `[#2165]`)
 * Always name the rule IDs affected
@@ -56,7 +56,7 @@
 | <ul><li>[ ] </li></ul> | [#3170](https://github.com/coreruleset/coreruleset/pull/3170) | [commits](https://github.com/coreruleset/coreruleset/pull/3170/commits) | franbuehler/replace-932115-with-932380 |  |
 | <ul><li>[ ] </li></ul> | [#3232](https://github.com/coreruleset/coreruleset/pull/3232) | [commits](https://github.com/coreruleset/coreruleset/pull/3232/commits) | dextermallo/v4.0/dev |  |
 | <ul><li>[ ] </li></ul> | [#3242](https://github.com/coreruleset/coreruleset/pull/3242) | [commits](https://github.com/coreruleset/coreruleset/pull/3242/commits) | theseion/replace-spell |  |
-| <ul><li>[ ] </li></ul> | [#3241](https://github.com/coreruleset/coreruleset/pull/3241) | [commits](https://github.com/coreruleset/coreruleset/pull/3241/commits) | dune73/remove-913110-new |  |
+| <ul><li>[x] </li></ul> | [#3241](https://github.com/coreruleset/coreruleset/pull/3241) | [commits](https://github.com/coreruleset/coreruleset/pull/3241/commits) | dune73/remove-913110-new |  |
 | <ul><li>[ ] </li></ul> | [#3235](https://github.com/coreruleset/coreruleset/pull/3235) | [commits](https://github.com/coreruleset/coreruleset/pull/3235/commits) | coreruleset/remove-913120 |  |
 | <ul><li>[ ] </li></ul> | [#3219](https://github.com/coreruleset/coreruleset/pull/3219) | [commits](https://github.com/coreruleset/coreruleset/pull/3219/commits) | Xhoenix/v4.0/dev |  |
 | <ul><li>[ ] </li></ul> | [#3238](https://github.com/coreruleset/coreruleset/pull/3238) | [commits](https://github.com/coreruleset/coreruleset/pull/3238/commits) | theseion/improve-spell |  |
@@ -85,7 +85,7 @@
 | <ul><li>[ ] </li></ul> | [#3169](https://github.com/coreruleset/coreruleset/pull/3169) | [commits](https://github.com/coreruleset/coreruleset/pull/3169/commits) | azurit/v4.0/dev |  |
 | <ul><li>[ ] </li></ul> | [#3166](https://github.com/coreruleset/coreruleset/pull/3166) | [commits](https://github.com/coreruleset/coreruleset/pull/3166/commits) | theseion/fix-failing-tests |  |
 | <ul><li>[ ] </li></ul> | [#3157](https://github.com/coreruleset/coreruleset/pull/3157) | [commits](https://github.com/coreruleset/coreruleset/pull/3157/commits) | airween/v4.0/rules-check |  |
-| <ul><li>[ ] </li></ul> | [#3135](https://github.com/coreruleset/coreruleset/pull/3135) | [commits](https://github.com/coreruleset/coreruleset/pull/3135/commits) | dune73/ask-for-curl-call-in-issues |  |
+| <ul><li>[x] </li></ul> | [#3135](https://github.com/coreruleset/coreruleset/pull/3135) | [commits](https://github.com/coreruleset/coreruleset/pull/3135/commits) | dune73/ask-for-curl-call-in-issues | This is about issue templates. Not adding to changelog |
 | <ul><li>[ ] </li></ul> | [#3155](https://github.com/coreruleset/coreruleset/pull/3155) | [commits](https://github.com/coreruleset/coreruleset/pull/3155/commits) | GenialHacker/v4.0/dev |  |
 | <ul><li>[ ] </li></ul> | [#3142](https://github.com/coreruleset/coreruleset/pull/3142) | [commits](https://github.com/coreruleset/coreruleset/pull/3142/commits) | theseion/update-docs |  |
 | <ul><li>[ ] </li></ul> | [#3132](https://github.com/coreruleset/coreruleset/pull/3132) | [commits](https://github.com/coreruleset/coreruleset/pull/3132/commits) | franbuehler/rce-in-headers |  |
