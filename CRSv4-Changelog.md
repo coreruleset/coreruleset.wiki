@@ -14,7 +14,7 @@ This is a temporary master CHANGES.md for CRS v4. This is currently in the wiki 
 ## Version 4.0.0 - 2022-06-??
 
 Important changes:
- * CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING
+ * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Introduce plugin architecture for extending CRS and minimizing attack surface. Application exclusions and less-used functionality have been migrated to plugins. See the plugin repository at https://github.com/coreruleset/plugin-registry (Christian Folini, Max Leske, Jozef Sudolský, Andrew Howe) [#2038, #2448, #2404]
  * Implement early blocking (Christian Folini) [#1955]
  * Refactor and rename anomaly scoring variables and paranoia level definition (Simon Studer) [#2417]
@@ -24,7 +24,7 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
- * CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING
+ * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Detect Log4j / Log4Shell (Christian Folini, Max Leske, Andrew Howe) [#2349]
  * Detect Spring4Shell (Christian Folini, Andrea Menin) [#2464]
  * Detect JavaScript prototype pollution (Walter Hop) [#2411]
@@ -74,13 +74,13 @@ New functionality and detections:
  * Add utility to change version numbers (Ervin Hegedus) [#2085]
 
 Improved compatibility:
- * CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING
+ * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Update backslashes to \x5c representation for better compatibility with known WAF engines (Andrew Howe, Max Leske) [#2335, #2345, #2375, #2376, #2399, #2400, #2402, #2410, #2420, #2441, #2442, #2454, #2426]
  * Don't cook hex escapes (Max Leske) [#2215]
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
- * CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING
+ * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
  * Fix bypass in rule 933210 (Andrea Menin) [#2214]
  * Fix bypass in rule 942190 (Andrea Menin) [#1910]
