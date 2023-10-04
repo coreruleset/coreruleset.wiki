@@ -1,11 +1,8 @@
 **This is a working document to get the [CRS v4 Changelog](https://github.com/coreruleset/coreruleset/blob/v4.0/dev/CHANGES.md) into shape**
 
-We're currently trying out the procedure. So this is still a testrun.
+**Testrun is over. We're active now.**
 
 ### Procedure
-
-**For the testrun do not actually update the Changelog document. Just try to come up with a record that follows the policy below. If you think that works, then cool, if you think it doesn't then speak up on Slack. Also: Keep checkboxes unchecked.**
-
 * Pick a PR below in the _Pull request list_ below
 * Open the commits in a separate tab
 * Look commits, also look through conversation of PR if necessary
@@ -22,7 +19,8 @@ We're currently trying out the procedure. So this is still a testrun.
   * `Improved compatibility`
   * `Fixes and improvements`
 * Always name an author: If we know the real world name (especially CRS devs) we use real world name, otherwise github name
-* Prefix with `fix:`, `feat:`, `tests:`, `update:`. **Not sure about this, feedback welcome**
+* Prefix with `fix:`, `feat:`, `tests:`, `update:`
+* Fixes and feature changes can also contain tests. No need to list them in that situation.
 * Always list the PR number at the end (e.g. end the line with `[#2165]`)
 * Always name the rule IDs affected
 * If unsure, do not checkbox PR, but add a remark to remark column on _Pull request list_ below and add **FIXME** to remark as long as the question is open
