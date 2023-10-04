@@ -325,7 +325,7 @@ $ echo "| *Status*               | *PR*  | *Commits*                      | *Tre
 ### Count checked boxes above
 
 ```
-$ echo " Changelog status"; echo "------------------"; echo -n "  Checked PRs: "; curl https://github.com/coreruleset/coreruleset/wiki/CRSv4-Changelog-List/ -s | grep contains-task-list | grep checked | wc -l; echo -n "Unchecked PRs: "; curl https://github.com/coreruleset/coreruleset/wiki/CRSv4-Changelog-List/ -s | grep contains-task-list | grep -v checked | wc -l
+$ echo "```"; echo " Changelog status"; echo "------------------"; echo -n "  Checked PRs: "; curl https://github.com/coreruleset/coreruleset/wiki/CRSv4-Changelog-List/ -s | grep contains-task-list | grep checked | wc -l; echo -n "Unchecked PRs: "; curl https://github.com/coreruleset/coreruleset/wiki/CRSv4-Changelog-List/ -s | grep contains-task-list | grep -v checked | wc -l; echo "```"
  Changelog status
 ------------------
   Checked PRs: 8
