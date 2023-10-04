@@ -80,6 +80,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * tests: Rearranged tests for rule 920340 (Christian Folini) [#3089]
  * docs: Explained to leave audit log settings alone in CONTRIBUTING.md (Christian Folini) [#3090]
  * fix: Remove check for security scanner http headers rule 913110 (Christian Folini) [#3241]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
