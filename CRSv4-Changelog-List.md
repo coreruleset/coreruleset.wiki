@@ -37,7 +37,7 @@ We're currently trying out the procedure. So this is still a testrun.
 | <ul><li>[ ] </li></ul> | [#3089](https://github.com/coreruleset/coreruleset/pull/3089) | [commits](https://github.com/coreruleset/coreruleset/pull/3089/commits) | dune73/remove-test-920340-2 |
 
 
-This list was generated as follows (above is a sample, below is the full list generator):
+This list was generated as follows (above is a random sample, below is the full list generator):
 
 ```
 $ echo "| *Status*               | *PR*  | *Tree*                      | *Commits* |"; echo "|------------------------|-------|-----------------------------|-----------|"; git log | grep "Merge pull" | tr -d "#" | awk '{print "| <ul><li>[ ] </li></ul> | [#" $4 "](https://github.com/coreruleset/coreruleset/pull/" $4 ") | [commits](https://github.com/coreruleset/coreruleset/pull/" $4 "/commits) | " $6 " |"}'
