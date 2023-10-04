@@ -107,8 +107,8 @@
 | <ul><li>[ ] </li></ul> | [#3104](https://github.com/coreruleset/coreruleset/pull/3104) | [commits](https://github.com/coreruleset/coreruleset/pull/3104/commits) | franbuehler/bypass-list-pl2-headers-2 |  |
 | <ul><li>[ ] </li></ul> | [#3083](https://github.com/coreruleset/coreruleset/pull/3083) | [commits](https://github.com/coreruleset/coreruleset/pull/3083/commits) | coreruleset/status_page_test_921120 |  |
 | <ul><li>[ ] </li></ul> | [#3093](https://github.com/coreruleset/coreruleset/pull/3093) | [commits](https://github.com/coreruleset/coreruleset/pull/3093/commits) | fzipi/fix-annoying-comment-upload-artifact |  |
-| <ul><li>[ ] </li></ul> | [#3090](https://github.com/coreruleset/coreruleset/pull/3090) | [commits](https://github.com/coreruleset/coreruleset/pull/3090/commits) | dune73/contributing.md-addendum-+E |  |
-| <ul><li>[ ] </li></ul> | [#3089](https://github.com/coreruleset/coreruleset/pull/3089) | [commits](https://github.com/coreruleset/coreruleset/pull/3089/commits) | dune73/remove-test-920340-2 |  |
+| <ul><li>[x] </li></ul> | [#3090](https://github.com/coreruleset/coreruleset/pull/3090) | [commits](https://github.com/coreruleset/coreruleset/pull/3090/commits) | dune73/contributing.md-addendum-+E |  |
+| <ul><li>[x] </li></ul> | [#3089](https://github.com/coreruleset/coreruleset/pull/3089) | [commits](https://github.com/coreruleset/coreruleset/pull/3089/commits) | dune73/remove-test-920340-2 |  |
 | <ul><li>[ ] </li></ul> | [#2954](https://github.com/coreruleset/coreruleset/pull/2954) | [commits](https://github.com/coreruleset/coreruleset/pull/2954/commits) | emphazer/942370-regex-assemble |  |
 | <ul><li>[ ] </li></ul> | [#3019](https://github.com/coreruleset/coreruleset/pull/3019) | [commits](https://github.com/coreruleset/coreruleset/pull/3019/commits) | franbuehler/fix-942320-data-types |  |
 | <ul><li>[ ] </li></ul> | [#3040](https://github.com/coreruleset/coreruleset/pull/3040) | [commits](https://github.com/coreruleset/coreruleset/pull/3040/commits) | franbuehler/fix-newline-overlay |  |
@@ -218,7 +218,7 @@
 | <ul><li>[ ] </li></ul> | [#2676](https://github.com/coreruleset/coreruleset/pull/2676) | [commits](https://github.com/coreruleset/coreruleset/pull/2676/commits) | fzipi/update-932100-data-list |  |
 | <ul><li>[ ] </li></ul> | [#2789](https://github.com/coreruleset/coreruleset/pull/2789) | [commits](https://github.com/coreruleset/coreruleset/pull/2789/commits) | fzipi/remove-user-agentt |  |
 | <ul><li>[ ] </li></ul> | [#2781](https://github.com/coreruleset/coreruleset/pull/2781) | [commits](https://github.com/coreruleset/coreruleset/pull/2781/commits) | fzipi/fix-2779 |  |
-| <ul><li>[ ] </li></ul> | [#2786](https://github.com/coreruleset/coreruleset/pull/2786) | [commits](https://github.com/coreruleset/coreruleset/pull/2786/commits) | dune73/update-sponsors |  |
+| <ul><li>[x] </li></ul> | [#2786](https://github.com/coreruleset/coreruleset/pull/2786) | [commits](https://github.com/coreruleset/coreruleset/pull/2786/commits) | dune73/update-sponsors | Not adding to Changelog since this is about sponsors and has to be update for release anyways  |
 | <ul><li>[ ] </li></ul> | [#2785](https://github.com/coreruleset/coreruleset/pull/2785) | [commits](https://github.com/coreruleset/coreruleset/pull/2785/commits) | dune73/update-contributors |  |
 | <ul><li>[ ] </li></ul> | [#2784](https://github.com/coreruleset/coreruleset/pull/2784) | [commits](https://github.com/coreruleset/coreruleset/pull/2784/commits) | airween/v4.0/ctheadercheck |  |
 | <ul><li>[ ] </li></ul> | [#2782](https://github.com/coreruleset/coreruleset/pull/2782) | [commits](https://github.com/coreruleset/coreruleset/pull/2782/commits) | lifeforms/content-encoding-conf |  |
