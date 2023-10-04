@@ -321,3 +321,14 @@ This list was generated as follows (above is a random sample, below is the full 
 ```
 $ echo "| *Status*               | *PR*  | *Commits*                      | *Tree* |"; echo "|------------------------|-------|-----------------------------|-----------|"; git log | grep "Merge pull" | tr -d "#" | awk '{print "| <ul><li>[ ] </li></ul> | [#" $4 "](https://github.com/coreruleset/coreruleset/pull/" $4 ") | [commits](https://github.com/coreruleset/coreruleset/pull/" $4 "/commits) | " $6 " |  |"}'
 ```
+
+### Count checked boxes above
+
+```
+$ echo " Changelog status"; echo "------------------"; echo -n "  Checked PRs: "; curl https://github.com/coreruleset/coreruleset/wiki/CRSv4-Changelog-List/ -s | grep contains-task-list | grep checked | wc -l; echo -n "Unchecked PRs: "; curl https://github.com/coreruleset/coreruleset/wiki/CRSv4-Changelog-List/ -s | grep contains-task-list | grep -v checked | wc -l
+ Changelog status
+------------------
+  Checked PRs: 8
+Unchecked PRs: 273
+
+```
