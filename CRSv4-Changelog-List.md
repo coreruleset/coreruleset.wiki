@@ -16,10 +16,12 @@ We're currently trying out the procedure. So this is still a testrun.
 ### Changelog entry policy
 
 * Only enter stuff for rules that still exist. (A lot of updates were later removed during the rule overhaul, regex-assembly removal etc.)
+* Make sure you hit the right section (`Important changes`, `New functionality and detections`, `Improved compatibility`, `Fixes and improvements:`)
 * Always name an author: If we know the real world name (especially CRS devs) we use real world name, otherwise github name
 * Prefix with `fix:`, `feat:`, `tests:`, `update:`. **Not sure about this, feedback welcome**
 * Always list the PR number
-* Always name the rule IDs affected **Not sure about this, feedback welcome**
+* Always name the rule IDs affected, if tests, then do `<ruleid>-tests` **Not sure about this, feedback welcome**
+* Let's not consolidate the existing entries / reconcile them with new ones. This should be easier once we have everything in there, marked with rule ids and PR (this will allow to group things and consolidate quickly)
   
 
 
