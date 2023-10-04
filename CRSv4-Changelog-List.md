@@ -26,8 +26,8 @@ We're currently trying out the procedure. So this is still a testrun.
 
 
 ### Pull request list
-| *Status*               | *PR*  | *Tree*                      | *Commits* |
-|------------------------|-------|-----------------------------|-----------|
+| *Status*               | *PR*  | *Commits                    | *Tree* |
+|------------------------|-------|-----------------------------|--------|
 | <ul><li>[ ] </li></ul> | [#2952](https://github.com/coreruleset/coreruleset/pull/2952) | [commits](https://github.com/coreruleset/coreruleset/pull/2952/commits) | coreruleset/status_page_test_920100 |
 | <ul><li>[ ] </li></ul> | [#3274](https://github.com/coreruleset/coreruleset/pull/3274) | [commits](https://github.com/coreruleset/coreruleset/pull/3274/commits) | franbuehler/fix-fp-932236 |
 | <ul><li>[ ] </li></ul> | [#3126](https://github.com/coreruleset/coreruleset/pull/3126) | [commits](https://github.com/coreruleset/coreruleset/pull/3126/commits) | theseion/consolidate-unix-evasion-prefix |
@@ -42,5 +42,5 @@ We're currently trying out the procedure. So this is still a testrun.
 This list was generated as follows (above is a random sample, below is the full list generator):
 
 ```
-$ echo "| *Status*               | *PR*  | *Tree*                      | *Commits* |"; echo "|------------------------|-------|-----------------------------|-----------|"; git log | grep "Merge pull" | tr -d "#" | awk '{print "| <ul><li>[ ] </li></ul> | [#" $4 "](https://github.com/coreruleset/coreruleset/pull/" $4 ") | [commits](https://github.com/coreruleset/coreruleset/pull/" $4 "/commits) | " $6 " |"}'
+$ echo "| *Status*               | *PR*  | *Commits*                      | *Tree* |"; echo "|------------------------|-------|-----------------------------|-----------|"; git log | grep "Merge pull" | tr -d "#" | awk '{print "| <ul><li>[ ] </li></ul> | [#" $4 "](https://github.com/coreruleset/coreruleset/pull/" $4 ") | [commits](https://github.com/coreruleset/coreruleset/pull/" $4 "/commits) | " $6 " |"}'
 ```
