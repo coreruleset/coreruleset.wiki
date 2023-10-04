@@ -23,7 +23,7 @@ We're currently trying out the procedure. So this is still a testrun.
   * `Fixes and improvements`
 * Always name an author: If we know the real world name (especially CRS devs) we use real world name, otherwise github name
 * Prefix with `fix:`, `feat:`, `tests:`, `update:`. **Not sure about this, feedback welcome**
-* Always list the PR number
+* Always list the PR number at the end (e.g. end the line with `[#2165]`)
 * Always name the rule IDs affected, if tests, then do `<ruleid>-tests` **Not sure about this, feedback welcome**
 * Let's not consolidate the existing entries / reconcile them with new ones. This should be easier once we have everything in there, marked with rule ids and PR (this will allow to group things and consolidate quickly)
   
