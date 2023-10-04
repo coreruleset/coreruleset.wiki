@@ -21,22 +21,21 @@ We're currently trying out the procedure. So this is still a testrun.
 
 
 ### Pull request list
-
 | *Status*               | *PR*  | *Tree*                      | *Commits* |
 |------------------------|-------|-----------------------------|-----------|
-| <ul><li>[ ] </li></ul> | #2660 | fzipi/v4.0/dev-update-ssrf-lists | [commits](https://github.com/coreruleset/coreruleset/pull/2660/commits) |
-| <ul><li>[ ] </li></ul> | #2763 | airween/v4.0/ctheadercheck | [commits](https://github.com/coreruleset/coreruleset/pull/2763/commits) |
-| <ul><li>[ ] </li></ul> | #2989 | fzipi/fix-922110 | [commits](https://github.com/coreruleset/coreruleset/pull/2989/commits) |
-| <ul><li>[ ] </li></ul> | #2894 | lifeforms/xss-filenames | [commits](https://github.com/coreruleset/coreruleset/pull/2894/commits) |
-| <ul><li>[ ] </li></ul> | #2552 | wfinn/pidstat | [commits](https://github.com/coreruleset/coreruleset/pull/2552/commits) |
-| <ul><li>[ ] </li></ul> | #3034 | theMiddleBlue/remove-resp-body-part | [commits](https://github.com/coreruleset/coreruleset/pull/3034/commits) |
-| <ul><li>[ ] </li></ul> | #3043 | airween/v4.0/varscleanup | [commits](https://github.com/coreruleset/coreruleset/pull/3043/commits) |
-| <ul><li>[ ] </li></ul> | #2975 | franbuehler/status_page_test_941240 | [commits](https://github.com/coreruleset/coreruleset/pull/2975/commits) |
-| <ul><li>[ ] </li></ul> | #2803 | fzipi/test-pipeline | [commits](https://github.com/coreruleset/coreruleset/pull/2803/commits) |
-| <ul><li>[ ] </li></ul> | #2758 | coreruleset/add_archive_extensions_comment | [commits](https://github.com/coreruleset/coreruleset/pull/2758/commits) |
+| <ul><li>[ ] </li></ul> | [#2952](https://github.com/coreruleset/coreruleset/pull/2952) | [commits](https://github.com/coreruleset/coreruleset/pull/2952/commits) | coreruleset/status_page_test_920100 |
+| <ul><li>[ ] </li></ul> | [#3274](https://github.com/coreruleset/coreruleset/pull/3274) | [commits](https://github.com/coreruleset/coreruleset/pull/3274/commits) | franbuehler/fix-fp-932236 |
+| <ul><li>[ ] </li></ul> | [#3126](https://github.com/coreruleset/coreruleset/pull/3126) | [commits](https://github.com/coreruleset/coreruleset/pull/3126/commits) | theseion/consolidate-unix-evasion-prefix |
+| <ul><li>[ ] </li></ul> | [#3301](https://github.com/coreruleset/coreruleset/pull/3301) | [commits](https://github.com/coreruleset/coreruleset/pull/3301/commits) | coreruleset/contributing_guidelines_sync |
+| <ul><li>[ ] </li></ul> | [#2727](https://github.com/coreruleset/coreruleset/pull/2727) | [commits](https://github.com/coreruleset/coreruleset/pull/2727/commits) | coreruleset/add_url_file_931130 |
+| <ul><li>[ ] </li></ul> | [#2958](https://github.com/coreruleset/coreruleset/pull/2958) | [commits](https://github.com/coreruleset/coreruleset/pull/2958/commits) | karelorigin/add-dev |
+| <ul><li>[ ] </li></ul> | [#3135](https://github.com/coreruleset/coreruleset/pull/3135) | [commits](https://github.com/coreruleset/coreruleset/pull/3135/commits) | dune73/ask-for-curl-call-in-issues |
+| <ul><li>[ ] </li></ul> | [#3102](https://github.com/coreruleset/coreruleset/pull/3102) | [commits](https://github.com/coreruleset/coreruleset/pull/3102/commits) | franbuehler/bypass-list-pl2-headers |
+| <ul><li>[ ] </li></ul> | [#3089](https://github.com/coreruleset/coreruleset/pull/3089) | [commits](https://github.com/coreruleset/coreruleset/pull/3089/commits) | dune73/remove-test-920340-2 |
+
 
 This list was generated as follows (above is a sample, below is the full list generator):
 
 ```
-$ echo "| *Status*               | *PR*  | *Tree*                      | *Commits* |"; echo "|------------------------|-------|-----------------------------|-----------|"; git log | grep "Merge pull" | tr -d "#" | awk '{print "| <ul><li>[ ] </li></ul> | #"$4 " | " $6 " | [commits](https://github.com/coreruleset/coreruleset/pull/" $4 "/commits) |"}'
+$ echo "| *Status*               | *PR*  | *Tree*                      | *Commits* |"; echo "|------------------------|-------|-----------------------------|-----------|"; git log | grep "Merge pull" | tr -d "#" | awk '{print "| <ul><li>[ ] </li></ul> | [#" $4 "](https://github.com/coreruleset/coreruleset/pull/" $4 ") | [commits](https://github.com/coreruleset/coreruleset/pull/" $4 "/commits) | " $6 " |"}'
 ```
