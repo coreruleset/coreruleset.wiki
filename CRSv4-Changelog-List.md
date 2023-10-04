@@ -4,6 +4,8 @@ We're currently trying out the procedure. So this is still a testrun.
 
 ### Procedure
 
+**For the testrun do not actually update the Changelog document. Just try to come up with a record that follows the policy below. If you think that works, then cool, if you think it doesn't then speak up on Slack. Also: Keep checkboxes unchecked.**
+
 * Pick a PR below in the _Pull request list_ below
 * Open the commits in a separate tab
 * Look commits, also look through conversation of PR if necessary
