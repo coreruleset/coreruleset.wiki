@@ -6,12 +6,13 @@ We're currently trying out the procedure. So this is still a testrun.
 
 * Pick a PR below in the _Pull request list_ below
 * Open the commits in a separate tab
-* Look through PR and commits
-* Update separate Changelog document in the wiki ([here](...))
+* Look commits, also look through conversation of PR if necessary
+* Update separate Changelog document in the wiki [here](...) (see below for policy) 
 * Tick checkbox of PR in the _Pull request list_ below
 * Repeat for next PR
 
-### Changelog entry rules
+### Changelog entry policy
+
 * Only enter stuff for rules that still exist. (A lot of updates were later removed during the rule overhaul, regex-assembly removal etc.)
 * Always name an author: If we know the real world name (especially CRS devs) we use real world name, otherwise github name
 * Prefix with `fix:`, `feat:`, `tests:`, `update:`. **Not sure about this, feedback welcome**
