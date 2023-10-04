@@ -30,21 +30,21 @@ We're currently trying out the procedure. So this is still a testrun.
 
 
 ### Pull request list
-| *Status*               | *PR*  | *Commits*                   | *Tree* |
-|------------------------|-------|-----------------------------|--------|
-| <ul><li>[ ] </li></ul> | [#2952](https://github.com/coreruleset/coreruleset/pull/2952) | [commits](https://github.com/coreruleset/coreruleset/pull/2952/commits) | coreruleset/status_page_test_920100 |
-| <ul><li>[ ] </li></ul> | [#3274](https://github.com/coreruleset/coreruleset/pull/3274) | [commits](https://github.com/coreruleset/coreruleset/pull/3274/commits) | franbuehler/fix-fp-932236 |
-| <ul><li>[ ] </li></ul> | [#3126](https://github.com/coreruleset/coreruleset/pull/3126) | [commits](https://github.com/coreruleset/coreruleset/pull/3126/commits) | theseion/consolidate-unix-evasion-prefix |
-| <ul><li>[ ] </li></ul> | [#3301](https://github.com/coreruleset/coreruleset/pull/3301) | [commits](https://github.com/coreruleset/coreruleset/pull/3301/commits) | coreruleset/contributing_guidelines_sync |
-| <ul><li>[ ] </li></ul> | [#2727](https://github.com/coreruleset/coreruleset/pull/2727) | [commits](https://github.com/coreruleset/coreruleset/pull/2727/commits) | coreruleset/add_url_file_931130 |
-| <ul><li>[ ] </li></ul> | [#2958](https://github.com/coreruleset/coreruleset/pull/2958) | [commits](https://github.com/coreruleset/coreruleset/pull/2958/commits) | karelorigin/add-dev |
-| <ul><li>[ ] </li></ul> | [#3135](https://github.com/coreruleset/coreruleset/pull/3135) | [commits](https://github.com/coreruleset/coreruleset/pull/3135/commits) | dune73/ask-for-curl-call-in-issues |
-| <ul><li>[ ] </li></ul> | [#3102](https://github.com/coreruleset/coreruleset/pull/3102) | [commits](https://github.com/coreruleset/coreruleset/pull/3102/commits) | franbuehler/bypass-list-pl2-headers |
-| <ul><li>[ ] </li></ul> | [#3089](https://github.com/coreruleset/coreruleset/pull/3089) | [commits](https://github.com/coreruleset/coreruleset/pull/3089/commits) | dune73/remove-test-920340-2 |
+| *Status*               | *PR*  | *Commits*                   | *Tree* | *Remarks*   |
+|------------------------|-------|-----------------------------|--------|-------------|
+| <ul><li>[ ] </li></ul> | [#2952](https://github.com/coreruleset/coreruleset/pull/2952) | [commits](https://github.com/coreruleset/coreruleset/pull/2952/commits) | coreruleset/status_page_test_920100 |  |
+| <ul><li>[ ] </li></ul> | [#3274](https://github.com/coreruleset/coreruleset/pull/3274) | [commits](https://github.com/coreruleset/coreruleset/pull/3274/commits) | franbuehler/fix-fp-932236 |  |
+| <ul><li>[ ] </li></ul> | [#3126](https://github.com/coreruleset/coreruleset/pull/3126) | [commits](https://github.com/coreruleset/coreruleset/pull/3126/commits) | theseion/consolidate-unix-evasion-prefix |  |
+| <ul><li>[ ] </li></ul> | [#3301](https://github.com/coreruleset/coreruleset/pull/3301) | [commits](https://github.com/coreruleset/coreruleset/pull/3301/commits) | coreruleset/contributing_guidelines_sync |  |
+| <ul><li>[ ] </li></ul> | [#2727](https://github.com/coreruleset/coreruleset/pull/2727) | [commits](https://github.com/coreruleset/coreruleset/pull/2727/commits) | coreruleset/add_url_file_931130 |  |
+| <ul><li>[ ] </li></ul> | [#2958](https://github.com/coreruleset/coreruleset/pull/2958) | [commits](https://github.com/coreruleset/coreruleset/pull/2958/commits) | karelorigin/add-dev |  |
+| <ul><li>[ ] </li></ul> | [#3135](https://github.com/coreruleset/coreruleset/pull/3135) | [commits](https://github.com/coreruleset/coreruleset/pull/3135/commits) | dune73/ask-for-curl-call-in-issues |  |
+| <ul><li>[ ] </li></ul> | [#3102](https://github.com/coreruleset/coreruleset/pull/3102) | [commits](https://github.com/coreruleset/coreruleset/pull/3102/commits) | franbuehler/bypass-list-pl2-headers |  |
+| <ul><li>[ ] </li></ul> | [#3089](https://github.com/coreruleset/coreruleset/pull/3089) | [commits](https://github.com/coreruleset/coreruleset/pull/3089/commits) | dune73/remove-test-920340-2 |  |
 
 
 This list was generated as follows (above is a random sample, below is the full list generator):
 
 ```
-$ echo "| *Status*               | *PR*  | *Commits*                      | *Tree* |"; echo "|------------------------|-------|-----------------------------|-----------|"; git log | grep "Merge pull" | tr -d "#" | awk '{print "| <ul><li>[ ] </li></ul> | [#" $4 "](https://github.com/coreruleset/coreruleset/pull/" $4 ") | [commits](https://github.com/coreruleset/coreruleset/pull/" $4 "/commits) | " $6 " |"}'
+$ echo "| *Status*               | *PR*  | *Commits*                      | *Tree* |"; echo "|------------------------|-------|-----------------------------|-----------|"; git log | grep "Merge pull" | tr -d "#" | awk '{print "| <ul><li>[ ] </li></ul> | [#" $4 "](https://github.com/coreruleset/coreruleset/pull/" $4 ") | [commits](https://github.com/coreruleset/coreruleset/pull/" $4 "/commits) | " $6 " |  |"}'
 ```
