@@ -13,6 +13,9 @@ See [CRSv4-Changelog-List](https://github.com/coreruleset/coreruleset/wiki/CRSv4
 
 ## Version 4.0.0-rc2 - 2023-10-??
 
+New functionality and detections:
+ * Add rule 942560 for MySQL Scienctific Notation Payloads (Jitendra Patro) [#3316]
+
 ## Version 4.0.0 - 2022-06-??
 
 Important changes:
