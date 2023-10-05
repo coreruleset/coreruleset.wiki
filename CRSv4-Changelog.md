@@ -11,10 +11,6 @@ See [CRSv4-Changelog-List](https://github.com/coreruleset/coreruleset/wiki/CRSv4
   or the CRS Google Group at
 * https://groups.google.com/a/owasp.org/g/modsecurity-core-rule-set-project
 
-## Version 4.0.0-rc2 - 2023-10-??
-
-New functionality and detections:
- * Add rule 942560 for MySQL Scienctific Notation Payloads (Jitendra Patro) [#3316]
 
 ## Version 4.0.0 - 2022-06-??
 
@@ -29,6 +25,7 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
+ * Add rule 942560 for MySQL Scienctific Notation Payloads (Jitendra Patro / Xhoenix) [#3316]
  * feat: New rules 921210 PL3, 921220 PL4 closing bypasses for HTTP Parameter Pollution (Christian Folini) [#2747]
  * feat: New rule 921230 PL3 forbidding range header (Christian Folini) [#2760]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
