@@ -18,7 +18,7 @@
   * `New functionality and detections`
   * `Improved compatibility`
   * `Fixes and improvements`
-* Always name an author: If we know the real world name (especially CRS devs) we use real world name, otherwise github name
+* Always name an author: If we know the real world name (especially CRS devs) we use real world name. For contributors real world name slash github account, If real world name is not known, then github account only (e.g. Jan Goara / terjanq)
 * Prefix with `fix:`, `feat:`, `tests:`, `update:`, `docs`
 * Fixes and feature changes can also contain tests. No need to list them in that situation.
 * Always list the PR number at the end (e.g. end the line with `[#2165]`)
