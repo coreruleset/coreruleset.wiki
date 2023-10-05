@@ -84,6 +84,9 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: Transferred CHANGES to CHANGES.md (Felipe Zipitría) [#2606]
+ * fix: Expanded coverage of 942340 PL2 (Jan Gora / terjanq) [#2559]
+ * fix: Expanded coverage of 942120 PL2 (Karel Knibbe) [#2556]
  * tests: Rearranged tests for rule 920340 (Christian Folini) [#3089]
  * docs: Explained to leave audit log settings alone in CONTRIBUTING.md (Christian Folini) [#3090]
  * fix: Remove check for security scanner http headers rule 913110 (Christian Folini) [#3241]
