@@ -22,7 +22,7 @@
 * Prefix with `fix:`, `feat:`, `tests:`, `update:`, `docs`
 * Fixes and feature changes can also contain tests. No need to list them in that situation.
 * Always list the PR number at the end (e.g. end the line with `[#2165]`)
-* Always name the rule IDs affected
+* Always name the rule IDs with its paranoia level (e.g. 942340 PL2`)
 * If unsure, do not checkbox PR, but add a remark to remark column on _Pull request list_ below and add **FIXME** to remark as long as the question is open
 * If deciding a PR will not appear in the Changelog (e.g. PR for rule that was later removed), set checkbox and explain reason in remark column
 * Let's not consolidate the existing entries / reconcile them with new ones. This should be easier once we have everything in there, marked with rule ids and PR (this will allow to group things and consolidate quickly)
