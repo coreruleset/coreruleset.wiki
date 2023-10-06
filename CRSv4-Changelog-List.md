@@ -49,7 +49,7 @@
 | <ul><li>[ ] </li></ul> | [#3263](https://github.com/coreruleset/coreruleset/pull/3263) | [commits](https://github.com/coreruleset/coreruleset/pull/3263/commits) | fzipi/update-941220 |  |
 | <ul><li>[ ] </li></ul> | [#3262](https://github.com/coreruleset/coreruleset/pull/3262) | [commits](https://github.com/coreruleset/coreruleset/pull/3262/commits) | fzipi/update-941210 |  |
 | <ul><li>[ ] </li></ul> | [#3274](https://github.com/coreruleset/coreruleset/pull/3274) | [commits](https://github.com/coreruleset/coreruleset/pull/3274/commits) | franbuehler/fix-fp-932236 |  |
-| <ul><li>[ ] </li></ul> | [#3269](https://github.com/coreruleset/coreruleset/pull/3269) | [commits](https://github.com/coreruleset/coreruleset/pull/3269/commits) | M4tteoP/adds-back-test-conf-900005 | Not adding to Changelog since it just reverts a doc change made few time before |
+| <ul><li>[x] </li></ul> | [#3269](https://github.com/coreruleset/coreruleset/pull/3269) | [commits](https://github.com/coreruleset/coreruleset/pull/3269/commits) | M4tteoP/adds-back-test-conf-900005 | Not adding to Changelog since it just reverts a doc change made few time before |
 | <ul><li>[ ] </li></ul> | [#3256](https://github.com/coreruleset/coreruleset/pull/3256) | [commits](https://github.com/coreruleset/coreruleset/pull/3256/commits) | M4tteoP/updates_comments_http3 |  |
 | <ul><li>[ ] </li></ul> | [#3218](https://github.com/coreruleset/coreruleset/pull/3218) | [commits](https://github.com/coreruleset/coreruleset/pull/3218/commits) | azurit/http3 |  |
 | <ul><li>[ ] </li></ul> | [#3152](https://github.com/coreruleset/coreruleset/pull/3152) | [commits](https://github.com/coreruleset/coreruleset/pull/3152/commits) | coreruleset/rework_restricted_headers |  |
