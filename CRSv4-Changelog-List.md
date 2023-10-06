@@ -69,7 +69,7 @@
 | <ul><li>[x] </li></ul> | [#3212](https://github.com/coreruleset/coreruleset/pull/3212) | [commits](https://github.com/coreruleset/coreruleset/pull/3212/commits) | Xhoenix/v4.0/dev |Added PR #3212 to CHANGELOG  |
 | <ul><li>[ ] </li></ul> | [#3211](https://github.com/coreruleset/coreruleset/pull/3211) | [commits](https://github.com/coreruleset/coreruleset/pull/3211/commits) | theseion/fix-container-entrypoints-of-test-images |  |
 | <ul><li>[ ] </li></ul> | [#3210](https://github.com/coreruleset/coreruleset/pull/3210) | [commits](https://github.com/coreruleset/coreruleset/pull/3210/commits) | azurit/OctoberCMS |  |
-| <ul><li>[ ] </li></ul> | [#3208](https://github.com/coreruleset/coreruleset/pull/3208) | [commits](https://github.com/coreruleset/coreruleset/pull/3208/commits) | M4tteoP/adds_matteo_pace_devs |  |
+| <ul><li>[x] </li></ul> | [#3208](https://github.com/coreruleset/coreruleset/pull/3208) | [commits](https://github.com/coreruleset/coreruleset/pull/3208/commits) | M4tteoP/adds_matteo_pace_devs | Not adding to Changelog since this is only about contributors  |
 | <ul><li>[ ] </li></ul> | [#3207](https://github.com/coreruleset/coreruleset/pull/3207) | [commits](https://github.com/coreruleset/coreruleset/pull/3207/commits) | franbuehler/fix-fp-942330 |  |
 | <ul><li>[ ] </li></ul> | [#3206](https://github.com/coreruleset/coreruleset/pull/3206) | [commits](https://github.com/coreruleset/coreruleset/pull/3206/commits) | airween/v4.0/formatrules |  |
 | <ul><li>[ ] </li></ul> | [#3186](https://github.com/coreruleset/coreruleset/pull/3186) | [commits](https://github.com/coreruleset/coreruleset/pull/3186/commits) | theseion/3172-fp-in-932250 |  |
