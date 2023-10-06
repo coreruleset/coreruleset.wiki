@@ -25,6 +25,7 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
+ * Update `ssrf.data` to latest publicly available payloads (Jitendra Patro /Xhoenix) [#3219]
  * Add rule 942560 for MySQL Scienctific Notation Payloads (Jitendra Patro / Xhoenix) [#3316]
  * feat: New rules 921210 PL3, 921220 PL4 closing bypasses for HTTP Parameter Pollution (Christian Folini) [#2747]
  * feat: New rule 921230 PL3 forbidding range header (Christian Folini) [#2760]
