@@ -25,6 +25,7 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
+ * Update `sql-errors.data` and `web-shells-php.data` (Jitendra Patro / Xhoenix) [#3214, #3215]
  * Update `php-function-names-933151.data` and `ssrf.data` (Jitendra Patro / Xhoenix) [#3213, #3219]
  * Add rule 942560 for MySQL Scienctific Notation Payloads (Jitendra Patro / Xhoenix) [#3316]
  * feat: New rules 921210 PL3, 921220 PL4 closing bypasses for HTTP Parameter Pollution (Christian Folini) [#2747]
