@@ -103,7 +103,7 @@ I (@airween) suggest that we should go to the Buda Castle for one, and a sightse
 | Jozef Sudolský @azurit        | dev    | Nov 5 - 6       | Beer. Lots of beer. | Countless PRs, work on several plugins, dev-on-duty |
 | Jitendra Patros               | guest  | not attending   |            |  |
 | Christian Treutler, VMWare    | sponsor| Nov 5 - 8       |            | does not apply (sponsor) |
-| Alessandro Monachesi          | PR     | Nov 5 - unsure  |            | does not apply (hired PR person) |
+| Alessandro Monachesi          | PR     | Nov 5 - 12      |       | does not apply (hired PR person) |
 | José Carlos Chávez            | guest  | Nov 5 - 6       | Ginger beer and indian food | does not apply |
 | Juan Pablo Tosso              | guest  | Nov 5 - 10 (unsure) |        | does not apply |
 | Dexter Chang @dextermallo     | guest  | not attending   |            | does not apply (GSoC student) |
