@@ -63,9 +63,9 @@
 | <ul><li>[ ] </li></ul> | [#3238](https://github.com/coreruleset/coreruleset/pull/3238) | [commits](https://github.com/coreruleset/coreruleset/pull/3238/commits) | theseion/improve-spell |  |
 | <ul><li>[ ] </li></ul> | [#3237](https://github.com/coreruleset/coreruleset/pull/3237) | [commits](https://github.com/coreruleset/coreruleset/pull/3237/commits) | theMiddleBlue/fix-C9K-230327 |  |
 | <ul><li>[ ] </li></ul> | [#3223](https://github.com/coreruleset/coreruleset/pull/3223) | [commits](https://github.com/coreruleset/coreruleset/pull/3223/commits) | coreruleset/sync_contrib_guidelines |  |
-| <ul><li>[ ] </li></ul> | [#3215](https://github.com/coreruleset/coreruleset/pull/3215) | [commits](https://github.com/coreruleset/coreruleset/pull/3215/commits) | Xhoenix/v4.0/dev |  |
-| <ul><li>[ ] </li></ul> | [#3214](https://github.com/coreruleset/coreruleset/pull/3214) | [commits](https://github.com/coreruleset/coreruleset/pull/3214/commits) | Xhoenix/v4.0/dev |  |
-| <ul><li>[ ] </li></ul> | [#3213](https://github.com/coreruleset/coreruleset/pull/3213) | [commits](https://github.com/coreruleset/coreruleset/pull/3213/commits) | Xhoenix/v4.0/dev |  |
+| <ul><li>[x] </li></ul> | [#3215](https://github.com/coreruleset/coreruleset/pull/3215) | [commits](https://github.com/coreruleset/coreruleset/pull/3215/commits) | Xhoenix/v4.0/dev |Added PR #3215 to CHANGELOG  |
+| <ul><li>[x] </li></ul> | [#3214](https://github.com/coreruleset/coreruleset/pull/3214) | [commits](https://github.com/coreruleset/coreruleset/pull/3214/commits) | Xhoenix/v4.0/dev |Added PR #3214 to CHANGELOG  |
+| <ul><li>[x] </li></ul> | [#3213](https://github.com/coreruleset/coreruleset/pull/3213) | [commits](https://github.com/coreruleset/coreruleset/pull/3213/commits) | Xhoenix/v4.0/dev |Added PR #3213 to CHANGELOG  |
 | <ul><li>[ ] </li></ul> | [#3212](https://github.com/coreruleset/coreruleset/pull/3212) | [commits](https://github.com/coreruleset/coreruleset/pull/3212/commits) | Xhoenix/v4.0/dev |  |
 | <ul><li>[ ] </li></ul> | [#3211](https://github.com/coreruleset/coreruleset/pull/3211) | [commits](https://github.com/coreruleset/coreruleset/pull/3211/commits) | theseion/fix-container-entrypoints-of-test-images |  |
 | <ul><li>[ ] </li></ul> | [#3210](https://github.com/coreruleset/coreruleset/pull/3210) | [commits](https://github.com/coreruleset/coreruleset/pull/3210/commits) | azurit/OctoberCMS |  |
