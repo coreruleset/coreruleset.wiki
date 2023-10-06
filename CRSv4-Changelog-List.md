@@ -66,7 +66,7 @@
 | <ul><li>[x] </li></ul> | [#3215](https://github.com/coreruleset/coreruleset/pull/3215) | [commits](https://github.com/coreruleset/coreruleset/pull/3215/commits) | Xhoenix/v4.0/dev |Added PR #3215 to CHANGELOG  |
 | <ul><li>[x] </li></ul> | [#3214](https://github.com/coreruleset/coreruleset/pull/3214) | [commits](https://github.com/coreruleset/coreruleset/pull/3214/commits) | Xhoenix/v4.0/dev |Added PR #3214 to CHANGELOG  |
 | <ul><li>[x] </li></ul> | [#3213](https://github.com/coreruleset/coreruleset/pull/3213) | [commits](https://github.com/coreruleset/coreruleset/pull/3213/commits) | Xhoenix/v4.0/dev |Added PR #3213 to CHANGELOG  |
-| <ul><li>[ ] </li></ul> | [#3212](https://github.com/coreruleset/coreruleset/pull/3212) | [commits](https://github.com/coreruleset/coreruleset/pull/3212/commits) | Xhoenix/v4.0/dev |  |
+| <ul><li>[x] </li></ul> | [#3212](https://github.com/coreruleset/coreruleset/pull/3212) | [commits](https://github.com/coreruleset/coreruleset/pull/3212/commits) | Xhoenix/v4.0/dev |Added PR #3212 to CHANGELOG  |
 | <ul><li>[ ] </li></ul> | [#3211](https://github.com/coreruleset/coreruleset/pull/3211) | [commits](https://github.com/coreruleset/coreruleset/pull/3211/commits) | theseion/fix-container-entrypoints-of-test-images |  |
 | <ul><li>[ ] </li></ul> | [#3210](https://github.com/coreruleset/coreruleset/pull/3210) | [commits](https://github.com/coreruleset/coreruleset/pull/3210/commits) | azurit/OctoberCMS |  |
 | <ul><li>[ ] </li></ul> | [#3208](https://github.com/coreruleset/coreruleset/pull/3208) | [commits](https://github.com/coreruleset/coreruleset/pull/3208/commits) | M4tteoP/adds_matteo_pace_devs |  |
