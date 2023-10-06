@@ -26,7 +26,7 @@ Important changes:
 
 New functionality and detections:
  * Update `sql-errors.data` and `web-shells-php.data` (Jitendra Patro / Xhoenix) [#3214, #3215]
- * Update `php-function-names-933151.data` and `ssrf.data` (Jitendra Patro / Xhoenix) [#3213, #3219]
+ * Update `php-function-names-933151.data`, `ssrf.data` and `restricted-files.data` (Jitendra Patro / Xhoenix) [#3212, #3213, #3219]
  * Add rule 942560 for MySQL Scienctific Notation Payloads (Jitendra Patro / Xhoenix) [#3316]
  * feat: New rules 921210 PL3, 921220 PL4 closing bypasses for HTTP Parameter Pollution (Christian Folini) [#2747]
  * feat: New rule 921230 PL3 forbidding range header (Christian Folini) [#2760]
