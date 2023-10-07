@@ -25,6 +25,7 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
+ * feat: add a new rule for restricting charset keyword in content type header to single occurrence (920530) (Jan Gora / terjanq) [#2571]
  * feat: new rules for SQL authentication bypasses (942520, 942521) (Jan Gora / terjanq) [#2568]
  * Update `sql-errors.data` and `web-shells-php.data` (Jitendra Patro / Xhoenix) [#3214, #3215]
  * Update `php-function-names-933151.data`, `ssrf.data` and `restricted-files.data` (Jitendra Patro / Xhoenix) [#3212, #3213, #3219]
