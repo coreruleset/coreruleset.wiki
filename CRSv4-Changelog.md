@@ -96,6 +96,8 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: improve SSRF detection by inspecting more than just ARGS (934120) (Karel Knibbe) [#2555]
+ * feat: add detection of octal address of AWS metadata endpoint (934120) (Karel Knibbe) [#2555]
  * feat: add additional entries to *nix command lists (932100, 932105) (Finn Westendorf / wfinn) [#2552]
  * feat: add `document.domain` to improve XSS detection (Franziska Bühler) [#2567]
  * feat: check-rules.py: ensure that `auditLogParts` is only used in last chained rule (Ervin Hegedus) [#2609]
