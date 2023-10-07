@@ -292,7 +292,7 @@
 | <ul><li>[ ] </li></ul> | [#2577](https://github.com/coreruleset/coreruleset/pull/2577) | [commits](https://github.com/coreruleset/coreruleset/pull/2577/commits) | karelorigin/932330-EEXOE9Q1 |  |
 | <ul><li>[ ] </li></ul> | [#2576](https://github.com/coreruleset/coreruleset/pull/2576) | [commits](https://github.com/coreruleset/coreruleset/pull/2576/commits) | oct0pus7/941210-patch-183PG5SJ |  |
 | <ul><li>[ ] </li></ul> | [#2571](https://github.com/coreruleset/coreruleset/pull/2571) | [commits](https://github.com/coreruleset/coreruleset/pull/2571/commits) | terjanq/patch-WW45QEX6 |  |
-| <ul><li>[ ] </li></ul> | [#2570](https://github.com/coreruleset/coreruleset/pull/2570) | [commits](https://github.com/coreruleset/coreruleset/pull/2570/commits) | karelorigin/942151-patch-ELRK4163 |  |
+| <ul><li>[x] </li></ul> | [#2570](https://github.com/coreruleset/coreruleset/pull/2570) | [commits](https://github.com/coreruleset/coreruleset/pull/2570/commits) | karelorigin/942151-patch-ELRK4163 |  |
 | <ul><li>[x] </li></ul> | [#2569](https://github.com/coreruleset/coreruleset/pull/2569) | [commits](https://github.com/coreruleset/coreruleset/pull/2569/commits) | karelorigin/932150-BXV8FILT |  |
 | <ul><li>[x] </li></ul> | [#2568](https://github.com/coreruleset/coreruleset/pull/2568) | [commits](https://github.com/coreruleset/coreruleset/pull/2568/commits) | terjanq/patch-new-rule-942520 |  |
 | <ul><li>[x] </li></ul> | [#2563](https://github.com/coreruleset/coreruleset/pull/2563) | [commits](https://github.com/coreruleset/coreruleset/pull/2563/commits) | gwen001/unixshell |  |
