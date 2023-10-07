@@ -95,6 +95,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: check-rules.py: ensure that `auditLogParts` is only used in last chained rule (Ervin Hegedus) [#2609]
  * feat: improve SSRF detection with better schema and IP evasion techniques (Felipe Zipitría, Max Leske) [#2599]
  * feat: add npm-shrinkwrap.json to restricted-files (Esa Jokinen / oh2fih) [#2627]
  * tests: Rearranged tests for rule 920400 (Matteo Pace) [#2877]
