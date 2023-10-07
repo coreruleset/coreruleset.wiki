@@ -73,7 +73,7 @@
 | <ul><li>[x] </li></ul> | [#3207](https://github.com/coreruleset/coreruleset/pull/3207) | [commits](https://github.com/coreruleset/coreruleset/pull/3207/commits) | franbuehler/fix-fp-942330 |  |
 | <ul><li>[ ] </li></ul> | [#3206](https://github.com/coreruleset/coreruleset/pull/3206) | [commits](https://github.com/coreruleset/coreruleset/pull/3206/commits) | airween/v4.0/formatrules |  |
 | <ul><li>[ ] </li></ul> | [#3186](https://github.com/coreruleset/coreruleset/pull/3186) | [commits](https://github.com/coreruleset/coreruleset/pull/3186/commits) | theseion/3172-fp-in-932250 |  |
-| <ul><li>[ ] </li></ul> | [#3196](https://github.com/coreruleset/coreruleset/pull/3196) | [commits](https://github.com/coreruleset/coreruleset/pull/3196/commits) | airween/v4.0/dev-guideline |  |
+| <ul><li>[x] </li></ul> | [#3196](https://github.com/coreruleset/coreruleset/pull/3196) | [commits](https://github.com/coreruleset/coreruleset/pull/3196/commits) | airween/v4.0/dev-guideline |  |
 | <ul><li>[ ] </li></ul> | [#3029](https://github.com/coreruleset/coreruleset/pull/3029) | [commits](https://github.com/coreruleset/coreruleset/pull/3029/commits) | theMiddleBlue/script-spell-data |  |
 | <ul><li>[ ] </li></ul> | [#3141](https://github.com/coreruleset/coreruleset/pull/3141) | [commits](https://github.com/coreruleset/coreruleset/pull/3141/commits) | M4tteoP/optional_init_coll |  |
 | <ul><li>[ ] </li></ul> | [#3158](https://github.com/coreruleset/coreruleset/pull/3158) | [commits](https://github.com/coreruleset/coreruleset/pull/3158/commits) | coreruleset/status_page_test_921150 |  |
