@@ -269,7 +269,7 @@
 | <ul><li>[ ] </li></ul> | [#2583](https://github.com/coreruleset/coreruleset/pull/2583) | [commits](https://github.com/coreruleset/coreruleset/pull/2583/commits) | karelorigin/932151-VXH0CIJO |  |
 | <ul><li>[ ] </li></ul> | [#2656](https://github.com/coreruleset/coreruleset/pull/2656) | [commits](https://github.com/coreruleset/coreruleset/pull/2656/commits) | fzipi/fix-yamllint-error |  |
 | <ul><li>[ ] </li></ul> | [#2555](https://github.com/coreruleset/coreruleset/pull/2555) | [commits](https://github.com/coreruleset/coreruleset/pull/2555/commits) | karelorigin/934110-patch-6SQKXAJC |  |
-| <ul><li>[ ] </li></ul> | [#2552](https://github.com/coreruleset/coreruleset/pull/2552) | [commits](https://github.com/coreruleset/coreruleset/pull/2552/commits) | wfinn/pidstat |  |
+| <ul><li>[x] </li></ul> | [#2552](https://github.com/coreruleset/coreruleset/pull/2552) | [commits](https://github.com/coreruleset/coreruleset/pull/2552/commits) | wfinn/pidstat |  |
 | <ul><li>[x] </li></ul> | [#2567](https://github.com/coreruleset/coreruleset/pull/2567) | [commits](https://github.com/coreruleset/coreruleset/pull/2567/commits) | theseion/xss-bypass-1-functions | Included twice, for detecting `document.domain` and for detecting base64 evasion |
 | <ul><li>[x] </li></ul> | [#2609](https://github.com/coreruleset/coreruleset/pull/2609) | [commits](https://github.com/coreruleset/coreruleset/pull/2609/commits) | airween/v4.0/crs-checkrule-auditlogparts |  |
 | <ul><li>[x] </li></ul> | [#2635](https://github.com/coreruleset/coreruleset/pull/2635) | [commits](https://github.com/coreruleset/coreruleset/pull/2635/commits) | fzipi/fix-yaml-long-lines | Not including. Removes a rules file from lint checks |
