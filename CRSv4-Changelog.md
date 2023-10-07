@@ -26,7 +26,7 @@ Important changes:
 
 New functionality and detections:
  * feat: new rule for generalised *nix RCE (932150 PL2) (Karel Knibbe) [#2583]
- * feat: add detection of base64 evasion in XSS attacks (933160 PL1) (Franziska Bühler) [#2567]
+ * feat: add detection of base64 evasion in XSS attacks (933160 PL1) (Franziska Bühler, 0SPwn) [#2567]
  * feat: new rule for detecting Windows cmdlet aliases (932125 PL1) (Pinaki Mondal / 0xInfection) [#2589]
  * feat: new rules for SQL authentication bypasses (942520 PL2, 942521 PL2, 942522 PL2) (Jan Gora / terjanq) [#2603]
  * feat: new rules for detecting *nix shell history invocations (932330 PL1, 932331 PL3) (Karel Knibbe) [#2577]
@@ -100,7 +100,7 @@ Fixes and improvements:
  * feat: improve SSRF detection by inspecting more than just ARGS (934120 PL2) (Karel Knibbe) [#2555]
  * feat: add detection of octal address of AWS metadata endpoint (934120 PL2) (Karel Knibbe) [#2555]
  * feat: add additional entries to *nix command lists (932100 PL1, 932105 PL1) (Finn Westendorf / wfinn) [#2552]
- * feat: add `document.domain` to improve XSS detection (Franziska Bühler) [#2567]
+ * feat: add `document.domain` to improve XSS detection (Franziska Bühler, 0SPwn) [#2567]
  * feat: check-rules.py: ensure that `auditLogParts` is only used in last chained rule (Ervin Hegedus) [#2609]
  * feat: improve SSRF detection with better schema and IP evasion techniques (Felipe Zipitría, Max Leske) [#2599]
  * feat: add npm-shrinkwrap.json to restricted-files (Esa Jokinen / oh2fih) [#2627]
