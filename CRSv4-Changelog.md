@@ -88,6 +88,7 @@ New functionality and detections:
  * Add utility to change version numbers (Ervin Hegedus) [#2085]
 
 Improved compatibility:
+ * tests: increase tests (920280-3, 920430-3, 920430-9) compatibility with other proxies (Matteo Pace) [#3134]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Update backslashes to \x5c representation for better compatibility with known WAF engines (Andrew Howe, Max Leske) [#2335, #2345, #2375, #2376, #2399, #2400, #2402, #2410, #2420, #2441, #2442, #2454, #2426]
  * Don't cook hex escapes (Max Leske) [#2215]
@@ -95,7 +96,6 @@ Improved compatibility:
 
 Fixes and improvements:
  * tests: fixed URLs tests for rules 934130 and 934131 (Matteo Pace) [#3133]
- * tests: increase tests (920280-3, 920430-3, 920430-9) compatibility with other proxies (Matteo Pace)  [#3134]
  * feat: add user agent strings of some popular http libraries & scrapers (Zerorigin) [#2524]
  * feat: deconstruct magical regexes for 932 (Max Leske) [#2566]
  * tests: fixed URLs tests for rule 932130 (Matteo Pace) [#2880]
