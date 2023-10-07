@@ -90,6 +90,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: deconstruct magical regexes for 932 (Max Leske) [#2566]
  * tests: fixed URLs tests for rule 932130 (Matteo Pace) [#2880]
  * fix: improve detection of `powershell` cmdlet on Windows (932120) (Pinaki Mondal / 0xInfection) [#2589]
  * feat: add `mshta` to list of Windows shell commands (932110) (Somdev Sangwan / s0md3v)
