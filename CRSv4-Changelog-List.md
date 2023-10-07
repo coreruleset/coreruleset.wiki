@@ -274,7 +274,7 @@
 | <ul><li>[ ] </li></ul> | [#2609](https://github.com/coreruleset/coreruleset/pull/2609) | [commits](https://github.com/coreruleset/coreruleset/pull/2609/commits) | airween/v4.0/crs-checkrule-auditlogparts |  |
 | <ul><li>[ ] </li></ul> | [#2635](https://github.com/coreruleset/coreruleset/pull/2635) | [commits](https://github.com/coreruleset/coreruleset/pull/2635/commits) | fzipi/fix-yaml-long-lines |  |
 | <ul><li>[ ] </li></ul> | [#2564](https://github.com/coreruleset/coreruleset/pull/2564) | [commits](https://github.com/coreruleset/coreruleset/pull/2564/commits) | theseion/make-941230-work-with-regexp-assemble |  |
-| <ul><li>[ ] </li></ul> | [#2599](https://github.com/coreruleset/coreruleset/pull/2599) | [commits](https://github.com/coreruleset/coreruleset/pull/2599/commits) | fzipi/move-protocols-include-data |  |
+| <ul><li>[x] </li></ul> | [#2599](https://github.com/coreruleset/coreruleset/pull/2599) | [commits](https://github.com/coreruleset/coreruleset/pull/2599/commits) | fzipi/move-protocols-include-data |  |
 | <ul><li>[x] </li></ul> | [#2627](https://github.com/coreruleset/coreruleset/pull/2627) | [commits](https://github.com/coreruleset/coreruleset/pull/2627/commits) | oh2fih/oh2fih-npm-shrinkwrap |  |
 | <ul><li>[x] </li></ul> | [#2524](https://github.com/coreruleset/coreruleset/pull/2524) | [commits](https://github.com/coreruleset/coreruleset/pull/2524/commits) | Zerorigin/v4.0/dev |  |
 | <ul><li>[x] </li></ul> | [#2566](https://github.com/coreruleset/coreruleset/pull/2566) | [commits](https://github.com/coreruleset/coreruleset/pull/2566/commits) | theseion/deconstruct-magic-prefixes |  |
