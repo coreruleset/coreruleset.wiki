@@ -25,6 +25,7 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
+ * feat: new rules for detecting *nix shell history invocations (932330, 932331) (Karel Knibbe) [#2577]
  * feat: add a new rule for restricting charset keyword in content type header to single occurrence (920530) (Jan Gora / terjanq) [#2571]
  * feat: new rules for SQL authentication bypasses (942520, 942521) (Jan Gora / terjanq) [#2568]
  * Update `sql-errors.data` and `web-shells-php.data` (Jitendra Patro / Xhoenix) [#3214, #3215]
@@ -88,6 +89,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * fix: add carriage return (\r) and new line (\n) to detect more XSS evasions using `javascript:` (941210) (oct0pus7) [#2576]
  * feat: add additional SQL function signatures (942151) (Karel Knibbe) [#2570]
  * feat: add entry for c99 and printf utilities (932150) (Karel Knibbe) [#2569]
  * feat: Extend list of *nix shell commands (Gwendal Le Coguic / gwen001) [#2563]
