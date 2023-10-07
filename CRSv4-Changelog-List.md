@@ -282,7 +282,7 @@
 | <ul><li>[ ] </li></ul> | [#2624](https://github.com/coreruleset/coreruleset/pull/2624) | [commits](https://github.com/coreruleset/coreruleset/pull/2624/commits) | theseion/fix-concatenation |  |
 | <ul><li>[ ] </li></ul> | [#2623](https://github.com/coreruleset/coreruleset/pull/2623) | [commits](https://github.com/coreruleset/coreruleset/pull/2623/commits) | theseion/fix-data-file-header |  |
 | <ul><li>[x] </li></ul> | [#2603](https://github.com/coreruleset/coreruleset/pull/2603) | [commits](https://github.com/coreruleset/coreruleset/pull/2603/commits) | terjanq/patch-new-crazy-rule-942520 |  |
-| <ul><li>[ ] </li></ul> | [#1](https://github.com/coreruleset/coreruleset/pull/1) | [commits](https://github.com/coreruleset/coreruleset/pull/1/commits) | coreruleset/v4.0/dev |  |
+| <ul><li>[x] </li></ul> | [#1](https://github.com/coreruleset/coreruleset/pull/1) | [commits](https://github.com/coreruleset/coreruleset/pull/1/commits) | coreruleset/v4.0/dev | Not including. Not a merge from our repository |
 | <ul><li>[x] </li></ul> | [#2589](https://github.com/coreruleset/coreruleset/pull/2589) | [commits](https://github.com/coreruleset/coreruleset/pull/2589/commits) | 0xInfection/powershell-fix | Included twice: in new functionality for new rule and fin fixes for improved detection of `powershell` |
 | <ul><li>[x] </li></ul> | [#2588](https://github.com/coreruleset/coreruleset/pull/2588) | [commits](https://github.com/coreruleset/coreruleset/pull/2588/commits) | s0md3v/SO8TP6N6 |  |
 | <ul><li>[x] </li></ul> | [#2586](https://github.com/coreruleset/coreruleset/pull/2586) | [commits](https://github.com/coreruleset/coreruleset/pull/2586/commits) | 0xInfection/ssh-id-files |  |
