@@ -50,7 +50,7 @@
 | <ul><li>[ ] </li></ul> | [#3262](https://github.com/coreruleset/coreruleset/pull/3262) | [commits](https://github.com/coreruleset/coreruleset/pull/3262/commits) | fzipi/update-941210 |  |
 | <ul><li>[ ] </li></ul> | [#3274](https://github.com/coreruleset/coreruleset/pull/3274) | [commits](https://github.com/coreruleset/coreruleset/pull/3274/commits) | franbuehler/fix-fp-932236 |  |
 | <ul><li>[x] </li></ul> | [#3269](https://github.com/coreruleset/coreruleset/pull/3269) | [commits](https://github.com/coreruleset/coreruleset/pull/3269/commits) | M4tteoP/adds-back-test-conf-900005 | Not adding to Changelog since it just reverts a doc change made few time before |
-| <ul><li>[ ] </li></ul> | [#3256](https://github.com/coreruleset/coreruleset/pull/3256) | [commits](https://github.com/coreruleset/coreruleset/pull/3256/commits) | M4tteoP/updates_comments_http3 |  |
+| <ul><li>[x] </li></ul> | [#3256](https://github.com/coreruleset/coreruleset/pull/3256) | [commits](https://github.com/coreruleset/coreruleset/pull/3256/commits) | M4tteoP/updates_comments_http3 | Not relevant, fixes a comment that we missed in the HTTP3 support PR (#3218), the key changelog line is about the added support for http3|
 | <ul><li>[ ] </li></ul> | [#3218](https://github.com/coreruleset/coreruleset/pull/3218) | [commits](https://github.com/coreruleset/coreruleset/pull/3218/commits) | azurit/http3 |  |
 | <ul><li>[ ] </li></ul> | [#3152](https://github.com/coreruleset/coreruleset/pull/3152) | [commits](https://github.com/coreruleset/coreruleset/pull/3152/commits) | coreruleset/rework_restricted_headers |  |
 | <ul><li>[ ] </li></ul> | [#3203](https://github.com/coreruleset/coreruleset/pull/3203) | [commits](https://github.com/coreruleset/coreruleset/pull/3203/commits) | coreruleset/934100_improve_transformation_pipeline |  |
@@ -187,7 +187,7 @@
 | <ul><li>[ ] </li></ul> | [#2902](https://github.com/coreruleset/coreruleset/pull/2902) | [commits](https://github.com/coreruleset/coreruleset/pull/2902/commits) | emphazer/fix-issue-2882 |  |
 | <ul><li>[ ] </li></ul> | [#2915](https://github.com/coreruleset/coreruleset/pull/2915) | [commits](https://github.com/coreruleset/coreruleset/pull/2915/commits) | emphazer/fix-issue-2881 |  |
 | <ul><li>[ ] </li></ul> | [#2911](https://github.com/coreruleset/coreruleset/pull/2911) | [commits](https://github.com/coreruleset/coreruleset/pull/2911/commits) | 53cur3M3/7JN7QFXC |  |
-| <ul><li>[ ] </li></ul> | [#2880](https://github.com/coreruleset/coreruleset/pull/2880) | [commits](https://github.com/coreruleset/coreruleset/pull/2880/commits) | M4tteoP/932130-fix-url-maybe |  |
+| <ul><li>[x] </li></ul> | [#2880](https://github.com/coreruleset/coreruleset/pull/2880) | [commits](https://github.com/coreruleset/coreruleset/pull/2880/commits) | M4tteoP/932130-fix-url-maybe |  |
 | <ul><li>[ ] </li></ul> | [#2899](https://github.com/coreruleset/coreruleset/pull/2899) | [commits](https://github.com/coreruleset/coreruleset/pull/2899/commits) | coreruleset/new-test-for-932200 |  |
 | <ul><li>[ ] </li></ul> | [#2916](https://github.com/coreruleset/coreruleset/pull/2916) | [commits](https://github.com/coreruleset/coreruleset/pull/2916/commits) | franbuehler/fix-postgres |  |
 | <ul><li>[ ] </li></ul> | [#2893](https://github.com/coreruleset/coreruleset/pull/2893) | [commits](https://github.com/coreruleset/coreruleset/pull/2893/commits) | theMiddleBlue/fix-bb-681L2A1M |  |
