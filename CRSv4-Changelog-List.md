@@ -296,7 +296,7 @@
 | <ul><li>[ ] </li></ul> | [#2569](https://github.com/coreruleset/coreruleset/pull/2569) | [commits](https://github.com/coreruleset/coreruleset/pull/2569/commits) | karelorigin/932150-BXV8FILT |  |
 | <ul><li>[ ] </li></ul> | [#2568](https://github.com/coreruleset/coreruleset/pull/2568) | [commits](https://github.com/coreruleset/coreruleset/pull/2568/commits) | terjanq/patch-new-rule-942520 |  |
 | <ul><li>[ ] </li></ul> | [#2563](https://github.com/coreruleset/coreruleset/pull/2563) | [commits](https://github.com/coreruleset/coreruleset/pull/2563/commits) | gwen001/unixshell |  |
-| <ul><li>[ ] </li></ul> | [#2561](https://github.com/coreruleset/coreruleset/pull/2561) | [commits](https://github.com/coreruleset/coreruleset/pull/2561/commits) | gwen001/phpdirectives |  |
+| <ul><li>[x] </li></ul> | [#2561](https://github.com/coreruleset/coreruleset/pull/2561) | [commits](https://github.com/coreruleset/coreruleset/pull/2561/commits) | gwen001/phpdirectives |  |
 | <ul><li>[x] </li></ul> | [#2560](https://github.com/coreruleset/coreruleset/pull/2560) | [commits](https://github.com/coreruleset/coreruleset/pull/2560/commits) | gwen001/lfiosfiles |  |
 | <ul><li>[x] </li></ul> | [#2556](https://github.com/coreruleset/coreruleset/pull/2556) | [commits](https://github.com/coreruleset/coreruleset/pull/2556/commits) | karelorigin/942120-patch-4L7DPMMR |  |
 | <ul><li>[x] </li></ul> | [#2559](https://github.com/coreruleset/coreruleset/pull/2559) | [commits](https://github.com/coreruleset/coreruleset/pull/2559/commits) | terjanq/patch-942190-LNAYL9MM |  |
