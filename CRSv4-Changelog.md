@@ -15,7 +15,7 @@ See [CRSv4-Changelog-List](https://github.com/coreruleset/coreruleset/wiki/CRSv4
 ## Version 4.0.0 - 2022-06-??
 
 Important changes:
- * feat: Add support for HTTP/3 (Jozef Sudolský) [#3218]
+ * feat: add support for HTTP/3 (Jozef Sudolský) [#3218]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Introduce plugin architecture for extending CRS and minimizing attack surface. Application exclusions and less-used functionality have been migrated to plugins. See the plugin repository at https://github.com/coreruleset/plugin-registry (Christian Folini, Max Leske, Jozef Sudolský, Andrew Howe) [#2038, #2448, #2404]
  * Implement early blocking (Christian Folini) [#1955]
