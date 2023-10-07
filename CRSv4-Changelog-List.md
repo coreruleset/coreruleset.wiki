@@ -266,7 +266,7 @@
 | <ul><li>[ ] </li></ul> | [#2660](https://github.com/coreruleset/coreruleset/pull/2660) | [commits](https://github.com/coreruleset/coreruleset/pull/2660/commits) | fzipi/v4.0/dev-update-ssrf-lists |  |
 | <ul><li>[ ] </li></ul> | [#2596](https://github.com/coreruleset/coreruleset/pull/2596) | [commits](https://github.com/coreruleset/coreruleset/pull/2596/commits) | s0md3v/T8GVTLJO |  |
 | <ul><li>[ ] </li></ul> | [#2662](https://github.com/coreruleset/coreruleset/pull/2662) | [commits](https://github.com/coreruleset/coreruleset/pull/2662/commits) | fzipi/v4.0/dev-remove-usr-bin-unix-data |  |
-| <ul><li>[ ] </li></ul> | [#2583](https://github.com/coreruleset/coreruleset/pull/2583) | [commits](https://github.com/coreruleset/coreruleset/pull/2583/commits) | karelorigin/932151-VXH0CIJO |  |
+| <ul><li>[x] </li></ul> | [#2583](https://github.com/coreruleset/coreruleset/pull/2583) | [commits](https://github.com/coreruleset/coreruleset/pull/2583/commits) | karelorigin/932151-VXH0CIJO |  |
 | <ul><li>[x] </li></ul> | [#2656](https://github.com/coreruleset/coreruleset/pull/2656) | [commits](https://github.com/coreruleset/coreruleset/pull/2656/commits) | fzipi/fix-yamllint-error | Not including. Removes a rules file from lint checks |
 | <ul><li>[x] </li></ul> | [#2555](https://github.com/coreruleset/coreruleset/pull/2555) | [commits](https://github.com/coreruleset/coreruleset/pull/2555/commits) | karelorigin/934110-patch-6SQKXAJC | Included twice, for detecting octal IP of AWS metadata endpoint and for improving SSRF detection by checking more than jest ARGS |
 | <ul><li>[x] </li></ul> | [#2552](https://github.com/coreruleset/coreruleset/pull/2552) | [commits](https://github.com/coreruleset/coreruleset/pull/2552/commits) | wfinn/pidstat |  |
