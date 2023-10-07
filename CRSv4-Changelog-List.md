@@ -314,7 +314,7 @@
 | <ul><li>[x] </li></ul> | [#2540](https://github.com/coreruleset/coreruleset/pull/2540) | [commits](https://github.com/coreruleset/coreruleset/pull/2540/commits) | airween/v4.1/fix-missing-rx-ops | Not including. This is a duplicate of another PR that was created for the v4.1 branch |
 | <ul><li>[x] </li></ul> | [#2528](https://github.com/coreruleset/coreruleset/pull/2528) | [commits](https://github.com/coreruleset/coreruleset/pull/2528/commits) | theseion/fix-relative-paths-lookup-in-regexp-assemble | Not including. Fixes an issue in the old Python version of regexp-assemble |
 | <ul><li>[x] </li></ul> | [#2519](https://github.com/coreruleset/coreruleset/pull/2519) | [commits](https://github.com/coreruleset/coreruleset/pull/2519/commits) | airween/v3.4/devspellfix |  |
-| <ul><li>[ ] </li></ul> | [#2515](https://github.com/coreruleset/coreruleset/pull/2515) | [commits](https://github.com/coreruleset/coreruleset/pull/2515/commits) | lifeforms/version-4.0.0-rc1 |  |
+| <ul><li>[x] </li></ul> | [#2515](https://github.com/coreruleset/coreruleset/pull/2515) | [commits](https://github.com/coreruleset/coreruleset/pull/2515/commits) | lifeforms/version-4.0.0-rc1 | Mentioned only for the addition of the plugin placeholder files. The PR also changes the CRS version to 4.0.0-RC1. |
 
 
 This list was generated as follows (above is a random sample, below is the full list generator):
