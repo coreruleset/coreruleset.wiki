@@ -289,9 +289,9 @@
 | <ul><li>[ ] </li></ul> | [#2585](https://github.com/coreruleset/coreruleset/pull/2585) | [commits](https://github.com/coreruleset/coreruleset/pull/2585/commits) | terjanq/patch-php-33574D9R |  |
 | <ul><li>[ ] </li></ul> | [#2613](https://github.com/coreruleset/coreruleset/pull/2613) | [commits](https://github.com/coreruleset/coreruleset/pull/2613/commits) | coreruleset/revert-2568-patch-new-rule-942520 |  |
 | <ul><li>[ ] </li></ul> | [#2579](https://github.com/coreruleset/coreruleset/pull/2579) | [commits](https://github.com/coreruleset/coreruleset/pull/2579/commits) | rekter0/T5BRTP27 |  |
-| <ul><li>[ ] </li></ul> | [#2577](https://github.com/coreruleset/coreruleset/pull/2577) | [commits](https://github.com/coreruleset/coreruleset/pull/2577/commits) | karelorigin/932330-EEXOE9Q1 |  |
-| <ul><li>[ ] </li></ul> | [#2576](https://github.com/coreruleset/coreruleset/pull/2576) | [commits](https://github.com/coreruleset/coreruleset/pull/2576/commits) | oct0pus7/941210-patch-183PG5SJ |  |
-| <ul><li>[ ] </li></ul> | [#2571](https://github.com/coreruleset/coreruleset/pull/2571) | [commits](https://github.com/coreruleset/coreruleset/pull/2571/commits) | terjanq/patch-WW45QEX6 |  |
+| <ul><li>[x] </li></ul> | [#2577](https://github.com/coreruleset/coreruleset/pull/2577) | [commits](https://github.com/coreruleset/coreruleset/pull/2577/commits) | karelorigin/932330-EEXOE9Q1 |  |
+| <ul><li>[x] </li></ul> | [#2576](https://github.com/coreruleset/coreruleset/pull/2576) | [commits](https://github.com/coreruleset/coreruleset/pull/2576/commits) | oct0pus7/941210-patch-183PG5SJ |  |
+| <ul><li>[x] </li></ul> | [#2571](https://github.com/coreruleset/coreruleset/pull/2571) | [commits](https://github.com/coreruleset/coreruleset/pull/2571/commits) | terjanq/patch-WW45QEX6 |  |
 | <ul><li>[x] </li></ul> | [#2570](https://github.com/coreruleset/coreruleset/pull/2570) | [commits](https://github.com/coreruleset/coreruleset/pull/2570/commits) | karelorigin/942151-patch-ELRK4163 |  |
 | <ul><li>[x] </li></ul> | [#2569](https://github.com/coreruleset/coreruleset/pull/2569) | [commits](https://github.com/coreruleset/coreruleset/pull/2569/commits) | karelorigin/932150-BXV8FILT |  |
 | <ul><li>[x] </li></ul> | [#2568](https://github.com/coreruleset/coreruleset/pull/2568) | [commits](https://github.com/coreruleset/coreruleset/pull/2568/commits) | terjanq/patch-new-rule-942520 |  |
