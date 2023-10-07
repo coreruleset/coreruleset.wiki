@@ -25,6 +25,7 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
+ * feat: update web-shells-php.data (Jozef Sudolský) [#2687]
  * feat: new rule for generalised *nix RCE (932150 PL2) (Karel Knibbe) [#2583]
  * feat: add detection of base64 evasion in XSS attacks (933160 PL1) (Franziska Bühler, 0SPwn) [#2567]
  * feat: new rule for detecting Windows cmdlet aliases (932125 PL1) (Pinaki Mondal / 0xInfection) [#2589]
