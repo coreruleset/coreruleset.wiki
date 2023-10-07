@@ -34,6 +34,7 @@ New functionality and detections:
  * Add rule 942560 for MySQL Scienctific Notation Payloads (Jitendra Patro / Xhoenix) [#3316]
  * feat: New rules 921210 PL3, 921220 PL4 closing bypasses for HTTP Parameter Pollution (Christian Folini) [#2747]
  * feat: New rule 921230 PL3 forbidding range header (Christian Folini) [#2760]
+ * feat: New rules 932161 PL2 and 932237 PL3 to detect unix commands in user-agent and referer request headers (Franziska Bühler, Shivam Bathla) [#3132]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Detect Log4j / Log4Shell (Christian Folini, Max Leske, Andrew Howe) [#2349]
  * Detect Spring4Shell (Christian Folini, Andrea Menin) [#2464]
