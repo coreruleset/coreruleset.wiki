@@ -25,6 +25,7 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
+ * feat: add detection of base64 evasion in XSS attacks (933160) (Franziska Bühler) [#2567]
  * feat: new rule for detecting Windows cmdlet aliases (932125) (Pinaki Mondal / 0xInfection) [#2589]
  * feat: new rules for SQL authentication bypasses (942520, 942521, 942522) (Jan Gora / terjanq) [#2603]
  * feat: new rules for detecting *nix shell history invocations (932330, 932331) (Karel Knibbe) [#2577]
@@ -95,6 +96,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: add `document.domain` to improve XSS detection (Franziska Bühler) [#2567]
  * feat: check-rules.py: ensure that `auditLogParts` is only used in last chained rule (Ervin Hegedus) [#2609]
  * feat: improve SSRF detection with better schema and IP evasion techniques (Felipe Zipitría, Max Leske) [#2599]
  * feat: add npm-shrinkwrap.json to restricted-files (Esa Jokinen / oh2fih) [#2627]
