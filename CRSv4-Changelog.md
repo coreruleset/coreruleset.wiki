@@ -97,6 +97,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * fix: Expanded coverage of 942101 PL2, rule moved from PL3 to PL2 (Matteo Pace) [#2922]
  * feat: improve SSRF detection by inspecting more than just ARGS (934120 PL2) (Karel Knibbe) [#2555]
  * feat: add detection of octal address of AWS metadata endpoint (934120 PL2) (Karel Knibbe) [#2555]
  * feat: add additional entries to *nix command lists (932100 PL1, 932105 PL1) (Finn Westendorf / wfinn) [#2552]
