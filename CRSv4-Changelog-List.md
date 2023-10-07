@@ -271,7 +271,7 @@
 | <ul><li>[ ] </li></ul> | [#2555](https://github.com/coreruleset/coreruleset/pull/2555) | [commits](https://github.com/coreruleset/coreruleset/pull/2555/commits) | karelorigin/934110-patch-6SQKXAJC |  |
 | <ul><li>[ ] </li></ul> | [#2552](https://github.com/coreruleset/coreruleset/pull/2552) | [commits](https://github.com/coreruleset/coreruleset/pull/2552/commits) | wfinn/pidstat |  |
 | <ul><li>[ ] </li></ul> | [#2567](https://github.com/coreruleset/coreruleset/pull/2567) | [commits](https://github.com/coreruleset/coreruleset/pull/2567/commits) | theseion/xss-bypass-1-functions |  |
-| <ul><li>[ ] </li></ul> | [#2609](https://github.com/coreruleset/coreruleset/pull/2609) | [commits](https://github.com/coreruleset/coreruleset/pull/2609/commits) | airween/v4.0/crs-checkrule-auditlogparts |  |
+| <ul><li>[x] </li></ul> | [#2609](https://github.com/coreruleset/coreruleset/pull/2609) | [commits](https://github.com/coreruleset/coreruleset/pull/2609/commits) | airween/v4.0/crs-checkrule-auditlogparts |  |
 | <ul><li>[x] </li></ul> | [#2635](https://github.com/coreruleset/coreruleset/pull/2635) | [commits](https://github.com/coreruleset/coreruleset/pull/2635/commits) | fzipi/fix-yaml-long-lines | Not including. Removes a rules file from lint checks |
 | <ul><li>[x] </li></ul> | [#2564](https://github.com/coreruleset/coreruleset/pull/2564) | [commits](https://github.com/coreruleset/coreruleset/pull/2564/commits) | theseion/make-941230-work-with-regexp-assemble | Not including. Fix for a previous bad commit |
 | <ul><li>[x] </li></ul> | [#2599](https://github.com/coreruleset/coreruleset/pull/2599) | [commits](https://github.com/coreruleset/coreruleset/pull/2599/commits) | fzipi/move-protocols-include-data |  |
