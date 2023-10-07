@@ -86,6 +86,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: Extend list of *nix shell commands (Gwendal Le Coguic / gwen001) [#2563]
  * feat: Extend list of sensitive PHP directives (Gwendal Le Coguic / gwen001) [#2561]
  * feat: Extend list of sensitive files on *nix systems (Gwendal Le Coguic / gwen001) [#2560]
  * feat: Add placeholder files for new plugin architecture (Walter Hop) [#2515]
