@@ -281,20 +281,20 @@
 | <ul><li>[ ] </li></ul> | [#2538](https://github.com/coreruleset/coreruleset/pull/2538) | [commits](https://github.com/coreruleset/coreruleset/pull/2538/commits) | theseion/fix-name-of-data-file-for-94415x |  |
 | <ul><li>[ ] </li></ul> | [#2624](https://github.com/coreruleset/coreruleset/pull/2624) | [commits](https://github.com/coreruleset/coreruleset/pull/2624/commits) | theseion/fix-concatenation |  |
 | <ul><li>[ ] </li></ul> | [#2623](https://github.com/coreruleset/coreruleset/pull/2623) | [commits](https://github.com/coreruleset/coreruleset/pull/2623/commits) | theseion/fix-data-file-header |  |
-| <ul><li>[ ] </li></ul> | [#2603](https://github.com/coreruleset/coreruleset/pull/2603) | [commits](https://github.com/coreruleset/coreruleset/pull/2603/commits) | terjanq/patch-new-crazy-rule-942520 |  |
+| <ul><li>[x] </li></ul> | [#2603](https://github.com/coreruleset/coreruleset/pull/2603) | [commits](https://github.com/coreruleset/coreruleset/pull/2603/commits) | terjanq/patch-new-crazy-rule-942520 |  |
 | <ul><li>[ ] </li></ul> | [#1](https://github.com/coreruleset/coreruleset/pull/1) | [commits](https://github.com/coreruleset/coreruleset/pull/1/commits) | coreruleset/v4.0/dev |  |
 | <ul><li>[ ] </li></ul> | [#2589](https://github.com/coreruleset/coreruleset/pull/2589) | [commits](https://github.com/coreruleset/coreruleset/pull/2589/commits) | 0xInfection/powershell-fix |  |
 | <ul><li>[ ] </li></ul> | [#2588](https://github.com/coreruleset/coreruleset/pull/2588) | [commits](https://github.com/coreruleset/coreruleset/pull/2588/commits) | s0md3v/SO8TP6N6 |  |
 | <ul><li>[ ] </li></ul> | [#2586](https://github.com/coreruleset/coreruleset/pull/2586) | [commits](https://github.com/coreruleset/coreruleset/pull/2586/commits) | 0xInfection/ssh-id-files |  |
 | <ul><li>[ ] </li></ul> | [#2585](https://github.com/coreruleset/coreruleset/pull/2585) | [commits](https://github.com/coreruleset/coreruleset/pull/2585/commits) | terjanq/patch-php-33574D9R |  |
-| <ul><li>[ ] </li></ul> | [#2613](https://github.com/coreruleset/coreruleset/pull/2613) | [commits](https://github.com/coreruleset/coreruleset/pull/2613/commits) | coreruleset/revert-2568-patch-new-rule-942520 |  |
-| <ul><li>[ ] </li></ul> | [#2579](https://github.com/coreruleset/coreruleset/pull/2579) | [commits](https://github.com/coreruleset/coreruleset/pull/2579/commits) | rekter0/T5BRTP27 |  |
+| <ul><li>[x] </li></ul> | [#2613](https://github.com/coreruleset/coreruleset/pull/2613) | [commits](https://github.com/coreruleset/coreruleset/pull/2613/commits) | coreruleset/revert-2568-patch-new-rule-942520 | Not including. Reverts #2568 in favor of #2603 |
+| <ul><li>[x] </li></ul> | [#2579](https://github.com/coreruleset/coreruleset/pull/2579) | [commits](https://github.com/coreruleset/coreruleset/pull/2579/commits) | rekter0/T5BRTP27 |  |
 | <ul><li>[x] </li></ul> | [#2577](https://github.com/coreruleset/coreruleset/pull/2577) | [commits](https://github.com/coreruleset/coreruleset/pull/2577/commits) | karelorigin/932330-EEXOE9Q1 |  |
 | <ul><li>[x] </li></ul> | [#2576](https://github.com/coreruleset/coreruleset/pull/2576) | [commits](https://github.com/coreruleset/coreruleset/pull/2576/commits) | oct0pus7/941210-patch-183PG5SJ |  |
 | <ul><li>[x] </li></ul> | [#2571](https://github.com/coreruleset/coreruleset/pull/2571) | [commits](https://github.com/coreruleset/coreruleset/pull/2571/commits) | terjanq/patch-WW45QEX6 |  |
 | <ul><li>[x] </li></ul> | [#2570](https://github.com/coreruleset/coreruleset/pull/2570) | [commits](https://github.com/coreruleset/coreruleset/pull/2570/commits) | karelorigin/942151-patch-ELRK4163 |  |
 | <ul><li>[x] </li></ul> | [#2569](https://github.com/coreruleset/coreruleset/pull/2569) | [commits](https://github.com/coreruleset/coreruleset/pull/2569/commits) | karelorigin/932150-BXV8FILT |  |
-| <ul><li>[x] </li></ul> | [#2568](https://github.com/coreruleset/coreruleset/pull/2568) | [commits](https://github.com/coreruleset/coreruleset/pull/2568/commits) | terjanq/patch-new-rule-942520 |  |
+| <ul><li>[x] </li></ul> | [#2568](https://github.com/coreruleset/coreruleset/pull/2568) | [commits](https://github.com/coreruleset/coreruleset/pull/2568/commits) | terjanq/patch-new-rule-942520 | Not including. Was replaced with #2603 |
 | <ul><li>[x] </li></ul> | [#2563](https://github.com/coreruleset/coreruleset/pull/2563) | [commits](https://github.com/coreruleset/coreruleset/pull/2563/commits) | gwen001/unixshell |  |
 | <ul><li>[x] </li></ul> | [#2561](https://github.com/coreruleset/coreruleset/pull/2561) | [commits](https://github.com/coreruleset/coreruleset/pull/2561/commits) | gwen001/phpdirectives |  |
 | <ul><li>[x] </li></ul> | [#2560](https://github.com/coreruleset/coreruleset/pull/2560) | [commits](https://github.com/coreruleset/coreruleset/pull/2560/commits) | gwen001/lfiosfiles |  |
