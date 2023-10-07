@@ -25,6 +25,7 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
+ * feat: new rules for SQL authentication bypasses (942520, 942521) (Jan Gora / terjanq) [#2568]
  * Update `sql-errors.data` and `web-shells-php.data` (Jitendra Patro / Xhoenix) [#3214, #3215]
  * Update `php-function-names-933151.data`, `ssrf.data` and `restricted-files.data` (Jitendra Patro / Xhoenix) [#3212, #3213, #3219]
  * Add rule 942560 for MySQL Scienctific Notation Payloads (Jitendra Patro / Xhoenix) [#3316]
