@@ -93,6 +93,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * tests: increase tests (920280-3, 920430-3, 920430-9) compatibility with other proxies (Matteo Pace)  [#3134]
  * feat: add user agent strings of some popular http libraries & scrapers (Zerorigin) [#2524]
  * feat: deconstruct magical regexes for 932 (Max Leske) [#2566]
  * tests: fixed URLs tests for rule 932130 (Matteo Pace) [#2880]
