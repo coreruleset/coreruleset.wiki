@@ -256,7 +256,7 @@
 | <ul><li>[ ] </li></ul> | [#2700](https://github.com/coreruleset/coreruleset/pull/2700) | [commits](https://github.com/coreruleset/coreruleset/pull/2700/commits) | fzipi/update-links |  |
 | <ul><li>[ ] </li></ul> | [#2696](https://github.com/coreruleset/coreruleset/pull/2696) | [commits](https://github.com/coreruleset/coreruleset/pull/2696/commits) | fzipi/update-php-config-directives |  |
 | <ul><li>[ ] </li></ul> | [#2667](https://github.com/coreruleset/coreruleset/pull/2667) | [commits](https://github.com/coreruleset/coreruleset/pull/2667/commits) | fzipi/update-unix-shell-remaining |  |
-| <ul><li>[ ] </li></ul> | [#2687](https://github.com/coreruleset/coreruleset/pull/2687) | [commits](https://github.com/coreruleset/coreruleset/pull/2687/commits) | azurit/v4.0/dev |  |
+| <ul><li>[x] </li></ul> | [#2687](https://github.com/coreruleset/coreruleset/pull/2687) | [commits](https://github.com/coreruleset/coreruleset/pull/2687/commits) | azurit/v4.0/dev |  |
 | <ul><li>[ ] </li></ul> | [#2590](https://github.com/coreruleset/coreruleset/pull/2590) | [commits](https://github.com/coreruleset/coreruleset/pull/2590/commits) | s0md3v/7ALPCT9B |  |
 | <ul><li>[ ] </li></ul> | [#2669](https://github.com/coreruleset/coreruleset/pull/2669) | [commits](https://github.com/coreruleset/coreruleset/pull/2669/commits) | fzipi/update-windows-powershell-commands |  |
 | <ul><li>[ ] </li></ul> | [#2668](https://github.com/coreruleset/coreruleset/pull/2668) | [commits](https://github.com/coreruleset/coreruleset/pull/2668/commits) | fzipi/update-php-variables |  |
