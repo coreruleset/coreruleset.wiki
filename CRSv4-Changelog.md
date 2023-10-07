@@ -36,6 +36,7 @@ New functionality and detections:
  * feat: New rule 921230 PL3 forbidding range header (Christian Folini) [#2760]
  * feat: New rules 932161 PL2 and 932237 PL3 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Shivam Bathla) [#3132]
  * feat: New rules 930121, 942152, 942321 PL2 for detecting lfi and sqli in user-agent and referer request headers (Franziska Bühler, Shivam Bathla) [#3102]
+ * feat: New rule 932239 PL2 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Shivam Bathla) [#3104, #3318]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Detect Log4j / Log4Shell (Christian Folini, Max Leske, Andrew Howe) [#2349]
  * Detect Spring4Shell (Christian Folini, Andrea Menin) [#2464]
