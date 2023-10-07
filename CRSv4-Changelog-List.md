@@ -283,10 +283,10 @@
 | <ul><li>[ ] </li></ul> | [#2623](https://github.com/coreruleset/coreruleset/pull/2623) | [commits](https://github.com/coreruleset/coreruleset/pull/2623/commits) | theseion/fix-data-file-header |  |
 | <ul><li>[x] </li></ul> | [#2603](https://github.com/coreruleset/coreruleset/pull/2603) | [commits](https://github.com/coreruleset/coreruleset/pull/2603/commits) | terjanq/patch-new-crazy-rule-942520 |  |
 | <ul><li>[ ] </li></ul> | [#1](https://github.com/coreruleset/coreruleset/pull/1) | [commits](https://github.com/coreruleset/coreruleset/pull/1/commits) | coreruleset/v4.0/dev |  |
-| <ul><li>[ ] </li></ul> | [#2589](https://github.com/coreruleset/coreruleset/pull/2589) | [commits](https://github.com/coreruleset/coreruleset/pull/2589/commits) | 0xInfection/powershell-fix |  |
-| <ul><li>[ ] </li></ul> | [#2588](https://github.com/coreruleset/coreruleset/pull/2588) | [commits](https://github.com/coreruleset/coreruleset/pull/2588/commits) | s0md3v/SO8TP6N6 |  |
-| <ul><li>[ ] </li></ul> | [#2586](https://github.com/coreruleset/coreruleset/pull/2586) | [commits](https://github.com/coreruleset/coreruleset/pull/2586/commits) | 0xInfection/ssh-id-files |  |
-| <ul><li>[ ] </li></ul> | [#2585](https://github.com/coreruleset/coreruleset/pull/2585) | [commits](https://github.com/coreruleset/coreruleset/pull/2585/commits) | terjanq/patch-php-33574D9R |  |
+| <ul><li>[x] </li></ul> | [#2589](https://github.com/coreruleset/coreruleset/pull/2589) | [commits](https://github.com/coreruleset/coreruleset/pull/2589/commits) | 0xInfection/powershell-fix | Included twice: in new functionality for new rule and fin fixes for improved detection of `powershell` |
+| <ul><li>[x] </li></ul> | [#2588](https://github.com/coreruleset/coreruleset/pull/2588) | [commits](https://github.com/coreruleset/coreruleset/pull/2588/commits) | s0md3v/SO8TP6N6 |  |
+| <ul><li>[x] </li></ul> | [#2586](https://github.com/coreruleset/coreruleset/pull/2586) | [commits](https://github.com/coreruleset/coreruleset/pull/2586/commits) | 0xInfection/ssh-id-files |  |
+| <ul><li>[x] </li></ul> | [#2585](https://github.com/coreruleset/coreruleset/pull/2585) | [commits](https://github.com/coreruleset/coreruleset/pull/2585/commits) | terjanq/patch-php-33574D9R |  |
 | <ul><li>[x] </li></ul> | [#2613](https://github.com/coreruleset/coreruleset/pull/2613) | [commits](https://github.com/coreruleset/coreruleset/pull/2613/commits) | coreruleset/revert-2568-patch-new-rule-942520 | Not including. Reverts #2568 in favor of #2603 |
 | <ul><li>[x] </li></ul> | [#2579](https://github.com/coreruleset/coreruleset/pull/2579) | [commits](https://github.com/coreruleset/coreruleset/pull/2579/commits) | rekter0/T5BRTP27 |  |
 | <ul><li>[x] </li></ul> | [#2577](https://github.com/coreruleset/coreruleset/pull/2577) | [commits](https://github.com/coreruleset/coreruleset/pull/2577/commits) | karelorigin/932330-EEXOE9Q1 |  |
