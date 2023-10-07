@@ -100,7 +100,7 @@
 | <ul><li>[ ] </li></ul> | [#3126](https://github.com/coreruleset/coreruleset/pull/3126) | [commits](https://github.com/coreruleset/coreruleset/pull/3126/commits) | theseion/consolidate-unix-evasion-prefix |  |
 | <ul><li>[ ] </li></ul> | [#3092](https://github.com/coreruleset/coreruleset/pull/3092) | [commits](https://github.com/coreruleset/coreruleset/pull/3092/commits) | fzipi/split-932150 |  |
 | <ul><li>[ ] </li></ul> | [#3113](https://github.com/coreruleset/coreruleset/pull/3113) | [commits](https://github.com/coreruleset/coreruleset/pull/3113/commits) | airween/v4.0/rules-check |  |
-| <ul><li>[ ] </li></ul> | [#3102](https://github.com/coreruleset/coreruleset/pull/3102) | [commits](https://github.com/coreruleset/coreruleset/pull/3102/commits) | franbuehler/bypass-list-pl2-headers |  |
+| <ul><li>[x] </li></ul> | [#3102](https://github.com/coreruleset/coreruleset/pull/3102) | [commits](https://github.com/coreruleset/coreruleset/pull/3102/commits) | franbuehler/bypass-list-pl2-headers |  |
 | <ul><li>[ ] </li></ul> | [#3112](https://github.com/coreruleset/coreruleset/pull/3112) | [commits](https://github.com/coreruleset/coreruleset/pull/3112/commits) | airween/v4.0/before-crs-check |  |
 | <ul><li>[ ] </li></ul> | [#3108](https://github.com/coreruleset/coreruleset/pull/3108) | [commits](https://github.com/coreruleset/coreruleset/pull/3108/commits) | franbuehler/bypass-list-pl2-headers-rce-5 |  |
 | <ul><li>[ ] </li></ul> | [#3107](https://github.com/coreruleset/coreruleset/pull/3107) | [commits](https://github.com/coreruleset/coreruleset/pull/3107/commits) | franbuehler/bypass-list-pl2-headers-4 |  |
