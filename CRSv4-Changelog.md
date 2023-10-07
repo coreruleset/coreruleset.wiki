@@ -25,7 +25,6 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
- * feat: Extend list of sensitive files on *nix systems (Gwendal Le Coguic / gwen001) [#2560]
  * Update `sql-errors.data` and `web-shells-php.data` (Jitendra Patro / Xhoenix) [#3214, #3215]
  * Update `php-function-names-933151.data`, `ssrf.data` and `restricted-files.data` (Jitendra Patro / Xhoenix) [#3212, #3213, #3219]
  * Add rule 942560 for MySQL Scienctific Notation Payloads (Jitendra Patro / Xhoenix) [#3316]
@@ -87,6 +86,8 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: Extend list of sensitive PHP directives (Gwendal Le Coguic / gwen001) [#2561]
+ * feat: Extend list of sensitive files on *nix systems (Gwendal Le Coguic / gwen001) [#2560]
  * feat: Add placeholder files for new plugin architecture (Walter Hop) [#2515]
  * docs: Bring CONTRIBUTING.MD in line with documentation (Andrew Howe) [#2558]
  * feat: check-rules.py: ensure that rules use `@rx` operator explicitly (Ervin Hegedus) [#2541]
