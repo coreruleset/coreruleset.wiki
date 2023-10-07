@@ -86,6 +86,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * docs: Bring CONTRIBUTING.MD in line with documentation (Andrew Howe) [#2558]
  * feat: check-rules.py: ensure that rules use `@rx` operator explicitly (Ervin Hegedus) [#2541]
  * fix: Typos across the entire project as reported by codespell (Ervin Hegedus) [#2519]
  * feat: Transferred CHANGES to CHANGES.md (Felipe Zipitría) [#2606]
