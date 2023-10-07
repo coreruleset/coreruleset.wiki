@@ -95,6 +95,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: add npm-shrinkwrap.json to restricted-files (Esa Jokinen / oh2fih) [#2627]
  * tests: Rearranged tests for rule 920400 (Matteo Pace) [#2877]
  * tests: fixed URLs tests for rules 934130 and 934131 (Matteo Pace) [#3133]
  * feat: add user agent strings of some popular http libraries & scrapers (Zerorigin) [#2524]
