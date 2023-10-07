@@ -112,6 +112,7 @@ Fixes and improvements:
  * tests: Rearranged tests for rule 920340 (Christian Folini) [#3089]
  * docs: Explained to leave audit log settings alone in CONTRIBUTING.md (Christian Folini) [#3090]
  * fix: Remove check for security scanner http headers rule 913110 (Christian Folini) [#3241]
+ * fix: Add whitespace after keywords mail and task in rule 932236 (Franziska Bühler) [#3274]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
  * Fix bypass in rule 933210 (Andrea Menin) [#2214]
