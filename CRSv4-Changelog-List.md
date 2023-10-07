@@ -159,7 +159,7 @@
 | <ul><li>[ ] </li></ul> | [#2965](https://github.com/coreruleset/coreruleset/pull/2965) | [commits](https://github.com/coreruleset/coreruleset/pull/2965/commits) | franbuehler/status_page_test_942350 |  |
 | <ul><li>[ ] </li></ul> | [#2964](https://github.com/coreruleset/coreruleset/pull/2964) | [commits](https://github.com/coreruleset/coreruleset/pull/2964/commits) | franbuehler/status_page_test_942500 |  |
 | <ul><li>[ ] </li></ul> | [#2962](https://github.com/coreruleset/coreruleset/pull/2962) | [commits](https://github.com/coreruleset/coreruleset/pull/2962/commits) | franbuehler/status_page_test_943100 |  |
-| <ul><li>[ ] </li></ul> | [#2877](https://github.com/coreruleset/coreruleset/pull/2877) | [commits](https://github.com/coreruleset/coreruleset/pull/2877/commits) | M4tteoP/920400-tests |  |
+| <ul><li>[x] </li></ul> | [#2877](https://github.com/coreruleset/coreruleset/pull/2877) | [commits](https://github.com/coreruleset/coreruleset/pull/2877/commits) | M4tteoP/920400-tests |  |
 | <ul><li>[ ] </li></ul> | [#2894](https://github.com/coreruleset/coreruleset/pull/2894) | [commits](https://github.com/coreruleset/coreruleset/pull/2894/commits) | lifeforms/xss-filenames |  |
 | <ul><li>[ ] </li></ul> | [#2938](https://github.com/coreruleset/coreruleset/pull/2938) | [commits](https://github.com/coreruleset/coreruleset/pull/2938/commits) | franbuehler/fix-regexasse-942230-942240 |  |
 | <ul><li>[ ] </li></ul> | [#2932](https://github.com/coreruleset/coreruleset/pull/2932) | [commits](https://github.com/coreruleset/coreruleset/pull/2932/commits) | franbuehler/fix-regexasse-942200 |  |
