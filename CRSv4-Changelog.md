@@ -87,6 +87,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: add additional SQL function signatures (942151) (Karel Knibbe) [#2570]
  * feat: add entry for c99 and printf utilities (932150) (Karel Knibbe) [#2569]
  * feat: Extend list of *nix shell commands (Gwendal Le Coguic / gwen001) [#2563]
  * feat: Extend list of sensitive PHP directives (Gwendal Le Coguic / gwen001) [#2561]
