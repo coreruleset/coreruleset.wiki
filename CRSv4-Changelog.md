@@ -25,6 +25,7 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
+ * feat: new rule for detecting Windows cmdlet aliases (932125) (Pinaki Mondal / 0xInfection) [#2589]
  * feat: new rules for SQL authentication bypasses (942520, 942521, 942522) (Jan Gora / terjanq) [#2603]
  * feat: new rules for detecting *nix shell history invocations (932330, 932331) (Karel Knibbe) [#2577]
  * feat: add a new rule for restricting charset keyword in content type header to single occurrence (920530) (Jan Gora / terjanq) [#2571]
@@ -89,6 +90,10 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * fix: improve detection of `powershell` cmdlet on Windows (932120) (Pinaki Mondal / 0xInfection) [#2589]
+ * feat: add `mshta` to list of Windows shell commands (932110) (Somdev Sangwan / s0md3v)
+ * feat: add ECDSA type SSH identity files to list of sensitive *nix files (930120) (Pinaki Mondal / 0xInfection) [#2586]
+ * feat: add additional file extensions to to list of executable PHP files (933110) (Jan Gora / terjanq) [#2585]
  * feat: add additional operators (MongoDB) to NoSQL commands list (942290) (rekter0) [#2579]
  * fix: add carriage return (\r) and new line (\n) to detect more XSS evasions using `javascript:` (941210) (oct0pus7) [#2576]
  * feat: add additional SQL function signatures (942151) (Karel Knibbe) [#2570]
