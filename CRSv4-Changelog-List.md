@@ -264,7 +264,7 @@
 | <ul><li>[ ] </li></ul> | [#2587](https://github.com/coreruleset/coreruleset/pull/2587) | [commits](https://github.com/coreruleset/coreruleset/pull/2587/commits) | karelorigin/934140-UOOMX10R |  |
 | <ul><li>[ ] </li></ul> | [#2664](https://github.com/coreruleset/coreruleset/pull/2664) | [commits](https://github.com/coreruleset/coreruleset/pull/2664/commits) | fzipi/change-php-response-case-insensitive |  |
 | <ul><li>[ ] </li></ul> | [#2660](https://github.com/coreruleset/coreruleset/pull/2660) | [commits](https://github.com/coreruleset/coreruleset/pull/2660/commits) | fzipi/v4.0/dev-update-ssrf-lists |  |
-| <ul><li>[ ] </li></ul> | [#2596](https://github.com/coreruleset/coreruleset/pull/2596) | [commits](https://github.com/coreruleset/coreruleset/pull/2596/commits) | s0md3v/T8GVTLJO |  |
+| <ul><li>[x] </li></ul> | [#2596](https://github.com/coreruleset/coreruleset/pull/2596) | [commits](https://github.com/coreruleset/coreruleset/pull/2596/commits) | s0md3v/T8GVTLJO |  |
 | <ul><li>[x] </li></ul> | [#2662](https://github.com/coreruleset/coreruleset/pull/2662) | [commits](https://github.com/coreruleset/coreruleset/pull/2662/commits) | fzipi/v4.0/dev-remove-usr-bin-unix-data | Included twice, for adding automation and for removing unnecessary prefixes |
 | <ul><li>[x] </li></ul> | [#2583](https://github.com/coreruleset/coreruleset/pull/2583) | [commits](https://github.com/coreruleset/coreruleset/pull/2583/commits) | karelorigin/932151-VXH0CIJO |  |
 | <ul><li>[x] </li></ul> | [#2656](https://github.com/coreruleset/coreruleset/pull/2656) | [commits](https://github.com/coreruleset/coreruleset/pull/2656/commits) | fzipi/fix-yamllint-error | Not including. Removes a rules file from lint checks |
