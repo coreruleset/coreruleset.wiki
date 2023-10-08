@@ -201,11 +201,11 @@
 | <ul><li>[x] </li></ul> | [#2818](https://github.com/coreruleset/coreruleset/pull/2818) | [commits](https://github.com/coreruleset/coreruleset/pull/2818/commits) | franbuehler/fix-CVE-2021-40438 |  |
 | <ul><li>[ ] </li></ul> | [#2809](https://github.com/coreruleset/coreruleset/pull/2809) | [commits](https://github.com/coreruleset/coreruleset/pull/2809/commits) | fzipi/fix-OI91S27Z |  |
 | <ul><li>[ ] </li></ul> | [#2701](https://github.com/coreruleset/coreruleset/pull/2701) | [commits](https://github.com/coreruleset/coreruleset/pull/2701/commits) | fzipi/fix-941160 |  |
-| <ul><li>[ ] </li></ul> | [#2817](https://github.com/coreruleset/coreruleset/pull/2817) | [commits](https://github.com/coreruleset/coreruleset/pull/2817/commits) | franbuehler/fix-unicode |  |
+| <ul><li>[x] </li></ul> | [#2817](https://github.com/coreruleset/coreruleset/pull/2817) | [commits](https://github.com/coreruleset/coreruleset/pull/2817/commits) | franbuehler/fix-unicode |  |
 | <ul><li>[ ] </li></ul> | [#2821](https://github.com/coreruleset/coreruleset/pull/2821) | [commits](https://github.com/coreruleset/coreruleset/pull/2821/commits) | fzipi/be-less-verbose-tests |  |
 | <ul><li>[ ] </li></ul> | [#2798](https://github.com/coreruleset/coreruleset/pull/2798) | [commits](https://github.com/coreruleset/coreruleset/pull/2798/commits) | fzipi/fix-HOH7M88Q-IJ5N1CXB |  |
-| <ul><li>[ ] </li></ul> | [#2808](https://github.com/coreruleset/coreruleset/pull/2808) | [commits](https://github.com/coreruleset/coreruleset/pull/2808/commits) | franbuehler/fix-RKJU2TTV |  |
-| <ul><li>[ ] </li></ul> | [#2816](https://github.com/coreruleset/coreruleset/pull/2816) | [commits](https://github.com/coreruleset/coreruleset/pull/2816/commits) | franbuehler/fix-N9FKP2XQ |  |
+| <ul><li>[x] </li></ul> | [#2808](https://github.com/coreruleset/coreruleset/pull/2808) | [commits](https://github.com/coreruleset/coreruleset/pull/2808/commits) | franbuehler/fix-RKJU2TTV |  |
+| <ul><li>[x] </li></ul> | [#2816](https://github.com/coreruleset/coreruleset/pull/2816) | [commits](https://github.com/coreruleset/coreruleset/pull/2816/commits) | franbuehler/fix-N9FKP2XQ |  |
 | <ul><li>[ ] </li></ul> | [#2796](https://github.com/coreruleset/coreruleset/pull/2796) | [commits](https://github.com/coreruleset/coreruleset/pull/2796/commits) | fzipi/2670-catch-alias-builtin |  |
 | <ul><li>[ ] </li></ul> | [#2801](https://github.com/coreruleset/coreruleset/pull/2801) | [commits](https://github.com/coreruleset/coreruleset/pull/2801/commits) | fzipi/update-932210-list |  |
 | <ul><li>[ ] </li></ul> | [#2813](https://github.com/coreruleset/coreruleset/pull/2813) | [commits](https://github.com/coreruleset/coreruleset/pull/2813/commits) | coreruleset/add_rule_id_backreferences |  |
@@ -236,7 +236,7 @@
 | <ul><li>[ ] </li></ul> | [#2731](https://github.com/coreruleset/coreruleset/pull/2731) | [commits](https://github.com/coreruleset/coreruleset/pull/2731/commits) | coreruleset/add_more_php_wrappers |  |
 | <ul><li>[x] </li></ul> | [#2747](https://github.com/coreruleset/coreruleset/pull/2747) | [commits](https://github.com/coreruleset/coreruleset/pull/2747/commits) | dune73/fixing-5UXE4RK0-and-Z05OZUCH |  |
 | <ul><li>[ ] </li></ul> | [#2718](https://github.com/coreruleset/coreruleset/pull/2718) | [commits](https://github.com/coreruleset/coreruleset/pull/2718/commits) | coreruleset/detect_sqlite_compileoption_get |  |
-| <ul><li>[ ] </li></ul> | [#2729](https://github.com/coreruleset/coreruleset/pull/2729) | [commits](https://github.com/coreruleset/coreruleset/pull/2729/commits) | franbuehler/crs-glob-sqli |  |
+| <ul><li>[x] </li></ul> | [#2729](https://github.com/coreruleset/coreruleset/pull/2729) | [commits](https://github.com/coreruleset/coreruleset/pull/2729/commits) | franbuehler/crs-glob-sqli |  |
 | <ul><li>[ ] </li></ul> | [#2575](https://github.com/coreruleset/coreruleset/pull/2575) | [commits](https://github.com/coreruleset/coreruleset/pull/2575/commits) | rekter0/v4.0/dev |  |
 | <ul><li>[ ] </li></ul> | [#2723](https://github.com/coreruleset/coreruleset/pull/2723) | [commits](https://github.com/coreruleset/coreruleset/pull/2723/commits) | coreruleset/php_wrappers |  |
 | <ul><li>[ ] </li></ul> | [#2728](https://github.com/coreruleset/coreruleset/pull/2728) | [commits](https://github.com/coreruleset/coreruleset/pull/2728/commits) | lifeforms/busybox-shell |  |
@@ -246,9 +246,9 @@
 | <ul><li>[ ] </li></ul> | [#2663](https://github.com/coreruleset/coreruleset/pull/2663) | [commits](https://github.com/coreruleset/coreruleset/pull/2663/commits) | fzipi/update-php-errors-list |  |
 | <ul><li>[ ] </li></ul> | [#2715](https://github.com/coreruleset/coreruleset/pull/2715) | [commits](https://github.com/coreruleset/coreruleset/pull/2715/commits) | fzipi/fix-tests-yaml-string |  |
 | <ul><li>[ ] </li></ul> | [#2714](https://github.com/coreruleset/coreruleset/pull/2714) | [commits](https://github.com/coreruleset/coreruleset/pull/2714/commits) | coreruleset/add_new_sqlite_test |  |
-| <ul><li>[ ] </li></ul> | [#2702](https://github.com/coreruleset/coreruleset/pull/2702) | [commits](https://github.com/coreruleset/coreruleset/pull/2702/commits) | franbuehler/xss-js-4A9UJH6G |  |
-| <ul><li>[ ] </li></ul> | [#2706](https://github.com/coreruleset/coreruleset/pull/2706) | [commits](https://github.com/coreruleset/coreruleset/pull/2706/commits) | franbuehler/crs-sqli-isnot-test |  |
-| <ul><li>[ ] </li></ul> | [#2708](https://github.com/coreruleset/coreruleset/pull/2708) | [commits](https://github.com/coreruleset/coreruleset/pull/2708/commits) | franbuehler/crs-sqli-likely-test |  |
+| <ul><li>[x] </li></ul> | [#2702](https://github.com/coreruleset/coreruleset/pull/2702) | [commits](https://github.com/coreruleset/coreruleset/pull/2702/commits) | franbuehler/xss-js-4A9UJH6G |  |
+| <ul><li>[x] </li></ul> | [#2706](https://github.com/coreruleset/coreruleset/pull/2706) | [commits](https://github.com/coreruleset/coreruleset/pull/2706/commits) | franbuehler/crs-sqli-isnot-test |  |
+| <ul><li>[x] </li></ul> | [#2708](https://github.com/coreruleset/coreruleset/pull/2708) | [commits](https://github.com/coreruleset/coreruleset/pull/2708/commits) | franbuehler/crs-sqli-likely-test |  |
 | <ul><li>[ ] </li></ul> | [#2584](https://github.com/coreruleset/coreruleset/pull/2584) | [commits](https://github.com/coreruleset/coreruleset/pull/2584/commits) | terjanq/patch-collate-R5U7LYM2 |  |
 | <ul><li>[ ] </li></ul> | [#2711](https://github.com/coreruleset/coreruleset/pull/2711) | [commits](https://github.com/coreruleset/coreruleset/pull/2711/commits) | coreruleset/correct_mode_bits |  |
 | <ul><li>[ ] </li></ul> | [#2578](https://github.com/coreruleset/coreruleset/pull/2578) | [commits](https://github.com/coreruleset/coreruleset/pull/2578/commits) | rekter0/O3U9AUY4_ |  |
