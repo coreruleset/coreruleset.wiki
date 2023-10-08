@@ -169,7 +169,7 @@ Fixes and improvements:
  * feat: add `glob` to sql tautologies 942130 PL2 (Franziska Bühler) [#2729]
  * tests: add test for rule 942520 PL2 (Franziska Bühler) [#2706]
  * tests: add tests for rules 942521 and 942522 PL2 (Franziska Bühler) [#2708]
- * feat: add detection of restricted `method override` headers (KramNamez) [#3056]
+ * feat: add detection of restricted `method override` headers (Mark Zeman / KramNamez) [#3056]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
  * Fix bypass in rule 933210 (Andrea Menin) [#2214]
