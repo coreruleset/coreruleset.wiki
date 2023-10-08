@@ -139,15 +139,15 @@
 | <ul><li>[ ] </li></ul> | [#3007](https://github.com/coreruleset/coreruleset/pull/3007) | [commits](https://github.com/coreruleset/coreruleset/pull/3007/commits) | theseion/format-data-files |  |
 | <ul><li>[ ] </li></ul> | [#3002](https://github.com/coreruleset/coreruleset/pull/3002) | [commits](https://github.com/coreruleset/coreruleset/pull/3002/commits) | fzipi/move-data-dir |  |
 | <ul><li>[ ] </li></ul> | [#2997](https://github.com/coreruleset/coreruleset/pull/2997) | [commits](https://github.com/coreruleset/coreruleset/pull/2997/commits) | coreruleset/new-test-932160-8 |  |
-| <ul><li>[ ] </li></ul> | [#2995](https://github.com/coreruleset/coreruleset/pull/2995) | [commits](https://github.com/coreruleset/coreruleset/pull/2995/commits) | franbuehler/status_page_test_941140 |  |
-| <ul><li>[ ] </li></ul> | [#2994](https://github.com/coreruleset/coreruleset/pull/2994) | [commits](https://github.com/coreruleset/coreruleset/pull/2994/commits) | franbuehler/status_page_test_941170 |  |
-| <ul><li>[ ] </li></ul> | [#2993](https://github.com/coreruleset/coreruleset/pull/2993) | [commits](https://github.com/coreruleset/coreruleset/pull/2993/commits) | franbuehler/status_page_test_941200 |  |
+| <ul><li>[x] </li></ul> | [#2995](https://github.com/coreruleset/coreruleset/pull/2995) | [commits](https://github.com/coreruleset/coreruleset/pull/2995/commits) | franbuehler/status_page_test_941140 |  |
+| <ul><li>[x] </li></ul> | [#2994](https://github.com/coreruleset/coreruleset/pull/2994) | [commits](https://github.com/coreruleset/coreruleset/pull/2994/commits) | franbuehler/status_page_test_941170 |  |
+| <ul><li>[x] </li></ul> | [#2993](https://github.com/coreruleset/coreruleset/pull/2993) | [commits](https://github.com/coreruleset/coreruleset/pull/2993/commits) | franbuehler/status_page_test_941200 |  |
 | <ul><li>[ ] </li></ul> | [#2992](https://github.com/coreruleset/coreruleset/pull/2992) | [commits](https://github.com/coreruleset/coreruleset/pull/2992/commits) | fzipi/enable-utf8-validation |  |
 | <ul><li>[ ] </li></ul> | [#2989](https://github.com/coreruleset/coreruleset/pull/2989) | [commits](https://github.com/coreruleset/coreruleset/pull/2989/commits) | fzipi/fix-922110 |  |
 | <ul><li>[ ] </li></ul> | [#2945](https://github.com/coreruleset/coreruleset/pull/2945) | [commits](https://github.com/coreruleset/coreruleset/pull/2945/commits) | coreruleset/reexpress_942210_regex_data_file |  |
-| <ul><li>[ ] </li></ul> | [#2975](https://github.com/coreruleset/coreruleset/pull/2975) | [commits](https://github.com/coreruleset/coreruleset/pull/2975/commits) | franbuehler/status_page_test_941240 |  |
+| <ul><li>[x] </li></ul> | [#2975](https://github.com/coreruleset/coreruleset/pull/2975) | [commits](https://github.com/coreruleset/coreruleset/pull/2975/commits) | franbuehler/status_page_test_941240 |  |
 | <ul><li>[ ] </li></ul> | [#2966](https://github.com/coreruleset/coreruleset/pull/2966) | [commits](https://github.com/coreruleset/coreruleset/pull/2966/commits) | fzipi/bb-test-BBBZARPI |  |
-| <ul><li>[ ] </li></ul> | [#2974](https://github.com/coreruleset/coreruleset/pull/2974) | [commits](https://github.com/coreruleset/coreruleset/pull/2974/commits) | franbuehler/status_page_test_941310 |  |
+| <ul><li>[x] </li></ul> | [#2974](https://github.com/coreruleset/coreruleset/pull/2974) | [commits](https://github.com/coreruleset/coreruleset/pull/2974/commits) | franbuehler/status_page_test_941310 |  |
 | <ul><li>[ ] </li></ul> | [#2939](https://github.com/coreruleset/coreruleset/pull/2939) | [commits](https://github.com/coreruleset/coreruleset/pull/2939/commits) | theMiddleBlue/fix-datafile-942170 |  |
 | <ul><li>[ ] </li></ul> | [#2942](https://github.com/coreruleset/coreruleset/pull/2942) | [commits](https://github.com/coreruleset/coreruleset/pull/2942/commits) | theMiddleBlue/fix-datafile-942290 |  |
 | <ul><li>[ ] </li></ul> | [#2972](https://github.com/coreruleset/coreruleset/pull/2972) | [commits](https://github.com/coreruleset/coreruleset/pull/2972/commits) | coreruleset/status_page_test_920340 |  |
