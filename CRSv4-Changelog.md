@@ -42,8 +42,9 @@ New functionality and detections:
  * feat: New rules 932161 PL2 and 932237 PL3 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Max Leske, Shivam Bathla) [#3132]
  * feat: New rules 930121, 942152, 942321 PL2 for detecting lfi and sqli in user-agent and referer request headers (Franziska Bühler, Max Leske, Shivam Bathla) [#3102]
  * feat: New rule 932239 PL2 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Shivam Bathla) [#3104, #3318]
- * feat: New rule 921240 PL1 for detecting mod_proxy attacks CVE-2021-40438 (Franziska Bühler, Shivam Bathla) [#2818]
+ * feat: Add mod_proxy attack detection (CVE-2021-40438) in new rule 921240 PL1 (Franziska Bühler) [#2818]
  * feat: Add detection of `';` in new rule 942530 PL3 (Franziska Bühler) [#2808]
+ * feat: Add JavaScript method detection in new rule 941390 PL1 (Franziska Bühler) [#2702]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Detect Log4j / Log4Shell (Christian Folini, Max Leske, Andrew Howe) [#2349]
  * Detect Spring4Shell (Christian Folini, Andrea Menin) [#2464]
@@ -166,6 +167,8 @@ Fixes and improvements:
  * feat: Extend list of PostgreSQL functions in rule 942320 PL2 (Franziska Bühler, Shivam Bathla) [#2916]
  * feat: Add detection of `sh` to rule 932210 PL2 (Franziska Bühler) [#2816]
  * feat: Add `glob` to sql tautologies 942130 PL2 (Franziska Bühler) [#2729]
+ * tests: Add test for rule 942520 PL2 (Franziska Bühler) [#2706]
+ * tests: Add tests for rules 942521 and 942522 PL2 (Franziska Bühler) [#2708]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
  * Fix bypass in rule 933210 (Andrea Menin) [#2214]
