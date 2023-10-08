@@ -26,6 +26,7 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
+ * feat: new rules for generic detection of Perl and Ruby RCE signatures (934140 PL2, 934150 PL1) (Karel Knibbe) [#2587]
  * feat: update web-shells-php.data (Jozef Sudolský) [#2687]
  * feat: new rule for generalised *nix RCE (932150 PL2) (Karel Knibbe) [#2583]
  * feat: add detection of base64 evasion in XSS attacks (933160 PL1) (Franziska Bühler, 0SPwn) [#2567]
@@ -102,6 +103,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * fix: ignore case of `PHP` tag in response text (953210 PL1) (Felipe Zipitría) [#2664]
  * feat: add additional detections and sources for SSRF (934110 PL1) (Felipe Zipitría) [#2660]
  * feat: add detection of evasions in PHP contexts with `"` (933160 PL1) (Somdev Sangwan / s0md3v) [#2596]
  * feat: remove unnecessary prefixes from paths in `unix-shell.data` (Felipe Zipitría) [#2662]
