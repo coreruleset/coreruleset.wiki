@@ -153,12 +153,12 @@
 | <ul><li>[ ] </li></ul> | [#2972](https://github.com/coreruleset/coreruleset/pull/2972) | [commits](https://github.com/coreruleset/coreruleset/pull/2972/commits) | coreruleset/status_page_test_920340 |  |
 | <ul><li>[ ] </li></ul> | [#2971](https://github.com/coreruleset/coreruleset/pull/2971) | [commits](https://github.com/coreruleset/coreruleset/pull/2971/commits) | coreruleset/status_page_test_920250 |  |
 | <ul><li>[ ] </li></ul> | [#2970](https://github.com/coreruleset/coreruleset/pull/2970) | [commits](https://github.com/coreruleset/coreruleset/pull/2970/commits) | lifeforms/fix-94250-pl |  |
-| <ul><li>[ ] </li></ul> | [#2969](https://github.com/coreruleset/coreruleset/pull/2969) | [commits](https://github.com/coreruleset/coreruleset/pull/2969/commits) | franbuehler/status_page_test_941400 |  |
-| <ul><li>[ ] </li></ul> | [#2968](https://github.com/coreruleset/coreruleset/pull/2968) | [commits](https://github.com/coreruleset/coreruleset/pull/2968/commits) | franbuehler/status_page_test_942170 |  |
-| <ul><li>[ ] </li></ul> | [#2967](https://github.com/coreruleset/coreruleset/pull/2967) | [commits](https://github.com/coreruleset/coreruleset/pull/2967/commits) | franbuehler/status_page_test_942270 |  |
-| <ul><li>[ ] </li></ul> | [#2965](https://github.com/coreruleset/coreruleset/pull/2965) | [commits](https://github.com/coreruleset/coreruleset/pull/2965/commits) | franbuehler/status_page_test_942350 |  |
-| <ul><li>[ ] </li></ul> | [#2964](https://github.com/coreruleset/coreruleset/pull/2964) | [commits](https://github.com/coreruleset/coreruleset/pull/2964/commits) | franbuehler/status_page_test_942500 |  |
-| <ul><li>[ ] </li></ul> | [#2962](https://github.com/coreruleset/coreruleset/pull/2962) | [commits](https://github.com/coreruleset/coreruleset/pull/2962/commits) | franbuehler/status_page_test_943100 |  |
+| <ul><li>[x] </li></ul> | [#2969](https://github.com/coreruleset/coreruleset/pull/2969) | [commits](https://github.com/coreruleset/coreruleset/pull/2969/commits) | franbuehler/status_page_test_941400 |  |
+| <ul><li>[x] </li></ul> | [#2968](https://github.com/coreruleset/coreruleset/pull/2968) | [commits](https://github.com/coreruleset/coreruleset/pull/2968/commits) | franbuehler/status_page_test_942170 |  |
+| <ul><li>[x] </li></ul> | [#2967](https://github.com/coreruleset/coreruleset/pull/2967) | [commits](https://github.com/coreruleset/coreruleset/pull/2967/commits) | franbuehler/status_page_test_942270 |  |
+| <ul><li>[x] </li></ul> | [#2965](https://github.com/coreruleset/coreruleset/pull/2965) | [commits](https://github.com/coreruleset/coreruleset/pull/2965/commits) | franbuehler/status_page_test_942350 |  |
+| <ul><li>[x] </li></ul> | [#2964](https://github.com/coreruleset/coreruleset/pull/2964) | [commits](https://github.com/coreruleset/coreruleset/pull/2964/commits) | franbuehler/status_page_test_942500 |  |
+| <ul><li>[x] </li></ul> | [#2962](https://github.com/coreruleset/coreruleset/pull/2962) | [commits](https://github.com/coreruleset/coreruleset/pull/2962/commits) | franbuehler/status_page_test_943100 |  |
 | <ul><li>[x] </li></ul> | [#2877](https://github.com/coreruleset/coreruleset/pull/2877) | [commits](https://github.com/coreruleset/coreruleset/pull/2877/commits) | M4tteoP/920400-tests |  |
 | <ul><li>[ ] </li></ul> | [#2894](https://github.com/coreruleset/coreruleset/pull/2894) | [commits](https://github.com/coreruleset/coreruleset/pull/2894/commits) | lifeforms/xss-filenames |  |
 | <ul><li>[ ] </li></ul> | [#2938](https://github.com/coreruleset/coreruleset/pull/2938) | [commits](https://github.com/coreruleset/coreruleset/pull/2938/commits) | franbuehler/fix-regexasse-942230-942240 |  |
