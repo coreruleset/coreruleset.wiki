@@ -124,7 +124,7 @@ Fixes and improvements:
  * feat: Extend list of *nix shell commands (Gwendal Le Coguic / gwen001) [#2563]
  * feat: Extend list of sensitive PHP directives (Gwendal Le Coguic / gwen001) [#2561]
  * feat: Extend list of sensitive files on *nix systems (Gwendal Le Coguic / gwen001) [#2560]
- * feat: Extend list of Windows commands and reorganize rule 932115 PL1 to new rule 932380 PL1 (Franziska Bühler) [#3170]
+ * feat: Extend list of Windows commands and reorganize rule 932115 PL1 to new rule 932380 PL1 (Franziska Bühler, Max Leske) [#3170]
  * feat: Add placeholder files for new plugin architecture (Walter Hop) [#2515]
  * docs: Bring CONTRIBUTING.MD in line with documentation (Andrew Howe) [#2558]
  * feat: check-rules.py: ensure that rules use `@rx` operator explicitly (Ervin Hegedus) [#2541]
