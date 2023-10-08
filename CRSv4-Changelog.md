@@ -102,6 +102,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: add detection of evasions in PHP contexts with `"` (933160 PL1) (Somdev Sangwan / s0md3v) [#2596]
  * feat: remove unnecessary prefixes from paths in `unix-shell.data` (Felipe Zipitría) [#2662]
  * feat: add automation for generating `unix-shell.data` (Felipe Zipitría) [#2662]
  * docs: Add to CONTRIBUTING.MD chain rule commenting guidance (Ervin Hegedus) [#3196]
@@ -119,7 +120,7 @@ Fixes and improvements:
  * feat: deconstruct magical regexes for 932* (Max Leske) [#2566]
  * tests: fixed URLs tests for rule 932130 PL1 (Matteo Pace) [#2880]
  * fix: improve detection of `powershell` cmdlet on Windows (932120 PL1) (Pinaki Mondal / 0xInfection) [#2589]
- * feat: add `mshta` to list of Windows shell commands (932110 PL1) (Somdev Sangwan / s0md3v)
+ * feat: add `mshta` to list of Windows shell commands (932110 PL1) (Somdev Sangwan / s0md3v) [#2588]
  * feat: add ECDSA type SSH identity files to list of sensitive *nix files (930120 PL1) (Pinaki Mondal / 0xInfection) [#2586]
  * feat: add additional file extensions to to list of executable PHP files (933110) (Jan Gora / terjanq) [#2585]
  * feat: add additional operators (MongoDB) to NoSQL commands list (942290 PL1) (rekter0) [#2579]
