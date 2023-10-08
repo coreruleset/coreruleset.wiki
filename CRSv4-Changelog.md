@@ -103,6 +103,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: improve detection of SQL injection detection (942340 PL2) (Karel Knibbe) [#2557]
  * fix: ignore case of `PHP` tag in response text (953210 PL1) (Felipe Zipitría) [#2664]
  * feat: add additional detections and sources for SSRF (934110 PL1) (Felipe Zipitría) [#2660]
  * feat: add detection of evasions in PHP contexts with `"` (933160 PL1) (Somdev Sangwan / s0md3v) [#2596]
