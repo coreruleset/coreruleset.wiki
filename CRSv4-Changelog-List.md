@@ -33,7 +33,7 @@
 
 | *Status*               | *PR*  | *Commits*                   | *Tree*    | *Remarks* |
 |------------------------|-------|-----------------------------|-----------|-----------|
-| <ul><li>[ ] </li></ul> | [#3309](https://github.com/coreruleset/coreruleset/pull/3309) | [commits](https://github.com/coreruleset/coreruleset/pull/3309/commits) | theseion/add-false-positive-tests-to-932200 |  |
+| <ul><li>[x] </li></ul> | [#3309](https://github.com/coreruleset/coreruleset/pull/3309) | [commits](https://github.com/coreruleset/coreruleset/pull/3309/commits) | theseion/add-false-positive-tests-to-932200 | Added as Tests: fix |
 | <ul><li>[x] </li></ul> | [#3316](https://github.com/coreruleset/coreruleset/pull/3316) | [commits](https://github.com/coreruleset/coreruleset/pull/3316/commits) | Xhoenix/detect-mysql-scientific-notation-payload | Addition of new rule 942560 to CHANGELOG |
 | <ul><li>[ ] </li></ul> | [#3303](https://github.com/coreruleset/coreruleset/pull/3303) | [commits](https://github.com/coreruleset/coreruleset/pull/3303/commits) | coreruleset/add_modsec3_exclusions_note |  |
 | <ul><li>[ ] </li></ul> | [#3305](https://github.com/coreruleset/coreruleset/pull/3305) | [commits](https://github.com/coreruleset/coreruleset/pull/3305/commits) | Homesteady/andy/fix-comment-typo |  |
