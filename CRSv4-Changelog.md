@@ -29,6 +29,7 @@ New functionality and detections:
  * feat: update web-shells-php.data (Jozef Sudolský) [#2687]
  * feat: new rule for generalised *nix RCE (932150 PL2) (Karel Knibbe) [#2583]
  * feat: add detection of base64 evasion in XSS attacks (933160 PL1) (Franziska Bühler, 0SPwn) [#2567]
+ * feat: new rule 920540 Unicode character bypass check for non JSON requests (Franziska Bühler, 0SPwn) [#2512]
  * feat: new rule for detecting Windows cmdlet aliases (932125 PL1) (Pinaki Mondal / 0xInfection) [#2589]
  * feat: new rules for SQL authentication bypasses (942520 PL2, 942521 PL2, 942522 PL2) (Jan Gora / terjanq) [#2603]
  * feat: new rules for detecting *nix shell history invocations (932330 PL1, 932331 PL3) (Karel Knibbe) [#2577]
@@ -42,6 +43,7 @@ New functionality and detections:
  * feat: New rules 930121, 942152, 942321 PL2 for detecting lfi and sqli in user-agent and referer request headers (Franziska Bühler, Max Leske, Shivam Bathla) [#3102]
  * feat: New rule 932239 PL2 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Shivam Bathla) [#3104, #3318]
  * feat: New rule 921240 PL1 for detecting mod_proxy attacks CVE-2021-40438 (Franziska Bühler, Shivam Bathla) [#2818]
+ * feat: Add detection of `';` in new rule 942530 PL3 (Franziska Bühler) [#2808]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Detect Log4j / Log4Shell (Christian Folini, Max Leske, Andrew Howe) [#2349]
  * Detect Spring4Shell (Christian Folini, Andrea Menin) [#2464]
@@ -162,6 +164,8 @@ Fixes and improvements:
  * feat: Disassemble regex in data file of rule 942200 PL2 (Franziska Bühler, Max Leske) [#2932]
  * feat: Extend list of PostgreSQL functions in rule 942320 PL2 (Franziska Bühler, Walter Hop, Shivam Bathla) [#2925]
  * feat: Extend list of PostgreSQL functions in rule 942320 PL2 (Franziska Bühler, Shivam Bathla) [#2916]
+ * feat: Add detection of `sh` to rule 932210 PL2 (Franziska Bühler) [#2816]
+ * feat: Add `glob` to sql tautologies 942130 PL2 (Franziska Bühler) [#2729]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
  * Fix bypass in rule 933210 (Andrea Menin) [#2214]
