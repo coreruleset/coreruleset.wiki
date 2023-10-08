@@ -103,6 +103,8 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: automated update of Powershell commands list (932120 PL1) (Felipe Zipitría) [#2669]
+ * feat: add automation for generating `windows-powershell-commands.data` (932120 PL1) (Felipe Zipitría) [#2669]
  * feat: add additional entries to list of sensitive PHP variables (933130 PL1) (Felipe Zipitría) [#2668]
  * docs: document sources of entries in PHP variables list (Felipe Zipitría) [#2668]
  * feat: improve detection of SQL injection detection (942340 PL2) (Karel Knibbe) [#2557]
