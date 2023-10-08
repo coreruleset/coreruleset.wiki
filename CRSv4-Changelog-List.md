@@ -258,7 +258,7 @@
 | <ul><li>[ ] </li></ul> | [#2667](https://github.com/coreruleset/coreruleset/pull/2667) | [commits](https://github.com/coreruleset/coreruleset/pull/2667/commits) | fzipi/update-unix-shell-remaining |  |
 | <ul><li>[x] </li></ul> | [#2687](https://github.com/coreruleset/coreruleset/pull/2687) | [commits](https://github.com/coreruleset/coreruleset/pull/2687/commits) | azurit/v4.0/dev |  |
 | <ul><li>[ ] </li></ul> | [#2590](https://github.com/coreruleset/coreruleset/pull/2590) | [commits](https://github.com/coreruleset/coreruleset/pull/2590/commits) | s0md3v/7ALPCT9B |  |
-| <ul><li>[ ] </li></ul> | [#2669](https://github.com/coreruleset/coreruleset/pull/2669) | [commits](https://github.com/coreruleset/coreruleset/pull/2669/commits) | fzipi/update-windows-powershell-commands |  |
+| <ul><li>[x] </li></ul> | [#2669](https://github.com/coreruleset/coreruleset/pull/2669) | [commits](https://github.com/coreruleset/coreruleset/pull/2669/commits) | fzipi/update-windows-powershell-commands | Included twice, for adding automation and for updating the list |
 | <ul><li>[x] </li></ul> | [#2668](https://github.com/coreruleset/coreruleset/pull/2668) | [commits](https://github.com/coreruleset/coreruleset/pull/2668/commits) | fzipi/update-php-variables | Included twice, for documentation and for additional PHP variable entries |
 | <ul><li>[x] </li></ul> | [#2557](https://github.com/coreruleset/coreruleset/pull/2557) | [commits](https://github.com/coreruleset/coreruleset/pull/2557/commits) | karelorigin/942340-patch-DV2UKLP4 |  |
 | <ul><li>[x] </li></ul> | [#2587](https://github.com/coreruleset/coreruleset/pull/2587) | [commits](https://github.com/coreruleset/coreruleset/pull/2587/commits) | karelorigin/934140-UOOMX10R |  |
