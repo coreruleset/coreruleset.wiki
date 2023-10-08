@@ -189,16 +189,16 @@
 | <ul><li>[ ] </li></ul> | [#2911](https://github.com/coreruleset/coreruleset/pull/2911) | [commits](https://github.com/coreruleset/coreruleset/pull/2911/commits) | 53cur3M3/7JN7QFXC |  |
 | <ul><li>[x] </li></ul> | [#2880](https://github.com/coreruleset/coreruleset/pull/2880) | [commits](https://github.com/coreruleset/coreruleset/pull/2880/commits) | M4tteoP/932130-fix-url-maybe |  |
 | <ul><li>[ ] </li></ul> | [#2899](https://github.com/coreruleset/coreruleset/pull/2899) | [commits](https://github.com/coreruleset/coreruleset/pull/2899/commits) | coreruleset/new-test-for-932200 |  |
-| <ul><li>[ ] </li></ul> | [#2916](https://github.com/coreruleset/coreruleset/pull/2916) | [commits](https://github.com/coreruleset/coreruleset/pull/2916/commits) | franbuehler/fix-postgres |  |
+| <ul><li>[x] </li></ul> | [#2916](https://github.com/coreruleset/coreruleset/pull/2916) | [commits](https://github.com/coreruleset/coreruleset/pull/2916/commits) | franbuehler/fix-postgres |  |
 | <ul><li>[ ] </li></ul> | [#2893](https://github.com/coreruleset/coreruleset/pull/2893) | [commits](https://github.com/coreruleset/coreruleset/pull/2893/commits) | theMiddleBlue/fix-bb-681L2A1M |  |
 | <ul><li>[ ] </li></ul> | [#2905](https://github.com/coreruleset/coreruleset/pull/2905) | [commits](https://github.com/coreruleset/coreruleset/pull/2905/commits) | karelorigin/js-func-patch |  |
-| <ul><li>[ ] </li></ul> | [#2874](https://github.com/coreruleset/coreruleset/pull/2874) | [commits](https://github.com/coreruleset/coreruleset/pull/2874/commits) | franbuehler/fix-sqli-bypass-funct |  |
-| <ul><li>[ ] </li></ul> | [#2875](https://github.com/coreruleset/coreruleset/pull/2875) | [commits](https://github.com/coreruleset/coreruleset/pull/2875/commits) | franbuehler/fix-sqli-bypass-funct-2 |  |
-| <ul><li>[ ] </li></ul> | [#2872](https://github.com/coreruleset/coreruleset/pull/2872) | [commits](https://github.com/coreruleset/coreruleset/pull/2872/commits) | franbuehler/fix-942320-conv-data |  |
+| <ul><li>[x] </li></ul> | [#2874](https://github.com/coreruleset/coreruleset/pull/2874) | [commits](https://github.com/coreruleset/coreruleset/pull/2874/commits) | franbuehler/fix-sqli-bypass-funct |  |
+| <ul><li>[x] </li></ul> | [#2875](https://github.com/coreruleset/coreruleset/pull/2875) | [commits](https://github.com/coreruleset/coreruleset/pull/2875/commits) | franbuehler/fix-sqli-bypass-funct-2 |  |
+| <ul><li>[x] </li></ul> | [#2872](https://github.com/coreruleset/coreruleset/pull/2872) | [commits](https://github.com/coreruleset/coreruleset/pull/2872/commits) | franbuehler/fix-942320-conv-data |  |
 | <ul><li>[ ] </li></ul> | [#2833](https://github.com/coreruleset/coreruleset/pull/2833) | [commits](https://github.com/coreruleset/coreruleset/pull/2833/commits) | coreruleset/remove_redundant_vars |  |
-| <ul><li>[ ] </li></ul> | [#2819](https://github.com/coreruleset/coreruleset/pull/2819) | [commits](https://github.com/coreruleset/coreruleset/pull/2819/commits) | franbuehler/fix-fp-time |  |
+| <ul><li>[x] </li></ul> | [#2819](https://github.com/coreruleset/coreruleset/pull/2819) | [commits](https://github.com/coreruleset/coreruleset/pull/2819/commits) | franbuehler/fix-fp-time |  |
 | <ul><li>[ ] </li></ul> | [#2834](https://github.com/coreruleset/coreruleset/pull/2834) | [commits](https://github.com/coreruleset/coreruleset/pull/2834/commits) | fzipi/fix-go-ftw-organization-change |  |
-| <ul><li>[ ] </li></ul> | [#2818](https://github.com/coreruleset/coreruleset/pull/2818) | [commits](https://github.com/coreruleset/coreruleset/pull/2818/commits) | franbuehler/fix-CVE-2021-40438 |  |
+| <ul><li>[x] </li></ul> | [#2818](https://github.com/coreruleset/coreruleset/pull/2818) | [commits](https://github.com/coreruleset/coreruleset/pull/2818/commits) | franbuehler/fix-CVE-2021-40438 |  |
 | <ul><li>[ ] </li></ul> | [#2809](https://github.com/coreruleset/coreruleset/pull/2809) | [commits](https://github.com/coreruleset/coreruleset/pull/2809/commits) | fzipi/fix-OI91S27Z |  |
 | <ul><li>[ ] </li></ul> | [#2701](https://github.com/coreruleset/coreruleset/pull/2701) | [commits](https://github.com/coreruleset/coreruleset/pull/2701/commits) | fzipi/fix-941160 |  |
 | <ul><li>[ ] </li></ul> | [#2817](https://github.com/coreruleset/coreruleset/pull/2817) | [commits](https://github.com/coreruleset/coreruleset/pull/2817/commits) | franbuehler/fix-unicode |  |
