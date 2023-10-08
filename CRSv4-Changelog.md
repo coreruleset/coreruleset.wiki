@@ -331,6 +331,7 @@ Fixes and improvements:
  * Tests: use only valid YAML (Felipe Zipitria) [#2080]
  * Tests: fix requirements version (nobletrout) [#2004]
  * Tests: fix tests lacking charset (Felipe Zipitria) [#1932]
+ * Tests: fix tests on rule 932200 to detect FPs [#3309]
 
 ## Version 3.3.2 - 2021-06-30
 
