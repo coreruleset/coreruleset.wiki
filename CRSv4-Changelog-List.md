@@ -261,7 +261,7 @@
 | <ul><li>[ ] </li></ul> | [#2669](https://github.com/coreruleset/coreruleset/pull/2669) | [commits](https://github.com/coreruleset/coreruleset/pull/2669/commits) | fzipi/update-windows-powershell-commands |  |
 | <ul><li>[ ] </li></ul> | [#2668](https://github.com/coreruleset/coreruleset/pull/2668) | [commits](https://github.com/coreruleset/coreruleset/pull/2668/commits) | fzipi/update-php-variables |  |
 | <ul><li>[ ] </li></ul> | [#2557](https://github.com/coreruleset/coreruleset/pull/2557) | [commits](https://github.com/coreruleset/coreruleset/pull/2557/commits) | karelorigin/942340-patch-DV2UKLP4 |  |
-| <ul><li>[ ] </li></ul> | [#2587](https://github.com/coreruleset/coreruleset/pull/2587) | [commits](https://github.com/coreruleset/coreruleset/pull/2587/commits) | karelorigin/934140-UOOMX10R |  |
+| <ul><li>[x] </li></ul> | [#2587](https://github.com/coreruleset/coreruleset/pull/2587) | [commits](https://github.com/coreruleset/coreruleset/pull/2587/commits) | karelorigin/934140-UOOMX10R |  |
 | <ul><li>[x] </li></ul> | [#2664](https://github.com/coreruleset/coreruleset/pull/2664) | [commits](https://github.com/coreruleset/coreruleset/pull/2664/commits) | fzipi/change-php-response-case-insensitive |  |
 | <ul><li>[x] </li></ul> | [#2660](https://github.com/coreruleset/coreruleset/pull/2660) | [commits](https://github.com/coreruleset/coreruleset/pull/2660/commits) | fzipi/v4.0/dev-update-ssrf-lists |  |
 | <ul><li>[x] </li></ul> | [#2596](https://github.com/coreruleset/coreruleset/pull/2596) | [commits](https://github.com/coreruleset/coreruleset/pull/2596/commits) | s0md3v/T8GVTLJO |  |
