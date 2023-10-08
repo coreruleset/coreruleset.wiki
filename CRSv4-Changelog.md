@@ -38,7 +38,7 @@ New functionality and detections:
  * Add rule 942560 for MySQL Scienctific Notation Payloads (Jitendra Patro / Xhoenix) [#3316]
  * feat: New rules 921210 PL3, 921220 PL4 closing bypasses for HTTP Parameter Pollution (Christian Folini) [#2747]
  * feat: New rule 921230 PL3 forbidding range header (Christian Folini) [#2760]
- * feat: New rules 932161 PL2 and 932237 PL3 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Shivam Bathla) [#3132]
+ * feat: New rules 932161 PL2 and 932237 PL3 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Max Leske, Shivam Bathla) [#3132]
  * feat: New rules 930121, 942152, 942321 PL2 for detecting lfi and sqli in user-agent and referer request headers (Franziska Bühler, Shivam Bathla) [#3102]
  * feat: New rule 932239 PL2 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Shivam Bathla) [#3104, #3318]
  * feat: Add user-agent and referer request headers to sqli rules 942200, 942370 PL2 (Franziska Bühler, Shivam Bathla) [#3106]
