@@ -41,6 +41,7 @@ New functionality and detections:
  * feat: New rules 932161 PL2 and 932237 PL3 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Max Leske, Shivam Bathla) [#3132]
  * feat: New rules 930121, 942152, 942321 PL2 for detecting lfi and sqli in user-agent and referer request headers (Franziska Bühler, Max Leske, Shivam Bathla) [#3102]
  * feat: New rule 932239 PL2 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Shivam Bathla) [#3104, #3318]
+ * feat: New rule 921240 PL1 for detecting mod_proxy attacks CVE-2021-40438 (Franziska Bühler, Shivam Bathla) [#2818]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Detect Log4j / Log4Shell (Christian Folini, Max Leske, Andrew Howe) [#2349]
  * Detect Spring4Shell (Christian Folini, Andrea Menin) [#2464]
@@ -124,6 +125,11 @@ Fixes and improvements:
  * feat: Extend list of sensitive PHP directives (Gwendal Le Coguic / gwen001) [#2561]
  * feat: Extend list of sensitive files on *nix systems (Gwendal Le Coguic / gwen001) [#2560]
  * feat: Extend list of Windows commands and reorganize rule 932115 PL1 to new rule 932380 PL1 (Franziska Bühler, Max Leske) [#3170]
+ * feat: Extend list of sql functions of rule 942151 PL2 (Franziska Bühler) [#2874]
+ * feat: Extend list of sql functions of rule 942470 and 942480 PL2 (Franziska Bühler) [#2875]
+ * feat: Add sql data conversions ::int and ::bool to rule 942320 PL1 (Franziska Bühler) [#2874]
+ * feat: Extend list of sql functions of rule 942151 PL2 (Franziska Bühler) [#2833]
+ * feat: Add keyword time as prefix of *nix and Windows rce rules (Franziska Bühler) [#2819]
  * feat: Add placeholder files for new plugin architecture (Walter Hop) [#2515]
  * docs: Bring CONTRIBUTING.MD in line with documentation (Andrew Howe) [#2558]
  * feat: check-rules.py: ensure that rules use `@rx` operator explicitly (Ervin Hegedus) [#2541]
@@ -155,6 +161,7 @@ Fixes and improvements:
  * feat: Disassemble regex in data file of rule 942240 PL1 (Franziska Bühler, Max Leske) [#2938]
  * feat: Disassemble regex in data file of rule 942200 PL2 (Franziska Bühler, Max Leske) [#2932]
  * feat: Extend list of PostgreSQL functions in rule 942320 PL2 (Franziska Bühler, Walter Hop, Shivam Bathla) [#2925]
+ * feat: Extend list of PostgreSQL functions in rule 942320 PL2 (Franziska Bühler, Shivam Bathla) [#2916]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
  * Fix bypass in rule 933210 (Andrea Menin) [#2214]
