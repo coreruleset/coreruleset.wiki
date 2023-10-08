@@ -152,6 +152,9 @@ Fixes and improvements:
  * feat: Add user-agent request header to rce rule 932200 PL2 (Franziska Bühler, Shivam Bathla) [#3108]
  * feat: Extend list of PostgreSQL keywords in rule 942320 PL2 (Franziska Bühler, Shivam Bathla) [#3019]
  * feat: Add detection of newlines in overlay in rule 942480 PL2 (Franziska Bühler, Shivam Bathla) [#3040]
+ * feat: Disassemble regex in data file of rule 942240 PL1 (Franziska Bühler, Max Leske) [#2938]
+ * feat: Disassemble regex in data file of rule 942200 PL2 (Franziska Bühler, Max Leske) [#2932]
+ * feat: Extend list of PostgreSQL functions in rule 942320 PL2 (Franziska Bühler, Walter Hop, Shivam Bathla) [#2925]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
  * Fix bypass in rule 933210 (Andrea Menin) [#2214]
