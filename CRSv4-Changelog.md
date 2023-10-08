@@ -102,6 +102,8 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: remove unnecessary prefixes from paths in `unix-shell.data` (Felipe Zipitría) [#2662]
+ * feat: add automation for generating `unix-shell.data` (Felipe Zipitría) [#2662]
  * docs: Add to CONTRIBUTING.MD chain rule commenting guidance (Ervin Hegedus) [#3196]
  * fix: Expanded coverage of 942101 PL2, rule moved from PL3 to PL2 (Matteo Pace) [#2922]
  * feat: improve SSRF detection by inspecting more than just ARGS (934120 PL2) (Karel Knibbe) [#2555]
