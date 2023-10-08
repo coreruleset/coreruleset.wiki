@@ -103,6 +103,8 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: add detection of evasions using base64 in RCEs (932150 PL1) (Somdev Sangwan / s0md3v, Andrew Howe) [#2590]
+ * fix: detect evasions using quotes with `python...` commands in RCEs (932150 PL1) (Somdev Sangwan / s0md3v, Andrew Howe) [#2590]
  * feat: automated update of Powershell commands list (932120 PL1) (Felipe Zipitría) [#2669]
  * feat: add automation for generating `windows-powershell-commands.data` (932120 PL1) (Felipe Zipitría) [#2669]
  * feat: add additional entries to list of sensitive PHP variables (933130 PL1) (Felipe Zipitría) [#2668]
