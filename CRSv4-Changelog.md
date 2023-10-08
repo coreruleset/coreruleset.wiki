@@ -41,9 +41,6 @@ New functionality and detections:
  * feat: New rules 932161 PL2 and 932237 PL3 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Max Leske, Shivam Bathla) [#3132]
  * feat: New rules 930121, 942152, 942321 PL2 for detecting lfi and sqli in user-agent and referer request headers (Franziska Bühler, Max Leske, Shivam Bathla) [#3102]
  * feat: New rule 932239 PL2 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Shivam Bathla) [#3104, #3318]
- * feat: Add user-agent and referer request headers to sqli rules 942200, 942370 PL2 (Franziska Bühler, Shivam Bathla) [#3106]
- * feat: Add user-agent and referer request headers to sqli rule 942521 PL2 (Franziska Bühler, Shivam Bathla) [#3107]
- * feat: Add user-agent request header to rce rule 932200 PL2 (Franziska Bühler, Shivam Bathla) [#3108]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Detect Log4j / Log4Shell (Christian Folini, Max Leske, Andrew Howe) [#2349]
  * Detect Spring4Shell (Christian Folini, Andrea Menin) [#2464]
@@ -139,6 +136,11 @@ Fixes and improvements:
  * fix: Remove check for security scanner http headers rule 913110 (Christian Folini) [#3241]
  * fix: Add whitespace after keywords mail and task in rule 932236 PL2 (Franziska Bühler) [#3274]
  * fix: Add word boundaries to keywords in rule 942330 PL2 (Franziska Bühler) [#3207]
+ * feat: Add user-agent and referer request headers to sqli rules 942200, 942370 PL2 (Franziska Bühler, Shivam Bathla) [#3106]
+ * feat: Add user-agent and referer request headers to sqli rule 942521 PL2 (Franziska Bühler, Shivam Bathla) [#3107]
+ * feat: Add user-agent request header to rce rule 932200 PL2 (Franziska Bühler, Shivam Bathla) [#3108]
+ * feat: Extend list of PostgreSQL keywords in rule 942320 PL2 (Franziska Bühler, Shivam Bathla) [#3019]
+ * feat: Add detection of newlines in overlay in rule 942480 PL2 (Franziska Bühler, Shivam Bathla) [#3040]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
  * Fix bypass in rule 933210 (Andrea Menin) [#2214]
