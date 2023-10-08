@@ -42,6 +42,8 @@ New functionality and detections:
  * feat: New rules 930121, 942152, 942321 PL2 for detecting lfi and sqli in user-agent and referer request headers (Franziska Bühler, Max Leske, Shivam Bathla) [#3102]
  * feat: New rule 932239 PL2 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Shivam Bathla) [#3104, #3318]
  * feat: Add user-agent and referer request headers to sqli rules 942200, 942370 PL2 (Franziska Bühler, Shivam Bathla) [#3106]
+ * feat: Add user-agent and referer request headers to sqli rule 942521 PL2 (Franziska Bühler, Shivam Bathla) [#3107]
+ * feat: Add user-agent request header to rce rule 932200 PL2 (Franziska Bühler, Shivam Bathla) [#3108]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Detect Log4j / Log4Shell (Christian Folini, Max Leske, Andrew Howe) [#2349]
  * Detect Spring4Shell (Christian Folini, Andrea Menin) [#2464]
