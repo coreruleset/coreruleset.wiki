@@ -157,7 +157,7 @@ Fixes and improvements:
  * feat: extend list of sql functions of rule 942151 PL2 (Franziska Bühler) [#2874]
  * feat: extend list of sql functions of rule 942470 and 942480 PL2 (Franziska Bühler) [#2875]
  * feat: add sql data conversions ::int and ::bool to rule 942320 PL1 (Franziska Bühler) [#2872]
- * feat: extend list of sql functions of rule 942151 PL2 (Franziska Bühler) [#2833]
+ * feat: extend list of sql functions of rule 942151 PL2 (Franziska Bühler) [#3041]
  * feat: add keyword time as prefix of *nix and Windows rce rules (Franziska Bühler) [#2819]
  * feat: Add placeholder files for new plugin architecture (Walter Hop) [#2515]
  * docs: Bring CONTRIBUTING.MD in line with documentation (Andrew Howe) [#2558]
