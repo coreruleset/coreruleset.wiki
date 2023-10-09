@@ -111,6 +111,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * tests: Add positive test 932160-8 for rule 932160 PL1 (Christian Folini) [#2997]
  * feat: add detection of evasions using base64 in RCEs (932150 PL1) (Somdev Sangwan / s0md3v, Andrew Howe) [#2590]
  * fix: detect evasions using quotes with `python...` commands in RCEs (932150 PL1) (Somdev Sangwan / s0md3v, Andrew Howe) [#2590]
  * feat: automated update of Powershell commands list (932120 PL1) (Felipe Zipitría) [#2669]
