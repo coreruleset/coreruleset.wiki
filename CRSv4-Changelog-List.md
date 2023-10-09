@@ -138,7 +138,7 @@
 | <ul><li>[ ] </li></ul> | [#3017](https://github.com/coreruleset/coreruleset/pull/3017) | [commits](https://github.com/coreruleset/coreruleset/pull/3017/commits) | theseion/add-assembly-formatting-lint-step |  |
 | <ul><li>[ ] </li></ul> | [#3007](https://github.com/coreruleset/coreruleset/pull/3007) | [commits](https://github.com/coreruleset/coreruleset/pull/3007/commits) | theseion/format-data-files |  |
 | <ul><li>[x] </li></ul> | [#3002](https://github.com/coreruleset/coreruleset/pull/3002) | [commits](https://github.com/coreruleset/coreruleset/pull/3002/commits) | fzipi/move-data-dir |  |
-| <ul><li>[ ] </li></ul> | [#2997](https://github.com/coreruleset/coreruleset/pull/2997) | [commits](https://github.com/coreruleset/coreruleset/pull/2997/commits) | coreruleset/new-test-932160-8 |  |
+| <ul><li>[x] </li></ul> | [#2997](https://github.com/coreruleset/coreruleset/pull/2997) | [commits](https://github.com/coreruleset/coreruleset/pull/2997/commits) | coreruleset/new-test-932160-8 |  |
 | <ul><li>[x] </li></ul> | [#2995](https://github.com/coreruleset/coreruleset/pull/2995) | [commits](https://github.com/coreruleset/coreruleset/pull/2995/commits) | franbuehler/status_page_test_941140 |  |
 | <ul><li>[x] </li></ul> | [#2994](https://github.com/coreruleset/coreruleset/pull/2994) | [commits](https://github.com/coreruleset/coreruleset/pull/2994/commits) | franbuehler/status_page_test_941170 |  |
 | <ul><li>[x] </li></ul> | [#2993](https://github.com/coreruleset/coreruleset/pull/2993) | [commits](https://github.com/coreruleset/coreruleset/pull/2993/commits) | franbuehler/status_page_test_941200 |  |
