@@ -183,6 +183,8 @@ Fixes and improvements:
  * tests: add test for rule 942520 PL2 (Franziska Bühler) [#2706]
  * tests: add tests for rules 942521 and 942522 PL2 (Franziska Bühler) [#2708]
  * feat: add detection of restricted `method override` headers (Mark Zeman / KramNamez) [#3056]
+ * Tests: fix tests on rule 932200 to detect FPs (Max Leske) [#3309]
+ * docs: sync CONTRIBUTING.MD with HTML version (Andrew Howe) [#3301]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
  * Fix bypass in rule 933210 (Andrea Menin) [#2214]
@@ -331,7 +333,6 @@ Fixes and improvements:
  * Tests: use only valid YAML (Felipe Zipitria) [#2080]
  * Tests: fix requirements version (nobletrout) [#2004]
  * Tests: fix tests lacking charset (Felipe Zipitria) [#1932]
- * Tests: fix tests on rule 932200 to detect FPs [#3309]
 
 ## Version 3.3.2 - 2021-06-30
 
