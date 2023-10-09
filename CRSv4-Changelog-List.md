@@ -116,11 +116,11 @@
 | <ul><li>[ ] </li></ul> | [#3081](https://github.com/coreruleset/coreruleset/pull/3081) | [commits](https://github.com/coreruleset/coreruleset/pull/3081/commits) | airween/remove-resp-body-part |  |
 | <ul><li>[ ] </li></ul> | [#3059](https://github.com/coreruleset/coreruleset/pull/3059) | [commits](https://github.com/coreruleset/coreruleset/pull/3059/commits) | fzipi/update-932110-list |  |
 | <ul><li>[ ] </li></ul> | [#2948](https://github.com/coreruleset/coreruleset/pull/2948) | [commits](https://github.com/coreruleset/coreruleset/pull/2948/commits) | fzipi/do-not-make-backlog-stale |  |
-| <ul><li>[ ] </li></ul> | [#3076](https://github.com/coreruleset/coreruleset/pull/3076) | [commits](https://github.com/coreruleset/coreruleset/pull/3076/commits) | fzipi/deprecate-ftw-2023 |  |
-| <ul><li>[ ] </li></ul> | [#3075](https://github.com/coreruleset/coreruleset/pull/3075) | [commits](https://github.com/coreruleset/coreruleset/pull/3075/commits) | fzipi/update-copyright-year-2023 |  |
+| <ul><li>[x] </li></ul> | [#3076](https://github.com/coreruleset/coreruleset/pull/3076) | [commits](https://github.com/coreruleset/coreruleset/pull/3076/commits) | fzipi/deprecate-ftw-2023 |  |
+| <ul><li>[x] </li></ul> | [#3075](https://github.com/coreruleset/coreruleset/pull/3075) | [commits](https://github.com/coreruleset/coreruleset/pull/3075/commits) | fzipi/update-copyright-year-2023 | I don't think it is relevant to list year updates on the copyright ¯\_(ツ)_/¯ |
 | <ul><li>[ ] </li></ul> | [#2933](https://github.com/coreruleset/coreruleset/pull/2933) | [commits](https://github.com/coreruleset/coreruleset/pull/2933/commits) | theMiddleBlue/add-datafile-for-932200 |  |
 | <ul><li>[ ] </li></ul> | [#3034](https://github.com/coreruleset/coreruleset/pull/3034) | [commits](https://github.com/coreruleset/coreruleset/pull/3034/commits) | theMiddleBlue/remove-resp-body-part |  |
-| <ul><li>[ ] </li></ul> | [#3067](https://github.com/coreruleset/coreruleset/pull/3067) | [commits](https://github.com/coreruleset/coreruleset/pull/3067/commits) | fzipi/add-check-pr-title |  |
+| <ul><li>[x] </li></ul> | [#3067](https://github.com/coreruleset/coreruleset/pull/3067) | [commits](https://github.com/coreruleset/coreruleset/pull/3067/commits) | fzipi/add-check-pr-title |  |
 | <ul><li>[ ] </li></ul> | [#3063](https://github.com/coreruleset/coreruleset/pull/3063) | [commits](https://github.com/coreruleset/coreruleset/pull/3063/commits) | fzipi/add-9P5LL13Y-test |  |
 | <ul><li>[ ] </li></ul> | [#3066](https://github.com/coreruleset/coreruleset/pull/3066) | [commits](https://github.com/coreruleset/coreruleset/pull/3066/commits) | fzipi/fix-issue-templates |  |
 | <ul><li>[ ] </li></ul> | [#3048](https://github.com/coreruleset/coreruleset/pull/3048) | [commits](https://github.com/coreruleset/coreruleset/pull/3048/commits) | MutableLoss/dbrown-101222-java_classes-documentation |  |
@@ -137,7 +137,7 @@
 | <ul><li>[ ] </li></ul> | [#2950](https://github.com/coreruleset/coreruleset/pull/2950) | [commits](https://github.com/coreruleset/coreruleset/pull/2950/commits) | fzipi/add-tests-bugbounty-rce |  |
 | <ul><li>[ ] </li></ul> | [#3017](https://github.com/coreruleset/coreruleset/pull/3017) | [commits](https://github.com/coreruleset/coreruleset/pull/3017/commits) | theseion/add-assembly-formatting-lint-step |  |
 | <ul><li>[ ] </li></ul> | [#3007](https://github.com/coreruleset/coreruleset/pull/3007) | [commits](https://github.com/coreruleset/coreruleset/pull/3007/commits) | theseion/format-data-files |  |
-| <ul><li>[ ] </li></ul> | [#3002](https://github.com/coreruleset/coreruleset/pull/3002) | [commits](https://github.com/coreruleset/coreruleset/pull/3002/commits) | fzipi/move-data-dir |  |
+| <ul><li>[x] </li></ul> | [#3002](https://github.com/coreruleset/coreruleset/pull/3002) | [commits](https://github.com/coreruleset/coreruleset/pull/3002/commits) | fzipi/move-data-dir |  |
 | <ul><li>[ ] </li></ul> | [#2997](https://github.com/coreruleset/coreruleset/pull/2997) | [commits](https://github.com/coreruleset/coreruleset/pull/2997/commits) | coreruleset/new-test-932160-8 |  |
 | <ul><li>[x] </li></ul> | [#2995](https://github.com/coreruleset/coreruleset/pull/2995) | [commits](https://github.com/coreruleset/coreruleset/pull/2995/commits) | franbuehler/status_page_test_941140 |  |
 | <ul><li>[x] </li></ul> | [#2994](https://github.com/coreruleset/coreruleset/pull/2994) | [commits](https://github.com/coreruleset/coreruleset/pull/2994/commits) | franbuehler/status_page_test_941170 |  |
@@ -197,7 +197,7 @@
 | <ul><li>[x] </li></ul> | [#2872](https://github.com/coreruleset/coreruleset/pull/2872) | [commits](https://github.com/coreruleset/coreruleset/pull/2872/commits) | franbuehler/fix-942320-conv-data |  |
 | <ul><li>[ ] </li></ul> | [#2833](https://github.com/coreruleset/coreruleset/pull/2833) | [commits](https://github.com/coreruleset/coreruleset/pull/2833/commits) | coreruleset/remove_redundant_vars |  |
 | <ul><li>[x] </li></ul> | [#2819](https://github.com/coreruleset/coreruleset/pull/2819) | [commits](https://github.com/coreruleset/coreruleset/pull/2819/commits) | franbuehler/fix-fp-time |  |
-| <ul><li>[ ] </li></ul> | [#2834](https://github.com/coreruleset/coreruleset/pull/2834) | [commits](https://github.com/coreruleset/coreruleset/pull/2834/commits) | fzipi/fix-go-ftw-organization-change |  |
+| <ul><li>[ ] </li></ul> | [#2834](https://github.com/coreruleset/coreruleset/pull/2834) | [commits](https://github.com/coreruleset/coreruleset/pull/2834/commits) | fzipi/fix-go-ftw-organization-change | Not adding to the CL, not relevant. |
 | <ul><li>[x] </li></ul> | [#2818](https://github.com/coreruleset/coreruleset/pull/2818) | [commits](https://github.com/coreruleset/coreruleset/pull/2818/commits) | franbuehler/fix-CVE-2021-40438 |  |
 | <ul><li>[ ] </li></ul> | [#2809](https://github.com/coreruleset/coreruleset/pull/2809) | [commits](https://github.com/coreruleset/coreruleset/pull/2809/commits) | fzipi/fix-OI91S27Z |  |
 | <ul><li>[ ] </li></ul> | [#2701](https://github.com/coreruleset/coreruleset/pull/2701) | [commits](https://github.com/coreruleset/coreruleset/pull/2701/commits) | fzipi/fix-941160 |  |
