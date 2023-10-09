@@ -95,6 +95,9 @@ New functionality and detections:
  * Improve rule-ctl script to modify rules (Max Leske) [#2193]
  * Add utility to change version numbers (Ervin Hegedus) [#2085]
  * feat: new rule 934170 PL1 for PHP supporting `data:` scheme without using `//` before the content-type (Felipe Zipitria) [#3018]
+ * fix: add local_file scheme from python2 in 931130 and 934120 (Felipe Zipitria) [#2809]
+ * fix: update sql reserved words in rule 942120 (Felipe Zipitria) [#2798]
+ * feat: new rule 932175 PL1 detecting `alias` builtin (Felipe Zipitria) [#2796]
 
 Improved compatibility:
  * tests: increase tests (920280-3, 920430-3, 920430-9) compatibility with other proxies (Matteo Pace) [#3134]
@@ -196,6 +199,7 @@ Fixes and improvements:
  * ci: use actions/upload-artifact@v3 (Felipe Zipitria) [#3093]
  * feat: move regexp-assemble data files to root directory (Felipe Zipitria) [#3002]
  * Tests: deprecate ftw in favor of go-ftw (Felipe Zipitria) [#3076]
+ * fix: move 941160 to full regexp-assemble (Felipe Zipitria) [#2701]
 
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
