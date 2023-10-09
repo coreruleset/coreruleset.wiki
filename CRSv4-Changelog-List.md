@@ -123,7 +123,7 @@
 | <ul><li>[x] </li></ul> | [#3067](https://github.com/coreruleset/coreruleset/pull/3067) | [commits](https://github.com/coreruleset/coreruleset/pull/3067/commits) | fzipi/add-check-pr-title |  |
 | <ul><li>[x] </li></ul> | [#3063](https://github.com/coreruleset/coreruleset/pull/3063) | [commits](https://github.com/coreruleset/coreruleset/pull/3063/commits) | fzipi/add-9P5LL13Y-test |  |
 | <ul><li>[x] </li></ul> | [#3066](https://github.com/coreruleset/coreruleset/pull/3066) | [commits](https://github.com/coreruleset/coreruleset/pull/3066/commits) | fzipi/fix-issue-templates | Not adding to changelog. |
-| <ul><li>[ ] </li></ul> | [#3048](https://github.com/coreruleset/coreruleset/pull/3048) | [commits](https://github.com/coreruleset/coreruleset/pull/3048/commits) | MutableLoss/dbrown-101222-java_classes-documentation |  |
+| <ul><li>[x] </li></ul> | [#3048](https://github.com/coreruleset/coreruleset/pull/3048) | [commits](https://github.com/coreruleset/coreruleset/pull/3048/commits) | MutableLoss/dbrown-101222-java_classes-documentation |  |
 | <ul><li>[ ] </li></ul> | [#3058](https://github.com/coreruleset/coreruleset/pull/3058) | [commits](https://github.com/coreruleset/coreruleset/pull/3058/commits) | coreruleset/status_page_test_920470 |  |
 | <ul><li>[ ] </li></ul> | [#3057](https://github.com/coreruleset/coreruleset/pull/3057) | [commits](https://github.com/coreruleset/coreruleset/pull/3057/commits) | coreruleset/match_sql_operators_in_paths |  |
 | <ul><li>[ ] </li></ul> | [#3043](https://github.com/coreruleset/coreruleset/pull/3043) | [commits](https://github.com/coreruleset/coreruleset/pull/3043/commits) | airween/v4.0/varscleanup |  |
