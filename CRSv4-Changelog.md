@@ -94,6 +94,7 @@ New functionality and detections:
  * Tests: add utility to find longest data lengths (Ervin Hegedus) [#2277]
  * Improve rule-ctl script to modify rules (Max Leske) [#2193]
  * Add utility to change version numbers (Ervin Hegedus) [#2085]
+ * feat: new rule 934170 PL1 for PHP supporting `data:` scheme without using `//` before the content-type (Felipe Zipitria) [#3018]
 
 Improved compatibility:
  * tests: increase tests (920280-3, 920430-3, 920430-9) compatibility with other proxies (Matteo Pace) [#3134]
@@ -189,6 +190,9 @@ Fixes and improvements:
  * feat: move chained regex in rule 942440 to regex-assembly format (Felipe Zipitria) [#3295]
  * feat: add semantic docs and regex-assembly for deconstructed regex in rule 941220 (Felipe Zipitria) [#3263]
  * feat: add semantic docs and regex-assembly for deconstructed regex in rule 941210 (Felipe Zipitria) [#3262]
+ * ci: add check for conventional commit PR title (Felipe Zipitria) [#3067]
+ * chore: update github template labels (Felipe Zipitria) [#3066]
+ 
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
  * Fix bypass in rule 933210 (Andrea Menin) [#2214]
