@@ -192,6 +192,8 @@ Fixes and improvements:
  * feat: add semantic docs and regex-assembly for deconstructed regex in rule 941210 (Felipe Zipitria) [#3262]
  * ci: add check for conventional commit PR title (Felipe Zipitria) [#3067]
  * chore: update github template labels (Felipe Zipitria) [#3066]
+ * fix: update lfi-os-files list (Felipe Zipitria) [#2791]
+ * ci: use actions/upload-artifact@v3 (Felipe Zipitria) [#3093]
  
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
