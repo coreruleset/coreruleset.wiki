@@ -100,6 +100,7 @@ New functionality and detections:
  * feat: new rule 932175 PL1 detecting `alias` builtin (Felipe Zipitria) [#2796]
  * feat: new rules 922100-922120 PL1 detecting attacks on multipart headers (Felipe Zipitria) [#2769]
  * feat: improve and extend cmdline processor to find more evasions (Felipe Zipitria) [#2907]
+ * feat: new rule to detect authentication bypass via SQL injection that abuses semi-colons to end the SQL query in 942540 PL1 (Karel Knibbe) [#2904] 
 
 Improved compatibility:
  * tests: increase tests (920280-3, 920430-3, 920430-9) compatibility with other proxies (Matteo Pace) [#3134]
