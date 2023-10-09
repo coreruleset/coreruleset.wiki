@@ -130,8 +130,8 @@
 | <ul><li>[ ] </li></ul> | [#3035](https://github.com/coreruleset/coreruleset/pull/3035) | [commits](https://github.com/coreruleset/coreruleset/pull/3035/commits) | khiemdoan/update-actions |  |
 | <ul><li>[ ] </li></ul> | [#3032](https://github.com/coreruleset/coreruleset/pull/3032) | [commits](https://github.com/coreruleset/coreruleset/pull/3032/commits) | theseion/renumber-tests |  |
 | <ul><li>[ ] </li></ul> | [#3031](https://github.com/coreruleset/coreruleset/pull/3031) | [commits](https://github.com/coreruleset/coreruleset/pull/3031/commits) | theseion/update-github-actions |  |
-| <ul><li>[ ] </li></ul> | [#3018](https://github.com/coreruleset/coreruleset/pull/3018) | [commits](https://github.com/coreruleset/coreruleset/pull/3018/commits) | fzipi/cover-IN2OZO3N-php-data-scheme |  |
-| <ul><li>[ ] </li></ul> | [#2791](https://github.com/coreruleset/coreruleset/pull/2791) | [commits](https://github.com/coreruleset/coreruleset/pull/2791/commits) | fzipi/update-lfi-os-files |  |
+| <ul><li>[x] </li></ul> | [#3018](https://github.com/coreruleset/coreruleset/pull/3018) | [commits](https://github.com/coreruleset/coreruleset/pull/3018/commits) | fzipi/cover-IN2OZO3N-php-data-scheme |  |
+| <ul><li>[x] </li></ul> | [#2791](https://github.com/coreruleset/coreruleset/pull/2791) | [commits](https://github.com/coreruleset/coreruleset/pull/2791/commits) | fzipi/update-lfi-os-files |  |
 | <ul><li>[ ] </li></ul> | [#3028](https://github.com/coreruleset/coreruleset/pull/3028) | [commits](https://github.com/coreruleset/coreruleset/pull/3028/commits) | theseion/add-missing-php-config-directives |  |
 | <ul><li>[ ] </li></ul> | [#2996](https://github.com/coreruleset/coreruleset/pull/2996) | [commits](https://github.com/coreruleset/coreruleset/pull/2996/commits) | fzipi/add-tests-VYYFBP5V-GU2FIXLC |  |
 | <ul><li>[ ] </li></ul> | [#2950](https://github.com/coreruleset/coreruleset/pull/2950) | [commits](https://github.com/coreruleset/coreruleset/pull/2950/commits) | fzipi/add-tests-bugbounty-rce |  |
