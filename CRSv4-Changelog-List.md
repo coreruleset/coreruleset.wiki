@@ -55,7 +55,7 @@
 | <ul><li>[ ] </li></ul> | [#3152](https://github.com/coreruleset/coreruleset/pull/3152) | [commits](https://github.com/coreruleset/coreruleset/pull/3152/commits) | coreruleset/rework_restricted_headers |  |
 | <ul><li>[ ] </li></ul> | [#3203](https://github.com/coreruleset/coreruleset/pull/3203) | [commits](https://github.com/coreruleset/coreruleset/pull/3203/commits) | coreruleset/934100_improve_transformation_pipeline |  |
 | <ul><li>[x] </li></ul> | [#3170](https://github.com/coreruleset/coreruleset/pull/3170) | [commits](https://github.com/coreruleset/coreruleset/pull/3170/commits) | franbuehler/replace-932115-with-932380 |  |
-| <ul><li>[ ] </li></ul> | [#3232](https://github.com/coreruleset/coreruleset/pull/3232) | [commits](https://github.com/coreruleset/coreruleset/pull/3232/commits) | dextermallo/v4.0/dev |  |
+| <ul><li>[x] </li></ul> | [#3232](https://github.com/coreruleset/coreruleset/pull/3232) | [commits](https://github.com/coreruleset/coreruleset/pull/3232/commits) | dextermallo/v4.0/dev |  |
 | <ul><li>[ ] </li></ul> | [#3242](https://github.com/coreruleset/coreruleset/pull/3242) | [commits](https://github.com/coreruleset/coreruleset/pull/3242/commits) | theseion/replace-spell |  |
 | <ul><li>[x] </li></ul> | [#3241](https://github.com/coreruleset/coreruleset/pull/3241) | [commits](https://github.com/coreruleset/coreruleset/pull/3241/commits) | dune73/remove-913110-new |  |
 | <ul><li>[ ] </li></ul> | [#3235](https://github.com/coreruleset/coreruleset/pull/3235) | [commits](https://github.com/coreruleset/coreruleset/pull/3235/commits) | coreruleset/remove-913120 |  |
@@ -115,7 +115,7 @@
 | <ul><li>[x] </li></ul> | [#3040](https://github.com/coreruleset/coreruleset/pull/3040) | [commits](https://github.com/coreruleset/coreruleset/pull/3040/commits) | franbuehler/fix-newline-overlay |  |
 | <ul><li>[ ] </li></ul> | [#3081](https://github.com/coreruleset/coreruleset/pull/3081) | [commits](https://github.com/coreruleset/coreruleset/pull/3081/commits) | airween/remove-resp-body-part |  |
 | <ul><li>[ ] </li></ul> | [#3059](https://github.com/coreruleset/coreruleset/pull/3059) | [commits](https://github.com/coreruleset/coreruleset/pull/3059/commits) | fzipi/update-932110-list |  |
-| <ul><li>[ ] </li></ul> | [#2948](https://github.com/coreruleset/coreruleset/pull/2948) | [commits](https://github.com/coreruleset/coreruleset/pull/2948/commits) | fzipi/do-not-make-backlog-stale |  |
+| <ul><li>[x] </li></ul> | [#2948](https://github.com/coreruleset/coreruleset/pull/2948) | [commits](https://github.com/coreruleset/coreruleset/pull/2948/commits) | fzipi/do-not-make-backlog-stale | Not relevant. |
 | <ul><li>[x] </li></ul> | [#3076](https://github.com/coreruleset/coreruleset/pull/3076) | [commits](https://github.com/coreruleset/coreruleset/pull/3076/commits) | fzipi/deprecate-ftw-2023 |  |
 | <ul><li>[x] </li></ul> | [#3075](https://github.com/coreruleset/coreruleset/pull/3075) | [commits](https://github.com/coreruleset/coreruleset/pull/3075/commits) | fzipi/update-copyright-year-2023 | I don't think it is relevant to list year updates on the copyright ¯\_(ツ)_/¯ |
 | <ul><li>[ ] </li></ul> | [#2933](https://github.com/coreruleset/coreruleset/pull/2933) | [commits](https://github.com/coreruleset/coreruleset/pull/2933/commits) | theMiddleBlue/add-datafile-for-932200 |  |
@@ -146,7 +146,7 @@
 | <ul><li>[x] </li></ul> | [#2989](https://github.com/coreruleset/coreruleset/pull/2989) | [commits](https://github.com/coreruleset/coreruleset/pull/2989/commits) | fzipi/fix-922110 |  |
 | <ul><li>[ ] </li></ul> | [#2945](https://github.com/coreruleset/coreruleset/pull/2945) | [commits](https://github.com/coreruleset/coreruleset/pull/2945/commits) | coreruleset/reexpress_942210_regex_data_file |  |
 | <ul><li>[x] </li></ul> | [#2975](https://github.com/coreruleset/coreruleset/pull/2975) | [commits](https://github.com/coreruleset/coreruleset/pull/2975/commits) | franbuehler/status_page_test_941240 |  |
-| <ul><li>[ ] </li></ul> | [#2966](https://github.com/coreruleset/coreruleset/pull/2966) | [commits](https://github.com/coreruleset/coreruleset/pull/2966/commits) | fzipi/bb-test-BBBZARPI |  |
+| <ul><li>[x] </li></ul> | [#2966](https://github.com/coreruleset/coreruleset/pull/2966) | [commits](https://github.com/coreruleset/coreruleset/pull/2966/commits) | fzipi/bb-test-BBBZARPI |  |
 | <ul><li>[x] </li></ul> | [#2974](https://github.com/coreruleset/coreruleset/pull/2974) | [commits](https://github.com/coreruleset/coreruleset/pull/2974/commits) | franbuehler/status_page_test_941310 |  |
 | <ul><li>[ ] </li></ul> | [#2939](https://github.com/coreruleset/coreruleset/pull/2939) | [commits](https://github.com/coreruleset/coreruleset/pull/2939/commits) | theMiddleBlue/fix-datafile-942170 |  |
 | <ul><li>[ ] </li></ul> | [#2942](https://github.com/coreruleset/coreruleset/pull/2942) | [commits](https://github.com/coreruleset/coreruleset/pull/2942/commits) | theMiddleBlue/fix-datafile-942290 |  |
