@@ -252,7 +252,7 @@
 | <ul><li>[ ] </li></ul> | [#2584](https://github.com/coreruleset/coreruleset/pull/2584) | [commits](https://github.com/coreruleset/coreruleset/pull/2584/commits) | terjanq/patch-collate-R5U7LYM2 |  |
 | <ul><li>[ ] </li></ul> | [#2711](https://github.com/coreruleset/coreruleset/pull/2711) | [commits](https://github.com/coreruleset/coreruleset/pull/2711/commits) | coreruleset/correct_mode_bits |  |
 | <ul><li>[ ] </li></ul> | [#2578](https://github.com/coreruleset/coreruleset/pull/2578) | [commits](https://github.com/coreruleset/coreruleset/pull/2578/commits) | rekter0/O3U9AUY4_ |  |
-| <ul><li>[ ] </li></ul> | [#2594](https://github.com/coreruleset/coreruleset/pull/2594) | [commits](https://github.com/coreruleset/coreruleset/pull/2594/commits) | s0md3v/1JVQZ8YO-patch |  |
+| <ul><li>[x] </li></ul> | [#2594](https://github.com/coreruleset/coreruleset/pull/2594) | [commits](https://github.com/coreruleset/coreruleset/pull/2594/commits) | s0md3v/1JVQZ8YO-patch |  |
 | <ul><li>[x] </li></ul> | [#2700](https://github.com/coreruleset/coreruleset/pull/2700) | [commits](https://github.com/coreruleset/coreruleset/pull/2700/commits) | fzipi/update-links | Not relevant, outdated links in webpages. |
 | <ul><li>[x] </li></ul> | [#2696](https://github.com/coreruleset/coreruleset/pull/2696) | [commits](https://github.com/coreruleset/coreruleset/pull/2696/commits) | fzipi/update-php-config-directives |  |
 | <ul><li>[x] </li></ul> | [#2667](https://github.com/coreruleset/coreruleset/pull/2667) | [commits](https://github.com/coreruleset/coreruleset/pull/2667/commits) | fzipi/update-unix-shell-remaining |  |
