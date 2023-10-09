@@ -213,7 +213,9 @@ Fixes and improvements:
  * fix: add `expre` to unix-shell list (Felipe Zipitria) [#2667]
  * test: add test to prove we cover complex shell variables usage in rule 932230 (Felipe Zipitria) [#2966]
  * docs: update documentation hyperlinks on rules (Dexter Chang) [#3232]
-
+ * tests: extend coverage for rule 932220 (Felipe Zipitria) [#3063]
+ * tests: extend coverage for rule 932120 (Felipe Zipitria) [#2996]
+ * tests: extend coverage for rule 932200 (Felipe Zipitria) [#2950]
 
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
