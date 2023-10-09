@@ -127,7 +127,7 @@
 | <ul><li>[ ] </li></ul> | [#3058](https://github.com/coreruleset/coreruleset/pull/3058) | [commits](https://github.com/coreruleset/coreruleset/pull/3058/commits) | coreruleset/status_page_test_920470 |  |
 | <ul><li>[ ] </li></ul> | [#3057](https://github.com/coreruleset/coreruleset/pull/3057) | [commits](https://github.com/coreruleset/coreruleset/pull/3057/commits) | coreruleset/match_sql_operators_in_paths |  |
 | <ul><li>[ ] </li></ul> | [#3043](https://github.com/coreruleset/coreruleset/pull/3043) | [commits](https://github.com/coreruleset/coreruleset/pull/3043/commits) | airween/v4.0/varscleanup |  |
-| <ul><li>[ ] </li></ul> | [#3035](https://github.com/coreruleset/coreruleset/pull/3035) | [commits](https://github.com/coreruleset/coreruleset/pull/3035/commits) | khiemdoan/update-actions |  |
+| <ul><li>[x] </li></ul> | [#3035](https://github.com/coreruleset/coreruleset/pull/3035) | [commits](https://github.com/coreruleset/coreruleset/pull/3035/commits) | khiemdoan/update-actions | Not relevant. |
 | <ul><li>[ ] </li></ul> | [#3032](https://github.com/coreruleset/coreruleset/pull/3032) | [commits](https://github.com/coreruleset/coreruleset/pull/3032/commits) | theseion/renumber-tests |  |
 | <ul><li>[ ] </li></ul> | [#3031](https://github.com/coreruleset/coreruleset/pull/3031) | [commits](https://github.com/coreruleset/coreruleset/pull/3031/commits) | theseion/update-github-actions |  |
 | <ul><li>[x] </li></ul> | [#3018](https://github.com/coreruleset/coreruleset/pull/3018) | [commits](https://github.com/coreruleset/coreruleset/pull/3018/commits) | fzipi/cover-IN2OZO3N-php-data-scheme |  |
