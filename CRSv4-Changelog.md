@@ -221,6 +221,7 @@ Fixes and improvements:
  * feat: update and document java-classes.data file (Dennis Brown) [#3048]
  * fix: update scoring variable in rule 942540 (Walter Hop) [#2970]
  * feat: check filenames to detect path based XSS (Walter Hop) [#2894]
+ * fix: remove unneeded TX variables from rules 942130, 942131 and 942521 (Andrea Menin) [#3293]
 
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
