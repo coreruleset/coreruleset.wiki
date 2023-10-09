@@ -122,7 +122,7 @@
 | <ul><li>[ ] </li></ul> | [#3034](https://github.com/coreruleset/coreruleset/pull/3034) | [commits](https://github.com/coreruleset/coreruleset/pull/3034/commits) | theMiddleBlue/remove-resp-body-part |  |
 | <ul><li>[x] </li></ul> | [#3067](https://github.com/coreruleset/coreruleset/pull/3067) | [commits](https://github.com/coreruleset/coreruleset/pull/3067/commits) | fzipi/add-check-pr-title |  |
 | <ul><li>[ ] </li></ul> | [#3063](https://github.com/coreruleset/coreruleset/pull/3063) | [commits](https://github.com/coreruleset/coreruleset/pull/3063/commits) | fzipi/add-9P5LL13Y-test |  |
-| <ul><li>[ ] </li></ul> | [#3066](https://github.com/coreruleset/coreruleset/pull/3066) | [commits](https://github.com/coreruleset/coreruleset/pull/3066/commits) | fzipi/fix-issue-templates |  |
+| <ul><li>[x] </li></ul> | [#3066](https://github.com/coreruleset/coreruleset/pull/3066) | [commits](https://github.com/coreruleset/coreruleset/pull/3066/commits) | fzipi/fix-issue-templates | Not adding to changelog. |
 | <ul><li>[ ] </li></ul> | [#3048](https://github.com/coreruleset/coreruleset/pull/3048) | [commits](https://github.com/coreruleset/coreruleset/pull/3048/commits) | MutableLoss/dbrown-101222-java_classes-documentation |  |
 | <ul><li>[ ] </li></ul> | [#3058](https://github.com/coreruleset/coreruleset/pull/3058) | [commits](https://github.com/coreruleset/coreruleset/pull/3058/commits) | coreruleset/status_page_test_920470 |  |
 | <ul><li>[ ] </li></ul> | [#3057](https://github.com/coreruleset/coreruleset/pull/3057) | [commits](https://github.com/coreruleset/coreruleset/pull/3057/commits) | coreruleset/match_sql_operators_in_paths |  |
@@ -142,8 +142,8 @@
 | <ul><li>[x] </li></ul> | [#2995](https://github.com/coreruleset/coreruleset/pull/2995) | [commits](https://github.com/coreruleset/coreruleset/pull/2995/commits) | franbuehler/status_page_test_941140 |  |
 | <ul><li>[x] </li></ul> | [#2994](https://github.com/coreruleset/coreruleset/pull/2994) | [commits](https://github.com/coreruleset/coreruleset/pull/2994/commits) | franbuehler/status_page_test_941170 |  |
 | <ul><li>[x] </li></ul> | [#2993](https://github.com/coreruleset/coreruleset/pull/2993) | [commits](https://github.com/coreruleset/coreruleset/pull/2993/commits) | franbuehler/status_page_test_941200 |  |
-| <ul><li>[ ] </li></ul> | [#2992](https://github.com/coreruleset/coreruleset/pull/2992) | [commits](https://github.com/coreruleset/coreruleset/pull/2992/commits) | fzipi/enable-utf8-validation |  |
-| <ul><li>[ ] </li></ul> | [#2989](https://github.com/coreruleset/coreruleset/pull/2989) | [commits](https://github.com/coreruleset/coreruleset/pull/2989/commits) | fzipi/fix-922110 |  |
+| <ul><li>[x] </li></ul> | [#2992](https://github.com/coreruleset/coreruleset/pull/2992) | [commits](https://github.com/coreruleset/coreruleset/pull/2992/commits) | fzipi/enable-utf8-validation |  |
+| <ul><li>[x] </li></ul> | [#2989](https://github.com/coreruleset/coreruleset/pull/2989) | [commits](https://github.com/coreruleset/coreruleset/pull/2989/commits) | fzipi/fix-922110 |  |
 | <ul><li>[ ] </li></ul> | [#2945](https://github.com/coreruleset/coreruleset/pull/2945) | [commits](https://github.com/coreruleset/coreruleset/pull/2945/commits) | coreruleset/reexpress_942210_regex_data_file |  |
 | <ul><li>[x] </li></ul> | [#2975](https://github.com/coreruleset/coreruleset/pull/2975) | [commits](https://github.com/coreruleset/coreruleset/pull/2975/commits) | franbuehler/status_page_test_941240 |  |
 | <ul><li>[ ] </li></ul> | [#2966](https://github.com/coreruleset/coreruleset/pull/2966) | [commits](https://github.com/coreruleset/coreruleset/pull/2966/commits) | fzipi/bb-test-BBBZARPI |  |
@@ -171,7 +171,7 @@
 | <ul><li>[x] </li></ul> | [#2958](https://github.com/coreruleset/coreruleset/pull/2958) | [commits](https://github.com/coreruleset/coreruleset/pull/2958/commits) | karelorigin/add-dev | Not adding to Changelog since this is only about contributors |
 | <ul><li>[ ] </li></ul> | [#2955](https://github.com/coreruleset/coreruleset/pull/2955) | [commits](https://github.com/coreruleset/coreruleset/pull/2955/commits) | lifeforms/fix-920610-check-warning |  |
 | <ul><li>[ ] </li></ul> | [#2952](https://github.com/coreruleset/coreruleset/pull/2952) | [commits](https://github.com/coreruleset/coreruleset/pull/2952/commits) | coreruleset/status_page_test_920100 |  |
-| <ul><li>[ ] </li></ul> | [#2907](https://github.com/coreruleset/coreruleset/pull/2907) | [commits](https://github.com/coreruleset/coreruleset/pull/2907/commits) | fzipi/add-cmdline-fixes-non-existing-vars |  |
+| <ul><li>[x] </li></ul> | [#2907](https://github.com/coreruleset/coreruleset/pull/2907) | [commits](https://github.com/coreruleset/coreruleset/pull/2907/commits) | fzipi/add-cmdline-fixes-non-existing-vars |  |
 | <ul><li>[ ] </li></ul> | [#2904](https://github.com/coreruleset/coreruleset/pull/2904) | [commits](https://github.com/coreruleset/coreruleset/pull/2904/commits) | karelorigin/021AY4KL |  |
 | <ul><li>[ ] </li></ul> | [#2923](https://github.com/coreruleset/coreruleset/pull/2923) | [commits](https://github.com/coreruleset/coreruleset/pull/2923/commits) | 53cur3M3/i2854 |  |
 | <ul><li>[x] </li></ul> | [#2925](https://github.com/coreruleset/coreruleset/pull/2925) | [commits](https://github.com/coreruleset/coreruleset/pull/2925/commits) | franbuehler/fix-loget-postgres |  |
@@ -225,7 +225,7 @@
 | <ul><li>[ ] </li></ul> | [#2782](https://github.com/coreruleset/coreruleset/pull/2782) | [commits](https://github.com/coreruleset/coreruleset/pull/2782/commits) | lifeforms/content-encoding-conf |  |
 | <ul><li>[ ] </li></ul> | [#2780](https://github.com/coreruleset/coreruleset/pull/2780) | [commits](https://github.com/coreruleset/coreruleset/pull/2780/commits) | lifeforms/accept-charset-conf |  |
 | <ul><li>[x] </li></ul> | [#2769](https://github.com/coreruleset/coreruleset/pull/2769) | [commits](https://github.com/coreruleset/coreruleset/pull/2769/commits) | fzipi/fix-3UWMWA6W |  |
-| <ul><li>[ ] </li></ul> | [#2761](https://github.com/coreruleset/coreruleset/pull/2761) | [commits](https://github.com/coreruleset/coreruleset/pull/2761/commits) | fzipi/implement-prefix-suffix-escapes |  |
+| <ul><li>[x] </li></ul> | [#2761](https://github.com/coreruleset/coreruleset/pull/2761) | [commits](https://github.com/coreruleset/coreruleset/pull/2761/commits) | fzipi/implement-prefix-suffix-escapes | Not relevant anymore, PR for old perl regexp-assembly tool. |
 | <ul><li>[ ] </li></ul> | [#2770](https://github.com/coreruleset/coreruleset/pull/2770) | [commits](https://github.com/coreruleset/coreruleset/pull/2770/commits) | airween/v4.0/devmscpyparserversion |  |
 | <ul><li>[ ] </li></ul> | [#2768](https://github.com/coreruleset/coreruleset/pull/2768) | [commits](https://github.com/coreruleset/coreruleset/pull/2768/commits) | theMiddleBlue/v4.0/remove-text-plain |  |
 | <ul><li>[ ] </li></ul> | [#2763](https://github.com/coreruleset/coreruleset/pull/2763) | [commits](https://github.com/coreruleset/coreruleset/pull/2763/commits) | airween/v4.0/ctheadercheck |  |
@@ -244,7 +244,7 @@
 | <ul><li>[ ] </li></ul> | [#2721](https://github.com/coreruleset/coreruleset/pull/2721) | [commits](https://github.com/coreruleset/coreruleset/pull/2721/commits) | coreruleset/detect_ksh |  |
 | <ul><li>[ ] </li></ul> | [#2712](https://github.com/coreruleset/coreruleset/pull/2712) | [commits](https://github.com/coreruleset/coreruleset/pull/2712/commits) | coreruleset/compression_commands |  |
 | <ul><li>[ ] </li></ul> | [#2663](https://github.com/coreruleset/coreruleset/pull/2663) | [commits](https://github.com/coreruleset/coreruleset/pull/2663/commits) | fzipi/update-php-errors-list |  |
-| <ul><li>[ ] </li></ul> | [#2715](https://github.com/coreruleset/coreruleset/pull/2715) | [commits](https://github.com/coreruleset/coreruleset/pull/2715/commits) | fzipi/fix-tests-yaml-string |  |
+| <ul><li>[x] </li></ul> | [#2715](https://github.com/coreruleset/coreruleset/pull/2715) | [commits](https://github.com/coreruleset/coreruleset/pull/2715/commits) | fzipi/fix-tests-yaml-string |  |
 | <ul><li>[ ] </li></ul> | [#2714](https://github.com/coreruleset/coreruleset/pull/2714) | [commits](https://github.com/coreruleset/coreruleset/pull/2714/commits) | coreruleset/add_new_sqlite_test |  |
 | <ul><li>[x] </li></ul> | [#2702](https://github.com/coreruleset/coreruleset/pull/2702) | [commits](https://github.com/coreruleset/coreruleset/pull/2702/commits) | franbuehler/xss-js-4A9UJH6G |  |
 | <ul><li>[x] </li></ul> | [#2706](https://github.com/coreruleset/coreruleset/pull/2706) | [commits](https://github.com/coreruleset/coreruleset/pull/2706/commits) | franbuehler/crs-sqli-isnot-test |  |
@@ -253,9 +253,9 @@
 | <ul><li>[ ] </li></ul> | [#2711](https://github.com/coreruleset/coreruleset/pull/2711) | [commits](https://github.com/coreruleset/coreruleset/pull/2711/commits) | coreruleset/correct_mode_bits |  |
 | <ul><li>[ ] </li></ul> | [#2578](https://github.com/coreruleset/coreruleset/pull/2578) | [commits](https://github.com/coreruleset/coreruleset/pull/2578/commits) | rekter0/O3U9AUY4_ |  |
 | <ul><li>[ ] </li></ul> | [#2594](https://github.com/coreruleset/coreruleset/pull/2594) | [commits](https://github.com/coreruleset/coreruleset/pull/2594/commits) | s0md3v/1JVQZ8YO-patch |  |
-| <ul><li>[ ] </li></ul> | [#2700](https://github.com/coreruleset/coreruleset/pull/2700) | [commits](https://github.com/coreruleset/coreruleset/pull/2700/commits) | fzipi/update-links |  |
-| <ul><li>[ ] </li></ul> | [#2696](https://github.com/coreruleset/coreruleset/pull/2696) | [commits](https://github.com/coreruleset/coreruleset/pull/2696/commits) | fzipi/update-php-config-directives |  |
-| <ul><li>[ ] </li></ul> | [#2667](https://github.com/coreruleset/coreruleset/pull/2667) | [commits](https://github.com/coreruleset/coreruleset/pull/2667/commits) | fzipi/update-unix-shell-remaining |  |
+| <ul><li>[x] </li></ul> | [#2700](https://github.com/coreruleset/coreruleset/pull/2700) | [commits](https://github.com/coreruleset/coreruleset/pull/2700/commits) | fzipi/update-links | Not relevant, outdated links in webpages. |
+| <ul><li>[x] </li></ul> | [#2696](https://github.com/coreruleset/coreruleset/pull/2696) | [commits](https://github.com/coreruleset/coreruleset/pull/2696/commits) | fzipi/update-php-config-directives |  |
+| <ul><li>[x] </li></ul> | [#2667](https://github.com/coreruleset/coreruleset/pull/2667) | [commits](https://github.com/coreruleset/coreruleset/pull/2667/commits) | fzipi/update-unix-shell-remaining |  |
 | <ul><li>[x] </li></ul> | [#2687](https://github.com/coreruleset/coreruleset/pull/2687) | [commits](https://github.com/coreruleset/coreruleset/pull/2687/commits) | azurit/v4.0/dev |  |
 | <ul><li>[x] </li></ul> | [#2590](https://github.com/coreruleset/coreruleset/pull/2590) | [commits](https://github.com/coreruleset/coreruleset/pull/2590/commits) | s0md3v/7ALPCT9B | Included twice, for fixing python command detection and for detectinb base64 evasion |
 | <ul><li>[x] </li></ul> | [#2669](https://github.com/coreruleset/coreruleset/pull/2669) | [commits](https://github.com/coreruleset/coreruleset/pull/2669/commits) | fzipi/update-windows-powershell-commands | Included twice, for adding automation and for updating the list |
