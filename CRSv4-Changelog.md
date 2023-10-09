@@ -98,6 +98,7 @@ New functionality and detections:
  * fix: add local_file scheme from python2 in 931130 and 934120 (Felipe Zipitria) [#2809]
  * fix: update sql reserved words in rule 942120 (Felipe Zipitria) [#2798]
  * feat: new rule 932175 PL1 detecting `alias` builtin (Felipe Zipitria) [#2796]
+ * feat: new rules 922100-922120 PL1 detecting attacks on multipart headers (Felipe Zipitria) [#2769]
 
 Improved compatibility:
  * tests: increase tests (920280-3, 920430-3, 920430-9) compatibility with other proxies (Matteo Pace) [#3134]
@@ -200,6 +201,9 @@ Fixes and improvements:
  * feat: move regexp-assemble data files to root directory (Felipe Zipitria) [#3002]
  * Tests: deprecate ftw in favor of go-ftw (Felipe Zipitria) [#3076]
  * fix: move 941160 to full regexp-assemble (Felipe Zipitria) [#2701]
+ * feat: automates update of sqlite cli commands list for 932210 (Felipe Zipitria) [#2801]
+ * feat: automates update of iis errors list (Felipe Zipitria) [#2810]
+ * Tests: remove Accept-Charset from test files (Felipe Zipitria) [#2781]
 
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
