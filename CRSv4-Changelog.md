@@ -185,6 +185,10 @@ Fixes and improvements:
  * feat: add detection of restricted `method override` headers (Mark Zeman / KramNamez) [#3056]
  * Tests: fix tests on rule 932200 to detect FPs (Max Leske) [#3309]
  * docs: sync CONTRIBUTING.MD with HTML version (Andrew Howe) [#3301]
+ * feat: improve regex-assembly format in rule 942300 (Felipe Zipitria) [#3296]
+ * feat: move chained regex in rule 942440 to regex-assembly format (Felipe Zipitria) [#3295]
+ * feat: add semantic docs and regex-assembly for deconstructed regex in rule 941220 (Felipe Zipitria) [#3263]
+ * feat: add semantic docs and regex-assembly for deconstructed regex in rule 941210 (Felipe Zipitria) [#3262]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
  * Fix bypass in rule 933210 (Andrea Menin) [#2214]
