@@ -156,7 +156,7 @@ Fixes and improvements:
  * feat: extend list of Windows commands and reorganize rule 932115 PL1 to new rule 932380 PL1 (Franziska Bühler, Max Leske) [#3170]
  * feat: extend list of sql functions of rule 942151 PL2 (Franziska Bühler) [#2874]
  * feat: extend list of sql functions of rule 942470 and 942480 PL2 (Franziska Bühler) [#2875]
- * feat: add sql data conversions ::int and ::bool to rule 942320 PL1 (Franziska Bühler) [#2874]
+ * feat: add sql data conversions ::int and ::bool to rule 942320 PL1 (Franziska Bühler) [#2872]
  * feat: extend list of sql functions of rule 942151 PL2 (Franziska Bühler) [#2833]
  * feat: add keyword time as prefix of *nix and Windows rce rules (Franziska Bühler) [#2819]
  * feat: Add placeholder files for new plugin architecture (Walter Hop) [#2515]
