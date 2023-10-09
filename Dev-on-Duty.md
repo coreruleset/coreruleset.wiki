@@ -17,13 +17,20 @@
 | Week 37<br/>11 Sep - 17 Sep | @franbuehler  | Sep 11, 10:00 CEST  |                    | GH: [#165](https://github.com/coreruleset/modsecurity-crs-docker/issues/165#issuecomment-1715711707), [#3304](https://github.com/coreruleset/coreruleset/issues/3304), [#3305](https://github.com/coreruleset/coreruleset/pull/3305), [#3310](https://github.com/coreruleset/coreruleset/issues/3310) <br/>SO: <br/>ML: <br/> TW: [#1](https://twitter.com/watanabe_ps/status/1701874048966574452?t=cyAPqv6G2PnjbDHvY4s4gw&s=19)-> I have to check out, [#2](https://twitter.com/LinuxCapable/status/1702819271435587664?t=Zqy2BcvUwj3r08Ooaud00Q&s=19)-like <br/> Slack: |
 | Week 38<br/>18 Sep - 24 Sep | @m4tteoP      |  Sep 17, 09:30 CEST |                    | GH: <br/>SO: [#1](https://stackoverflow.com/questions/77136594/getting-modsecurity-access-denied-with-code-44-on-laravel-form-submit/) <br/>ML: <br/> TW: <br/> Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1695117123422509),[#2](https://owasp.slack.com/archives/CBKGH8A5P/p1695379972008229?thread_ts=1692791997.416259&cid=CBKGH8A5P) |
 | Week 39<br/>25 Sep - 1 Oct  | @dune73       | Sep 25, 10:00 CEST  |                    | GH: <br/>SO: [#1](https://stackoverflow.com/questions/77196810/noob-question-about-how-to-add-mod-sec-rule-exeption#comment136100283_77196810)<br/>ML: <br/> TW: <br/> Slack: |
-| Week 40<br/>2 Oct - 8 Oct   | @airween      | Oct 02, 09:07 CEST  |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 40<br/>2 Oct - 8 Oct   | @airween      | Oct 02, 09:07 CEST  |                    | GH: [#3326](https://github.com/coreruleset/coreruleset/issues/3326)<br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 41<br/>9 Oct - 15 Oct  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 42<br/>16 Oct - 22 Oct |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 43<br/>23 Oct - 29 Oct |   @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 42<br/>16 Oct - 22 Oct | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 43<br/>23 Oct - 29 Oct | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 44<br/>30 Oct - 5 Nov  | @m4tteoP      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 45<br/>6 Nov - 12 Nov  | All-Stars     |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 46<br/>13 Nov - 19 Nov |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 47<br/>20 Nov - 26 Nov |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 48<br/>27 Nov - 3 Dec  |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 49<br/>4 Nov - 11 Dec  |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 50<br/>11 Nov - 17 Dec |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 51<br/>18 Nov - 24 Dec |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 52<br/>25 Nov - 31 Dec |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 01<br/>1 Jan - 7 Jan   |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 
 ## Schedule 2023 1st and 2nd quarter
 
