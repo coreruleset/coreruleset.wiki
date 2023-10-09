@@ -218,6 +218,7 @@ Fixes and improvements:
  * tests: extend coverage for rule 932200 (Felipe Zipitria) [#2950]
  * feat: update and document java-classes.data file (Dennis Brown) [#3048]
  * fix: update scoring variable in rule 942540 (Walter Hop) [#2970]
+ * feat: check filenames to detect path based XSS (Walter Hop) [#2894]
 
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
