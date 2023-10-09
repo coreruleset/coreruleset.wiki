@@ -80,7 +80,7 @@
 | <ul><li>[ ] </li></ul> | [#3167](https://github.com/coreruleset/coreruleset/pull/3167) | [commits](https://github.com/coreruleset/coreruleset/pull/3167/commits) | theseion/improve-docs-on-980170-tests |  |
 | <ul><li>[ ] </li></ul> | [#3187](https://github.com/coreruleset/coreruleset/pull/3187) | [commits](https://github.com/coreruleset/coreruleset/pull/3187/commits) | theseion/3172-fp-in-932236 |  |
 | <ul><li>[ ] </li></ul> | [#3192](https://github.com/coreruleset/coreruleset/pull/3192) | [commits](https://github.com/coreruleset/coreruleset/pull/3192/commits) | jf-viguier/addprestashopfiles |  |
-| <ul><li>[ ] </li></ul> | [#3185](https://github.com/coreruleset/coreruleset/pull/3185) | [commits](https://github.com/coreruleset/coreruleset/pull/3185/commits) | theseion/fix-nightly-2 |  |
+| <ul><li>[x] </li></ul> | [#3185](https://github.com/coreruleset/coreruleset/pull/3185) | [commits](https://github.com/coreruleset/coreruleset/pull/3185/commits) | theseion/fix-nightly-2 | Not relevant. |
 | <ul><li>[ ] </li></ul> | [#3175](https://github.com/coreruleset/coreruleset/pull/3175) | [commits](https://github.com/coreruleset/coreruleset/pull/3175/commits) | theseion/fix-typos |  |
 | <ul><li>[ ] </li></ul> | [#3161](https://github.com/coreruleset/coreruleset/pull/3161) | [commits](https://github.com/coreruleset/coreruleset/pull/3161/commits) | airween/v4.0/rules-check |  |
 | <ul><li>[ ] </li></ul> | [#3169](https://github.com/coreruleset/coreruleset/pull/3169) | [commits](https://github.com/coreruleset/coreruleset/pull/3169/commits) | azurit/v4.0/dev |  |
@@ -88,7 +88,7 @@
 | <ul><li>[ ] </li></ul> | [#3157](https://github.com/coreruleset/coreruleset/pull/3157) | [commits](https://github.com/coreruleset/coreruleset/pull/3157/commits) | airween/v4.0/rules-check |  |
 | <ul><li>[x] </li></ul> | [#3135](https://github.com/coreruleset/coreruleset/pull/3135) | [commits](https://github.com/coreruleset/coreruleset/pull/3135/commits) | dune73/ask-for-curl-call-in-issues | This is about issue templates. Not adding to changelog |
 | <ul><li>[ ] </li></ul> | [#3155](https://github.com/coreruleset/coreruleset/pull/3155) | [commits](https://github.com/coreruleset/coreruleset/pull/3155/commits) | GenialHacker/v4.0/dev |  |
-| <ul><li>[ ] </li></ul> | [#3142](https://github.com/coreruleset/coreruleset/pull/3142) | [commits](https://github.com/coreruleset/coreruleset/pull/3142/commits) | theseion/update-docs |  |
+| <ul><li>[x] </li></ul> | [#3142](https://github.com/coreruleset/coreruleset/pull/3142) | [commits](https://github.com/coreruleset/coreruleset/pull/3142/commits) | theseion/update-docs | Not relevant. |
 | <ul><li>[x] </li></ul> | [#3132](https://github.com/coreruleset/coreruleset/pull/3132) | [commits](https://github.com/coreruleset/coreruleset/pull/3132/commits) | franbuehler/rce-in-headers |  |
 | <ul><li>[x] </li></ul> | [#3134](https://github.com/coreruleset/coreruleset/pull/3134) | [commits](https://github.com/coreruleset/coreruleset/pull/3134/commits) | M4tteoP/add_statuses_http_version |  |
 | <ul><li>[x] </li></ul> | [#3133](https://github.com/coreruleset/coreruleset/pull/3133) | [commits](https://github.com/coreruleset/coreruleset/pull/3133/commits) | M4tteoP/fix_uri_934130_934131 |  |
@@ -121,7 +121,7 @@
 | <ul><li>[ ] </li></ul> | [#2933](https://github.com/coreruleset/coreruleset/pull/2933) | [commits](https://github.com/coreruleset/coreruleset/pull/2933/commits) | theMiddleBlue/add-datafile-for-932200 |  |
 | <ul><li>[ ] </li></ul> | [#3034](https://github.com/coreruleset/coreruleset/pull/3034) | [commits](https://github.com/coreruleset/coreruleset/pull/3034/commits) | theMiddleBlue/remove-resp-body-part |  |
 | <ul><li>[x] </li></ul> | [#3067](https://github.com/coreruleset/coreruleset/pull/3067) | [commits](https://github.com/coreruleset/coreruleset/pull/3067/commits) | fzipi/add-check-pr-title |  |
-| <ul><li>[ ] </li></ul> | [#3063](https://github.com/coreruleset/coreruleset/pull/3063) | [commits](https://github.com/coreruleset/coreruleset/pull/3063/commits) | fzipi/add-9P5LL13Y-test |  |
+| <ul><li>[x] </li></ul> | [#3063](https://github.com/coreruleset/coreruleset/pull/3063) | [commits](https://github.com/coreruleset/coreruleset/pull/3063/commits) | fzipi/add-9P5LL13Y-test |  |
 | <ul><li>[x] </li></ul> | [#3066](https://github.com/coreruleset/coreruleset/pull/3066) | [commits](https://github.com/coreruleset/coreruleset/pull/3066/commits) | fzipi/fix-issue-templates | Not adding to changelog. |
 | <ul><li>[ ] </li></ul> | [#3048](https://github.com/coreruleset/coreruleset/pull/3048) | [commits](https://github.com/coreruleset/coreruleset/pull/3048/commits) | MutableLoss/dbrown-101222-java_classes-documentation |  |
 | <ul><li>[ ] </li></ul> | [#3058](https://github.com/coreruleset/coreruleset/pull/3058) | [commits](https://github.com/coreruleset/coreruleset/pull/3058/commits) | coreruleset/status_page_test_920470 |  |
@@ -133,8 +133,8 @@
 | <ul><li>[x] </li></ul> | [#3018](https://github.com/coreruleset/coreruleset/pull/3018) | [commits](https://github.com/coreruleset/coreruleset/pull/3018/commits) | fzipi/cover-IN2OZO3N-php-data-scheme |  |
 | <ul><li>[x] </li></ul> | [#2791](https://github.com/coreruleset/coreruleset/pull/2791) | [commits](https://github.com/coreruleset/coreruleset/pull/2791/commits) | fzipi/update-lfi-os-files |  |
 | <ul><li>[ ] </li></ul> | [#3028](https://github.com/coreruleset/coreruleset/pull/3028) | [commits](https://github.com/coreruleset/coreruleset/pull/3028/commits) | theseion/add-missing-php-config-directives |  |
-| <ul><li>[ ] </li></ul> | [#2996](https://github.com/coreruleset/coreruleset/pull/2996) | [commits](https://github.com/coreruleset/coreruleset/pull/2996/commits) | fzipi/add-tests-VYYFBP5V-GU2FIXLC |  |
-| <ul><li>[ ] </li></ul> | [#2950](https://github.com/coreruleset/coreruleset/pull/2950) | [commits](https://github.com/coreruleset/coreruleset/pull/2950/commits) | fzipi/add-tests-bugbounty-rce |  |
+| <ul><li>[x] </li></ul> | [#2996](https://github.com/coreruleset/coreruleset/pull/2996) | [commits](https://github.com/coreruleset/coreruleset/pull/2996/commits) | fzipi/add-tests-VYYFBP5V-GU2FIXLC |  |
+| <ul><li>[x] </li></ul> | [#2950](https://github.com/coreruleset/coreruleset/pull/2950) | [commits](https://github.com/coreruleset/coreruleset/pull/2950/commits) | fzipi/add-tests-bugbounty-rce |  |
 | <ul><li>[ ] </li></ul> | [#3017](https://github.com/coreruleset/coreruleset/pull/3017) | [commits](https://github.com/coreruleset/coreruleset/pull/3017/commits) | theseion/add-assembly-formatting-lint-step |  |
 | <ul><li>[ ] </li></ul> | [#3007](https://github.com/coreruleset/coreruleset/pull/3007) | [commits](https://github.com/coreruleset/coreruleset/pull/3007/commits) | theseion/format-data-files |  |
 | <ul><li>[x] </li></ul> | [#3002](https://github.com/coreruleset/coreruleset/pull/3002) | [commits](https://github.com/coreruleset/coreruleset/pull/3002/commits) | fzipi/move-data-dir |  |
@@ -172,7 +172,7 @@
 | <ul><li>[ ] </li></ul> | [#2955](https://github.com/coreruleset/coreruleset/pull/2955) | [commits](https://github.com/coreruleset/coreruleset/pull/2955/commits) | lifeforms/fix-920610-check-warning |  |
 | <ul><li>[ ] </li></ul> | [#2952](https://github.com/coreruleset/coreruleset/pull/2952) | [commits](https://github.com/coreruleset/coreruleset/pull/2952/commits) | coreruleset/status_page_test_920100 |  |
 | <ul><li>[x] </li></ul> | [#2907](https://github.com/coreruleset/coreruleset/pull/2907) | [commits](https://github.com/coreruleset/coreruleset/pull/2907/commits) | fzipi/add-cmdline-fixes-non-existing-vars |  |
-| <ul><li>[ ] </li></ul> | [#2904](https://github.com/coreruleset/coreruleset/pull/2904) | [commits](https://github.com/coreruleset/coreruleset/pull/2904/commits) | karelorigin/021AY4KL |  |
+| <ul><li>[x] </li></ul> | [#2904](https://github.com/coreruleset/coreruleset/pull/2904) | [commits](https://github.com/coreruleset/coreruleset/pull/2904/commits) | karelorigin/021AY4KL |  |
 | <ul><li>[ ] </li></ul> | [#2923](https://github.com/coreruleset/coreruleset/pull/2923) | [commits](https://github.com/coreruleset/coreruleset/pull/2923/commits) | 53cur3M3/i2854 |  |
 | <ul><li>[x] </li></ul> | [#2925](https://github.com/coreruleset/coreruleset/pull/2925) | [commits](https://github.com/coreruleset/coreruleset/pull/2925/commits) | franbuehler/fix-loget-postgres |  |
 | <ul><li>[ ] </li></ul> | [#2931](https://github.com/coreruleset/coreruleset/pull/2931) | [commits](https://github.com/coreruleset/coreruleset/pull/2931/commits) | emphazer/fix-wrong-pl-setvar |  |
