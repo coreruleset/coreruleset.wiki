@@ -194,7 +194,9 @@ Fixes and improvements:
  * chore: update github template labels (Felipe Zipitria) [#3066]
  * fix: update lfi-os-files list (Felipe Zipitria) [#2791]
  * ci: use actions/upload-artifact@v3 (Felipe Zipitria) [#3093]
- 
+ * feat: move regexp-assemble data files to root directory (Felipe Zipitria) [#3002]
+ * Tests: deprecate ftw in favor of go-ftw (Felipe Zipitria) [#3076]
+
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
  * Fix bypass in rule 933210 (Andrea Menin) [#2214]
