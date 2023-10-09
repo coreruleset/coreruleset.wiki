@@ -99,6 +99,7 @@ New functionality and detections:
  * fix: update sql reserved words in rule 942120 (Felipe Zipitria) [#2798]
  * feat: new rule 932175 PL1 detecting `alias` builtin (Felipe Zipitria) [#2796]
  * feat: new rules 922100-922120 PL1 detecting attacks on multipart headers (Felipe Zipitria) [#2769]
+ * feat: improve and extend cmdline processor to find more evasions (Felipe Zipitria) [#2907]
 
 Improved compatibility:
  * tests: increase tests (920280-3, 920430-3, 920430-9) compatibility with other proxies (Matteo Pace) [#3134]
@@ -202,8 +203,13 @@ Fixes and improvements:
  * Tests: deprecate ftw in favor of go-ftw (Felipe Zipitria) [#3076]
  * fix: move 941160 to full regexp-assemble (Felipe Zipitria) [#2701]
  * feat: automates update of sqlite cli commands list for 932210 (Felipe Zipitria) [#2801]
- * feat: automates update of iis errors list (Felipe Zipitria) [#2810]
+ * feat: automates update of iis errors list for 954120 (Felipe Zipitria) [#2810]
  * Tests: remove Accept-Charset from test files (Felipe Zipitria) [#2781]
+ * test: enable utf8 encoding validation (Felipe Zipitria) [#2992]
+ * fix: remove possesive quantifiers in rule 922110 (Felipe Zipitria) [#2989]
+ * Tests: fix test using old syntax and add go-ftw check (Felipe Zipitria) [#2715]
+ * feat: automates update of php config directives for 933120 (Felipe Zipitria) [#2696]
+ * fix: add `expre` to unix-shell list (Felipe Zipitria) [#2667]
 
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
