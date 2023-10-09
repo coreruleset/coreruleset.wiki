@@ -191,6 +191,7 @@ Fixes and improvements:
  * tests: add tests for rules 942521 and 942522 PL2 (Franziska Bühler) [#2708]
  * feat: add detection of restricted `method override` headers (Mark Zeman / KramNamez) [#3056]
  * Tests: fix tests on rule 932200 to detect FPs (Max Leske) [#3309]
+ * docs: fixed minor typo in comment in file rules/restricted-files.data (Homesteady) [#3305]
  * docs: Add note of lack of rule range support in ModSecv3 (Andrew Howe) [#3303]
  * docs: sync CONTRIBUTING.MD with HTML version (Andrew Howe) [#3301]
  * feat: improve regex-assembly format in rule 942300 (Felipe Zipitria) [#3296]
