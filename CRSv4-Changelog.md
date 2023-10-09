@@ -153,7 +153,7 @@ Fixes and improvements:
  * feat: extend list of *nix shell commands (Gwendal Le Coguic / gwen001) [#2563]
  * feat: extend list of sensitive PHP directives (Gwendal Le Coguic / gwen001) [#2561]
  * feat: extend list of sensitive files on *nix systems (Gwendal Le Coguic / gwen001) [#2560]
- * feat: extend list of Windows commands and reorganize rule 932115 PL1 to new rule 932380 PL1 (Franziska Bühler, Max Leske) [#3170]
+ * feat: extend list of Windows commands based on lolbas-project and reorganize rule 932115 PL1 to new rule 932380 PL1 (Franziska Bühler, Max Leske) [#3170]
  * feat: extend list of sql functions of rule 942151 PL1 (Franziska Bühler) [#2874]
  * feat: extend list of sql functions of rule 942470 and 942480 PL2 (Franziska Bühler) [#2875]
  * feat: add sql data conversions ::int and ::bool to rule 942320 PL1 (Franziska Bühler) [#2872]
