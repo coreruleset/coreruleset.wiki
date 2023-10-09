@@ -216,6 +216,7 @@ Fixes and improvements:
  * tests: extend coverage for rule 932220 (Felipe Zipitria) [#3063]
  * tests: extend coverage for rule 932120 (Felipe Zipitria) [#2996]
  * tests: extend coverage for rule 932200 (Felipe Zipitria) [#2950]
+ * feat: update and document java-classes.data file (Dennis Brown) [#3048]
 
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
