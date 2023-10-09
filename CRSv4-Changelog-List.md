@@ -150,8 +150,8 @@
 | <ul><li>[x] </li></ul> | [#2974](https://github.com/coreruleset/coreruleset/pull/2974) | [commits](https://github.com/coreruleset/coreruleset/pull/2974/commits) | franbuehler/status_page_test_941310 |  |
 | <ul><li>[ ] </li></ul> | [#2939](https://github.com/coreruleset/coreruleset/pull/2939) | [commits](https://github.com/coreruleset/coreruleset/pull/2939/commits) | theMiddleBlue/fix-datafile-942170 |  |
 | <ul><li>[ ] </li></ul> | [#2942](https://github.com/coreruleset/coreruleset/pull/2942) | [commits](https://github.com/coreruleset/coreruleset/pull/2942/commits) | theMiddleBlue/fix-datafile-942290 |  |
-| <ul><li>[ ] </li></ul> | [#2972](https://github.com/coreruleset/coreruleset/pull/2972) | [commits](https://github.com/coreruleset/coreruleset/pull/2972/commits) | coreruleset/status_page_test_920340 |  |
-| <ul><li>[ ] </li></ul> | [#2971](https://github.com/coreruleset/coreruleset/pull/2971) | [commits](https://github.com/coreruleset/coreruleset/pull/2971/commits) | coreruleset/status_page_test_920250 |  |
+| <ul><li>[x] </li></ul> | [#2972](https://github.com/coreruleset/coreruleset/pull/2972) | [commits](https://github.com/coreruleset/coreruleset/pull/2972/commits) | coreruleset/status_page_test_920340 |  |
+| <ul><li>[x] </li></ul> | [#2971](https://github.com/coreruleset/coreruleset/pull/2971) | [commits](https://github.com/coreruleset/coreruleset/pull/2971/commits) | coreruleset/status_page_test_920250 |  |
 | <ul><li>[x] </li></ul> | [#2970](https://github.com/coreruleset/coreruleset/pull/2970) | [commits](https://github.com/coreruleset/coreruleset/pull/2970/commits) | lifeforms/fix-94250-pl |  |
 | <ul><li>[x] </li></ul> | [#2969](https://github.com/coreruleset/coreruleset/pull/2969) | [commits](https://github.com/coreruleset/coreruleset/pull/2969/commits) | franbuehler/status_page_test_941400 |  |
 | <ul><li>[x] </li></ul> | [#2968](https://github.com/coreruleset/coreruleset/pull/2968) | [commits](https://github.com/coreruleset/coreruleset/pull/2968/commits) | franbuehler/status_page_test_942170 |  |
