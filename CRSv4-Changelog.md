@@ -43,7 +43,7 @@ New functionality and detections:
  * feat: New rule 921230 PL3 forbidding range header (Christian Folini) [#2760]
  * feat: new rules 932161 PL2 and 932237 PL3 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Max Leske, Shivam Bathla) [#3132]
  * feat: new rules 930121, 942152, 942321 PL2 for detecting lfi and sqli in user-agent and referer request headers (Franziska Bühler, Max Leske, Shivam Bathla) [#3102]
- * feat: bew rule 932239 PL2 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Shivam Bathla) [#3104, #3318]
+ * feat: new rule 932239 PL2 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Shivam Bathla) [#3104, #3318]
  * feat: add mod_proxy attack detection (CVE-2021-40438) in new rule 921240 PL1 (Franziska Bühler) [#2818]
  * feat: add detection of `';` in new rule 942530 PL3 (Franziska Bühler) [#2808]
  * feat: add JavaScript method detection in new rule 941390 PL1 (Franziska Bühler) [#2702]
