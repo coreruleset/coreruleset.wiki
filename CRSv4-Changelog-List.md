@@ -36,7 +36,7 @@
 | <ul><li>[x] </li></ul> | [#3309](https://github.com/coreruleset/coreruleset/pull/3309) | [commits](https://github.com/coreruleset/coreruleset/pull/3309/commits) | theseion/add-false-positive-tests-to-932200 | Added as Tests: fix |
 | <ul><li>[x] </li></ul> | [#3316](https://github.com/coreruleset/coreruleset/pull/3316) | [commits](https://github.com/coreruleset/coreruleset/pull/3316/commits) | Xhoenix/detect-mysql-scientific-notation-payload | Addition of new rule 942560 to CHANGELOG |
 | <ul><li>[x] </li></ul> | [#3303](https://github.com/coreruleset/coreruleset/pull/3303) | [commits](https://github.com/coreruleset/coreruleset/pull/3303/commits) | coreruleset/add_modsec3_exclusions_note |  |
-| <ul><li>[ ] </li></ul> | [#3305](https://github.com/coreruleset/coreruleset/pull/3305) | [commits](https://github.com/coreruleset/coreruleset/pull/3305/commits) | Homesteady/andy/fix-comment-typo |  |
+| <ul><li>[x] </li></ul> | [#3305](https://github.com/coreruleset/coreruleset/pull/3305) | [commits](https://github.com/coreruleset/coreruleset/pull/3305/commits) | Homesteady/andy/fix-comment-typo |  |
 | <ul><li>[ ] </li></ul> | [#3300](https://github.com/coreruleset/coreruleset/pull/3300) | [commits](https://github.com/coreruleset/coreruleset/pull/3300/commits) | theseion/3180-fix-fps-in-referer |  |
 | <ul><li>[x] </li></ul> | [#3301](https://github.com/coreruleset/coreruleset/pull/3301) | [commits](https://github.com/coreruleset/coreruleset/pull/3301/commits) | coreruleset/contributing_guidelines_sync | Added as docs: |
 | <ul><li>[ ] </li></ul> | [#3282](https://github.com/coreruleset/coreruleset/pull/3282) | [commits](https://github.com/coreruleset/coreruleset/pull/3282/commits) | theseion/2644-consolidate-restricted-files |  |
