@@ -38,7 +38,7 @@
 | <ul><li>[ ] </li></ul> | [#3303](https://github.com/coreruleset/coreruleset/pull/3303) | [commits](https://github.com/coreruleset/coreruleset/pull/3303/commits) | coreruleset/add_modsec3_exclusions_note |  |
 | <ul><li>[ ] </li></ul> | [#3305](https://github.com/coreruleset/coreruleset/pull/3305) | [commits](https://github.com/coreruleset/coreruleset/pull/3305/commits) | Homesteady/andy/fix-comment-typo |  |
 | <ul><li>[ ] </li></ul> | [#3300](https://github.com/coreruleset/coreruleset/pull/3300) | [commits](https://github.com/coreruleset/coreruleset/pull/3300/commits) | theseion/3180-fix-fps-in-referer |  |
-| <ul><li>[ ] </li></ul> | [#3301](https://github.com/coreruleset/coreruleset/pull/3301) | [commits](https://github.com/coreruleset/coreruleset/pull/3301/commits) | coreruleset/contributing_guidelines_sync |  |
+| <ul><li>[x] </li></ul> | [#3301](https://github.com/coreruleset/coreruleset/pull/3301) | [commits](https://github.com/coreruleset/coreruleset/pull/3301/commits) | coreruleset/contributing_guidelines_sync | Added as docs: |
 | <ul><li>[ ] </li></ul> | [#3282](https://github.com/coreruleset/coreruleset/pull/3282) | [commits](https://github.com/coreruleset/coreruleset/pull/3282/commits) | theseion/2644-consolidate-restricted-files |  |
 | <ul><li>[ ] </li></ul> | [#3293](https://github.com/coreruleset/coreruleset/pull/3293) | [commits](https://github.com/coreruleset/coreruleset/pull/3293/commits) | theMiddleBlue/fix-unneeded-setvar-1 |  |
 | <ul><li>[ ] </li></ul> | [#3296](https://github.com/coreruleset/coreruleset/pull/3296) | [commits](https://github.com/coreruleset/coreruleset/pull/3296/commits) | fzipi/improve-942300 |  |
