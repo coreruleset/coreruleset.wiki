@@ -210,6 +210,7 @@ Fixes and improvements:
  * Tests: fix test using old syntax and add go-ftw check (Felipe Zipitria) [#2715]
  * feat: automates update of php config directives for 933120 (Felipe Zipitria) [#2696]
  * fix: add `expre` to unix-shell list (Felipe Zipitria) [#2667]
+ * test: add test to prove we cover complex shell variables usage in rule 932230 (Felipe Zipitria) [#2966]
 
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
