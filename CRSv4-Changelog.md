@@ -113,6 +113,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * tests: Add positive test 920100-16 for rule 920100 PL1 (Andrew Howe) [#2952]
  * tests: Add positive test 920190-3 for rule 920190 PL1 (Andrew Howe) [#2956]
  * tests: Add positive test 921120-4 for rule 921120 PL1 (Andrew Howe) [#3083]
  * tests: Add positive test 920340-3 for rule 920340 PL1 (Andrew Howe) [#2972]
