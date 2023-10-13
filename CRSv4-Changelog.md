@@ -26,6 +26,7 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
+ * feat: rework restricted headers mechanism into two separate lists (920450 PL1, 920451 PL2) (Andrew Howe) [#3152]
  * feat: add enable_default_collections flag to not initialize collections by default (Matteo Pace) [#3141]
  * feat: new rules for generic detection of Perl and Ruby RCE signatures (934140 PL2, 934150 PL1) (Karel Knibbe) [#2587]
  * feat: update web-shells-php.data (Jozef Sudolský) [#2687]
