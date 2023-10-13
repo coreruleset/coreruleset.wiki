@@ -53,7 +53,7 @@
 | <ul><li>[x] </li></ul> | [#3256](https://github.com/coreruleset/coreruleset/pull/3256) | [commits](https://github.com/coreruleset/coreruleset/pull/3256/commits) | M4tteoP/updates_comments_http3 | Not relevant, fixes a comment that we missed in the HTTP3 support PR (#3218), the key changelog line is about the added support for http3|
 | <ul><li>[x] </li></ul> | [#3218](https://github.com/coreruleset/coreruleset/pull/3218) | [commits](https://github.com/coreruleset/coreruleset/pull/3218/commits) | azurit/http3 |  |
 | <ul><li>[x] </li></ul> | [#3152](https://github.com/coreruleset/coreruleset/pull/3152) | [commits](https://github.com/coreruleset/coreruleset/pull/3152/commits) | coreruleset/rework_restricted_headers |  |
-| <ul><li>[ ] </li></ul> | [#3203](https://github.com/coreruleset/coreruleset/pull/3203) | [commits](https://github.com/coreruleset/coreruleset/pull/3203/commits) | coreruleset/934100_improve_transformation_pipeline |  |
+| <ul><li>[x] </li></ul> | [#3203](https://github.com/coreruleset/coreruleset/pull/3203) | [commits](https://github.com/coreruleset/coreruleset/pull/3203/commits) | coreruleset/934100_improve_transformation_pipeline |  |
 | <ul><li>[x] </li></ul> | [#3170](https://github.com/coreruleset/coreruleset/pull/3170) | [commits](https://github.com/coreruleset/coreruleset/pull/3170/commits) | franbuehler/replace-932115-with-932380 |  |
 | <ul><li>[x] </li></ul> | [#3232](https://github.com/coreruleset/coreruleset/pull/3232) | [commits](https://github.com/coreruleset/coreruleset/pull/3232/commits) | dextermallo/v4.0/dev |  |
 | <ul><li>[ ] </li></ul> | [#3242](https://github.com/coreruleset/coreruleset/pull/3242) | [commits](https://github.com/coreruleset/coreruleset/pull/3242/commits) | theseion/replace-spell |  |
