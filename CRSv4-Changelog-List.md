@@ -164,7 +164,7 @@
 | <ul><li>[x] </li></ul> | [#2938](https://github.com/coreruleset/coreruleset/pull/2938) | [commits](https://github.com/coreruleset/coreruleset/pull/2938/commits) | franbuehler/fix-regexasse-942230-942240 |  |
 | <ul><li>[x] </li></ul> | [#2932](https://github.com/coreruleset/coreruleset/pull/2932) | [commits](https://github.com/coreruleset/coreruleset/pull/2932/commits) | franbuehler/fix-regexasse-942200 |  |
 | <ul><li>[ ] </li></ul> | [#2963](https://github.com/coreruleset/coreruleset/pull/2963) | [commits](https://github.com/coreruleset/coreruleset/pull/2963/commits) | airween/v4.0/rulecorr_932240 |  |
-| <ul><li>[ ] </li></ul> | [#2956](https://github.com/coreruleset/coreruleset/pull/2956) | [commits](https://github.com/coreruleset/coreruleset/pull/2956/commits) | coreruleset/status_page_test_920190 |  |
+| <ul><li>[x] </li></ul> | [#2956](https://github.com/coreruleset/coreruleset/pull/2956) | [commits](https://github.com/coreruleset/coreruleset/pull/2956/commits) | coreruleset/status_page_test_920190 |  |
 | <ul><li>[ ] </li></ul> | [#2960](https://github.com/coreruleset/coreruleset/pull/2960) | [commits](https://github.com/coreruleset/coreruleset/pull/2960/commits) | theMiddleBlue/fix-932240 |  |
 | <ul><li>[ ] </li></ul> | [#2937](https://github.com/coreruleset/coreruleset/pull/2937) | [commits](https://github.com/coreruleset/coreruleset/pull/2937/commits) | emphazer/fix-unused-vars |  |
 | <ul><li>[ ] </li></ul> | [#2832](https://github.com/coreruleset/coreruleset/pull/2832) | [commits](https://github.com/coreruleset/coreruleset/pull/2832/commits) | airween/v4.0/otherfixes |  |
