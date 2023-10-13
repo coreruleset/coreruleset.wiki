@@ -170,7 +170,7 @@
 | <ul><li>[ ] </li></ul> | [#2832](https://github.com/coreruleset/coreruleset/pull/2832) | [commits](https://github.com/coreruleset/coreruleset/pull/2832/commits) | airween/v4.0/otherfixes |  |
 | <ul><li>[x] </li></ul> | [#2958](https://github.com/coreruleset/coreruleset/pull/2958) | [commits](https://github.com/coreruleset/coreruleset/pull/2958/commits) | karelorigin/add-dev | Not adding to Changelog since this is only about contributors |
 | <ul><li>[x] </li></ul> | [#2955](https://github.com/coreruleset/coreruleset/pull/2955) | [commits](https://github.com/coreruleset/coreruleset/pull/2955/commits) | lifeforms/fix-920610-check-warning | Not relevant. |
-| <ul><li>[ ] </li></ul> | [#2952](https://github.com/coreruleset/coreruleset/pull/2952) | [commits](https://github.com/coreruleset/coreruleset/pull/2952/commits) | coreruleset/status_page_test_920100 |  |
+| <ul><li>[x] </li></ul> | [#2952](https://github.com/coreruleset/coreruleset/pull/2952) | [commits](https://github.com/coreruleset/coreruleset/pull/2952/commits) | coreruleset/status_page_test_920100 |  |
 | <ul><li>[x] </li></ul> | [#2907](https://github.com/coreruleset/coreruleset/pull/2907) | [commits](https://github.com/coreruleset/coreruleset/pull/2907/commits) | fzipi/add-cmdline-fixes-non-existing-vars |  |
 | <ul><li>[x] </li></ul> | [#2904](https://github.com/coreruleset/coreruleset/pull/2904) | [commits](https://github.com/coreruleset/coreruleset/pull/2904/commits) | karelorigin/021AY4KL |  |
 | <ul><li>[ ] </li></ul> | [#2923](https://github.com/coreruleset/coreruleset/pull/2923) | [commits](https://github.com/coreruleset/coreruleset/pull/2923/commits) | 53cur3M3/i2854 |  |
