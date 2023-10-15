@@ -26,6 +26,7 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
+ * feat: new rule for improved Node.js RCE detection (rule 934101 PL2) (rektor0) [#2578]
  * feat: improve transformation pipeline to detect Base64-encoded evasions (934100 PL1) (Andrew Howe) [#3203]
  * feat: rework restricted headers mechanism into two separate lists (920450 PL1, 920451 PL2) (Andrew Howe) [#3152]
  * feat: add enable_default_collections flag to not initialize collections by default (Matteo Pace) [#3141]
@@ -113,6 +114,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: improve detection of Node.js RCE (rule 934100 PL1) (rektor0) [#2578]
  * tests: Add positive test 920100-16 for rule 920100 PL1 (Andrew Howe) [#2952]
  * tests: Add positive test 920190-3 for rule 920190 PL1 (Andrew Howe) [#2956]
  * tests: Add positive test 921120-4 for rule 921120 PL1 (Andrew Howe) [#3083]
