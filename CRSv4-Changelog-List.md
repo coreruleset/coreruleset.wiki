@@ -231,7 +231,7 @@
 | <ul><li>[ ] </li></ul> | [#2763](https://github.com/coreruleset/coreruleset/pull/2763) | [commits](https://github.com/coreruleset/coreruleset/pull/2763/commits) | airween/v4.0/ctheadercheck |  |
 | <ul><li>[x] </li></ul> | [#2760](https://github.com/coreruleset/coreruleset/pull/2760) | [commits](https://github.com/coreruleset/coreruleset/pull/2760/commits) | dune73/fix-M4IXRHRZ |  |
 | <ul><li>[ ] </li></ul> | [#2754](https://github.com/coreruleset/coreruleset/pull/2754) | [commits](https://github.com/coreruleset/coreruleset/pull/2754/commits) | azurit/v4.0/Remove_sql_error_match |  |
-| <ul><li>[ ] </li></ul> | [#2758](https://github.com/coreruleset/coreruleset/pull/2758) | [commits](https://github.com/coreruleset/coreruleset/pull/2758/commits) | coreruleset/add_archive_extensions_comment |  |
+| <ul><li>[x] </li></ul> | [#2758](https://github.com/coreruleset/coreruleset/pull/2758) | [commits](https://github.com/coreruleset/coreruleset/pull/2758/commits) | coreruleset/add_archive_extensions_comment |  |
 | <ul><li>[x] </li></ul> | [#2581](https://github.com/coreruleset/coreruleset/pull/2581) | [commits](https://github.com/coreruleset/coreruleset/pull/2581/commits) | karelorigin/933211-patch-4HF1VE22 |  |
 | <ul><li>[x] </li></ul> | [#2731](https://github.com/coreruleset/coreruleset/pull/2731) | [commits](https://github.com/coreruleset/coreruleset/pull/2731/commits) | coreruleset/add_more_php_wrappers |  |
 | <ul><li>[x] </li></ul> | [#2747](https://github.com/coreruleset/coreruleset/pull/2747) | [commits](https://github.com/coreruleset/coreruleset/pull/2747/commits) | dune73/fixing-5UXE4RK0-and-Z05OZUCH |  |
