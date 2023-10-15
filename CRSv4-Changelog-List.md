@@ -250,7 +250,7 @@
 | <ul><li>[x] </li></ul> | [#2706](https://github.com/coreruleset/coreruleset/pull/2706) | [commits](https://github.com/coreruleset/coreruleset/pull/2706/commits) | franbuehler/crs-sqli-isnot-test |  |
 | <ul><li>[x] </li></ul> | [#2708](https://github.com/coreruleset/coreruleset/pull/2708) | [commits](https://github.com/coreruleset/coreruleset/pull/2708/commits) | franbuehler/crs-sqli-likely-test |  |
 | <ul><li>[ ] </li></ul> | [#2584](https://github.com/coreruleset/coreruleset/pull/2584) | [commits](https://github.com/coreruleset/coreruleset/pull/2584/commits) | terjanq/patch-collate-R5U7LYM2 |  |
-| <ul><li>[ ] </li></ul> | [#2711](https://github.com/coreruleset/coreruleset/pull/2711) | [commits](https://github.com/coreruleset/coreruleset/pull/2711/commits) | coreruleset/correct_mode_bits |  |
+| <ul><li>[x] </li></ul> | [#2711](https://github.com/coreruleset/coreruleset/pull/2711) | [commits](https://github.com/coreruleset/coreruleset/pull/2711/commits) | coreruleset/correct_mode_bits | Not including. Just a change to file mode of a rules file |
 | <ul><li>[x] </li></ul> | [#2578](https://github.com/coreruleset/coreruleset/pull/2578) | [commits](https://github.com/coreruleset/coreruleset/pull/2578/commits) | rekter0/O3U9AUY4_ | Included twice, for improved detection and for new rule |
 | <ul><li>[x] </li></ul> | [#2594](https://github.com/coreruleset/coreruleset/pull/2594) | [commits](https://github.com/coreruleset/coreruleset/pull/2594/commits) | s0md3v/1JVQZ8YO-patch |  |
 | <ul><li>[x] </li></ul> | [#2700](https://github.com/coreruleset/coreruleset/pull/2700) | [commits](https://github.com/coreruleset/coreruleset/pull/2700/commits) | fzipi/update-links | Not relevant, outdated links in webpages. |
