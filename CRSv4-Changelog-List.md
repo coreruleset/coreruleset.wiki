@@ -239,7 +239,7 @@
 | <ul><li>[x] </li></ul> | [#2729](https://github.com/coreruleset/coreruleset/pull/2729) | [commits](https://github.com/coreruleset/coreruleset/pull/2729/commits) | franbuehler/crs-glob-sqli |  |
 | <ul><li>[ ] </li></ul> | [#2575](https://github.com/coreruleset/coreruleset/pull/2575) | [commits](https://github.com/coreruleset/coreruleset/pull/2575/commits) | rekter0/v4.0/dev |  |
 | <ul><li>[ ] </li></ul> | [#2723](https://github.com/coreruleset/coreruleset/pull/2723) | [commits](https://github.com/coreruleset/coreruleset/pull/2723/commits) | coreruleset/php_wrappers |  |
-| <ul><li>[ ] </li></ul> | [#2728](https://github.com/coreruleset/coreruleset/pull/2728) | [commits](https://github.com/coreruleset/coreruleset/pull/2728/commits) | lifeforms/busybox-shell |  |
+| <ul><li>[x] </li></ul> | [#2728](https://github.com/coreruleset/coreruleset/pull/2728) | [commits](https://github.com/coreruleset/coreruleset/pull/2728/commits) | lifeforms/busybox-shell |  |
 | <ul><li>[x] </li></ul> | [#2727](https://github.com/coreruleset/coreruleset/pull/2727) | [commits](https://github.com/coreruleset/coreruleset/pull/2727/commits) | coreruleset/add_url_file_931130 |  |
 | <ul><li>[x] </li></ul> | [#2721](https://github.com/coreruleset/coreruleset/pull/2721) | [commits](https://github.com/coreruleset/coreruleset/pull/2721/commits) | coreruleset/detect_ksh |  |
 | <ul><li>[x] </li></ul> | [#2712](https://github.com/coreruleset/coreruleset/pull/2712) | [commits](https://github.com/coreruleset/coreruleset/pull/2712/commits) | coreruleset/compression_commands |  |
