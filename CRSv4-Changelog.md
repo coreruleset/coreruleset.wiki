@@ -114,6 +114,8 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: update PHP errors list using new automation (rule 953100 PL1) (Felipe Zipitría) [#2663]
+ * feat: add automation for generating PHP errors list (Felipe Zipitría) [#2663]
  * tests: add test for `sql_compileoption_used` detection (rule 942151 PL1) (Andrew Howe) [#2714]
  * feat: detect use of `collate` in SQLite injection attacks (rule 942120 PL2) (Jan Gora / terjanq) [#2584]
  * feat: improve detection of Node.js RCE (rule 934100 PL1) (rektor0) [#2578]
