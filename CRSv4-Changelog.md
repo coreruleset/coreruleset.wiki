@@ -114,6 +114,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * tests: add test for `sql_compileoption_used` detection (rule 942151 PL1) (Andrew Howe) [#2714]
  * feat: detect use of `collate` in SQLite injection attacks (rule 942120 PL2) (Jan Gora / terjanq) [#2584]
  * feat: improve detection of Node.js RCE (rule 934100 PL1) (rektor0) [#2578]
  * tests: Add positive test 920100-16 for rule 920100 PL1 (Andrew Howe) [#2952]
