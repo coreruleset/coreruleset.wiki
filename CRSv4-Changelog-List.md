@@ -237,7 +237,7 @@
 | <ul><li>[x] </li></ul> | [#2747](https://github.com/coreruleset/coreruleset/pull/2747) | [commits](https://github.com/coreruleset/coreruleset/pull/2747/commits) | dune73/fixing-5UXE4RK0-and-Z05OZUCH |  |
 | <ul><li>[ ] </li></ul> | [#2718](https://github.com/coreruleset/coreruleset/pull/2718) | [commits](https://github.com/coreruleset/coreruleset/pull/2718/commits) | coreruleset/detect_sqlite_compileoption_get |  |
 | <ul><li>[x] </li></ul> | [#2729](https://github.com/coreruleset/coreruleset/pull/2729) | [commits](https://github.com/coreruleset/coreruleset/pull/2729/commits) | franbuehler/crs-glob-sqli |  |
-| <ul><li>[ ] </li></ul> | [#2575](https://github.com/coreruleset/coreruleset/pull/2575) | [commits](https://github.com/coreruleset/coreruleset/pull/2575/commits) | rekter0/v4.0/dev |  |
+| <ul><li>[x] </li></ul> | [#2575](https://github.com/coreruleset/coreruleset/pull/2575) | [commits](https://github.com/coreruleset/coreruleset/pull/2575/commits) | rekter0/v4.0/dev |  |
 | <ul><li>[x] </li></ul> | [#2723](https://github.com/coreruleset/coreruleset/pull/2723) | [commits](https://github.com/coreruleset/coreruleset/pull/2723/commits) | coreruleset/php_wrappers | Included twice, for detection of bzip2 and for additional tests |
 | <ul><li>[x] </li></ul> | [#2728](https://github.com/coreruleset/coreruleset/pull/2728) | [commits](https://github.com/coreruleset/coreruleset/pull/2728/commits) | lifeforms/busybox-shell |  |
 | <ul><li>[x] </li></ul> | [#2727](https://github.com/coreruleset/coreruleset/pull/2727) | [commits](https://github.com/coreruleset/coreruleset/pull/2727/commits) | coreruleset/add_url_file_931130 |  |
