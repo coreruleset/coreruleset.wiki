@@ -233,7 +233,7 @@
 | <ul><li>[ ] </li></ul> | [#2754](https://github.com/coreruleset/coreruleset/pull/2754) | [commits](https://github.com/coreruleset/coreruleset/pull/2754/commits) | azurit/v4.0/Remove_sql_error_match |  |
 | <ul><li>[ ] </li></ul> | [#2758](https://github.com/coreruleset/coreruleset/pull/2758) | [commits](https://github.com/coreruleset/coreruleset/pull/2758/commits) | coreruleset/add_archive_extensions_comment |  |
 | <ul><li>[ ] </li></ul> | [#2581](https://github.com/coreruleset/coreruleset/pull/2581) | [commits](https://github.com/coreruleset/coreruleset/pull/2581/commits) | karelorigin/933211-patch-4HF1VE22 |  |
-| <ul><li>[ ] </li></ul> | [#2731](https://github.com/coreruleset/coreruleset/pull/2731) | [commits](https://github.com/coreruleset/coreruleset/pull/2731/commits) | coreruleset/add_more_php_wrappers |  |
+| <ul><li>[x] </li></ul> | [#2731](https://github.com/coreruleset/coreruleset/pull/2731) | [commits](https://github.com/coreruleset/coreruleset/pull/2731/commits) | coreruleset/add_more_php_wrappers |  |
 | <ul><li>[x] </li></ul> | [#2747](https://github.com/coreruleset/coreruleset/pull/2747) | [commits](https://github.com/coreruleset/coreruleset/pull/2747/commits) | dune73/fixing-5UXE4RK0-and-Z05OZUCH |  |
 | <ul><li>[x] </li></ul> | [#2718](https://github.com/coreruleset/coreruleset/pull/2718) | [commits](https://github.com/coreruleset/coreruleset/pull/2718/commits) | coreruleset/detect_sqlite_compileoption_get |  |
 | <ul><li>[x] </li></ul> | [#2729](https://github.com/coreruleset/coreruleset/pull/2729) | [commits](https://github.com/coreruleset/coreruleset/pull/2729/commits) | franbuehler/crs-glob-sqli |  |
