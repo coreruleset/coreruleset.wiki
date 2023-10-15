@@ -241,7 +241,7 @@
 | <ul><li>[ ] </li></ul> | [#2723](https://github.com/coreruleset/coreruleset/pull/2723) | [commits](https://github.com/coreruleset/coreruleset/pull/2723/commits) | coreruleset/php_wrappers |  |
 | <ul><li>[ ] </li></ul> | [#2728](https://github.com/coreruleset/coreruleset/pull/2728) | [commits](https://github.com/coreruleset/coreruleset/pull/2728/commits) | lifeforms/busybox-shell |  |
 | <ul><li>[ ] </li></ul> | [#2727](https://github.com/coreruleset/coreruleset/pull/2727) | [commits](https://github.com/coreruleset/coreruleset/pull/2727/commits) | coreruleset/add_url_file_931130 |  |
-| <ul><li>[ ] </li></ul> | [#2721](https://github.com/coreruleset/coreruleset/pull/2721) | [commits](https://github.com/coreruleset/coreruleset/pull/2721/commits) | coreruleset/detect_ksh |  |
+| <ul><li>[x] </li></ul> | [#2721](https://github.com/coreruleset/coreruleset/pull/2721) | [commits](https://github.com/coreruleset/coreruleset/pull/2721/commits) | coreruleset/detect_ksh |  |
 | <ul><li>[x] </li></ul> | [#2712](https://github.com/coreruleset/coreruleset/pull/2712) | [commits](https://github.com/coreruleset/coreruleset/pull/2712/commits) | coreruleset/compression_commands |  |
 | <ul><li>[x] </li></ul> | [#2663](https://github.com/coreruleset/coreruleset/pull/2663) | [commits](https://github.com/coreruleset/coreruleset/pull/2663/commits) | fzipi/update-php-errors-list | Included twice, for adding automation and for updating list |
 | <ul><li>[x] </li></ul> | [#2715](https://github.com/coreruleset/coreruleset/pull/2715) | [commits](https://github.com/coreruleset/coreruleset/pull/2715/commits) | fzipi/fix-tests-yaml-string |  |
