@@ -115,6 +115,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * feat: improved detection of SQL injection authentication bypasses (rule 942180 PL2) (rekter0) [#2575]
  * tests: additional tests for use in PHP wrappers in PHP injection attacks (rule 933200 PL1) (Andrew Howe) [#2723]
  * feat: add detection of `bzip2` wrapper in PHP injection attacks (rule 933200 PL1) (Andrew Howe) [#2723]
  * feat: add detection of `busybox`, `$SHELL`, and `${SHELL}` in *nix RCE attacks (rule 932150 PL1) (Walter Hop) [#2728]
