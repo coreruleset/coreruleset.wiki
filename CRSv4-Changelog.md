@@ -116,6 +116,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * docs: add documentation on blocking of archive file extensions that are not blocked by default (Andrew Howe) [#2758]
  * feat: add detection of `ssh2.*` wrappers in PHP injection attacks (rule 933200 PL1) (Andrew Howe) [#2731]
  * feat: detect use of `sql_compileoption_get` in SQLite injection attacks (rule 942152 PL1) (Andrew Howe) [#2718]
  * feat: improved detection of SQL injection authentication bypasses (rule 942180 PL2) (rekter0) [#2575]
