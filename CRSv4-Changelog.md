@@ -114,6 +114,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: improve detection of RCE using compression utilities (rule 932150 PL1) (Andrew Howe) [#2712]
  * feat: update PHP errors list using new automation (rule 953100 PL1) (Felipe Zipitría) [#2663]
  * feat: add automation for generating PHP errors list (Felipe Zipitría) [#2663]
  * tests: add test for `sql_compileoption_used` detection (rule 942151 PL1) (Andrew Howe) [#2714]
