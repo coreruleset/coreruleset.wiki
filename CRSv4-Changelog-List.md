@@ -245,7 +245,7 @@
 | <ul><li>[ ] </li></ul> | [#2712](https://github.com/coreruleset/coreruleset/pull/2712) | [commits](https://github.com/coreruleset/coreruleset/pull/2712/commits) | coreruleset/compression_commands |  |
 | <ul><li>[ ] </li></ul> | [#2663](https://github.com/coreruleset/coreruleset/pull/2663) | [commits](https://github.com/coreruleset/coreruleset/pull/2663/commits) | fzipi/update-php-errors-list |  |
 | <ul><li>[x] </li></ul> | [#2715](https://github.com/coreruleset/coreruleset/pull/2715) | [commits](https://github.com/coreruleset/coreruleset/pull/2715/commits) | fzipi/fix-tests-yaml-string |  |
-| <ul><li>[ ] </li></ul> | [#2714](https://github.com/coreruleset/coreruleset/pull/2714) | [commits](https://github.com/coreruleset/coreruleset/pull/2714/commits) | coreruleset/add_new_sqlite_test |  |
+| <ul><li>[x] </li></ul> | [#2714](https://github.com/coreruleset/coreruleset/pull/2714) | [commits](https://github.com/coreruleset/coreruleset/pull/2714/commits) | coreruleset/add_new_sqlite_test |  |
 | <ul><li>[x] </li></ul> | [#2702](https://github.com/coreruleset/coreruleset/pull/2702) | [commits](https://github.com/coreruleset/coreruleset/pull/2702/commits) | franbuehler/xss-js-4A9UJH6G |  |
 | <ul><li>[x] </li></ul> | [#2706](https://github.com/coreruleset/coreruleset/pull/2706) | [commits](https://github.com/coreruleset/coreruleset/pull/2706/commits) | franbuehler/crs-sqli-isnot-test |  |
 | <ul><li>[x] </li></ul> | [#2708](https://github.com/coreruleset/coreruleset/pull/2708) | [commits](https://github.com/coreruleset/coreruleset/pull/2708/commits) | franbuehler/crs-sqli-likely-test |  |
