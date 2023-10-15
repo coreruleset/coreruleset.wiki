@@ -114,6 +114,7 @@ Improved compatibility:
  * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 Fixes and improvements:
+ * feat: add detection of `busybox`, `$SHELL`, and `${SHELL}` in *nix RCE attacks (rule 932150 PL1) (Walter Hop) [#2728]
  * feat: detect use of `url:file:` schema in Java RFI attacks (rule 931130 PL2) (Andrew Howe) [#2727]
  * feat: detect use of `ksh` in *unix RCE attacks (rule 932150 PL1) (Andrew Howe) [#2721]
  * feat: improve detection of *nix RCE attacks using compression utilities (rule 932150 PL1) (Andrew Howe) [#2712]
