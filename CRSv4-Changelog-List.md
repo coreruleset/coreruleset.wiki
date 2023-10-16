@@ -195,7 +195,7 @@
 | <ul><li>[x] </li></ul> | [#2874](https://github.com/coreruleset/coreruleset/pull/2874) | [commits](https://github.com/coreruleset/coreruleset/pull/2874/commits) | franbuehler/fix-sqli-bypass-funct |  |
 | <ul><li>[x] </li></ul> | [#2875](https://github.com/coreruleset/coreruleset/pull/2875) | [commits](https://github.com/coreruleset/coreruleset/pull/2875/commits) | franbuehler/fix-sqli-bypass-funct-2 |  |
 | <ul><li>[x] </li></ul> | [#2872](https://github.com/coreruleset/coreruleset/pull/2872) | [commits](https://github.com/coreruleset/coreruleset/pull/2872/commits) | franbuehler/fix-942320-conv-data |  |
-| <ul><li>[ ] </li></ul> | [#2833](https://github.com/coreruleset/coreruleset/pull/2833) | [commits](https://github.com/coreruleset/coreruleset/pull/2833/commits) | coreruleset/remove_redundant_vars |  |
+| <ul><li>[x] </li></ul> | [#2833](https://github.com/coreruleset/coreruleset/pull/2833) | [commits](https://github.com/coreruleset/coreruleset/pull/2833/commits) | coreruleset/remove_redundant_vars |  |
 | <ul><li>[x] </li></ul> | [#2819](https://github.com/coreruleset/coreruleset/pull/2819) | [commits](https://github.com/coreruleset/coreruleset/pull/2819/commits) | franbuehler/fix-fp-time |  |
 | <ul><li>[x] </li></ul> | [#2834](https://github.com/coreruleset/coreruleset/pull/2834) | [commits](https://github.com/coreruleset/coreruleset/pull/2834/commits) | fzipi/fix-go-ftw-organization-change | Not adding to the CL, not relevant. |
 | <ul><li>[x] </li></ul> | [#2818](https://github.com/coreruleset/coreruleset/pull/2818) | [commits](https://github.com/coreruleset/coreruleset/pull/2818/commits) | franbuehler/fix-CVE-2021-40438 |  |
