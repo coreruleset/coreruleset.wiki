@@ -135,7 +135,7 @@
 | <ul><li>[x] </li></ul> | [#3028](https://github.com/coreruleset/coreruleset/pull/3028) | [commits](https://github.com/coreruleset/coreruleset/pull/3028/commits) | theseion/add-missing-php-config-directives |  |
 | <ul><li>[x] </li></ul> | [#2996](https://github.com/coreruleset/coreruleset/pull/2996) | [commits](https://github.com/coreruleset/coreruleset/pull/2996/commits) | fzipi/add-tests-VYYFBP5V-GU2FIXLC |  |
 | <ul><li>[x] </li></ul> | [#2950](https://github.com/coreruleset/coreruleset/pull/2950) | [commits](https://github.com/coreruleset/coreruleset/pull/2950/commits) | fzipi/add-tests-bugbounty-rce |  |
-| <ul><li>[ ] </li></ul> | [#3017](https://github.com/coreruleset/coreruleset/pull/3017) | [commits](https://github.com/coreruleset/coreruleset/pull/3017/commits) | theseion/add-assembly-formatting-lint-step |  |
+| <ul><li>[x] </li></ul> | [#3017](https://github.com/coreruleset/coreruleset/pull/3017) | [commits](https://github.com/coreruleset/coreruleset/pull/3017/commits) | theseion/add-assembly-formatting-lint-step | Internal change to linter. Skipping this change. |
 | <ul><li>[ ] </li></ul> | [#3007](https://github.com/coreruleset/coreruleset/pull/3007) | [commits](https://github.com/coreruleset/coreruleset/pull/3007/commits) | theseion/format-data-files |  |
 | <ul><li>[x] </li></ul> | [#3002](https://github.com/coreruleset/coreruleset/pull/3002) | [commits](https://github.com/coreruleset/coreruleset/pull/3002/commits) | fzipi/move-data-dir |  |
 | <ul><li>[x] </li></ul> | [#2997](https://github.com/coreruleset/coreruleset/pull/2997) | [commits](https://github.com/coreruleset/coreruleset/pull/2997/commits) | coreruleset/new-test-932160-8 |  |
