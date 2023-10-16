@@ -15,6 +15,7 @@ See [CRSv4-Changelog-List](https://github.com/coreruleset/coreruleset/wiki/CRSv4
 ## Version 4.0.0 - 2022-06-??
 
 Important changes:
+ * fix: change rule 932236 PL2 to add to PL2 score instead of PL1 score (Ervin Hegedus) [#3112]
  * fix: new rule 920620 PL1 to explicitly detect multiple Content-Type abuse (CVE-2023-38199) (Andrea Menin) [#3237]
  * feat: add support for HTTP/3 (Jozef Sudolský) [#3218]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
