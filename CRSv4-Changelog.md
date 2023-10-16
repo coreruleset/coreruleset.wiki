@@ -28,6 +28,7 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
+ * fix: add missing PHP config directives to php-config-directives.data (933120 PL1) (Max Leske) [#3028]
  * fix: detect quote evasion (932210 PL2) (Max Leske) [#3120]
  * fix: detect access attempts to /tmp/ (930120 PL1, 930121 PL2) (Max Leske) [#3131]
  * feat: detect sensitive PrestaShop configuration file (930130 PL1) (Jean-François Viguier) [#3192]
