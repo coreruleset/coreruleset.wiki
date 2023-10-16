@@ -44,7 +44,7 @@
 | <ul><li>[x] </li></ul> | [#3296](https://github.com/coreruleset/coreruleset/pull/3296) | [commits](https://github.com/coreruleset/coreruleset/pull/3296/commits) | fzipi/improve-942300 | Added as improvement to rule 942300 |
 | <ul><li>[x] </li></ul> | [#3295](https://github.com/coreruleset/coreruleset/pull/3295) | [commits](https://github.com/coreruleset/coreruleset/pull/3295/commits) | fzipi/create-942440-chain1 |  |
 | <ul><li>[ ] </li></ul> | [#3273](https://github.com/coreruleset/coreruleset/pull/3273) | [commits](https://github.com/coreruleset/coreruleset/pull/3273/commits) | M4tteoP/php_dict_creator |  |
-| <ul><li>[ ] </li></ul> | [#3290](https://github.com/coreruleset/coreruleset/pull/3290) | [commits](https://github.com/coreruleset/coreruleset/pull/3290/commits) | theMiddleBlue/fix-942440-rx |  |
+| <ul><li>[x] </li></ul> | [#3290](https://github.com/coreruleset/coreruleset/pull/3290) | [commits](https://github.com/coreruleset/coreruleset/pull/3290/commits) | theMiddleBlue/fix-942440-rx |  |
 | <ul><li>[ ] </li></ul> | [#2302](https://github.com/coreruleset/coreruleset/pull/2302) | [commits](https://github.com/coreruleset/coreruleset/pull/2302/commits) | theMiddleBlue/fix-933161 |  |
 | <ul><li>[x] </li></ul> | [#3263](https://github.com/coreruleset/coreruleset/pull/3263) | [commits](https://github.com/coreruleset/coreruleset/pull/3263/commits) | fzipi/update-941220 |  |
 | <ul><li>[x] </li></ul> | [#3262](https://github.com/coreruleset/coreruleset/pull/3262) | [commits](https://github.com/coreruleset/coreruleset/pull/3262/commits) | fzipi/update-941210 |  |
