@@ -59,6 +59,7 @@ New functionality and detections:
  * feat: add mod_proxy attack detection (CVE-2021-40438) in new rule 921240 PL1 (Franziska Bühler) [#2818]
  * feat: add detection of `';` in new rule 942530 PL3 (Franziska Bühler) [#2808]
  * feat: add JavaScript method detection in new rule 941390 PL1 (Franziska Bühler) [#2702]
+ * feat: add more SQL function names to 942150 PL2 (Karel Knibbe) [#2895]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Detect Log4j / Log4Shell (Christian Folini, Max Leske, Andrew Howe) [#2349]
  * Detect Spring4Shell (Christian Folini, Andrea Menin) [#2464]
