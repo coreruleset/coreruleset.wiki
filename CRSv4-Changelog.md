@@ -116,7 +116,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
- * update: use `skipAfter` instead of variable `TX:sql_error_match` to skip rules (Jozef Sudolský) [#2754]
+ * feat: use `skipAfter` instead of variable `TX:sql_error_match` to skip rules (Jozef Sudolský) [#2754]
  * docs: add documentation on blocking of archive file extensions that are not blocked by default (Andrew Howe) [#2758]
  * feat: add detection of `ssh2.*` wrappers in PHP injection attacks (rule 933200 PL1) (Andrew Howe) [#2731]
  * feat: detect use of `sql_compileoption_get` in SQLite injection attacks (rule 942152 PL1) (Andrew Howe) [#2718]
@@ -127,7 +127,7 @@ Fixes and improvements:
  * feat: detect use of `url:file:` schema in Java RFI attacks (rule 931130 PL2) (Andrew Howe) [#2727]
  * feat: detect use of `ksh` in *unix RCE attacks (rule 932150 PL1) (Andrew Howe) [#2721]
  * feat: improve detection of *nix RCE attacks using compression utilities (rule 932150 PL1) (Andrew Howe) [#2712]
- * feat: update PHP errors list using new automation (rule 953100 PL1) (Felipe Zipitría) [#2663]
+ * update: update PHP errors list using new automation (rule 953100 PL1) (Felipe Zipitría) [#2663]
  * feat: add automation for generating PHP errors list (Felipe Zipitría) [#2663]
  * tests: add test for `sql_compileoption_used` detection (rule 942151 PL1) (Andrew Howe) [#2714]
  * feat: detect use of `collate` in SQLite injection attacks (rule 942120 PL2) (Jan Gora / terjanq) [#2584]
@@ -142,7 +142,7 @@ Fixes and improvements:
  * tests: Add positive test 932160-8 for rule 932160 PL1 (Christian Folini) [#2997]
  * feat: add detection of evasions using base64 in RCEs (932150 PL1) (Somdev Sangwan / s0md3v, Andrew Howe) [#2590]
  * fix: detect evasions using quotes with `python...` commands in RCEs (932150 PL1) (Somdev Sangwan / s0md3v, Andrew Howe) [#2590]
- * feat: automated update of Powershell commands list (932120 PL1) (Felipe Zipitría) [#2669]
+ * update: automated update of Powershell commands list (932120 PL1) (Felipe Zipitría) [#2669]
  * feat: add automation for generating `windows-powershell-commands.data` (932120 PL1) (Felipe Zipitría) [#2669]
  * feat: add additional entries to list of sensitive PHP variables (933130 PL1) (Felipe Zipitría) [#2668]
  * docs: document sources of entries in PHP variables list (Felipe Zipitría) [#2668]
