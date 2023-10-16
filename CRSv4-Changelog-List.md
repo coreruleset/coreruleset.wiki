@@ -118,7 +118,7 @@
 | <ul><li>[x] </li></ul> | [#2948](https://github.com/coreruleset/coreruleset/pull/2948) | [commits](https://github.com/coreruleset/coreruleset/pull/2948/commits) | fzipi/do-not-make-backlog-stale | Not relevant. |
 | <ul><li>[x] </li></ul> | [#3076](https://github.com/coreruleset/coreruleset/pull/3076) | [commits](https://github.com/coreruleset/coreruleset/pull/3076/commits) | fzipi/deprecate-ftw-2023 |  |
 | <ul><li>[x] </li></ul> | [#3075](https://github.com/coreruleset/coreruleset/pull/3075) | [commits](https://github.com/coreruleset/coreruleset/pull/3075/commits) | fzipi/update-copyright-year-2023 | I don't think it is relevant to list year updates on the copyright ¯\_(ツ)_/¯ |
-| <ul><li>[ ] </li></ul> | [#2933](https://github.com/coreruleset/coreruleset/pull/2933) | [commits](https://github.com/coreruleset/coreruleset/pull/2933/commits) | theMiddleBlue/add-datafile-for-932200 |  |
+| <ul><li>[x] </li></ul> | [#2933](https://github.com/coreruleset/coreruleset/pull/2933) | [commits](https://github.com/coreruleset/coreruleset/pull/2933/commits) | theMiddleBlue/add-datafile-for-932200 |  |
 | <ul><li>[x] </li></ul> | [#3034](https://github.com/coreruleset/coreruleset/pull/3034) | [commits](https://github.com/coreruleset/coreruleset/pull/3034/commits) | theMiddleBlue/remove-resp-body-part | #3034 and #3081 are pretty much the same. |
 | <ul><li>[x] </li></ul> | [#3067](https://github.com/coreruleset/coreruleset/pull/3067) | [commits](https://github.com/coreruleset/coreruleset/pull/3067/commits) | fzipi/add-check-pr-title |  |
 | <ul><li>[x] </li></ul> | [#3063](https://github.com/coreruleset/coreruleset/pull/3063) | [commits](https://github.com/coreruleset/coreruleset/pull/3063/commits) | fzipi/add-9P5LL13Y-test |  |
