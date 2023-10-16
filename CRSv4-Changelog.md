@@ -120,6 +120,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * fix: reformat malformed rules to follow project guidelines (Ervin Hegedus) [#3157]
  * fix: reformat malformed rules to follow project guidelines (Ervin Hegedus) [#3206]
  * feat: improve usability of spell.sh utility (Max Leske) [#3238]
  * feat: remove ineffective anti-scanner rule 913120 PL1 and associated list scanners-urls.data (Christian Folini) [#3235]
