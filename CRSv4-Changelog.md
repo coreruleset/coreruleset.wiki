@@ -117,6 +117,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * feat: improve usability of spell.sh utility (Max Leske) [#3238]
  * feat: remove ineffective anti-scanner rule 913120 PL1 and associated list scanners-urls.data (Christian Folini) [#3235]
  * feat: switch to using wordnet instead of spell for finding English words (Max Leske) [#3242]
  * fix: fix ReDoS issue in rule 933161 PL3 (Andrea Menin) [#2302]
