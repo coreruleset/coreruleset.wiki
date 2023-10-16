@@ -27,6 +27,7 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
+ * fix: detect access attempts to /tmp/ (930120 PL1, 930121 PL2) (Max Leske) [#3131]
  * feat: detect sensitive PrestaShop configuration file (930130 PL1) (Jean-François Viguier) [#3192]
  * feat: write spell.sh utility to find FPs with English words (Andrea Menin) [#3029]
  * feat: add REQUEST_FILENAME to rule 942120 PL2 to detect path-based SQLi attacks (Andrew Howe) [#3057]
