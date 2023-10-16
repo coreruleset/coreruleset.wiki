@@ -96,7 +96,7 @@
 | <ul><li>[ ] </li></ul> | [#3128](https://github.com/coreruleset/coreruleset/pull/3128) | [commits](https://github.com/coreruleset/coreruleset/pull/3128/commits) | theseion/merge-932236 |  |
 | <ul><li>[x] </li></ul> | [#3120](https://github.com/coreruleset/coreruleset/pull/3120) | [commits](https://github.com/coreruleset/coreruleset/pull/3120/commits) | theseion/N9FKP2XQ |  |
 | <ul><li>[x] </li></ul> | [#3056](https://github.com/coreruleset/coreruleset/pull/3056) | [commits](https://github.com/coreruleset/coreruleset/pull/3056/commits) | KramNamez/method-override |  |
-| <ul><li>[ ] </li></ul> | [#3119](https://github.com/coreruleset/coreruleset/pull/3119) | [commits](https://github.com/coreruleset/coreruleset/pull/3119/commits) | azurit/PHPErrorsFPFix |  |
+| <ul><li>[ ] </li></ul> | [#3119](https://github.com/coreruleset/coreruleset/pull/3119) | [commits](https://github.com/coreruleset/coreruleset/pull/3119/commits) | azurit/PHPErrorsFPFix | A few changes here. Not sure how best to summarise. |
 | <ul><li>[ ] </li></ul> | [#3126](https://github.com/coreruleset/coreruleset/pull/3126) | [commits](https://github.com/coreruleset/coreruleset/pull/3126/commits) | theseion/consolidate-unix-evasion-prefix |  |
 | <ul><li>[ ] </li></ul> | [#3092](https://github.com/coreruleset/coreruleset/pull/3092) | [commits](https://github.com/coreruleset/coreruleset/pull/3092/commits) | fzipi/split-932150 |  |
 | <ul><li>[ ] </li></ul> | [#3113](https://github.com/coreruleset/coreruleset/pull/3113) | [commits](https://github.com/coreruleset/coreruleset/pull/3113/commits) | airween/v4.0/rules-check |  |
