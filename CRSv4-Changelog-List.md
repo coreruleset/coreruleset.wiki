@@ -328,8 +328,8 @@ $ echo "| *Status*               | *PR*  | *Commits*                      | *Tre
 ```
 $ echo -e "\n Changelog status (as of $(date))"; echo "------------------------------------------------------"; echo -n "  Checked PRs: "; curl https://github.com/coreruleset/coreruleset/wiki/CRSv4-Changelog-List/ -s | grep contains-task-list | grep checked | grep -v "Checked PRs" | wc -l; echo -n "Unchecked PRs: "; curl https://github.com/coreruleset/coreruleset/wiki/CRSv4-Changelog-List/ -s | grep contains-task-list | grep -v checked | wc -l
 
- Changelog status (as of Mon 16 Oct 14:40:35 BST 2023)
+ Changelog status (as of Mon 16 Oct 18:22:10 BST 2023)
 ------------------------------------------------------
-  Checked PRs: 212
-Unchecked PRs: 70
+  Checked PRs: 243
+Unchecked PRs: 39
 ```
