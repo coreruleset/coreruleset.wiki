@@ -81,7 +81,7 @@
 | <ul><li>[ ] </li></ul> | [#3187](https://github.com/coreruleset/coreruleset/pull/3187) | [commits](https://github.com/coreruleset/coreruleset/pull/3187/commits) | theseion/3172-fp-in-932236 |  |
 | <ul><li>[x] </li></ul> | [#3192](https://github.com/coreruleset/coreruleset/pull/3192) | [commits](https://github.com/coreruleset/coreruleset/pull/3192/commits) | jf-viguier/addprestashopfiles |  |
 | <ul><li>[x] </li></ul> | [#3185](https://github.com/coreruleset/coreruleset/pull/3185) | [commits](https://github.com/coreruleset/coreruleset/pull/3185/commits) | theseion/fix-nightly-2 | Not relevant. |
-| <ul><li>[ ] </li></ul> | [#3175](https://github.com/coreruleset/coreruleset/pull/3175) | [commits](https://github.com/coreruleset/coreruleset/pull/3175/commits) | theseion/fix-typos |  |
+| <ul><li>[x] </li></ul> | [#3175](https://github.com/coreruleset/coreruleset/pull/3175) | [commits](https://github.com/coreruleset/coreruleset/pull/3175/commits) | theseion/fix-typos | Typos in comments. Not adding this one. |
 | <ul><li>[ ] </li></ul> | [#3161](https://github.com/coreruleset/coreruleset/pull/3161) | [commits](https://github.com/coreruleset/coreruleset/pull/3161/commits) | airween/v4.0/rules-check |  |
 | <ul><li>[ ] </li></ul> | [#3169](https://github.com/coreruleset/coreruleset/pull/3169) | [commits](https://github.com/coreruleset/coreruleset/pull/3169/commits) | azurit/v4.0/dev |  |
 | <ul><li>[ ] </li></ul> | [#3166](https://github.com/coreruleset/coreruleset/pull/3166) | [commits](https://github.com/coreruleset/coreruleset/pull/3166/commits) | theseion/fix-failing-tests |  |
