@@ -123,6 +123,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * feat: improve regex-assembly file for rule 942280 PL1 (Andrea Menin) [#2933]
  * feat: remove auditLogParts actions from all rules where present (Andrea Menin) [#3034]
  * feat: remove auditLogParts actions from all rules where present (cleanup) (Ervin Hegedus) [#3081]
  * feat: improve regex-assembly file for rule 942370 PL2 and add tests (Christoph Hansen, Max Leske) [#2954]
