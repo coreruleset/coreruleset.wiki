@@ -117,6 +117,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * fix: fix ReDoS issue in rule 933161 PL3 (Andrea Menin) [#2302]
  * fix: address mistakes in regex pattern and improve rule documentation (942440 PL2) (Andrea Menin) [#3290]
  * fix: add new rules 932205 PL2 and 932206 PL2 to handle Referer header and fix FP (Max Leske) [#3300]
  * feat: remove unnecessary character escape (941120 PL2) (Andrew Howe) [#2805]
