@@ -58,7 +58,7 @@
 | <ul><li>[x] </li></ul> | [#3232](https://github.com/coreruleset/coreruleset/pull/3232) | [commits](https://github.com/coreruleset/coreruleset/pull/3232/commits) | dextermallo/v4.0/dev |  |
 | <ul><li>[x] </li></ul> | [#3242](https://github.com/coreruleset/coreruleset/pull/3242) | [commits](https://github.com/coreruleset/coreruleset/pull/3242/commits) | theseion/replace-spell |  |
 | <ul><li>[x] </li></ul> | [#3241](https://github.com/coreruleset/coreruleset/pull/3241) | [commits](https://github.com/coreruleset/coreruleset/pull/3241/commits) | dune73/remove-913110-new |  |
-| <ul><li>[ ] </li></ul> | [#3235](https://github.com/coreruleset/coreruleset/pull/3235) | [commits](https://github.com/coreruleset/coreruleset/pull/3235/commits) | coreruleset/remove-913120 |  |
+| <ul><li>[x] </li></ul> | [#3235](https://github.com/coreruleset/coreruleset/pull/3235) | [commits](https://github.com/coreruleset/coreruleset/pull/3235/commits) | coreruleset/remove-913120 |  |
 | <ul><li>[x] </li></ul> | [#3219](https://github.com/coreruleset/coreruleset/pull/3219) | [commits](https://github.com/coreruleset/coreruleset/pull/3219/commits) | Xhoenix/v4.0/dev |Added PR #3219 to CHANGELOG |
 | <ul><li>[ ] </li></ul> | [#3238](https://github.com/coreruleset/coreruleset/pull/3238) | [commits](https://github.com/coreruleset/coreruleset/pull/3238/commits) | theseion/improve-spell |  |
 | <ul><li>[ ] </li></ul> | [#3237](https://github.com/coreruleset/coreruleset/pull/3237) | [commits](https://github.com/coreruleset/coreruleset/pull/3237/commits) | theMiddleBlue/fix-C9K-230327 |  |
