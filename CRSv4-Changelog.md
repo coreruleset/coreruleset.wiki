@@ -27,6 +27,7 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
+ * fix: detect quote evasion (932210 PL2) (Max Leske) [#3120]
  * fix: detect access attempts to /tmp/ (930120 PL1, 930121 PL2) (Max Leske) [#3131]
  * feat: detect sensitive PrestaShop configuration file (930130 PL1) (Jean-François Viguier) [#3192]
  * feat: write spell.sh utility to find FPs with English words (Andrea Menin) [#3029]
