@@ -71,7 +71,7 @@
 | <ul><li>[x] </li></ul> | [#3210](https://github.com/coreruleset/coreruleset/pull/3210) | [commits](https://github.com/coreruleset/coreruleset/pull/3210/commits) | azurit/OctoberCMS | Minor update to `restricted-files.data`. Not adding to CHANGELOG. |
 | <ul><li>[x] </li></ul> | [#3208](https://github.com/coreruleset/coreruleset/pull/3208) | [commits](https://github.com/coreruleset/coreruleset/pull/3208/commits) | M4tteoP/adds_matteo_pace_devs | Not adding to Changelog since this is only about contributors  |
 | <ul><li>[x] </li></ul> | [#3207](https://github.com/coreruleset/coreruleset/pull/3207) | [commits](https://github.com/coreruleset/coreruleset/pull/3207/commits) | franbuehler/fix-fp-942330 |  |
-| <ul><li>[ ] </li></ul> | [#3206](https://github.com/coreruleset/coreruleset/pull/3206) | [commits](https://github.com/coreruleset/coreruleset/pull/3206/commits) | airween/v4.0/formatrules |  |
+| <ul><li>[x] </li></ul> | [#3206](https://github.com/coreruleset/coreruleset/pull/3206) | [commits](https://github.com/coreruleset/coreruleset/pull/3206/commits) | airween/v4.0/formatrules |  |
 | <ul><li>[ ] </li></ul> | [#3186](https://github.com/coreruleset/coreruleset/pull/3186) | [commits](https://github.com/coreruleset/coreruleset/pull/3186/commits) | theseion/3172-fp-in-932250 |  |
 | <ul><li>[x] </li></ul> | [#3196](https://github.com/coreruleset/coreruleset/pull/3196) | [commits](https://github.com/coreruleset/coreruleset/pull/3196/commits) | airween/v4.0/dev-guideline |  |
 | <ul><li>[ ] </li></ul> | [#3029](https://github.com/coreruleset/coreruleset/pull/3029) | [commits](https://github.com/coreruleset/coreruleset/pull/3029/commits) | theMiddleBlue/script-spell-data |  |
