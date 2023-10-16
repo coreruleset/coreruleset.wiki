@@ -110,7 +110,7 @@
 | <ul><li>[x] </li></ul> | [#3093](https://github.com/coreruleset/coreruleset/pull/3093) | [commits](https://github.com/coreruleset/coreruleset/pull/3093/commits) | fzipi/fix-annoying-comment-upload-artifact |  |
 | <ul><li>[x] </li></ul> | [#3090](https://github.com/coreruleset/coreruleset/pull/3090) | [commits](https://github.com/coreruleset/coreruleset/pull/3090/commits) | dune73/contributing.md-addendum-+E |  |
 | <ul><li>[x] </li></ul> | [#3089](https://github.com/coreruleset/coreruleset/pull/3089) | [commits](https://github.com/coreruleset/coreruleset/pull/3089/commits) | dune73/remove-test-920340-2 |  |
-| <ul><li>[ ] </li></ul> | [#2954](https://github.com/coreruleset/coreruleset/pull/2954) | [commits](https://github.com/coreruleset/coreruleset/pull/2954/commits) | emphazer/942370-regex-assemble |  |
+| <ul><li>[x] </li></ul> | [#2954](https://github.com/coreruleset/coreruleset/pull/2954) | [commits](https://github.com/coreruleset/coreruleset/pull/2954/commits) | emphazer/942370-regex-assemble |  |
 | <ul><li>[x] </li></ul> | [#3019](https://github.com/coreruleset/coreruleset/pull/3019) | [commits](https://github.com/coreruleset/coreruleset/pull/3019/commits) | franbuehler/fix-942320-data-types |  |
 | <ul><li>[x] </li></ul> | [#3040](https://github.com/coreruleset/coreruleset/pull/3040) | [commits](https://github.com/coreruleset/coreruleset/pull/3040/commits) | franbuehler/fix-newline-overlay |  |
 | <ul><li>[ ] </li></ul> | [#3081](https://github.com/coreruleset/coreruleset/pull/3081) | [commits](https://github.com/coreruleset/coreruleset/pull/3081/commits) | airween/remove-resp-body-part |  |
