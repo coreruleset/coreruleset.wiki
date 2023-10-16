@@ -27,6 +27,7 @@ Important changes:
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
 
 New functionality and detections:
+ * feat: write spell.sh utility to find FPs with English words (Andrea Menin) [#3029]
  * feat: add REQUEST_FILENAME to rule 942120 PL2 to detect path-based SQLi attacks (Andrew Howe) [#3057]
  * feat: new rule for improved PHP injection attacks without terminating semi-colon (rule 933211 PL3) (Karel Knibbe) [#2581]
  * feat: new rule for improved Node.js RCE detection (rule 934101 PL2) (rektor0) [#2578]
