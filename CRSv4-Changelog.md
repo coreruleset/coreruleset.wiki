@@ -117,6 +117,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * feat: add consistent rule references to initialization rule comments (Andrew Howe) [#2813]
  * feat: remove initialization rules for redundant IP reputation variables (901150, 901152) (Andrew Howe) [#2833]
  * feat: improve and document regex-assembly file for rule 942210 PL2 (Andrew Howe) [#2945]
  * feat: use `skipAfter` instead of variable `TX:sql_error_match` to skip rules (Jozef Sudolský) [#2754]
