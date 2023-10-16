@@ -62,6 +62,7 @@ New functionality and detections:
  * fix: add more SQL function names (942150 PL2) (Karel Knibbe) [#2895]
  * feat: add new rule disallowing # char in URIs (920610 PL1) (Karel Knibbe) [#2919]
  * feat: add new rule detecting Node DoS attack via expressions resolving to true (934160 PL1) (Karel Knibbe) [#2917]
+ * feat: add additional protocols to detect RFI (931130 PL2, 934120 PL2) (Karel Knibbe) [#2572]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Detect Log4j / Log4Shell (Christian Folini, Max Leske, Andrew Howe) [#2349]
  * Detect Spring4Shell (Christian Folini, Andrea Menin) [#2464]
