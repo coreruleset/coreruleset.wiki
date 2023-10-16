@@ -326,9 +326,10 @@ $ echo "| *Status*               | *PR*  | *Commits*                      | *Tre
 ### Count checked boxes above
 
 ```
-$ echo " Changelog status (as of $(date))"; echo "------------------------------------------------------"; echo -n "  Checked PRs: "; curl https://github.com/coreruleset/coreruleset/wiki/CRSv4-Changelog-List/ -s | grep contains-task-list | grep checked | grep -v "Checked PRs" | wc -l; echo -n "Unchecked PRs: "; curl https://github.com/coreruleset/coreruleset/wiki/CRSv4-Changelog-List/ -s | grep contains-task-list | grep -v checked | wc -l
- Changelog status (as of Fri 13 Oct 15:47:01 BST 2023)
+$ echo -e "\n Changelog status (as of $(date))"; echo "------------------------------------------------------"; echo -n "  Checked PRs: "; curl https://github.com/coreruleset/coreruleset/wiki/CRSv4-Changelog-List/ -s | grep contains-task-list | grep checked | grep -v "Checked PRs" | wc -l; echo -n "Unchecked PRs: "; curl https://github.com/coreruleset/coreruleset/wiki/CRSv4-Changelog-List/ -s | grep contains-task-list | grep -v checked | wc -l
+
+ Changelog status (as of Mon 16 Oct 14:40:35 BST 2023)
 ------------------------------------------------------
-  Checked PRs:      205
-Unchecked PRs:       77
+  Checked PRs: 212
+Unchecked PRs: 70
 ```
