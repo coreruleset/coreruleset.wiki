@@ -87,7 +87,7 @@
 | <ul><li>[ ] </li></ul> | [#3166](https://github.com/coreruleset/coreruleset/pull/3166) | [commits](https://github.com/coreruleset/coreruleset/pull/3166/commits) | theseion/fix-failing-tests |  |
 | <ul><li>[ ] </li></ul> | [#3157](https://github.com/coreruleset/coreruleset/pull/3157) | [commits](https://github.com/coreruleset/coreruleset/pull/3157/commits) | airween/v4.0/rules-check |  |
 | <ul><li>[x] </li></ul> | [#3135](https://github.com/coreruleset/coreruleset/pull/3135) | [commits](https://github.com/coreruleset/coreruleset/pull/3135/commits) | dune73/ask-for-curl-call-in-issues | This is about issue templates. Not adding to changelog |
-| <ul><li>[ ] </li></ul> | [#3155](https://github.com/coreruleset/coreruleset/pull/3155) | [commits](https://github.com/coreruleset/coreruleset/pull/3155/commits) | GenialHacker/v4.0/dev |  |
+| <ul><li>[x] </li></ul> | [#3155](https://github.com/coreruleset/coreruleset/pull/3155) | [commits](https://github.com/coreruleset/coreruleset/pull/3155/commits) | GenialHacker/v4.0/dev | This is about adding exclusions for FP. Not adding to CHANGELOG. |
 | <ul><li>[x] </li></ul> | [#3142](https://github.com/coreruleset/coreruleset/pull/3142) | [commits](https://github.com/coreruleset/coreruleset/pull/3142/commits) | theseion/update-docs | Not relevant. |
 | <ul><li>[x] </li></ul> | [#3132](https://github.com/coreruleset/coreruleset/pull/3132) | [commits](https://github.com/coreruleset/coreruleset/pull/3132/commits) | franbuehler/rce-in-headers |  |
 | <ul><li>[x] </li></ul> | [#3134](https://github.com/coreruleset/coreruleset/pull/3134) | [commits](https://github.com/coreruleset/coreruleset/pull/3134/commits) | M4tteoP/add_statuses_http_version |  |
