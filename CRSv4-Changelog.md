@@ -124,6 +124,8 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * feat: improve regex-assembly file for rule 942170 PL1 (Andrea Menin) [#2939]
+ * feat: improve regex-assembly file for rule 942290 PL1 (Andrea Menin) [#2942]
  * feat: enforce that all TX variables are initialized and must be used (Ervin Hegedus) [#3043]
  * feat: improve regex-assembly file for rule 942280 PL1 (Andrea Menin) [#2933]
  * feat: remove auditLogParts actions from all rules where present (Andrea Menin) [#3034]
