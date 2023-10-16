@@ -183,7 +183,7 @@
 | <ul><li>[ ] </li></ul> | [#2919](https://github.com/coreruleset/coreruleset/pull/2919) | [commits](https://github.com/coreruleset/coreruleset/pull/2919/commits) | karelorigin/D5HAPIOH |  |
 | <ul><li>[ ] </li></ul> | [#2917](https://github.com/coreruleset/coreruleset/pull/2917) | [commits](https://github.com/coreruleset/coreruleset/pull/2917/commits) | karelorigin/0TECJUUS |  |
 | <ul><li>[ ] </li></ul> | [#2914](https://github.com/coreruleset/coreruleset/pull/2914) | [commits](https://github.com/coreruleset/coreruleset/pull/2914/commits) | theMiddleBlue/fix-bb-RQ1R4RCP |  |
-| <ul><li>[ ] </li></ul> | [#2895](https://github.com/coreruleset/coreruleset/pull/2895) | [commits](https://github.com/coreruleset/coreruleset/pull/2895/commits) | karelorigin/53Y730TG |  |
+| <ul><li>[x] </li></ul> | [#2895](https://github.com/coreruleset/coreruleset/pull/2895) | [commits](https://github.com/coreruleset/coreruleset/pull/2895/commits) | karelorigin/53Y730TG |  |
 | <ul><li>[ ] </li></ul> | [#2902](https://github.com/coreruleset/coreruleset/pull/2902) | [commits](https://github.com/coreruleset/coreruleset/pull/2902/commits) | emphazer/fix-issue-2882 |  |
 | <ul><li>[ ] </li></ul> | [#2915](https://github.com/coreruleset/coreruleset/pull/2915) | [commits](https://github.com/coreruleset/coreruleset/pull/2915/commits) | emphazer/fix-issue-2881 |  |
 | <ul><li>[ ] </li></ul> | [#2911](https://github.com/coreruleset/coreruleset/pull/2911) | [commits](https://github.com/coreruleset/coreruleset/pull/2911/commits) | 53cur3M3/7JN7QFXC |  |
