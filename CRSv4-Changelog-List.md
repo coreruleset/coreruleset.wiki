@@ -208,7 +208,7 @@
 | <ul><li>[x] </li></ul> | [#2816](https://github.com/coreruleset/coreruleset/pull/2816) | [commits](https://github.com/coreruleset/coreruleset/pull/2816/commits) | franbuehler/fix-N9FKP2XQ |  |
 | <ul><li>[x] </li></ul> | [#2796](https://github.com/coreruleset/coreruleset/pull/2796) | [commits](https://github.com/coreruleset/coreruleset/pull/2796/commits) | fzipi/2670-catch-alias-builtin |  |
 | <ul><li>[x] </li></ul> | [#2801](https://github.com/coreruleset/coreruleset/pull/2801) | [commits](https://github.com/coreruleset/coreruleset/pull/2801/commits) | fzipi/update-932210-list |  |
-| <ul><li>[ ] </li></ul> | [#2813](https://github.com/coreruleset/coreruleset/pull/2813) | [commits](https://github.com/coreruleset/coreruleset/pull/2813/commits) | coreruleset/add_rule_id_backreferences |  |
+| <ul><li>[x] </li></ul> | [#2813](https://github.com/coreruleset/coreruleset/pull/2813) | [commits](https://github.com/coreruleset/coreruleset/pull/2813/commits) | coreruleset/add_rule_id_backreferences |  |
 | <ul><li>[x] </li></ul> | [#2810](https://github.com/coreruleset/coreruleset/pull/2810) | [commits](https://github.com/coreruleset/coreruleset/pull/2810/commits) | fzipi/iis-error-pages |  |
 | <ul><li>[x] </li></ul> | [#2803](https://github.com/coreruleset/coreruleset/pull/2803) | [commits](https://github.com/coreruleset/coreruleset/pull/2803/commits) | fzipi/test-pipeline | Not relevant. |
 | <ul><li>[ ] </li></ul> | [#2805](https://github.com/coreruleset/coreruleset/pull/2805) | [commits](https://github.com/coreruleset/coreruleset/pull/2805/commits) | coreruleset/consistent_forward_slash_representation |  |
