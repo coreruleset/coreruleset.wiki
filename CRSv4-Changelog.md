@@ -117,6 +117,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * feat: improve and document regex-assembly file for rule 942210 PL2 (Andrew Howe) [#2945]
  * feat: use `skipAfter` instead of variable `TX:sql_error_match` to skip rules (Jozef Sudolský) [#2754]
  * docs: add documentation on blocking of archive file extensions that are not blocked by default (Andrew Howe) [#2758]
  * feat: add detection of `ssh2.*` wrappers in PHP injection attacks (rule 933200 PL1) (Andrew Howe) [#2731]
