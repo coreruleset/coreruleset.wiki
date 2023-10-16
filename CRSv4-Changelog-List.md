@@ -61,7 +61,7 @@
 | <ul><li>[x] </li></ul> | [#3235](https://github.com/coreruleset/coreruleset/pull/3235) | [commits](https://github.com/coreruleset/coreruleset/pull/3235/commits) | coreruleset/remove-913120 |  |
 | <ul><li>[x] </li></ul> | [#3219](https://github.com/coreruleset/coreruleset/pull/3219) | [commits](https://github.com/coreruleset/coreruleset/pull/3219/commits) | Xhoenix/v4.0/dev |Added PR #3219 to CHANGELOG |
 | <ul><li>[x] </li></ul> | [#3238](https://github.com/coreruleset/coreruleset/pull/3238) | [commits](https://github.com/coreruleset/coreruleset/pull/3238/commits) | theseion/improve-spell |  |
-| <ul><li>[ ] </li></ul> | [#3237](https://github.com/coreruleset/coreruleset/pull/3237) | [commits](https://github.com/coreruleset/coreruleset/pull/3237/commits) | theMiddleBlue/fix-C9K-230327 |  |
+| <ul><li>[x] </li></ul> | [#3237](https://github.com/coreruleset/coreruleset/pull/3237) | [commits](https://github.com/coreruleset/coreruleset/pull/3237/commits) | theMiddleBlue/fix-C9K-230327 |  |
 | <ul><li>[x] </li></ul> | [#3223](https://github.com/coreruleset/coreruleset/pull/3223) | [commits](https://github.com/coreruleset/coreruleset/pull/3223/commits) | coreruleset/sync_contrib_guidelines | This is a clear duplicate and is already represented the changelog |
 | <ul><li>[x] </li></ul> | [#3215](https://github.com/coreruleset/coreruleset/pull/3215) | [commits](https://github.com/coreruleset/coreruleset/pull/3215/commits) | Xhoenix/v4.0/dev |Added PR #3215 to CHANGELOG  |
 | <ul><li>[x] </li></ul> | [#3214](https://github.com/coreruleset/coreruleset/pull/3214) | [commits](https://github.com/coreruleset/coreruleset/pull/3214/commits) | Xhoenix/v4.0/dev |Added PR #3214 to CHANGELOG  |
