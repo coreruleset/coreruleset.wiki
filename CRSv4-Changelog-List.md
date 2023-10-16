@@ -94,7 +94,7 @@
 | <ul><li>[x] </li></ul> | [#3133](https://github.com/coreruleset/coreruleset/pull/3133) | [commits](https://github.com/coreruleset/coreruleset/pull/3133/commits) | M4tteoP/fix_uri_934130_934131 |  |
 | <ul><li>[x] </li></ul> | [#3131](https://github.com/coreruleset/coreruleset/pull/3131) | [commits](https://github.com/coreruleset/coreruleset/pull/3131/commits) | theseion/fix-YM9WT5NU |  |
 | <ul><li>[ ] </li></ul> | [#3128](https://github.com/coreruleset/coreruleset/pull/3128) | [commits](https://github.com/coreruleset/coreruleset/pull/3128/commits) | theseion/merge-932236 |  |
-| <ul><li>[ ] </li></ul> | [#3120](https://github.com/coreruleset/coreruleset/pull/3120) | [commits](https://github.com/coreruleset/coreruleset/pull/3120/commits) | theseion/N9FKP2XQ |  |
+| <ul><li>[x] </li></ul> | [#3120](https://github.com/coreruleset/coreruleset/pull/3120) | [commits](https://github.com/coreruleset/coreruleset/pull/3120/commits) | theseion/N9FKP2XQ |  |
 | <ul><li>[x] </li></ul> | [#3056](https://github.com/coreruleset/coreruleset/pull/3056) | [commits](https://github.com/coreruleset/coreruleset/pull/3056/commits) | KramNamez/method-override |  |
 | <ul><li>[ ] </li></ul> | [#3119](https://github.com/coreruleset/coreruleset/pull/3119) | [commits](https://github.com/coreruleset/coreruleset/pull/3119/commits) | azurit/PHPErrorsFPFix |  |
 | <ul><li>[ ] </li></ul> | [#3126](https://github.com/coreruleset/coreruleset/pull/3126) | [commits](https://github.com/coreruleset/coreruleset/pull/3126/commits) | theseion/consolidate-unix-evasion-prefix |  |
