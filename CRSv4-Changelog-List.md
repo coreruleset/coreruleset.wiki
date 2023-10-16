@@ -148,8 +148,8 @@
 | <ul><li>[x] </li></ul> | [#2975](https://github.com/coreruleset/coreruleset/pull/2975) | [commits](https://github.com/coreruleset/coreruleset/pull/2975/commits) | franbuehler/status_page_test_941240 |  |
 | <ul><li>[x] </li></ul> | [#2966](https://github.com/coreruleset/coreruleset/pull/2966) | [commits](https://github.com/coreruleset/coreruleset/pull/2966/commits) | fzipi/bb-test-BBBZARPI |  |
 | <ul><li>[x] </li></ul> | [#2974](https://github.com/coreruleset/coreruleset/pull/2974) | [commits](https://github.com/coreruleset/coreruleset/pull/2974/commits) | franbuehler/status_page_test_941310 |  |
-| <ul><li>[ ] </li></ul> | [#2939](https://github.com/coreruleset/coreruleset/pull/2939) | [commits](https://github.com/coreruleset/coreruleset/pull/2939/commits) | theMiddleBlue/fix-datafile-942170 |  |
-| <ul><li>[ ] </li></ul> | [#2942](https://github.com/coreruleset/coreruleset/pull/2942) | [commits](https://github.com/coreruleset/coreruleset/pull/2942/commits) | theMiddleBlue/fix-datafile-942290 |  |
+| <ul><li>[x] </li></ul> | [#2939](https://github.com/coreruleset/coreruleset/pull/2939) | [commits](https://github.com/coreruleset/coreruleset/pull/2939/commits) | theMiddleBlue/fix-datafile-942170 |  |
+| <ul><li>[x] </li></ul> | [#2942](https://github.com/coreruleset/coreruleset/pull/2942) | [commits](https://github.com/coreruleset/coreruleset/pull/2942/commits) | theMiddleBlue/fix-datafile-942290 |  |
 | <ul><li>[x] </li></ul> | [#2972](https://github.com/coreruleset/coreruleset/pull/2972) | [commits](https://github.com/coreruleset/coreruleset/pull/2972/commits) | coreruleset/status_page_test_920340 |  |
 | <ul><li>[x] </li></ul> | [#2971](https://github.com/coreruleset/coreruleset/pull/2971) | [commits](https://github.com/coreruleset/coreruleset/pull/2971/commits) | coreruleset/status_page_test_920250 |  |
 | <ul><li>[x] </li></ul> | [#2970](https://github.com/coreruleset/coreruleset/pull/2970) | [commits](https://github.com/coreruleset/coreruleset/pull/2970/commits) | lifeforms/fix-94250-pl |  |
