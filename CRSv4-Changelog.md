@@ -117,6 +117,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * feat: remove unnecessary character escape (941120 PL2) (Andrew Howe) [#2805]
  * feat: add consistent rule references to initialization rule comments (Andrew Howe) [#2813]
  * feat: remove initialization rules for redundant IP reputation variables (901150, 901152) (Andrew Howe) [#2833]
  * feat: improve and document regex-assembly file for rule 942210 PL2 (Andrew Howe) [#2945]
