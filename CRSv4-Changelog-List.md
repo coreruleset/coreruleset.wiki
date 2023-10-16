@@ -136,7 +136,7 @@
 | <ul><li>[x] </li></ul> | [#2996](https://github.com/coreruleset/coreruleset/pull/2996) | [commits](https://github.com/coreruleset/coreruleset/pull/2996/commits) | fzipi/add-tests-VYYFBP5V-GU2FIXLC |  |
 | <ul><li>[x] </li></ul> | [#2950](https://github.com/coreruleset/coreruleset/pull/2950) | [commits](https://github.com/coreruleset/coreruleset/pull/2950/commits) | fzipi/add-tests-bugbounty-rce |  |
 | <ul><li>[x] </li></ul> | [#3017](https://github.com/coreruleset/coreruleset/pull/3017) | [commits](https://github.com/coreruleset/coreruleset/pull/3017/commits) | theseion/add-assembly-formatting-lint-step | Internal change to linter. Skipping this change. |
-| <ul><li>[ ] </li></ul> | [#3007](https://github.com/coreruleset/coreruleset/pull/3007) | [commits](https://github.com/coreruleset/coreruleset/pull/3007/commits) | theseion/format-data-files |  |
+| <ul><li>[x] </li></ul> | [#3007](https://github.com/coreruleset/coreruleset/pull/3007) | [commits](https://github.com/coreruleset/coreruleset/pull/3007/commits) | theseion/format-data-files | Pretty-fying regex-assemble files. Skipping this change. |
 | <ul><li>[x] </li></ul> | [#3002](https://github.com/coreruleset/coreruleset/pull/3002) | [commits](https://github.com/coreruleset/coreruleset/pull/3002/commits) | fzipi/move-data-dir |  |
 | <ul><li>[x] </li></ul> | [#2997](https://github.com/coreruleset/coreruleset/pull/2997) | [commits](https://github.com/coreruleset/coreruleset/pull/2997/commits) | coreruleset/new-test-932160-8 |  |
 | <ul><li>[x] </li></ul> | [#2995](https://github.com/coreruleset/coreruleset/pull/2995) | [commits](https://github.com/coreruleset/coreruleset/pull/2995/commits) | franbuehler/status_page_test_941140 |  |
