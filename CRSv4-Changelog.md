@@ -123,6 +123,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * feat: improve regex-assembly file for rule 942370 PL2 and add tests (Christoph Hansen, Max Leske) [#2954]
  * fix: reformat malformed rules to follow project guidelines (Ervin Hegedus) [#3113]
  * fix: reformat malformed rules to follow project guidelines (Ervin Hegedus) [#3157]
  * fix: reformat malformed rules to follow project guidelines (Ervin Hegedus) [#3206]
