@@ -144,7 +144,7 @@
 | <ul><li>[x] </li></ul> | [#2993](https://github.com/coreruleset/coreruleset/pull/2993) | [commits](https://github.com/coreruleset/coreruleset/pull/2993/commits) | franbuehler/status_page_test_941200 |  |
 | <ul><li>[x] </li></ul> | [#2992](https://github.com/coreruleset/coreruleset/pull/2992) | [commits](https://github.com/coreruleset/coreruleset/pull/2992/commits) | fzipi/enable-utf8-validation |  |
 | <ul><li>[x] </li></ul> | [#2989](https://github.com/coreruleset/coreruleset/pull/2989) | [commits](https://github.com/coreruleset/coreruleset/pull/2989/commits) | fzipi/fix-922110 |  |
-| <ul><li>[ ] </li></ul> | [#2945](https://github.com/coreruleset/coreruleset/pull/2945) | [commits](https://github.com/coreruleset/coreruleset/pull/2945/commits) | coreruleset/reexpress_942210_regex_data_file |  |
+| <ul><li>[x] </li></ul> | [#2945](https://github.com/coreruleset/coreruleset/pull/2945) | [commits](https://github.com/coreruleset/coreruleset/pull/2945/commits) | coreruleset/reexpress_942210_regex_data_file |  |
 | <ul><li>[x] </li></ul> | [#2975](https://github.com/coreruleset/coreruleset/pull/2975) | [commits](https://github.com/coreruleset/coreruleset/pull/2975/commits) | franbuehler/status_page_test_941240 |  |
 | <ul><li>[x] </li></ul> | [#2966](https://github.com/coreruleset/coreruleset/pull/2966) | [commits](https://github.com/coreruleset/coreruleset/pull/2966/commits) | fzipi/bb-test-BBBZARPI |  |
 | <ul><li>[x] </li></ul> | [#2974](https://github.com/coreruleset/coreruleset/pull/2974) | [commits](https://github.com/coreruleset/coreruleset/pull/2974/commits) | franbuehler/status_page_test_941310 |  |
