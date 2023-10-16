@@ -117,6 +117,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * feat: switch to using wordnet instead of spell for finding English words (Max Leske) [#3242]
  * fix: fix ReDoS issue in rule 933161 PL3 (Andrea Menin) [#2302]
  * fix: address mistakes in regex pattern and improve rule documentation (942440 PL2) (Andrea Menin) [#3290]
  * fix: add new rules 932205 PL2 and 932206 PL2 to handle Referer header and fix FP (Max Leske) [#3300]
