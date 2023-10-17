@@ -161,6 +161,7 @@ Fixes and improvements:
  * feat: detect use of `ksh` in *unix RCE attacks (rule 932150 PL1) (Andrew Howe) [#2721]
  * feat: improve detection of *nix RCE attacks using compression utilities (rule 932150 PL1) (Andrew Howe) [#2712]
  * update: update PHP errors list using new automation (rule 953100 PL1) (Felipe Zipitría) [#2663]
+ * update: updation of `crs-setup.conf.example` to remove uncommon Content Types set as default (Andrea Menin) [#2768]
  * feat: add automation for generating PHP errors list (Felipe Zipitría) [#2663]
  * tests: add test for `sql_compileoption_used` detection (rule 942151 PL1) (Andrew Howe) [#2714]
  * feat: detect use of `collate` in SQLite injection attacks (rule 942120 PL2) (Jan Gora / terjanq) [#2584]
