@@ -131,6 +131,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * feat: detect common SQL injection probing in path segments (942110 PL2) (Andrea Menin) [#2914]
  * feat: detect Tomcat specific path traversal attack (930110 PL1) (Christoph Hansen) [#2915]
  * tests: detection of *nix RCE using multiple variable assignments (932200 PL2) (Christian Folini) [#2899]
  * feat: detect SQL injection attacks using headers (942480 PL2) (Paul Beckett) [#2911]
