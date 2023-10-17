@@ -78,7 +78,7 @@
 | <ul><li>[x] </li></ul> | [#3141](https://github.com/coreruleset/coreruleset/pull/3141) | [commits](https://github.com/coreruleset/coreruleset/pull/3141/commits) | M4tteoP/optional_init_coll |  |
 | <ul><li>[x] </li></ul> | [#3158](https://github.com/coreruleset/coreruleset/pull/3158) | [commits](https://github.com/coreruleset/coreruleset/pull/3158/commits) | coreruleset/status_page_test_921150 |  |
 | <ul><li>[x] </li></ul> | [#3167](https://github.com/coreruleset/coreruleset/pull/3167) | [commits](https://github.com/coreruleset/coreruleset/pull/3167/commits) | theseion/improve-docs-on-980170-tests | Just adding "Will match rules X, Y, Z" comments to some tests. Not adding to the Changelog. |
-| <ul><li>[ ] </li></ul> | [#3187](https://github.com/coreruleset/coreruleset/pull/3187) | [commits](https://github.com/coreruleset/coreruleset/pull/3187/commits) | theseion/3172-fp-in-932236 |  |
+| <ul><li>[x] </li></ul> | [#3187](https://github.com/coreruleset/coreruleset/pull/3187) | [commits](https://github.com/coreruleset/coreruleset/pull/3187/commits) | theseion/3172-fp-in-932236 | Added PR #3187 to CHANGELOG |
 | <ul><li>[x] </li></ul> | [#3192](https://github.com/coreruleset/coreruleset/pull/3192) | [commits](https://github.com/coreruleset/coreruleset/pull/3192/commits) | jf-viguier/addprestashopfiles |  |
 | <ul><li>[x] </li></ul> | [#3185](https://github.com/coreruleset/coreruleset/pull/3185) | [commits](https://github.com/coreruleset/coreruleset/pull/3185/commits) | theseion/fix-nightly-2 | Not relevant. |
 | <ul><li>[x] </li></ul> | [#3175](https://github.com/coreruleset/coreruleset/pull/3175) | [commits](https://github.com/coreruleset/coreruleset/pull/3175/commits) | theseion/fix-typos | Typos in comments. Not adding this one. |
