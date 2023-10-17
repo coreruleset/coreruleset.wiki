@@ -166,7 +166,7 @@
 | <ul><li>[ ] </li></ul> | [#2963](https://github.com/coreruleset/coreruleset/pull/2963) | [commits](https://github.com/coreruleset/coreruleset/pull/2963/commits) | airween/v4.0/rulecorr_932240 |  |
 | <ul><li>[x] </li></ul> | [#2956](https://github.com/coreruleset/coreruleset/pull/2956) | [commits](https://github.com/coreruleset/coreruleset/pull/2956/commits) | coreruleset/status_page_test_920190 |  |
 | <ul><li>[x] </li></ul> | [#2960](https://github.com/coreruleset/coreruleset/pull/2960) | [commits](https://github.com/coreruleset/coreruleset/pull/2960/commits) | theMiddleBlue/fix-932240 |  |
-| <ul><li>[ ] </li></ul> | [#2937](https://github.com/coreruleset/coreruleset/pull/2937) | [commits](https://github.com/coreruleset/coreruleset/pull/2937/commits) | emphazer/fix-unused-vars |  |
+| <ul><li>[x] </li></ul> | [#2937](https://github.com/coreruleset/coreruleset/pull/2937) | [commits](https://github.com/coreruleset/coreruleset/pull/2937/commits) | emphazer/fix-unused-vars |  |
 | <ul><li>[ ] </li></ul> | [#2832](https://github.com/coreruleset/coreruleset/pull/2832) | [commits](https://github.com/coreruleset/coreruleset/pull/2832/commits) | airween/v4.0/otherfixes |  |
 | <ul><li>[x] </li></ul> | [#2958](https://github.com/coreruleset/coreruleset/pull/2958) | [commits](https://github.com/coreruleset/coreruleset/pull/2958/commits) | karelorigin/add-dev | Not adding to Changelog since this is only about contributors |
 | <ul><li>[x] </li></ul> | [#2955](https://github.com/coreruleset/coreruleset/pull/2955) | [commits](https://github.com/coreruleset/coreruleset/pull/2955/commits) | lifeforms/fix-920610-check-warning | Not relevant. |
