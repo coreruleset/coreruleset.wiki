@@ -26,6 +26,7 @@ Important changes:
  * Made all formerly PCRE-only regular expressions compatible with Re2/Hyperscan WAF engines (Max Leske, Felipe Zipitria, Allan Boll, Franziska Bühler) [#1868, #2356, #2425, #2426, #2371, #2372]
  * Publish nightly packages (Felipe Zipitria) [#2207]
  * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
+ * Update: addition of two new headers `Accept-Charset` and `Content-Encoding` to default restricted headers list. (Walter Hop) [#2780, #2782]
 
 New functionality and detections:
  * fix: add missing PHP config directives to php-config-directives.data (933120 PL1) (Max Leske) [#3028]
