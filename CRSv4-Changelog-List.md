@@ -186,7 +186,7 @@
 | <ul><li>[x] </li></ul> | [#2895](https://github.com/coreruleset/coreruleset/pull/2895) | [commits](https://github.com/coreruleset/coreruleset/pull/2895/commits) | karelorigin/53Y730TG |  |
 | <ul><li>[ ] </li></ul> | [#2902](https://github.com/coreruleset/coreruleset/pull/2902) | [commits](https://github.com/coreruleset/coreruleset/pull/2902/commits) | emphazer/fix-issue-2882 |  |
 | <ul><li>[ ] </li></ul> | [#2915](https://github.com/coreruleset/coreruleset/pull/2915) | [commits](https://github.com/coreruleset/coreruleset/pull/2915/commits) | emphazer/fix-issue-2881 |  |
-| <ul><li>[ ] </li></ul> | [#2911](https://github.com/coreruleset/coreruleset/pull/2911) | [commits](https://github.com/coreruleset/coreruleset/pull/2911/commits) | 53cur3M3/7JN7QFXC |  |
+| <ul><li>[x] </li></ul> | [#2911](https://github.com/coreruleset/coreruleset/pull/2911) | [commits](https://github.com/coreruleset/coreruleset/pull/2911/commits) | 53cur3M3/7JN7QFXC |  |
 | <ul><li>[x] </li></ul> | [#2880](https://github.com/coreruleset/coreruleset/pull/2880) | [commits](https://github.com/coreruleset/coreruleset/pull/2880/commits) | M4tteoP/932130-fix-url-maybe |  |
 | <ul><li>[ ] </li></ul> | [#2899](https://github.com/coreruleset/coreruleset/pull/2899) | [commits](https://github.com/coreruleset/coreruleset/pull/2899/commits) | coreruleset/new-test-for-932200 |  |
 | <ul><li>[x] </li></ul> | [#2916](https://github.com/coreruleset/coreruleset/pull/2916) | [commits](https://github.com/coreruleset/coreruleset/pull/2916/commits) | franbuehler/fix-postgres |  |
