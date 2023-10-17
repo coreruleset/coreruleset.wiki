@@ -290,6 +290,7 @@ Fixes and improvements:
  * fix: detect character class unix expressions in rule 932130 (Somdev Sangwan / s0md3v, Walter Hop) [#2594]
  * fix: Rearrange keywords into proper rules (933160 PL1, 941390 PL1) (Karel Knibbe) [#2905]
  * feat: update util rules-check.py (Ervin Hegedus) [#3161]
+ * fix: remove ARGS_NAME from variables in rule 932240 PL2 (Andrea Menin) [#2960]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Fix bypass in rule 931130 (Andrea Menin) [#2479]
  * Fix bypass in rule 933210 (Andrea Menin) [#2214]
