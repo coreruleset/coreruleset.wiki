@@ -129,6 +129,8 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * feat: add and run automation for generating PHP function dictionaries, revisited detection (933160 PL1, 933161 PL3, 933150 PL1, 933151 PL2) (Juan-Pablo Tosso, Christian Folini, Matteo Pace) [#3273]
+ * feat: extend spell.sh script with an opt-in manual list of common and partial words. (Matteo Pace) [#3273]
  * feat: improve regex-assembly file for rule 942170 PL1 (Andrea Menin) [#2939]
  * feat: improve regex-assembly file for rule 942290 PL1 (Andrea Menin) [#2942]
  * feat: enforce that all TX variables are initialized and must be used (Ervin Hegedus) [#3043]
