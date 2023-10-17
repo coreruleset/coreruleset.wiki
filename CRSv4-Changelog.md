@@ -130,6 +130,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * feat: ensure that all used variables are properly initialized (901169) (Ervin Hegedus) [#2802]
  * feat: add additional commands to list of *nix commands (932105 PL1) (Felipe Zipitría) [#2677]
  * feat: add additional commands to list of *nix commands (932100 PL1) (Felipe Zipitría) [#2676]
  * fix: reduce false positives when detecting ModSecurity body processor confusion (921422 PL2) (Ervin Hegedus) [#2784]
