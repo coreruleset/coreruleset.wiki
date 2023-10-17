@@ -130,6 +130,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * feat: add additional commands to list of *nix commands (932105 PL1) (Felipe Zipitría) [#2677]
  * feat: add additional commands to list of *nix commands (932100 PL1) (Felipe Zipitría) [#2676]
  * fix: reduce false positives when detecting ModSecurity body processor confusion (921422 PL2) (Ervin Hegedus) [#2784]
  * feat: add and run automation for generating PHP function dictionaries, revisited detection (933160 PL1, 933161 PL3, 933150 PL1, 933151 PL2) (Juan-Pablo Tosso, Christian Folini, Matteo Pace) [#3273]
