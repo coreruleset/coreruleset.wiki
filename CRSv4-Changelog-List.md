@@ -213,7 +213,7 @@
 | <ul><li>[x] </li></ul> | [#2803](https://github.com/coreruleset/coreruleset/pull/2803) | [commits](https://github.com/coreruleset/coreruleset/pull/2803/commits) | fzipi/test-pipeline | Not relevant. |
 | <ul><li>[x] </li></ul> | [#2805](https://github.com/coreruleset/coreruleset/pull/2805) | [commits](https://github.com/coreruleset/coreruleset/pull/2805/commits) | coreruleset/consistent_forward_slash_representation |  |
 | <ul><li>[ ] </li></ul> | [#2802](https://github.com/coreruleset/coreruleset/pull/2802) | [commits](https://github.com/coreruleset/coreruleset/pull/2802/commits) | airween/v4.0/devinitializetxvar |  |
-| <ul><li>[ ] </li></ul> | [#2677](https://github.com/coreruleset/coreruleset/pull/2677) | [commits](https://github.com/coreruleset/coreruleset/pull/2677/commits) | fzipi/update-932105-data-list |  |
+| <ul><li>[x] </li></ul> | [#2677](https://github.com/coreruleset/coreruleset/pull/2677) | [commits](https://github.com/coreruleset/coreruleset/pull/2677/commits) | fzipi/update-932105-data-list |  |
 | <ul><li>[x] </li></ul> | [#2806](https://github.com/coreruleset/coreruleset/pull/2806) | [commits](https://github.com/coreruleset/coreruleset/pull/2806/commits) | fzipi/show-logs-container-startup-ci | Not relevant. |
 | <ul><li>[x] </li></ul> | [#2572](https://github.com/coreruleset/coreruleset/pull/2572) | [commits](https://github.com/coreruleset/coreruleset/pull/2572/commits) | karelorigin/931130-patch-9LB1ZNRE |  |
 | <ul><li>[x] </li></ul> | [#2676](https://github.com/coreruleset/coreruleset/pull/2676) | [commits](https://github.com/coreruleset/coreruleset/pull/2676/commits) | fzipi/update-932100-data-list |  |
