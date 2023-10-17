@@ -226,7 +226,7 @@
 | <ul><li>[ ] </li></ul> | [#2780](https://github.com/coreruleset/coreruleset/pull/2780) | [commits](https://github.com/coreruleset/coreruleset/pull/2780/commits) | lifeforms/accept-charset-conf |  |
 | <ul><li>[x] </li></ul> | [#2769](https://github.com/coreruleset/coreruleset/pull/2769) | [commits](https://github.com/coreruleset/coreruleset/pull/2769/commits) | fzipi/fix-3UWMWA6W |  |
 | <ul><li>[x] </li></ul> | [#2761](https://github.com/coreruleset/coreruleset/pull/2761) | [commits](https://github.com/coreruleset/coreruleset/pull/2761/commits) | fzipi/implement-prefix-suffix-escapes | Not relevant anymore, PR for old perl regexp-assembly tool. |
-| <ul><li>[ ] </li></ul> | [#2770](https://github.com/coreruleset/coreruleset/pull/2770) | [commits](https://github.com/coreruleset/coreruleset/pull/2770/commits) | airween/v4.0/devmscpyparserversion |  |
+| <ul><li>[x] </li></ul> | [#2770](https://github.com/coreruleset/coreruleset/pull/2770) | [commits](https://github.com/coreruleset/coreruleset/pull/2770/commits) | airween/v4.0/devmscpyparserversion | Internal change: bump of the msc_pyparser version. Skipping this change. |
 | <ul><li>[ ] </li></ul> | [#2768](https://github.com/coreruleset/coreruleset/pull/2768) | [commits](https://github.com/coreruleset/coreruleset/pull/2768/commits) | theMiddleBlue/v4.0/remove-text-plain |  |
 | <ul><li>[ ] </li></ul> | [#2763](https://github.com/coreruleset/coreruleset/pull/2763) | [commits](https://github.com/coreruleset/coreruleset/pull/2763/commits) | airween/v4.0/ctheadercheck |  |
 | <ul><li>[x] </li></ul> | [#2760](https://github.com/coreruleset/coreruleset/pull/2760) | [commits](https://github.com/coreruleset/coreruleset/pull/2760/commits) | dune73/fix-M4IXRHRZ |  |
