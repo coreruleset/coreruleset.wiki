@@ -216,7 +216,7 @@
 | <ul><li>[ ] </li></ul> | [#2677](https://github.com/coreruleset/coreruleset/pull/2677) | [commits](https://github.com/coreruleset/coreruleset/pull/2677/commits) | fzipi/update-932105-data-list |  |
 | <ul><li>[x] </li></ul> | [#2806](https://github.com/coreruleset/coreruleset/pull/2806) | [commits](https://github.com/coreruleset/coreruleset/pull/2806/commits) | fzipi/show-logs-container-startup-ci | Not relevant. |
 | <ul><li>[x] </li></ul> | [#2572](https://github.com/coreruleset/coreruleset/pull/2572) | [commits](https://github.com/coreruleset/coreruleset/pull/2572/commits) | karelorigin/931130-patch-9LB1ZNRE |  |
-| <ul><li>[ ] </li></ul> | [#2676](https://github.com/coreruleset/coreruleset/pull/2676) | [commits](https://github.com/coreruleset/coreruleset/pull/2676/commits) | fzipi/update-932100-data-list |  |
+| <ul><li>[x] </li></ul> | [#2676](https://github.com/coreruleset/coreruleset/pull/2676) | [commits](https://github.com/coreruleset/coreruleset/pull/2676/commits) | fzipi/update-932100-data-list |  |
 | <ul><li>[x] </li></ul> | [#2789](https://github.com/coreruleset/coreruleset/pull/2789) | [commits](https://github.com/coreruleset/coreruleset/pull/2789/commits) | fzipi/remove-user-agentt | Removes detection that never got to see the light. Ignored for changelog. |
 | <ul><li>[x] </li></ul> | [#2781](https://github.com/coreruleset/coreruleset/pull/2781) | [commits](https://github.com/coreruleset/coreruleset/pull/2781/commits) | fzipi/fix-2779 |  |
 | <ul><li>[x] </li></ul> | [#2786](https://github.com/coreruleset/coreruleset/pull/2786) | [commits](https://github.com/coreruleset/coreruleset/pull/2786/commits) | dune73/update-sponsors | Not adding to Changelog since this is about sponsors and has to be update for release anyways  |
