@@ -130,6 +130,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * feat: add detection of Node.js injection attacks using `require` and `child_process` (934100 PL1, 932101 PL2) (Andrea Menin) [#2893]
  * feat: ensure that all used variables are properly initialized (901169) (Ervin Hegedus) [#2802]
  * feat: add additional commands to list of *nix commands (932105 PL1) (Felipe Zipitría) [#2677]
  * feat: add additional commands to list of *nix commands (932100 PL1) (Felipe Zipitría) [#2676]
