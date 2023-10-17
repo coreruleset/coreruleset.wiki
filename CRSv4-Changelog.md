@@ -130,6 +130,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * feat: detect Tomcat specific path traversal attack (930110 PL1) (Christoph Hansen) [#2915]
  * tests: detection of *nix RCE using multiple variable assignments (932200 PL2) (Christian Folini) [#2899]
  * feat: detect SQL injection attacks using headers (942480 PL2) (Paul Beckett) [#2911]
  * feat: add detection of Node.js injection attacks using `require` and `child_process` (934100 PL1, 932101 PL2) (Andrea Menin) [#2893]
