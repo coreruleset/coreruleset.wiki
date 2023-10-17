@@ -130,6 +130,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * fix: reduce false positives when detecting ModSecurity body processor confusion (921422 PL2) (Ervin Hegedus) [#2784]
  * feat: add and run automation for generating PHP function dictionaries, revisited detection (933160 PL1, 933161 PL3, 933150 PL1, 933151 PL2) (Juan-Pablo Tosso, Christian Folini, Matteo Pace) [#3273]
  * feat: extend spell.sh script with an opt-in manual list of common and partial words. (Matteo Pace) [#3273]
  * feat: improve regex-assembly file for rule 942170 PL1 (Andrea Menin) [#2939]
