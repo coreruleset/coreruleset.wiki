@@ -188,7 +188,7 @@
 | <ul><li>[ ] </li></ul> | [#2915](https://github.com/coreruleset/coreruleset/pull/2915) | [commits](https://github.com/coreruleset/coreruleset/pull/2915/commits) | emphazer/fix-issue-2881 |  |
 | <ul><li>[x] </li></ul> | [#2911](https://github.com/coreruleset/coreruleset/pull/2911) | [commits](https://github.com/coreruleset/coreruleset/pull/2911/commits) | 53cur3M3/7JN7QFXC |  |
 | <ul><li>[x] </li></ul> | [#2880](https://github.com/coreruleset/coreruleset/pull/2880) | [commits](https://github.com/coreruleset/coreruleset/pull/2880/commits) | M4tteoP/932130-fix-url-maybe |  |
-| <ul><li>[ ] </li></ul> | [#2899](https://github.com/coreruleset/coreruleset/pull/2899) | [commits](https://github.com/coreruleset/coreruleset/pull/2899/commits) | coreruleset/new-test-for-932200 |  |
+| <ul><li>[x] </li></ul> | [#2899](https://github.com/coreruleset/coreruleset/pull/2899) | [commits](https://github.com/coreruleset/coreruleset/pull/2899/commits) | coreruleset/new-test-for-932200 |  |
 | <ul><li>[x] </li></ul> | [#2916](https://github.com/coreruleset/coreruleset/pull/2916) | [commits](https://github.com/coreruleset/coreruleset/pull/2916/commits) | franbuehler/fix-postgres |  |
 | <ul><li>[x] </li></ul> | [#2893](https://github.com/coreruleset/coreruleset/pull/2893) | [commits](https://github.com/coreruleset/coreruleset/pull/2893/commits) | theMiddleBlue/fix-bb-681L2A1M |  |
 | <ul><li>[x] </li></ul> | [#2905](https://github.com/coreruleset/coreruleset/pull/2905) | [commits](https://github.com/coreruleset/coreruleset/pull/2905/commits) | karelorigin/js-func-patch |  |
