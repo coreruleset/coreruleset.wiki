@@ -221,7 +221,7 @@
 | <ul><li>[x] </li></ul> | [#2781](https://github.com/coreruleset/coreruleset/pull/2781) | [commits](https://github.com/coreruleset/coreruleset/pull/2781/commits) | fzipi/fix-2779 |  |
 | <ul><li>[x] </li></ul> | [#2786](https://github.com/coreruleset/coreruleset/pull/2786) | [commits](https://github.com/coreruleset/coreruleset/pull/2786/commits) | dune73/update-sponsors | Not adding to Changelog since this is about sponsors and has to be update for release anyways  |
 | <ul><li>[x] </li></ul> | [#2785](https://github.com/coreruleset/coreruleset/pull/2785) | [commits](https://github.com/coreruleset/coreruleset/pull/2785/commits) | dune73/update-contributors | Not adding to Changelog since this is only about contributors |
-| <ul><li>[ ] </li></ul> | [#2784](https://github.com/coreruleset/coreruleset/pull/2784) | [commits](https://github.com/coreruleset/coreruleset/pull/2784/commits) | airween/v4.0/ctheadercheck |  |
+| <ul><li>[x] </li></ul> | [#2784](https://github.com/coreruleset/coreruleset/pull/2784) | [commits](https://github.com/coreruleset/coreruleset/pull/2784/commits) | airween/v4.0/ctheadercheck |  |
 | <ul><li>[x] </li></ul> | [#2782](https://github.com/coreruleset/coreruleset/pull/2782) | [commits](https://github.com/coreruleset/coreruleset/pull/2782/commits) | lifeforms/content-encoding-conf | Added PR #2782 to CHANGELOG |
 | <ul><li>[x] </li></ul> | [#2780](https://github.com/coreruleset/coreruleset/pull/2780) | [commits](https://github.com/coreruleset/coreruleset/pull/2780/commits) | lifeforms/accept-charset-conf | Added PR #2780 to CHANGELOG  |
 | <ul><li>[x] </li></ul> | [#2769](https://github.com/coreruleset/coreruleset/pull/2769) | [commits](https://github.com/coreruleset/coreruleset/pull/2769/commits) | fzipi/fix-3UWMWA6W |  |
