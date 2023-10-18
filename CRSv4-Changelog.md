@@ -132,6 +132,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * feat: split mixed Windows commands rule 932110; new rule (932370 PL1) for Windows commands from lolbas (Felipe Zipitría) [#3059]
  * fix: paranoia level information (tag, score variable) for rules 901340, 921170, 921220, 932220 PL2, 932331 PL3, 933211 PL3, 934101 PL1, 942362 PL2, 951100 (Christoph Hansen) [#2931]
  * fix: paranoia level information (tag, score variable) for rule 932240 PL2 (Ervin Hegedus) [#2963]
  * tests: fix duplicated tests for rule 934130 PL1 (Walter Hop) [#2918]
