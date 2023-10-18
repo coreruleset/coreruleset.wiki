@@ -4,6 +4,7 @@ See [CRSv4-Changelog-List](https://github.com/coreruleset/coreruleset/wiki/CRSv4
 
 ```
 
+
 # OWASP ModSecurity Core Rule Set (CRS) CHANGES
 
 ## Report Bugs/Issues to GitHub Issues Tracker or the mailinglist
@@ -15,59 +16,60 @@ See [CRSv4-Changelog-List](https://github.com/coreruleset/coreruleset/wiki/CRSv4
 ## Version 4.0.0 - 2022-06-??
 
 Important changes:
- * fix: use correct anomaly scoring variables and paranoia level tags (Ervin Hegedus) [#2832]
- * fix: change rule 932236 PL2 to add to PL2 score instead of PL1 score (Ervin Hegedus) [#3112]
- * fix: new rule 920620 PL1 to explicitly detect multiple Content-Type abuse (CVE-2023-38199) (Andrea Menin) [#3237]
- * feat: add support for HTTP/3 (Jozef Sudolský) [#3218]
- * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
- * Introduce plugin architecture for extending CRS and minimizing attack surface. Application exclusions and less-used functionality have been migrated to plugins. See the plugin repository at https://github.com/coreruleset/plugin-registry (Christian Folini, Max Leske, Jozef Sudolský, Andrew Howe) [#2038, #2448, #2404]
- * Implement early blocking (Christian Folini) [#1955]
- * Refactor and rename anomaly scoring variables and paranoia level definition (Simon Studer) [#2417]
- * Add granular control over reporting levels in 9801xx rules (Simon Studer, Andrew Howe, Christian Folini) [#2482, #2488]
- * Made all formerly PCRE-only regular expressions compatible with Re2/Hyperscan WAF engines (Max Leske, Felipe Zipitria, Allan Boll, Franziska Bühler) [#1868, #2356, #2425, #2426, #2371, #2372]
- * Publish nightly packages (Felipe Zipitria) [#2207]
- * Drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
- * Update: addition of two new headers `Accept-Charset` and `Content-Encoding` to default restricted headers list. (Walter Hop) [#2780, #2782]
-
-New functionality and detections:
- * feat: new rule to detect PHP error leakages with high false positive rates at paranoia level 2 instead of 1 (953100 PL1, 953101 PL2) (Andrea Menin) [#3119]
- * feat: new rule for detecting path traversal attacks using URL encoded URL schemes in Java applications (931131 PL2) (Christoph Hansen) [#2902] 
- * feat: new rules for detecting ModSecurity body processor confusion using the `Content-Type` HTTP header (921421 PL1, 921422 PL2) (Simon Studer, Ervin Hegedus) [#2763]
- * fix: add missing PHP config directives to php-config-directives.data (933120 PL1) (Max Leske) [#3028]
- * fix: detect quote evasion (932210 PL2) (Max Leske) [#3120]
- * fix: detect access attempts to /tmp/ (930120 PL1, 930121 PL2) (Max Leske) [#3131]
- * feat: detect sensitive PrestaShop configuration file (930130 PL1) (Jean-François Viguier) [#3192]
- * feat: write spell.sh utility to find FPs with English words (Andrea Menin) [#3029]
- * feat: add REQUEST_FILENAME to rule 942120 PL2 to detect path-based SQLi attacks (Andrew Howe) [#3057]
- * feat: new rule for improved PHP injection attacks without terminating semi-colon (rule 933211 PL3) (Karel Knibbe) [#2581]
- * feat: new rule for improved Node.js RCE detection (rule 934101 PL2) (rektor0) [#2578]
- * feat: improve transformation pipeline to detect Base64-encoded evasions (934100 PL1) (Andrew Howe) [#3203]
- * feat: rework restricted headers mechanism into two separate lists (920450 PL1, 920451 PL2) (Andrew Howe) [#3152]
+ * feat: introduce plugin architecture for extending CRS and minimizing attack surface. (Christian Folini, Max Leske, Jozef Sudolský, Andrew Howe) [#2038, #2448, #2404]
+ * feat: early blocking option (Christian Folini) [#1955]
+ * feat: support for HTTP/3 (Jozef Sudolský) [#3218]
+ * feat: application exclusions and less-used functionality have been migrated to plugins. (Christian Folini, Max Leske, Jozef Sudolský, Andrew Howe)
+ * feat: granular control over reporting levels in 9801xx rules (Simon Studer, Andrew Howe, Christian Folini) [#2482, #2488]
+ * feat: all formerly PCRE-only regular expressions are now compatible with Re2/Hyperscan WAF engines (Max Leske, Felipe Zipitria, Allan Boll, Franziska Bühler) [#1868, #2356, #2425, #2426, #2371, #2372]
+ * feat: new rule 920620 PL1 to explicitly detect multiple Content-Type abuse (CVE-2023-38199) (Andrea Menin) [#3237]
+ * feat: nightly packages published regularly (Felipe Zipitria) [#2207]
+ * feat: rework spell.sh utility to help with detection of false positives English words (Andrea Menin) [#3029]
  * feat: add enable_default_collections flag to not initialize collections by default (Matteo Pace) [#3141]
- * feat: new rules for generic detection of Perl and Ruby RCE signatures (934140 PL2, 934150 PL1) (Karel Knibbe) [#2587]
- * feat: update web-shells-php.data (Jozef Sudolský) [#2687]
- * feat: new rule for generalised *nix RCE (932150 PL2) (Karel Knibbe) [#2583]
- * feat: add detection of base64 evasion in XSS attacks (933160 PL1) (Franziska Bühler, 0SPwn) [#2567]
- * feat: new rule 920540 Unicode character bypass check for non JSON requests (Franziska Bühler, 0SPwn) [#2512]
- * feat: new rule for detecting Windows cmdlet aliases (932125 PL1) (Pinaki Mondal / 0xInfection) [#2589]
- * feat: new rules for SQL authentication bypasses (942520 PL2, 942521 PL2, 942522 PL2) (Jan Gora / terjanq) [#2603]
- * feat: new rules for detecting *nix shell history invocations (932330 PL1, 932331 PL3) (Karel Knibbe) [#2577]
- * feat: add a new rule for restricting charset keyword in content type header to single occurrence (920530 PL1) (Jan Gora / terjanq) [#2571]
- * Update `sql-errors.data` and `web-shells-php.data` (Jitendra Patro) [#3214, #3215]
- * Update `php-function-names-933151.data`, `ssrf.data` and `restricted-files.data` (Jitendra Patro) [#3212, #3213, #3219]
- * feat: Add rule 942560 for MySQL Scienctific Notation Payloads (Jitendra Patro) [#3316]
- * feat: New rules 921210 PL3, 921220 PL4 closing bypasses for HTTP Parameter Pollution (Christian Folini) [#2747]
- * feat: New rule 921230 PL3 forbidding range header (Christian Folini) [#2760]
- * feat: new rules 932161 PL2 and 932237 PL3 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Max Leske, Shivam Bathla) [#3132]
- * feat: new rules 930121, 942152, 942321 PL2 for detecting lfi and sqli in user-agent and referer request headers (Franziska Bühler, Max Leske, Shivam Bathla) [#3102]
- * feat: new rule 932239 PL2 for detecting unix commands in user-agent and referer request headers (Franziska Bühler, Shivam Bathla) [#3104, #3318]
- * feat: add mod_proxy attack detection (CVE-2021-40438) in new rule 921240 PL1 (Franziska Bühler) [#2818]
- * feat: add detection of `';` in new rule 942530 PL3 (Franziska Bühler) [#2808]
- * feat: add JavaScript method detection in new rule 941390 PL1 (Franziska Bühler) [#2702]
- * fix: add more SQL function names (942150 PL2) (Karel Knibbe) [#2895]
- * feat: add new rule disallowing # char in URIs (920610 PL1) (Karel Knibbe) [#2919]
- * feat: add new rule detecting Node DoS attack via expressions resolving to true (934160 PL1) (Karel Knibbe) [#2917]
- * feat: add additional protocols to detect RFI (931130 PL2, 934120 PL2) (Karel Knibbe) [#2572]
+ * feat: extend definition of restricted headers to include `Content-Encoding` and `Accept-Charset` by default (920450 PL1, 920451 PL2) (Walter Hop) [#2780, #2782]
+ * fix: refactor and rename anomaly scoring variables and paranoia level definition (Simon Studer) [#2417]
+ * update: drop HTTP/0.9 support to resolve FP (Federico G. Schwindt) [#1966]
+
+New functionality and improved detections:
+ * feat: rework restricted headers mechanism into two separate lists (920450 PL1, 920451 PL2) (Andrew Howe) [#3152]
+ * feat: new rule detect multiple occurences of charset keyword in content type header (920530 PL1) (Jan Gora / terjanq) [#2571]
+ * feat: new rule to detect unicode character bypass check for non JSON requests (920540 PL1) (Franziska Bühler, 0SPwn) [#2512]
+ * feat: new rule to detect # char in URIs (920610 PL1) (Karel Knibbe) [#2919]
+ * feat: new rules to detect HTTP parameter pollution bypasses (921210 PL3, 921220 PL4) (Christian Folini) [#2747]
+ * feat: new rule to detect range header that is now forbidden on PL3 and up (921230 PL3) (Christian Folini) [#2760]
+ * feat: new rule to detect mod_proxy attack (CVE-2021-40438) (921240 PL1) (Franziska Bühler) [#2818]
+ * feat: new rules to detecting ModSecurity body processor confusion using the `Content-Type` HTTP header (921421 PL1, 921422 PL2) (Simon Studer, Ervin Hegedus) [#2763]
+ * feat: extend rule to detect access attempts to /tmp/ (930120 PL1, 930121 PL2) (Max Leske) [#3131]
+ * feat: new rules to detect lfi and sqli in user-agent and referer request headers (930121 PL2, 942152 PL2, 942321 PL2) (Franziska Bühler, Max Leske, Shivam Bathla) [#3102]
+ * feat: extend data file to include PrestaShop configuration file (restricted-files.data, 930130 PL1) (Jean-François Viguier) [#3192]
+ * feat: extend data file to include additional restricted file names (restricted-files.data, 930130 PL1) (Jitendra Patro) [#3219]
+ * feat: new rule to detect  path traversal attacks using URL encoded URL schemes in Java applications (931131 PL2) (Christoph Hansen) [#2902] 
+ * feat: new rule to detect Windows cmdlet aliases (932125 PL1) (Pinaki Mondal / 0xInfection) [#2589]
+ * feat: new rule to detect generalised *nix RCE (932150 PL2) (Karel Knibbe) [#2583]
+ * feat: new rules to detect *nix commands in user-gent and referer request headers (932161 PL2, 932237 PL3) (Franziska Bühler, Max Leske, Shivam Bathla) [#3132]
+ * feat: extend rule to detect quote evasion (932210 PL2) (Max Leske) [#3120]
+ * feat: new rules to detect detecting *nix shell history invocations (932330 PL1, 932331 PL3) (Karel Knibbe) [#2577]
+ * feat: new rule to detect *nix commands in user-agent and referer request headers (932239 PL2) (Franziska Bühler, Shivam Bathla) [#3104, #3318]
+ * feat: extend data file to add missing PHP config directives (php-config-directives.data, 933120 PL1) (Max Leske) [#3028]
+ * feat: extend rules to detect additional protocols in RFI attacks (931130 PL2, 934120 PL2) (Karel Knibbe) [#2572]
+ * feat: extend data file to include additional php function names (php-function-names-933151.data, 933151 PL2) (Jitendra Patro) [#3212]
+ * feat: extend rule to detect base64 evasion in XSS attacks (933160 PL1) (Franziska Bühler, 0SPwn) [#2567]
+ * feat: new rule to detct PHP injection attacks without terminating semi-colon (rule 933211 PL3) (Karel Knibbe) [#2581]
+ * feat: improve transformation pipeline to detect Base64-encoded evasions (934100 PL1) (Andrew Howe) [#3203]
+ * feat: new rule to detect Node.js RCE detection (rule 934101 PL2) (rektor0) [#2578]
+ * feat: extend data file to include additional indicators (ssrf.data, 934110 PL1) (Jitendra Patro) [#3213]
+ * feat: new rule to detect Node DoS attack via expressions resolving to true (934160 PL1) (Karel Knibbe) [#2917]
+ * feat: new rules to detect detection of Perl and Ruby RCE signatures in a generic way (934140 PL2, 934150 PL1) (Karel Knibbe) [#2587]
+ * feat: new rule to detect JavaScript methods (941390 PL1) (Franziska Bühler) [#2702]
+ * feat: add target REQUEST_FILENAME to rule to detect path-based SQLi attacks (942120 PL2) (Andrew Howe) [#3057]
+ * feat: extend rule to detect more SQL function names (942150 PL2) (Karel Knibbe) [#2895]
+ * feat: new rules to detect SQL authentication bypasses (942520 PL2, 942521 PL2, 942522 PL2) (Jan Gora / terjanq) [#2603]
+ * feat: new rule to detect `';` in sqli (942530 PL3) (Franziska Bühler) [#2808]
+ * feat: new rule to detect MySQL scientific notation attacks (942560 PL1) (Jitendra Patro) [#3316]
+ * feat: extend data file to include additional sql error messages (sql-errors.data, 951100 PL1) (Jitendra Patro) [#3214]
+ * feat: new rules to detect PHP error leakages with high false positive rates at paranoia level 2 instead of 1 (953100 PL1, 953101 PL2) (Andrea Menin) [#3119]
+ * feat: extend data file to include additional web shells (web-shells-php.data, 955100 PL1) (Jozef Sudolský) [#2687]
+ * feat: extend data file to include additional web shells (web-shells-php.data, 955100 PL1) (Jitendra Patro) [#3215]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
  * Detect Log4j / Log4Shell (Christian Folini, Max Leske, Andrew Howe) [#2349]
  * Detect Spring4Shell (Christian Folini, Andrea Menin) [#2464]
@@ -123,16 +125,19 @@ New functionality and detections:
  * feat: new rules 922100-922120 PL1 detecting attacks on multipart headers (Felipe Zipitria) [#2769]
  * feat: improve and extend cmdline processor to find more evasions (Felipe Zipitria) [#2907]
  * feat: new rule to detect authentication bypass via SQL injection that abuses semi-colons to end the SQL query in 942540 PL1 (Karel Knibbe) [#2904] 
+ * fix: update various rules to consolidate use of backslashes to \x5c representation for better compatibility with known WAF engines (Andrew Howe, Max Leske) [#2335, #2345, #2375, #2376, #2399, #2400, #2402, #2410, #2420, #2441, #2442, #2454, #2426]
+ * fix: Don't cook hex escapes (Max Leske) [#2215]
+ * fix: Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
-Improved compatibility:
+
+Changes limited to tests:
  * tests: increase tests (920280-3, 920430-3, 920430-9) compatibility with other proxies (Matteo Pace) [#3134]
  * -----CRSV4-CHANGES-IN_THIS-CATEGORY-ABOVE-THIS-LINE-FOR-TIME-BEING-----
- * Update backslashes to \x5c representation for better compatibility with known WAF engines (Andrew Howe, Max Leske) [#2335, #2345, #2375, #2376, #2399, #2400, #2402, #2410, #2420, #2441, #2442, #2454, #2426]
- * Don't cook hex escapes (Max Leske) [#2215]
- * Adapt rule 942440 to work in all ModSecurity versions (Andrew Howe) [#2201]
 
 
 Fixes and improvements:
+ * fix: use correct PL2 anomaly score instead of PL1 for rule 932236 PL2 (Ervin Hegedus) [#3112]
+ * fix: use correct anomaly scoring variables and paranoia level tags across several rules (Ervin Hegedus) [#2832]
  * feat: use new automation to generate `restricted-uploads.data` from `restricted-files.data` (Max Leske) [#3282]
  * feat: add automation to generate `restricted-uploads.data` from `restricted-files.data` (Max Leske) [#3282]
  * fix: FP against `sh` in *nix command injection attacks (932230 PL1, 932250 PL1, 932236 PL2) [#3186]
@@ -1904,4 +1909,6 @@ SecResponseBodyMimeType)
 
 
 Initial version
+
+
 ```
