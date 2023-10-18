@@ -133,6 +133,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * fix: FP in SQL error leakage detection (951240 PL1) (Jozef Sudolský) [#3169]
  * feat: move *nix command injection rule 932101, 932106 into the same range as the other *nix command injection rules (932231 PL2, 932232 PL3) (Felipe Zipitría, Max leske) [#3092]
  * feat: replace *nix command injection rules 932150, 932151 with new rules (932250 PL1, 932260 PL1) for commands of less than 4 characters and commands of more than 4 characters in length (Felipe Zipitría, Max leske) [#3092]
  * feat: split mixed Windows commands rule 932110; new rule (932370 PL1) for Windows commands from lolbas (Felipe Zipitría) [#3059]
