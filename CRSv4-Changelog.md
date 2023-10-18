@@ -29,7 +29,7 @@ Important changes:
  * Update: addition of two new headers `Accept-Charset` and `Content-Encoding` to default restricted headers list. (Walter Hop) [#2780, #2782]
 
 New functionality and detections:
- * feat: new rule for detecting path traversal attacks using URL encoded URL schemes in Java applications (931131 PL2) (Christoph Hansen_ [#2902] 
+ * feat: new rule for detecting path traversal attacks using URL encoded URL schemes in Java applications (931131 PL2) (Christoph Hansen) [#2902] 
  * feat: new rules for detecting ModSecurity body processor confusion using the `Content-Type` HTTP header (921421 PL1, 921422 PL2) (Simon Studer, Ervin Hegedus) [#2763]
  * fix: add missing PHP config directives to php-config-directives.data (933120 PL1) (Max Leske) [#3028]
  * fix: detect quote evasion (932210 PL2) (Max Leske) [#3120]
@@ -131,6 +131,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * fix: paranoia level information (tag, score variable) for rules 901340, 921170, 921220, 932220 PL2, 932331 PL3, 933211 PL3, 934101 PL1, 942362 PL2, 951100 (Christoph Hansen) [#2931]
  * fix: paranoia level information (tag, score variable) for rule 932240 PL2 (Ervin Hegedus) [#2963]
  * tests: fix duplicated tests for rule 934130 PL1 (Walter Hop) [#2918]
  * tests: add test for rule 941130 PL1 (Paul Beckett) [#2923]
