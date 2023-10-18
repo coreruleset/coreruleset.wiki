@@ -133,6 +133,8 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * feat: use new automation to generate `restricted-uploads.data` from `restricted-files.data` (Max Leske) [#3282]
+ * feat: add automation to generate `restricted-uploads.data` from `restricted-files.data` (Max Leske) [#3282]
  * fix: FP against `sh` in *nix command injection attacks (932230 PL1, 932250 PL1, 932236 PL2) [#3186]
  * fix: reduce FPs in 932250 PL1 by requiring specific tokens to follow commands (Max Leske) [#3186]
  * fix: FP in SQL error leakage detection (951240 PL1) (Jozef Sudolský) [#3169]
