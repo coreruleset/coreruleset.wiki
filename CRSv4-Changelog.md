@@ -131,6 +131,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * fix: paranoia level information (tag, score variable) for rule 932240 PL2 (Ervin Hegedus) [#2963]
  * tests: fix duplicated tests for rule 934130 PL1 (Walter Hop) [#2918]
  * tests: add test for rule 941130 PL1 (Paul Beckett) [#2923]
  * feat: detect common SQL injection probing in path segments (942110 PL2) (Andrea Menin) [#2914]
