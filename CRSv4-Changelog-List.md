@@ -173,7 +173,7 @@
 | <ul><li>[x] </li></ul> | [#2952](https://github.com/coreruleset/coreruleset/pull/2952) | [commits](https://github.com/coreruleset/coreruleset/pull/2952/commits) | coreruleset/status_page_test_920100 |  |
 | <ul><li>[x] </li></ul> | [#2907](https://github.com/coreruleset/coreruleset/pull/2907) | [commits](https://github.com/coreruleset/coreruleset/pull/2907/commits) | fzipi/add-cmdline-fixes-non-existing-vars |  |
 | <ul><li>[x] </li></ul> | [#2904](https://github.com/coreruleset/coreruleset/pull/2904) | [commits](https://github.com/coreruleset/coreruleset/pull/2904/commits) | karelorigin/021AY4KL |  |
-| <ul><li>[ ] </li></ul> | [#2923](https://github.com/coreruleset/coreruleset/pull/2923) | [commits](https://github.com/coreruleset/coreruleset/pull/2923/commits) | 53cur3M3/i2854 |  |
+| <ul><li>[x] </li></ul> | [#2923](https://github.com/coreruleset/coreruleset/pull/2923) | [commits](https://github.com/coreruleset/coreruleset/pull/2923/commits) | 53cur3M3/i2854 |  |
 | <ul><li>[x] </li></ul> | [#2925](https://github.com/coreruleset/coreruleset/pull/2925) | [commits](https://github.com/coreruleset/coreruleset/pull/2925/commits) | franbuehler/fix-loget-postgres |  |
 | <ul><li>[ ] </li></ul> | [#2931](https://github.com/coreruleset/coreruleset/pull/2931) | [commits](https://github.com/coreruleset/coreruleset/pull/2931/commits) | emphazer/fix-wrong-pl-setvar |  |
 | <ul><li>[x] </li></ul> | [#2928](https://github.com/coreruleset/coreruleset/pull/2928) | [commits](https://github.com/coreruleset/coreruleset/pull/2928/commits) | emphazer/fix-pr-2922 | Not adding to CL, it just enforces what we stated in #2922 fixing an oversight right after the related PR got merged |
