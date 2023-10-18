@@ -131,6 +131,7 @@ Improved compatibility:
 
 
 Fixes and improvements:
+ * tests: fix duplicated tests for rule 934130 PL1 (Walter Hop) [#2918]
  * tests: add test for rule 941130 PL1 (Paul Beckett) [#2923]
  * feat: detect common SQL injection probing in path segments (942110 PL2) (Andrea Menin) [#2914]
  * feat: detect Tomcat specific path traversal attack (930110 PL1) (Christoph Hansen) [#2915]
