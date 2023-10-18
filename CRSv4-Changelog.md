@@ -30,6 +30,7 @@ Important changes:
  * Update: addition of two new headers `Accept-Charset` and `Content-Encoding` to default restricted headers list. (Walter Hop) [#2780, #2782]
 
 New functionality and detections:
+ * feat: new rule to detect PHP error leakages with high false positive rates at paranoia level 2 instead of 1 (953100 PL1, 953101 PL2) (Andrea Menin) [#3119]
  * feat: new rule for detecting path traversal attacks using URL encoded URL schemes in Java applications (931131 PL2) (Christoph Hansen) [#2902] 
  * feat: new rules for detecting ModSecurity body processor confusion using the `Content-Type` HTTP header (921421 PL1, 921422 PL2) (Simon Studer, Ervin Hegedus) [#2763]
  * fix: add missing PHP config directives to php-config-directives.data (933120 PL1) (Max Leske) [#3028]
