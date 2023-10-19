@@ -138,7 +138,7 @@ Changes limited to tests:
 Fixes and improvements:
  * fix: use correct PL2 anomaly score instead of PL1 for rule 932236 PL2 (Ervin Hegedus) [#3112]
  * fix: use correct anomaly scoring variables and paranoia level tags across several rules (Ervin Hegedus) [#2832]
- * feat: use new automation to generate `restricted-uploads.data` from `restricted-files.data` (Max Leske) [#3282]
+ * update: use new automation to generate `restricted-uploads.data` from `restricted-files.data` (Max Leske) [#3282]
  * feat: add automation to generate `restricted-uploads.data` from `restricted-files.data` (Max Leske) [#3282]
  * fix: FP against `sh` in *nix command injection attacks (932230 PL1, 932250 PL1, 932236 PL2) [#3186]
  * fix: reduce FPs in 932250 PL1 by requiring specific tokens to follow commands (Max Leske) [#3186]
