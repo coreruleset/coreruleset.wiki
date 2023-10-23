@@ -20,7 +20,7 @@
 | Week 40<br/>2 Oct - 8 Oct   | @airween      | Oct 02, 09:07 CEST  |                    | GH: [#3326](https://github.com/coreruleset/coreruleset/issues/3326)<br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 41<br/>9 Oct - 15 Oct  | @azurit       | Oct 9, 9:06 CET     |                    | GH: [#3333](https://github.com/coreruleset/coreruleset/issues/3333), [#17](https://github.com/coreruleset/wordpress-rule-exclusions-plugin/issues/17), [#3334](https://github.com/coreruleset/coreruleset/pull/3334)<br/>SO: <br/>ML: <br/> TW: <br/> Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1697115705491069) |
 | Week 42<br/>16 Oct - 22 Oct | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 43<br/>23 Oct - 29 Oct | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 43<br/>23 Oct - 29 Oct | @franbuehler  | Oct 23, 08:30 CEST  |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 44<br/>30 Oct - 5 Nov  | @m4tteoP      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 45<br/>6 Nov - 12 Nov  | All-Stars     |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 46<br/>13 Nov - 19 Nov | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
