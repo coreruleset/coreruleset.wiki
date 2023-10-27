@@ -105,7 +105,7 @@ I (@airween) suggest that we should go to the Buda Castle for one, and a sightse
 | Christian Treutler, VMWare    | sponsor| Nov 5 - 8       |            | does not apply (sponsor) |
 | Alessandro Monachesi          | PR     | Nov 5 - 12      |       | does not apply (hired PR person) |
 | José Carlos Chávez            | guest  | Nov 5 - 6       | Ginger beer and indian food | does not apply |
-| Juan Pablo Tosso              | guest  | Nov 5 - 10 (unsure) |        | does not apply |
+| Juan Pablo Tosso              | guest  | not attending   |        | does not apply |
 | Dexter Chang @dextermallo     | guest  | not attending   |            | does not apply (GSoC student) |
 
 ### Minimal contribution to qualify for participation as developer
@@ -122,14 +122,14 @@ One thing we would like to avoid is people feeling it's obvious they contributed
 
 | *Day*       | *Beds* | *Breakfast 08:00* | *Lunch 12:30* | *Dinner 19:00* | *Remarks* |
 |-------------|--------|-------------------|---------------|----------------|-----------|
-| 11.05 - Sun |      2 |                 0 |             0 |              2 |           |
-| 11.06 - Mon |      2 |                 2 |             2 |              2 |           |
-| 11.07 - Tue |      2 |                 2 |             2 |              2 |           |
-| 11.08 - Wed |      2 |                 2 |             2 |              2 |           |
-| 11.09 - Thu |      2 |                 2 |             2 |              2 |           |
-| 11.10 - Fri |      2 |                 2 |             2 |              2 |           |
-| 11.11 - Sat |      2 |                 2 |             2 |              2 | Andrew leaving after lunch |
-| 11.12 - Sun |      0 |                 2 |             0 |              0 |           |
+| 11.05 - Sun |     12 |                 - |             ? |             12 | Lunch will from a-la carte |
+| 11.06 - Mon |     10 |                12 |            11 |             10 |           |
+| 11.07 - Tue |     10 |                10 |            10 |             10 | Dinner after sightseeing at external place |
+| 11.08 - Wed |      9 |                10 |             9 |              9 |           |
+| 11.09 - Thu |      9 |                 9 |             9 |              9 |           |
+| 11.10 - Fri |      9 |                 9 |             9 |              9 | Dinner after sightseeing at external place |
+| 11.11 - Sat |      8 |                 9 |             9 |              8 | Andrew leaving after lunch |
+| 11.12 - Sun |        |                 8 |               |                |           |
 
 
 ### Special diets
