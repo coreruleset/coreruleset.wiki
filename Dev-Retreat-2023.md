@@ -147,3 +147,12 @@ One thing we would like to avoid is people feeling it's obvious they contributed
 
 *to be updated*
 
+### Power connector type
+
+In Hungary the used power connector type is [F](https://www.worldstandards.eu/electricity/plugs-and-sockets/f/).
+
+### Currency, paying
+
+The official currency is the Hungarian Forint (HUF). Actually (2023.10.27) 1 EURO is 382 HUF.
+
+Although the EURO is accepted in most places, please **DO NOT PAY WITH EURO** (neither card nor cash). The exchange rates of shops are very bad. If your card/account allows, please open a HUF account and use your card. Visa and MC cards are allowed, Revolut and Wise are very popular here and also allowed.
