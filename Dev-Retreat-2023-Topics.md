@@ -5,8 +5,8 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 ## Selected Topics
 
 * Big Project #1: 
-* Big Project #2: Status Page
-* Big Project #3: Quantitative Testing
+* Big Project #2: **Status Page**
+* Big Project #3: **Quantitative Testing**
 * Big Project #4:
 * Workshop / Discussion #1: Sunday afternoon, late: **ModSec EOL, Coraza, Sponsoring and everything (preparation of roadmap discussion)** 
 * Workshop / Discussion #2: Monday afternoon, early: **Roadmap discussion**
