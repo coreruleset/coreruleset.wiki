@@ -9,8 +9,8 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * Big Project #3
 * Big Project #4
 * Workshop #1: Sunday afternoon, late:
-* Workshop #2: Monday afternoon, early: Roadmap discussion
-* Workshop #3: Monday afternoon, late: Project renaming
+* Workshop #2: Monday afternoon, early: **Roadmap discussion**
+* Workshop #3: Monday afternoon, late: **Project renaming**
 * Workshop #4: Wednesday afternoon, early:
 * Workshop #5: Wednesday afternoon, late:
 * Workshop #6: Thursday afternoon, early:
