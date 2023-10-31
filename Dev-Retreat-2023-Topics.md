@@ -12,9 +12,9 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * Workshop / Discussion #2: Monday afternoon, early: **Roadmap discussion**
 * Workshop / Discussion #3: Monday afternoon, late: **Project renaming**
 * Workshop / Discussion #4: Wednesday afternoon, early: **CRS toolchain update**
-* Workshop / Discussion #5: Wednesday afternoon, late: **GitHub Actions review**
+* Workshop / Discussion #5: Wednesday afternoon, late: **FIXME**
 * Workshop / Discussion #6: Thursday afternoon, early: **Develop plan for stale issues**
-* Workshop / Discussion #7: Thursday afternoon, late: **New unix command rules walkthrough**
+* Workshop / Discussion #7: Thursday afternoon, late: **FIXME**
 * Workshop / Discussion #8: Saturday afternoon, early: **Develop Guide on how to do plugin releases**
 * Workshop / Discussion #9: Saturday afternoon, late: **Google Summer of Code Brainstorming**
 
@@ -31,8 +31,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * **Workshop:** crs-toolchain update: 
   * What are the new features and how do you use them?
   * Review/walkthrough of constructs like 'unix-shell-upto3' etc. so we all understand what they mean and how they work, for when writing and updating rules etc.
-* **Workshop:** ‘Unix command’ rule set walkthrough (e.g. explanation of 932230, 932231, 932232, 932235… and friends and how they work, how they're linked, and how can we improve the documentation to better explain them to users?)
-* **Workshop:** Walkthrough of all the GitHub Lang / GitHub Workflow / Actions we use on the CRS repo. Plus discussion of how can we document these for the knowledge/awareness of all CRS devs?
+
 * **Project:** CRS Status Page
   * Finish writing the tests, including for any new rules added since last year! (Issue: #2953)
   * Website, branding?
@@ -40,10 +39,13 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ### Ideas not adopted above
 
+* **Workshop:** Walkthrough of all the GitHub Lang / GitHub Workflow / Actions we use on the CRS repo. Plus discussion of how can we document these for the knowledge/awareness of all CRS devs?
 * **Discussion(?):** Review Project organization into sub-projects
 * **Discussion:** Projects - we earmark a certain amount of our annual budget to fund a few projects. What projects do we want to fund over the next year?
 * **Discussion:** Performance boosts by disabling many rules by tag. More tags = more overhead (more regex execution)? Is this an acceptably small performance hit? How should we use tags: should we document "users must not re-use CRS tags because CRS may disable entire tag categories"? Should we limit that certain tags must only be used within certain files, and enforce this with the linter?
 * **Workshop**: Try out the GSoC performance testing framework
+* **Workshop:** ‘Unix command’ rule set walkthrough (e.g. explanation of 932230, 932231, 932232, 932235… and friends and how they work, how they're linked, and how can we improve the documentation to better explain them to users?)
+
 * **Project:** Bringing the ModSecurity v3 + Nginx tests up to the same level as the ModSecurity v2 + Apache tests, so we can enable them for the automated GitHub testing.
 * **Project:** One parser to rule them all. Having one parser where we can join our efforts and can be used from multiple programming languages can be done.
 * **Project:** Adding a Coraza container option to https://github.com/coreruleset/modsecurity-crs-docker
