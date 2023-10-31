@@ -68,7 +68,7 @@ https://konzinfo.mfa.gov.hu/en/covid19-information-travel-restrictions
 | 1600 - 1630 | Afternoon break | |
 | 1630 - 1830 | Small projects / workshops | |
 | 1830 - 2000 | Extended supper time | |
-| 2000 - open end | Internal fun activity | |
+| 2000 - open end | Internal fun activity or project work at your leisure | |
 
 ### Schedule 2 : We do something fun outside: Tuesday, Friday
 
