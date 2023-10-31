@@ -8,14 +8,14 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * Big Project #2: Status Page
 * Big Project #3: Quantitative Testing
 * Big Project #4:
-* Workshop / Discussion #1: Sunday afternoon, late:
+* Workshop / Discussion #1: Sunday afternoon, late: 
 * Workshop / Discussion #2: Monday afternoon, early: **Roadmap discussion**
 * Workshop / Discussion #3: Monday afternoon, late: **Project renaming**
-* Workshop / Discussion #4: Wednesday afternoon, early:
+* Workshop / Discussion #4: Wednesday afternoon, early: **CRS toolchain update**
 * Workshop / Discussion #5: Wednesday afternoon, late: **Google Summer of Code Brainstorming**
 * Workshop / Discussion #6: Thursday afternoon, early: **Develop for stale issues**
-* Workshop / Discussion #7: Thursday afternoon, late: 
-* Workshop / Discussion #8: Saturday afternoon, early:
+* Workshop / Discussion #7: Thursday afternoon, late: **New unix command rules walkthrough**
+* Workshop / Discussion #8: Saturday afternoon, early: 
 * Workshop #9: Saturday afternoon, late:
 
 
