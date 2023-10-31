@@ -2,6 +2,23 @@
 
 See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2023
 
+## Selected Topics
+
+* Big Project #1
+* Big Project #2
+* Big Project #3
+* Big Project #4
+* Workshop #1: Sunday afternoon, late:
+* Workshop #2: Monday afternoon, early: Roadmap discussion
+* Workshop #3: Monday afternoon, late: Project renaming
+* Workshop #4: Wednesday afternoon, early:
+* Workshop #5: Wednesday afternoon, late:
+* Workshop #6: Thursday afternoon, early:
+* Workshop #7: Thursday afternoon, late:
+* Workshop #8: Saturday afternoon, early:
+* Workshop #9: Saturday afternoon, late:
+
+
 ## Freeform list of topics we want to address
 
 * **Discussion:** Roadmap discussion
