@@ -44,7 +44,7 @@ There are three railway stations in Budapest. All three railway stations have ve
 
 ### Food 
 
-TBD
+see below
 
 ## COVID information
 
@@ -54,9 +54,33 @@ https://konzinfo.mfa.gov.hu/en/covid19-information-travel-restrictions
 
 [Accuweather](https://www.accuweather.com/hu/hu/budapest/187423/november-weather/187423)'s prediction based on last few years.
 
-## Basic Daily Schedules
+## Daily Schedules
 
-TBD
+
+### Schedule 1 : We work in the venue all day, Sunday, Monday, Wednesday, Thursday, Saturday
+
+| *Timeslot*  | *Topic* | *Remarks* |
+|-------------|---------|-----------|
+| 0800 - 0900 | Breakfast |         |
+| 0900 - 1230 | Big Projects |      |
+| 1230 - 1400 | Extended lunch time | |
+| 1400 - 1600 | Small projects / workshops |  | |
+| 1600 - 1630 | Afternoon break | |
+| 1630 - 1830 | Small projects / workshops | |
+| 1830 - 2000 | Extended supper time | |
+| 2000 - open end | Internal fun activity | |
+
+### Schedule 2 : We do something fun outside: Tuesday, Friday
+
+| *Timeslot*  | *Topic* | *Remarks* |
+|-------------|---------|-----------|
+| 0800 - 0900 | Breakfast |     |
+| 0900 - 1230 | Big Projects | |
+| 1230 - 1330 | Lunch time | |
+| 1330 - 2000 or open end | External fun activity | Mybe returning before 2000, or afterwards |
+| 2000 - open end | Small projects / workshops | If returning before 2000 |
+
+
 
 ## Other programs
 
