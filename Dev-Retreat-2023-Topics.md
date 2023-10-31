@@ -41,3 +41,4 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * **Project:** Adding a Coraza container option to https://github.com/coreruleset/modsecurity-crs-docker
 * **Discussion:** ModSecurity EOL in July 2024: Status and plans
 * **Discussion:** Performance boosts by disabling many rules by tag. More tags = more overhead (more regex execution)? Is this an acceptably small performance hit? How should we use tags: should we document "users must not re-use CRS tags because CRS may disable entire tag categories"? Should we limit that certain tags must only be used within certain files, and enforce this with the linter?
+* **Workshop**: Try out the GSoC performance testing framework
