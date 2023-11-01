@@ -49,3 +49,4 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * **Project:** Bringing the ModSecurity v3 + Nginx tests up to the same level as the ModSecurity v2 + Apache tests, so we can enable them for the automated GitHub testing.
 * **Project:** One parser to rule them all. Having one parser where we can join our efforts and can be used from multiple programming languages can be done.
 * **Project:** Adding a Coraza container option to https://github.com/coreruleset/modsecurity-crs-docker
+* **Discussion:** Engine optimized rules - [chat](https://owasp.slack.com/archives/G01K88J8SDB/p1691653403755649)
