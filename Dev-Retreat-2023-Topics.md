@@ -52,4 +52,5 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * **Discussion:** Engine optimized rules - [chat](https://owasp.slack.com/archives/G01K88J8SDB/p1691653403755649)
 * **Project:** Incorporating the Cyclomatic Complexity score into all rules based on the number of variables, the type of operators used, the count of transformation functions, as well as the quantity of ctl, setvar operations, and chain occurrences.
 * **Project:** Sandbox GitHub bot: adding a sandbox feature that creates a backend based on a PR just by adding a specific tag on GitHub
+* **Project:** Sandbox on Lambda: replacing OpenResty as the Sandbox front-end with an AWS Lambda function
 * **Discussion:** Moving rules with FPs from PL1 to PL2 has made it challenging to smoothly transition to PL2 in production with version 4.0. We need to find a solution.
