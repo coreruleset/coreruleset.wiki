@@ -29,7 +29,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Project:** Quantitative approach to false positives by testing rules (transformations + operator (regex, parallel match, etc.)) against large bodies of examples of natural language, e.g. Wikipedia, Reddit, news articles (example corpora: https://wortschatz.uni-leipzig.de/en/download), tangible results before we bring out CRSv4 - 👍 @theseion, @airween, @dune73
 
-* **Project:** Bringing the ModSecurity v3 + Nginx tests up to the same level as the ModSecurity v2 + Apache tests, so we can enable them for the automated GitHub testing. - 👍 @theseion, @airween
+* **Project:** Bringing the ModSecurity v3 + Nginx tests up to the same level as the ModSecurity v2 + Apache tests, so we can enable them for the automated GitHub testing. - 👍 @theseion, @airween, @m4tteoP ([together with Coraza?](https://owasp.slack.com/archives/C05BNS825FZ/p1698823176652849))
 
 * **Project:** One parser to rule them all. Having one parser where we can join our efforts and can be used from multiple programming languages can be done. 👍 @airween 👍 @fzipi
 
@@ -70,7 +70,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Discussion:** Performance boosts by disabling many rules by tag. More tags = more overhead (more regex execution)? Is this an acceptably small performance hit? How should we use tags: should we document "users must not re-use CRS tags because CRS may disable entire tag categories"? Should we limit that certain tags must only be used within certain files, and enforce this with the linter? - 👍 @theseion, @airween
 
-* **Workshop**: Try out the GSoC performance testing framework - 👍 @theseion, @airween, @dune73
+* **Workshop**: Try out the GSoC performance testing framework - 👍 @theseion, @airween, @dune73, @m4tteoP
 
 * **Workshop:** ‘Unix command’ rule set walkthrough (e.g. explanation of 932230, 932231, 932232, 932235… and friends and how they work, how they're linked, and how can we improve the documentation to better explain them to users?)
 
