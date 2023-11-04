@@ -5,53 +5,29 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 ## Selected Topics
 
 * Big Project #1: **FIXME**
-* Big Project #2: **Status Page**
-* Big Project #3: **Quantitative Testing**
+* Big Project #2: **FIXME**
+* Big Project #3: **FIXME**
 * Big Project #4: **FIXME**
-* Workshop / Discussion #1: Sunday afternoon, late: **ModSec EOL, Coraza, Sponsoring and everything (preparation of roadmap discussion)** 
-* Workshop / Discussion #2: Monday afternoon, early: **Roadmap discussion**
-* Workshop / Discussion #3: Monday afternoon, late: **Project renaming**
-* Workshop / Discussion #4: Wednesday afternoon, early: **CRS toolchain update**
+* Workshop / Discussion #1: Sunday afternoon, late: **Arrival, ModSec EOL, Coraza, dev retreat projects, Sponsoring and everything (preparation of roadmap discussion)** 
+* Workshop / Discussion #2: Monday afternoon, early: **Roadmap discussion, subproject review**
+* Workshop / Discussion #3: Monday afternoon, late: **FIXME**
+* Workshop / Discussion #4: Wednesday afternoon, early: **FIXME**
 * Workshop / Discussion #5: Wednesday afternoon, late: **FIXME**
-* Workshop / Discussion #6: Thursday afternoon, early: **Develop plan for stale issues**
+* Workshop / Discussion #6: Thursday afternoon, early: **FIXME**
 * Workshop / Discussion #7: Thursday afternoon, late: **FIXME**
-* Workshop / Discussion #8: Saturday afternoon, early: **Develop Guide on how to do plugin releases**
-* Workshop / Discussion #9: Saturday afternoon, late: **Google Summer of Code Brainstorming**
+* Workshop / Discussion #8: Saturday afternoon, early: **FIXME**
+* Workshop / Discussion #9: Saturday afternoon, late: **FIXME**
 
 
 ## Freeform list of topics we want to address
 
-### Ideas adopted above
-
-#### Weeklong Projects
+### Weeklong Projects
 
 * **Project:** CRS Status Page 👍 @airween, @dune73
   * Finish writing the tests, including for any new rules added since last year! (Issue: #2953)
   * Website, branding?
 
 * **Project:** Quantitative approach to false positives by testing rules (transformations + operator (regex, parallel match, etc.)) against large bodies of examples of natural language, e.g. Wikipedia, Reddit, news articles (example corpora: https://wortschatz.uni-leipzig.de/en/download), tangible results before we bring out CRSv4 - 👍 @theseion, @airween, @dune73
-
-
-#### Workshops / Discussions
-
-* **Discussion:** ModSecurity EOL in July 2024: Status and plans 👍 @airween
-
-* **Discussion:** Roadmap discussion 👍 @dune73
-
-* **Discussion(?):** Come up with a plan to address old and stale issues (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215))
-
-* **Discussion(?):** Policy or at least advice and guide when and how to do plugin releases (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215)) - 👍 @theseion, @airween
-
-* **Discussion / ideas board(?):** Google Summer of Code: Potential project ideas etc. so we're slightly more ready for GSoC 2024
-
-* **Workshop:** crs-toolchain update: 
-  * What are the new features and how do you use them? 👍 @airween
-  * Review/walkthrough of constructs like 'unix-shell-upto3' etc. so we all understand what they mean and how they work, for when writing and updating rules etc.
-
-
-### Ideas not adopted above
-
-#### Weeklong Projects
 
 * **Project:** Bringing the ModSecurity v3 + Nginx tests up to the same level as the ModSecurity v2 + Apache tests, so we can enable them for the automated GitHub testing. - 👍 @theseion, @airween
 
@@ -65,7 +41,22 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Project:** Sandbox on Lambda: replacing OpenResty as the Sandbox front-end with an AWS Lambda function
 
-#### Workshops / Discussions
+
+### Workshops / Discussions
+
+* **Discussion:** ModSecurity EOL in July 2024: Status and plans 👍 @airween
+
+* **Discussion:** Roadmap discussion, subproject review 👍 @dune73
+
+* **Discussion(?):** Come up with a plan to address old and stale issues (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215)) 👍 @dune73
+
+* **Discussion(?):** Policy or at least advice and guide when and how to do plugin releases (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215)) - 👍 @theseion, @airween
+
+* **Discussion / ideas board(?):** Google Summer of Code: Potential project ideas etc. so we're slightly more ready for GSoC 2024 👍 @dune73
+
+* **Workshop:** crs-toolchain update: 👍 @airween, @dune73
+  * What are the new features and how do you use them? 
+  * Review/walkthrough of constructs like 'unix-shell-upto3' etc. so we all understand what they mean and how they work, for when writing and updating rules etc.
 
 * **Workshop:** Walkthrough of all the GitHub Lang / GitHub Workflow / Actions we use on the CRS repo. Plus discussion of how can we document these for the knowledge/awareness of all CRS devs? 👍 @airween
 
@@ -75,7 +66,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Discussion:** Performance boosts by disabling many rules by tag. More tags = more overhead (more regex execution)? Is this an acceptably small performance hit? How should we use tags: should we document "users must not re-use CRS tags because CRS may disable entire tag categories"? Should we limit that certain tags must only be used within certain files, and enforce this with the linter? - 👍 @theseion, @airween
 
-* **Workshop**: Try out the GSoC performance testing framework - 👍 @theseion, @airween
+* **Workshop**: Try out the GSoC performance testing framework - 👍 @theseion, @airween, @dune73
 
 * **Workshop:** ‘Unix command’ rule set walkthrough (e.g. explanation of 932230, 932231, 932232, 932235… and friends and how they work, how they're linked, and how can we improve the documentation to better explain them to users?)
 
