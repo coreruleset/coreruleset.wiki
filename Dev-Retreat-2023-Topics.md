@@ -4,10 +4,10 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ## Selected Topics
 
-* Big Project #1: **FIXME**
-* Big Project #2: **FIXME**
-* Big Project #3: **FIXME**
-* Big Project #4: **FIXME**
+* Weeklong Project #1: **FIXME**
+* Weeklong Project #2: **FIXME**
+* Weeklong Project #3: **FIXME**
+* Weeklong Project #4: **FIXME**
 * Workshop / Discussion #1: Sunday afternoon, late: **Arrival, ModSec EOL, Coraza, dev retreat projects, Sponsoring and everything (preparation of roadmap discussion)** 
 * Workshop / Discussion #2: Monday afternoon, early: **Roadmap discussion, subproject review**
 * Workshop / Discussion #3: Monday afternoon, late: **FIXME**
