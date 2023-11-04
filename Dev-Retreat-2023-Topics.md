@@ -24,7 +24,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 ### Ideas adopted above
 
 * **Discussion:** ModSecurity EOL in July 2024: Status and plans 👍 @airween
-* **Discussion:** Roadmap discussion
+* **Discussion:** Roadmap discussion 👍 @dune73
 * **Discussion(?):** Come up with a plan to address old and stale issues (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215))
 * **Discussion(?):** Policy or at least advice and guide when and how to do plugin releases (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215)) - 👍 @theseion, @airween
 * **Discussion / ideas board(?):** Google Summer of Code: Potential project ideas etc. so we're slightly more ready for GSoC 2024
@@ -32,10 +32,10 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
   * What are the new features and how do you use them? 👍 @airween
   * Review/walkthrough of constructs like 'unix-shell-upto3' etc. so we all understand what they mean and how they work, for when writing and updating rules etc.
 
-* **Project:** CRS Status Page 👍 @airween
+* **Project:** CRS Status Page 👍 @airween, @dune73
   * Finish writing the tests, including for any new rules added since last year! (Issue: #2953)
   * Website, branding?
-* **Project:** Quantitative approach to false positives by testing rules (transformations + operator (regex, parallel match, etc.)) against large bodies of examples of natural language, e.g. Wikipedia, Reddit, news articles (example corpora: https://wortschatz.uni-leipzig.de/en/download), tangible results before we bring out CRSv4 - 👍 @theseion, @airween
+* **Project:** Quantitative approach to false positives by testing rules (transformations + operator (regex, parallel match, etc.)) against large bodies of examples of natural language, e.g. Wikipedia, Reddit, news articles (example corpora: https://wortschatz.uni-leipzig.de/en/download), tangible results before we bring out CRSv4 - 👍 @theseion, @airween, @dune73
 
 ### Ideas not adopted above
 
