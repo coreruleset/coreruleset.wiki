@@ -29,7 +29,7 @@
 | Week 49<br/>4 Dec - 10 Dec  | @redxanadu    |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 50<br/>11 Dec - 17 Dec | @dune73       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 51<br/>18 Dec - 24 Dec | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 52<br/>25 Dec - 31 Dec |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 52<br/>25 Dec - 31 Dec | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 01<br/>1 Jan - 7 Jan   |               |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 
 ## Schedule 2023 1st and 2nd quarter
