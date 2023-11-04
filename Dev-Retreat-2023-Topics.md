@@ -31,9 +31,9 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Project:** Bringing the ModSecurity v3 + Nginx tests up to the same level as the ModSecurity v2 + Apache tests, so we can enable them for the automated GitHub testing. - 👍 @theseion, @airween
 
-* **Project:** One parser to rule them all. Having one parser where we can join our efforts and can be used from multiple programming languages can be done. 👍 @airween
+* **Project:** One parser to rule them all. Having one parser where we can join our efforts and can be used from multiple programming languages can be done. 👍 @airween 👍 @fzipi
 
-* **Project:** Adding a Coraza container option to https://github.com/coreruleset/modsecurity-crs-docker - 👍 @theseion
+* **Project:** Adding a Coraza container option to https://github.com/coreruleset/modsecurity-crs-docker - 👍 @theseion 👍 @fzipi
 
 * **Project:** Incorporating the Cyclomatic Complexity score into all rules based on the number of variables, the type of operators used, the count of transformation functions, as well as the quantity of ctl, setvar operations, and chain occurrences. 👍 @airween
 
@@ -41,18 +41,22 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Project:** Sandbox on Lambda: replacing OpenResty as the Sandbox front-end with an AWS Lambda function
 
+* **Project:** Testing: enhancing the FTW testing language. Discussion about features we want to support more engines/use cases. 👍 @fzipi
+
 
 ### Workshops / Discussions
 
 * **Discussion:** ModSecurity EOL in July 2024: Status and plans 👍 @airween
 
-* **Discussion:** Roadmap discussion, subproject review 👍 @dune73
+* **Discussion:** Roadmap discussion, subproject review 👍 @dune73 👍 @fzipi
 
 * **Discussion(?):** Come up with a plan to address old and stale issues (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215)) 👍 @dune73
 
+* **Discussion(?):** Come up with a plan to address updating lists 👍 @fzipi
+
 * **Discussion(?):** Policy or at least advice and guide when and how to do plugin releases (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215)) - 👍 @theseion, @airween
 
-* **Discussion / ideas board(?):** Google Summer of Code: Potential project ideas etc. so we're slightly more ready for GSoC 2024 👍 @dune73
+* **Discussion / ideas board(?):** Google Summer of Code: Potential project ideas etc. so we're slightly more ready for GSoC 2024 👍 @dune73 👍 @fzipi
 
 * **Workshop:** crs-toolchain update: 👍 @airween, @dune73
   * What are the new features and how do you use them? 
@@ -70,7 +74,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Workshop:** ‘Unix command’ rule set walkthrough (e.g. explanation of 932230, 932231, 932232, 932235… and friends and how they work, how they're linked, and how can we improve the documentation to better explain them to users?)
 
-* **Discussion:** Engine optimized rules - [chat](https://owasp.slack.com/archives/G01K88J8SDB/p1691653403755649) 👍 @airween
+* **Discussion:** Engine optimized rules - [chat](https://owasp.slack.com/archives/G01K88J8SDB/p1691653403755649) 👍 @airween 👍 @fzipi
 
 * **Discussion:** Moving rules with FPs from PL1 to PL2 has made it challenging to smoothly transition to PL2 in production with version 4.0. We need to find a solution.
 
