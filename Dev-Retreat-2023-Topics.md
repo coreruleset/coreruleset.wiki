@@ -66,7 +66,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Discussion(?):** Review Project organization into sub-projects 👍 @airween
 
-* **Discussion:** Renaming the project: @dune73, @theseion, @franbuehler
+* **Discussion:** Renaming the project: 👍 @dune73, @theseion, @franbuehler
 
 * **Discussion:** Projects - we earmark a certain amount of our annual budget to fund a few projects. What projects do we want to fund over the next year?
 
