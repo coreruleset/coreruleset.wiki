@@ -52,7 +52,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Discussion(?):** Come up with a plan to address old and stale issues (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215)) 👍 @dune73
 
-* **Discussion(?):** Come up with a plan to address updating lists 👍 @fzipi
+* **Discussion(?):** Come up with a plan to address updating lists 👍 @fzipi, @franbuehler
 
 * **Discussion(?):** Policy or at least advice and guide when and how to do plugin releases (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215)) - 👍 @theseion, @airween
 
