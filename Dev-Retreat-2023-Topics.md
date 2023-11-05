@@ -4,7 +4,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ## Selected Topics
 
-* Weeklong Project #1: (Quantitative Testing)[DevRetreat23ProjectQuantitativeTesting]
+* Weeklong Project #1: [Quantitative Testing](DevRetreat23ProjectQuantitativeTesting)
 * Weeklong Project #2: **FIXME**
 * Weeklong Project #3: **FIXME**
 * Weeklong Project #4: **FIXME**
