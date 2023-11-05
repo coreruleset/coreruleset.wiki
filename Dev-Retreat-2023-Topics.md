@@ -39,7 +39,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Project:** Sandbox GitHub bot: adding a sandbox feature that creates a backend based on a PR just by adding a specific tag on GitHub
 
-* **Project:** Sandbox on Lambda: replacing OpenResty as the Sandbox front-end with an AWS Lambda function
+* **Project:** Sandbox on Lambda: replacing OpenResty as the Sandbox front-end with an AWS Lambda function. -> Transformed into a discussion; see below.
 
 * ✅ **Project:** Testing: enhancing the FTW testing language. Discussion about features we want to support more engines/use cases. 👍 @fzipi (moved into [Platform Specific Testing](https://github.com/coreruleset/coreruleset/wiki/DevRetreat23ProjectPlatformSpecificTesting))
 
@@ -85,3 +85,5 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * **Discussion:** [Changelog Updates](DevRetreat23DiscussionChangelogUpdates) (discussed ad hoc on Nov 5)
 
 * **Discussion:** One Parser to rule them all. Having one parser where we can join our efforts and can be used from multiple programming languages can be done.
+
+* **Discussion:** Sandbox on Lambda: replacing OpenResty as the Sandbox front-end with an AWS Lambda function. -> Transformed into a discussion; see below.
