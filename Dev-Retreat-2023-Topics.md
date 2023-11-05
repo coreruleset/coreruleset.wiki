@@ -87,3 +87,5 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * **Discussion:** One Parser to rule them all. Having one parser where we can join our efforts and can be used from multiple programming languages can be done.
 
 * **Discussion:** Sandbox on Lambda: replacing OpenResty as the Sandbox front-end with an AWS Lambda function. -> Transformed into a discussion; see below.
+
+* **Discussion:** Dev on Duty: Status, ideas, future
