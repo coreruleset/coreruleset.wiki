@@ -6,7 +6,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * Weeklong Project #1: [Quantitative Testing](DevRetreat23ProjectQuantitativeTesting)
 * Weeklong Project #2: [Platform Specific Testing](DevRetreat23ProjectPlatformSpecificTesting)
-* Weeklong Project #3: **FIXME**
+* Weeklong Project #3: [Status Page](DevRetreat23ProjectStatusPage)
 * Weeklong Project #4: **FIXME**
 * Workshop / Discussion #1: Sunday afternoon, late: **Arrival, ModSec EOL, Coraza, dev retreat projects, Sponsoring and everything (preparation of roadmap discussion)** 
 * Workshop / Discussion #2: Monday afternoon, early: **Roadmap discussion, subproject review**
