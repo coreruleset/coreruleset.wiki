@@ -41,7 +41,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Project:** Sandbox on Lambda: replacing OpenResty as the Sandbox front-end with an AWS Lambda function
 
-* **Project:** Testing: enhancing the FTW testing language. Discussion about features we want to support more engines/use cases. 👍 @fzipi
+* **Project:** Testing: enhancing the FTW testing language. Discussion about features we want to support more engines/use cases. 👍 @fzipi (moved into [Platform Specific Testing](https://github.com/coreruleset/coreruleset/wiki/DevRetreat23ProjectPlatformSpecificTesting))
 
 
 ### Workshops / Discussions
