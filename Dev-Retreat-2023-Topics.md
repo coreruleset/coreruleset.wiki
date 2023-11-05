@@ -82,4 +82,4 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Discussion:** Should we add an "FP probability score" to all rules? - 👍 @theseion, 👍 @airween, 👍 @franbuehler, 👍 @themiddle
 
-* **Discussion:** Changelog: The one approving a PR has to write a "Changelog comment" that will later be reviewed and added to the CHANGES.md. A PR can not be merged without this "Changelog comment". 
+* **Discussion:** [Changelog Updates](DevRetreat23DiscussionChangelogUpdates) (discussed ad hoc on Nov 5)
