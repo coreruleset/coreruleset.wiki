@@ -31,11 +31,11 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * ✅ **Project:** Bringing the ModSecurity v3 + Nginx tests up to the same level as the ModSecurity v2 + Apache tests, so we can enable them for the automated GitHub testing. - 👍 @theseion, 👍 @airween, 👍 @m4tteoP, 👍 @franbuehler, 👍 @themiddle, 👍 @redxanadu ([together with Coraza?](https://owasp.slack.com/archives/C05BNS825FZ/p1698823176652849))
 
-* **Project:** One parser to rule them all. Having one parser where we can join our efforts and can be used from multiple programming languages can be done. 👍 @airween 👍 @fzipi, 👍 @themiddle
+* **Project:** One parser to rule them all. Having one parser where we can join our efforts and can be used from multiple programming languages can be done. 👍 @airween 👍 @fzipi, 👍 @themiddle -> transformed into a discussion, see below
 
 * ✅ **Project:** Adding a Coraza container option to https://github.com/coreruleset/modsecurity-crs-docker - 👍 @theseion 👍 @fzipi, 👍 @m4tteoP, 👍 @franbuehler 
 
-* **Project:** Incorporating the Cyclomatic Complexity score into all rules based on the number of variables, the type of operators used, the count of transformation functions, as well as the quantity of ctl, setvar operations, and chain occurrences. 👍 @airween 👍 @themiddle
+* ✅ **Project:** Incorporating the Cyclomatic Complexity score into all rules based on the number of variables, the type of operators used, the count of transformation functions, as well as the quantity of ctl, setvar operations, and chain occurrences. 👍 @airween 👍 @themiddle
 
 * **Project:** Sandbox GitHub bot: adding a sandbox feature that creates a backend based on a PR just by adding a specific tag on GitHub
 
