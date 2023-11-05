@@ -1,0 +1,10 @@
+- assign PLs based on FP score
+- merge checks for FP score change
+- 930 (+) rules to start (ARGS, REQUEST_BODY)
+- unclear what scoring system to use:
+  - percentage
+  - 1K/M, 5K/M, 50K/M
+- where to add the meta data
+  - tag -> processing overhead
+  - maturity -> not enough room for the information we want to store
+  - "SecLang" meta data
