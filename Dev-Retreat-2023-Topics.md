@@ -80,6 +80,6 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Discussion:** Moving rules with FPs from PL1 to PL2 has made it challenging to smoothly transition to PL2 in production with version 4.0. We need to find a solution.
 
-* **Discussion:** Should we add an "FP probability score" to all rules? - 👍 @theseion, 👍 @airween, 👍 @franbuehler, 👍 @themiddle
+* **Discussion:** [FP probability score](https://github.com/coreruleset/coreruleset/wiki/DevRetreat23DiscussionFpProbabilityScore) (discussed ad hoc on nov 5)
 
 * **Discussion:** [Changelog Updates](DevRetreat23DiscussionChangelogUpdates) (discussed ad hoc on Nov 5)
