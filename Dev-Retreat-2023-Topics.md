@@ -48,7 +48,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Discussion:** ModSecurity EOL in July 2024: Status and plans 👍 @airween, @franbuehler
 
-* **Discussion:** Roadmap discussion, subproject review 👍 @dune73 👍 @fzipi, @franbuehler
+* **Discussion:** Roadmap discussion, short release cycles, subproject review 👍 @dune73 👍 @fzipi, @franbuehler
 
 * **Discussion(?):** Come up with a plan to address old and stale issues (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215)) 👍 @dune73
 
@@ -62,22 +62,22 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
   * What are the new features and how do you use them? 
   * Review/walkthrough of constructs like 'unix-shell-upto3' etc. so we all understand what they mean and how they work, for when writing and updating rules etc.
 
-* **Workshop:** Walkthrough of all the GitHub Lang / GitHub Workflow / Actions we use on the CRS repo. Plus discussion of how can we document these for the knowledge/awareness of all CRS devs? 👍 @airween
+* **Workshop:** Walkthrough of all the GitHub Lang / GitHub Workflow / Actions we use on the CRS repo. Plus discussion of how can we document these for the knowledge/awareness of all CRS devs? 👍 @airween, @franbuehler
 
 * **Discussion(?):** Review Project organization into sub-projects 👍 @airween
 
-* **Discussion:** Renaming the project
+* **Discussion:** Renaming the project: @dune73, @theseion, @franbuehler
 
 * **Discussion:** Projects - we earmark a certain amount of our annual budget to fund a few projects. What projects do we want to fund over the next year?
 
 * **Discussion:** Performance boosts by disabling many rules by tag. More tags = more overhead (more regex execution)? Is this an acceptably small performance hit? How should we use tags: should we document "users must not re-use CRS tags because CRS may disable entire tag categories"? Should we limit that certain tags must only be used within certain files, and enforce this with the linter? - 👍 @theseion, @airween
 
-* **Workshop**: Try out the GSoC performance testing framework - 👍 @theseion, @airween, @dune73, @m4tteoP
+* **Workshop**: Try out the GSoC performance testing framework - 👍 @theseion, @airween, @dune73, @m4tteoP, @franbuehler
 
-* **Workshop:** ‘Unix command’ rule set walkthrough (e.g. explanation of 932230, 932231, 932232, 932235… and friends and how they work, how they're linked, and how can we improve the documentation to better explain them to users?)
+* **Workshop:** ‘Unix command’ rule set walkthrough (e.g. explanation of 932230, 932231, 932232, 932235… and friends and how they work, how they're linked, and how can we improve the documentation to better explain them to users?):
 
 * **Discussion:** Engine optimized rules - [chat](https://owasp.slack.com/archives/G01K88J8SDB/p1691653403755649) 👍 @airween 👍 @fzipi
 
 * **Discussion:** Moving rules with FPs from PL1 to PL2 has made it challenging to smoothly transition to PL2 in production with version 4.0. We need to find a solution.
 
-* **Discussion:** Should we add an "FP probability score" to all rules? - 👍 @theseion, @airween
+* **Discussion:** Should we add an "FP probability score" to all rules? - 👍 @theseion, @airween, @franbuehler
