@@ -83,3 +83,5 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * **Discussion:** [FP probability score](https://github.com/coreruleset/coreruleset/wiki/DevRetreat23DiscussionFpProbabilityScore) (discussed ad hoc on nov 5)
 
 * **Discussion:** [Changelog Updates](DevRetreat23DiscussionChangelogUpdates) (discussed ad hoc on Nov 5)
+
+* **Discussion:** One Parser to rule them all. Having one parser where we can join our efforts and can be used from multiple programming languages can be done.
