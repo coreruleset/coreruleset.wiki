@@ -23,13 +23,13 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ### Weeklong Projects
 
-* **Project:** CRS Status Page 👍 @airween, 👍 @dune73, 👍 @franbuehler, 👍 @redxanadu
+* ✅ **Project:** CRS Status Page 👍 @airween, 👍 @dune73, 👍 @franbuehler, 👍 @redxanadu
   * Finish writing the tests, including for any new rules added since last year! (Issue: #2953)
   * Website, branding?
 
-* **Project:** Quantitative approach to false positives by testing rules (transformations + operator (regex, parallel match, etc.)) against large bodies of examples of natural language, e.g. Wikipedia, Reddit, news articles (example corpora: https://wortschatz.uni-leipzig.de/en/download), tangible results before we bring out CRSv4 - 👍 @theseion, 👍 @airween, 👍 @dune73, 👍 @m4tteop, 👍 @franbuehler, 👍 @themiddle, 👍 @redxanadu
+* ✅ **Project:** Quantitative approach to false positives by testing rules (transformations + operator (regex, parallel match, etc.)) against large bodies of examples of natural language, e.g. Wikipedia, Reddit, news articles (example corpora: https://wortschatz.uni-leipzig.de/en/download), tangible results before we bring out CRSv4 - 👍 @theseion, 👍 @airween, 👍 @dune73, 👍 @m4tteop, 👍 @franbuehler, 👍 @themiddle, 👍 @redxanadu
 
-* **Project:** Bringing the ModSecurity v3 + Nginx tests up to the same level as the ModSecurity v2 + Apache tests, so we can enable them for the automated GitHub testing. - 👍 @theseion, 👍 @airween, 👍 @m4tteoP, 👍 @franbuehler, 👍 @themiddle, 👍 @redxanadu ([together with Coraza?](https://owasp.slack.com/archives/C05BNS825FZ/p1698823176652849))
+* ✅ **Project:** Bringing the ModSecurity v3 + Nginx tests up to the same level as the ModSecurity v2 + Apache tests, so we can enable them for the automated GitHub testing. - 👍 @theseion, 👍 @airween, 👍 @m4tteoP, 👍 @franbuehler, 👍 @themiddle, 👍 @redxanadu ([together with Coraza?](https://owasp.slack.com/archives/C05BNS825FZ/p1698823176652849))
 
 * **Project:** One parser to rule them all. Having one parser where we can join our efforts and can be used from multiple programming languages can be done. 👍 @airween 👍 @fzipi, 👍 @themiddle
 
