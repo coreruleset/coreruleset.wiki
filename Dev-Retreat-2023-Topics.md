@@ -33,7 +33,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Project:** One parser to rule them all. Having one parser where we can join our efforts and can be used from multiple programming languages can be done. 👍 @airween 👍 @fzipi, 👍 @themiddle
 
-* **Project:** Adding a Coraza container option to https://github.com/coreruleset/modsecurity-crs-docker - 👍 @theseion 👍 @fzipi, 👍 @m4tteoP, 👍 @franbuehler 
+* ✅ **Project:** Adding a Coraza container option to https://github.com/coreruleset/modsecurity-crs-docker - 👍 @theseion 👍 @fzipi, 👍 @m4tteoP, 👍 @franbuehler 
 
 * **Project:** Incorporating the Cyclomatic Complexity score into all rules based on the number of variables, the type of operators used, the count of transformation functions, as well as the quantity of ctl, setvar operations, and chain occurrences. 👍 @airween 👍 @themiddle
 
@@ -41,7 +41,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Project:** Sandbox on Lambda: replacing OpenResty as the Sandbox front-end with an AWS Lambda function
 
-* **Project:** Testing: enhancing the FTW testing language. Discussion about features we want to support more engines/use cases. 👍 @fzipi (moved into [Platform Specific Testing](https://github.com/coreruleset/coreruleset/wiki/DevRetreat23ProjectPlatformSpecificTesting))
+* ✅ **Project:** Testing: enhancing the FTW testing language. Discussion about features we want to support more engines/use cases. 👍 @fzipi (moved into [Platform Specific Testing](https://github.com/coreruleset/coreruleset/wiki/DevRetreat23ProjectPlatformSpecificTesting))
 
 
 ### Workshops / Discussions
