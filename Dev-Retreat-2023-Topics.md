@@ -23,15 +23,15 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ### Weeklong Projects
 
-* **Project:** CRS Status Page 👍 @airween, @dune73, @franbuehler
+* **Project:** CRS Status Page 👍 @airween, @dune73, @franbuehler, @redxanadu
   * Finish writing the tests, including for any new rules added since last year! (Issue: #2953)
   * Website, branding?
 
-* **Project:** Quantitative approach to false positives by testing rules (transformations + operator (regex, parallel match, etc.)) against large bodies of examples of natural language, e.g. Wikipedia, Reddit, news articles (example corpora: https://wortschatz.uni-leipzig.de/en/download), tangible results before we bring out CRSv4 - 👍 @theseion, @airween, @dune73, @m4tteop, @franbuehler, @themiddle
+* **Project:** Quantitative approach to false positives by testing rules (transformations + operator (regex, parallel match, etc.)) against large bodies of examples of natural language, e.g. Wikipedia, Reddit, news articles (example corpora: https://wortschatz.uni-leipzig.de/en/download), tangible results before we bring out CRSv4 - 👍 @theseion, @airween, @dune73, @m4tteop, @franbuehler, @themiddle, @redxanadu
 
-* **Project:** Bringing the ModSecurity v3 + Nginx tests up to the same level as the ModSecurity v2 + Apache tests, so we can enable them for the automated GitHub testing. - 👍 @theseion, @airween, @m4tteoP, @franbuehler, @themiddle ([together with Coraza?](https://owasp.slack.com/archives/C05BNS825FZ/p1698823176652849))
+* **Project:** Bringing the ModSecurity v3 + Nginx tests up to the same level as the ModSecurity v2 + Apache tests, so we can enable them for the automated GitHub testing. - 👍 @theseion, @airween, @m4tteoP, @franbuehler, @themiddle, @redxanadu ([together with Coraza?](https://owasp.slack.com/archives/C05BNS825FZ/p1698823176652849))
 
-* **Project:** One parser to rule them all. Having one parser where we can join our efforts and can be used from multiple programming languages can be done. 👍 @airween 👍 @fzipi. @themiddle
+* **Project:** One parser to rule them all. Having one parser where we can join our efforts and can be used from multiple programming languages can be done. 👍 @airween 👍 @fzipi, @themiddle
 
 * **Project:** Adding a Coraza container option to https://github.com/coreruleset/modsecurity-crs-docker - 👍 @theseion 👍 @fzipi, @m4tteoP, @franbuehler 
 
@@ -46,9 +46,9 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ### Workshops / Discussions
 
-* **Discussion:** ModSecurity EOL in July 2024: Status and plans 👍 @airween, @franbuehler, @themiddle
+* **Discussion:** ModSecurity EOL in July 2024: Status and plans 👍 @airween, @franbuehler, @themiddle, @redxanadu
 
-* **Discussion:** Roadmap discussion, short release cycles, subproject review 👍 @dune73 👍 @fzipi, @franbuehler
+* **Discussion:** Roadmap discussion, short release cycles, subproject review 👍 @dune73 👍 @fzipi, @franbuehler, @redxanadu
 
 * **Discussion(?):** Come up with a plan to address old and stale issues (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215)) 👍 @dune73
 
@@ -58,23 +58,23 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Discussion / ideas board(?):** Google Summer of Code: Potential project ideas etc. so we're slightly more ready for GSoC 2024 👍 @dune73 👍 @fzipi
 
-* **Workshop:** crs-toolchain update: 👍 @airween, @dune73
+* **Workshop:** crs-toolchain update: 👍 @airween, @dune73, @redxanadu
   * What are the new features and how do you use them? 
   * Review/walkthrough of constructs like 'unix-shell-upto3' etc. so we all understand what they mean and how they work, for when writing and updating rules etc.
 
-* **Workshop:** Walkthrough of all the GitHub Lang / GitHub Workflow / Actions we use on the CRS repo. Plus discussion of how can we document these for the knowledge/awareness of all CRS devs? 👍 @airween, @franbuehler
+* **Workshop:** Walkthrough of all the GitHub Lang / GitHub Workflow / Actions we use on the CRS repo. Plus discussion of how can we document these for the knowledge/awareness of all CRS devs? 👍 @airween, @franbuehler, @redxanadu
 
 * **Discussion(?):** Review Project organization into sub-projects 👍 @airween
 
-* **Discussion:** Renaming the project: 👍 @dune73, @theseion, @franbuehler, @themiddle
+* **Discussion:** Renaming the project: 👍 @dune73, @theseion, @franbuehler, @themiddle, @redxanadu
 
 * **Discussion:** Projects - we earmark a certain amount of our annual budget to fund a few projects. What projects do we want to fund over the next year?
 
-* **Discussion:** Performance boosts by disabling many rules by tag. More tags = more overhead (more regex execution)? Is this an acceptably small performance hit? How should we use tags: should we document "users must not re-use CRS tags because CRS may disable entire tag categories"? Should we limit that certain tags must only be used within certain files, and enforce this with the linter? - 👍 @theseion, @airween, @themiddle
+* **Discussion:** Performance boosts by disabling many rules by tag. More tags = more overhead (more regex execution)? Is this an acceptably small performance hit? How should we use tags: should we document "users must not re-use CRS tags because CRS may disable entire tag categories"? Should we limit that certain tags must only be used within certain files, and enforce this with the linter? - 👍 @theseion, @airween, @themiddle, @redxanadu
 
 * **Workshop**: Try out the GSoC performance testing framework - 👍 @theseion, @airween, @dune73, @m4tteoP, @franbuehler
 
-* **Workshop:** ‘Unix command’ rule set walkthrough (e.g. explanation of 932230, 932231, 932232, 932235… and friends and how they work, how they're linked, and how can we improve the documentation to better explain them to users?):
+* **Workshop:** ‘Unix command’ rule set walkthrough (e.g. explanation of 932230, 932231, 932232, 932235… and friends and how they work, how they're linked, and how can we improve the documentation to better explain them to users?): @redxanadu
 
 * **Discussion:** Engine optimized rules - [chat](https://owasp.slack.com/archives/G01K88J8SDB/p1691653403755649) 👍 @airween 👍 @fzipi
 
