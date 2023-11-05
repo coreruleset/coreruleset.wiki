@@ -46,9 +46,9 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ### Workshops / Discussions
 
-* **Discussion:** ModSecurity EOL in July 2024: Status and plans 👍 @airween
+* **Discussion:** ModSecurity EOL in July 2024: Status and plans 👍 @airween, @franbuehler
 
-* **Discussion:** Roadmap discussion, subproject review 👍 @dune73 👍 @fzipi
+* **Discussion:** Roadmap discussion, subproject review 👍 @dune73 👍 @fzipi, @franbuehler
 
 * **Discussion(?):** Come up with a plan to address old and stale issues (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215)) 👍 @dune73
 
