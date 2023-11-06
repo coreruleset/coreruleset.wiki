@@ -12,6 +12,11 @@
 * franbuehler
 * dune73
 
+### Links
+
+https://github.com/coreruleset/coreruleset/wiki/DevRetreat21StatusPage
+Link to test issue: https://github.com/coreruleset/coreruleset/issues/2953
+
 ### Tasks
 
 * Do the math with regards to test coverage
@@ -22,4 +27,4 @@
 * Run tests
 * Minimal display
 
-Link to test issue: https://github.com/coreruleset/coreruleset/issues/2953
+
