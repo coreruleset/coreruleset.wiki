@@ -1,5 +1,4 @@
-# Roapmap
-
+# Roadmap
 
 Date: 2023-11-06<br/>
 
@@ -49,3 +48,13 @@ In this scheme, the first digit represents the major release, the 2nd digit the 
 
 ```
 
+### Meetings
+
+- The second meeting of the month will address stale PRs. They could be tagged or filter by TTL.
+
+### Subprojects
+
+Besides the listed in the previous edition, we add:
+
+- Rule Language
+- DevOnDuty
