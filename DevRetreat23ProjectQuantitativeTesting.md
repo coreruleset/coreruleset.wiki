@@ -8,6 +8,10 @@
 
 ### Participants
 
-* n.n.
+* @M4tteoP
+* @theseion
+* @redxanadu
+* @airween
+* @franbuehler
 
 ### FIXME
