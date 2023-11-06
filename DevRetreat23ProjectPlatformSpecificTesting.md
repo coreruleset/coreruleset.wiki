@@ -22,7 +22,7 @@
 |--|--|--|
 | 920100-4 | theMiddle | Return a 400 bad request (reproduced using netcat, it doesn't seems effective using curl here) `CONNECT 1.2.3.4:80 HTTP/1.1`|
 | 920100-8 | theMiddle | The colon in the path is not allowed by default, and Apache will block it. Nginx, on the other hand, allows colons in the path and, in this case, returns a 404. `/index.html:80?I=Like&Apples=Today#tag` |
-| 920100-14 | theMiddle | - |
+| 920100-14 | theMiddle | Invalid request line produces a 400 bad request on Nginx. This prevents matching any rules and also return a 403. `\|GET / HTTP/1.0` |
 | 920100-16 | theMiddle | - |
 | 920180-1 | theMiddle | - |
 | 920180-3 | theMiddle | - |
