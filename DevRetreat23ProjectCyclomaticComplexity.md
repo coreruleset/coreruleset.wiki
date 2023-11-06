@@ -9,164 +9,85 @@ Incorporating the Cyclomatic Complexity score into all rules based on the number
 * n.n.
 
 ### Scoring by Entity
-
-
 #### Variables
-- ARGS
-- ARGS_COMBINED_SIZE
-- ARGS_GET
-- ARGS_GET_NAMES
-- ARGS_NAMES
-- ARGS_POST
-- ARGS_POST_NAMES
-- AUTH_TYPE
-- DURATION
-- ENV
-- FILES
-- FILES_COMBINED_SIZE
-- FILES_NAMES
-- FULL_REQUEST
-- FULL_REQUEST_LENGTH
-- FILES_SIZES
-- FILES_TMPNAMES
-- FILES_TMP_CONTENT
-- GEO
-- HIGHEST_SEVERITY
-- INBOUND_DATA_ERROR
-- MATCHED_VAR
-- MATCHED_VARS
-- MATCHED_VAR_NAME
-- MATCHED_VARS_NAMES
-- MODSEC_BUILD
-- MULTIPART_CRLF_LF_LINES
-- MULTIPART_FILENAME
-- MULTIPART_NAME
-- MULTIPART_PART_HEADERS
-- MULTIPART_STRICT_ERROR
-- MULTIPART_UNMATCHED_BOUNDARY
-- OUTBOUND_DATA_ERROR
-- PATH_INFO
-- PERF_ALL
-- PERF_COMBINED
-- PERF_GC
-- PERF_LOGGING
-- PERF_PHASE1
-- PERF_PHASE2
-- PERF_PHASE3
-- PERF_PHASE4
-- PERF_PHASE5
-- PERF_RULES
-- PERF_SREAD
-- PERF_SWRITE
-- QUERY_STRING
-- REMOTE_ADDR
-- REMOTE_HOST
-- REMOTE_PORT
-- REMOTE_USER
-- REQBODY_ERROR
-- REQBODY_ERROR_MSG
-- REQBODY_PROCESSOR
-- REQUEST_BASENAME
-- REQUEST_BODY
-- REQUEST_BODY_LENGTH
-- REQUEST_COOKIES
-- REQUEST_COOKIES_NAMES
-- REQUEST_FILENAME
-- REQUEST_HEADERS
-- REQUEST_HEADERS_NAMES
-- REQUEST_LINE
-- REQUEST_METHOD
-- REQUEST_PROTOCOL
-- REQUEST_URI
-- REQUEST_URI_RAW
-- RESPONSE_BODY
-- RESPONSE_CONTENT_LENGTH
-- RESPONSE_CONTENT_TYPE
-- RESPONSE_HEADERS
-- RESPONSE_HEADERS_NAMES
-- RESPONSE_PROTOCOL
-- RESPONSE_STATUS
-- RULE
-- SCRIPT_BASENAME
-- SCRIPT_FILENAME
-- SCRIPT_GID
-- SCRIPT_GROUPNAME
-- SCRIPT_MODE
-- SCRIPT_UID
-- SCRIPT_USERNAME
-- SDBM_DELETE_ERROR
-- SERVER_ADDR
-- SERVER_NAME
-- SERVER_PORT
-- SESSION
-- SESSIONID
-- STATUS_LINE
-- STREAM_INPUT_BODY
-- STREAM_OUTPUT_BODY
-- TIME
-- TIME_DAY
-- TIME_EPOCH
-- TIME_HOUR
-- TIME_MIN
-- TIME_MON
-- TIME_SEC
-- TIME_WDAY
-- TIME_YEAR
-- TX
-- UNIQUE_ID
-- URLENCODED_ERROR
-- USERID
-- USERAGENT_IP
-- WEBAPPID
-- WEBSERVER_ERROR_LOG
-- XML
+
+0 for only 1 simple variable
+1 for looping over 2 or more variables
+1 for each collections
+
+Varibale Score Examples:
+
+| Example                    | Score |
+| ---                        | --- |
+| REQUEST_URI                | 0 |
+| ARGS                       | 1 |
+| ARGS:foo                   | 1 |
+| ARGS:foo\|ARGS:bar         | 3 |
+| REQUEST_URI\|SERVER_NAME   | 1 |
+| REQUEST_URI\|ARGS          | 2 |
+
+
+
 
 
 
 #### Transformation functions
-- base64Decode
-- sqlHexDecode
-- base64DecodeExt
-- base64Encode
-- cmdLine
-- compressWhitespace
-- cssDecode
-- escapeSeqDecode
-- hexDecode
-- hexEncode
-- htmlEntityDecode
-- jsDecode
-- length
-- lowercase
-- md5
-- none
-- normalisePath
-- normalizePath
-- normalisePathWin
-- normalizePathWin
-- parityEven7bit
-- parityOdd7bit
-- parityZero7bit
-- removeNulls
-- removeWhitespace
-- replaceComments
-- removeCommentsChar
-- removeComments
-- replaceNulls
-- urlDecode
-- uppercase
-- urlDecodeUni
-- urlEncode
-- utf8toUnicode
-- sha1
-- trimLeft
-- trimRight
-- trim
+
+1 or more Transformation function: 1 score
+if is there a collection on variable list, then add 1 to score for each trasnfromation function
+
+
+| Example                                                           | Score |
+| ---                                                               | --- |
+| REQUEST_URI "@rx foo" "t:uppercase"                               | 1 |
+| ARGS "@rx foo" "t:uppercase"                                      | 2 |
+| REQUEST_URI\|SERVER_NAME "@rx foo" "t:uppercase"                  | 2 |
+| ARGS\|REQUEST_URI "@rx foo" "t:lowercase"                         | 3 | 
+| ARGS\|REQUEST_URI "@rx foo" "t:lowercase,t:cmdLine,t:hexDecode,"  | 3 | 
+
+- 1 = base64Decode
+- 1 = sqlHexDecode
+- 1 = base64DecodeExt
+- 1 = base64Encode
+- 1 = cmdLine
+- 1 = compressWhitespace
+- 1 = cssDecode
+- 1 = escapeSeqDecode
+- 1 = hexDecode
+- 1 = hexEncode
+- 1 = htmlEntityDecode
+- 1 = jsDecode
+- 1 = length
+- 1 = lowercase
+- 1 = md5
+- 1 = none
+- 1 = normalisePath
+- 1 = normalizePath
+- 1 = normalisePathWin
+- 1 = normalizePathWin
+- 1 = parityEven7bit
+- 1 = parityOdd7bit
+- 1 = parityZero7bit
+- 1 = removeNulls
+- 1 = removeWhitespace
+- 1 = replaceComments
+- 1 = removeCommentsChar
+- 1 = removeComments
+- 1 = replaceNulls
+- 1 = urlDecode
+- 1 = uppercase
+- 1 = urlDecodeUni
+- 1 = urlEncode
+- 1 = utf8toUnicode
+- 1 = sha1
+- 1 = trimLeft
+- 1 = trimRight
+- 1 = trim
 
 
 
 
-#### Actions
+Actions
 - accuracy
 - allow
 - append
@@ -175,6 +96,24 @@ Incorporating the Cyclomatic Complexity score into all rules based on the number
 - capture
 - chain
 - ctl
+    - auditEngine
+    - auditLogParts
+    - debugLogLevel
+    - forceRequestBodyVariable
+    - requestBodyAccess
+    - requestBodyLimit
+    - requestBodyProcessor
+    - responseBodyAccess
+    - responseBodyLimit
+    - ruleEngine
+    - ruleRemoveById
+    - ruleRemoveByMsg
+    - ruleRemoveByTag
+    - ruleRemoveTargetById
+    - ruleRemoveTargetByMsg
+    - ruleRemoveTargetByTag
+    - hashEngine
+    - hashEnforcement
 - deny
 - deprecatevar
 - drop
@@ -255,5 +194,5 @@ Incorporating the Cyclomatic Complexity score into all rules based on the number
 - within
 
 
-#### Macro Expansion
+Macro Expansion
 
