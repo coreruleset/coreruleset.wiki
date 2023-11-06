@@ -46,37 +46,37 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ### Workshops / Discussions
 
+* **Discussion:** Renaming the project: 👍 @dune73, 👍 @theseion, 👍 @franbuehler, 👍 @themiddle, 👍 @redxanadu, 👍 @m4tteoP
+
+* **Workshop**: Try out the GSoC performance testing framework - 👍 @theseion, 👍 @airween, 👍 @dune73, 👍 @m4tteoP, 👍 @franbuehler
+
 * **Discussion:** ModSecurity EOL in July 2024: Status and plans 👍 @airween, 👍 @franbuehler, 👍 @themiddle, 👍 @redxanadu
 
 * **Discussion:** Roadmap discussion, short release cycles, subproject review 👍 @dune73 👍 @fzipi, 👍 @franbuehler, 👍 @redxanadu
 
-* **Discussion(?):** Come up with a plan to address old and stale issues (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215)) 👍 @dune73
-
-* **Discussion(?):** Come up with a plan to address updating lists 👍 @fzipi, 👍 @franbuehler
-
-* **Discussion(?):** Policy or at least advice and guide when and how to do plugin releases (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215)) - 👍 @theseion, 👍 @airween
-
-* **Discussion / ideas board(?):** Google Summer of Code: Potential project ideas etc. so we're slightly more ready for GSoC 2024 👍 @dune73 👍 @fzipi
+* **Discussion:** Performance boosts by disabling many rules by tag. More tags = more overhead (more regex execution)? Is this an acceptably small performance hit? How should we use tags: should we document "users must not re-use CRS tags because CRS may disable entire tag categories"? Should we limit that certain tags must only be used within certain files, and enforce this with the linter? - 👍 @theseion, 👍 @airween, 👍 @themiddle, 👍 @redxanadu
 
 * **Workshop:** crs-toolchain update: 👍 @airween, 👍 @dune73, 👍 @redxanadu
   * What are the new features and how do you use them? 
   * Review/walkthrough of constructs like 'unix-shell-upto3' etc. so we all understand what they mean and how they work, for when writing and updating rules etc.
 
+* **Discussion:** Come up with a plan to address updating lists 👍 @fzipi, 👍 @franbuehler
+
+* **Discussion:** Policy or at least advice and guide when and how to do plugin releases (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215)) - 👍 @theseion, 👍 @airween
+
+* **Discussion / ideas board:** Google Summer of Code: Potential project ideas etc. so we're slightly more ready for GSoC 2024 👍 @dune73 👍 @fzipi
+
 * **Workshop:** Walkthrough of all the GitHub Lang / GitHub Workflow / Actions we use on the CRS repo. Plus discussion of how can we document these for the knowledge/awareness of all CRS devs? 👍 @airween, 👍 @franbuehler, 👍 @redxanadu
 
-* **Discussion(?):** Review Project organization into sub-projects 👍 @airween
+* **Discussion:** Engine optimized rules - [chat](https://owasp.slack.com/archives/G01K88J8SDB/p1691653403755649) 👍 @airween 👍 @fzipi
 
-* **Discussion:** Renaming the project: 👍 @dune73, 👍 @theseion, 👍 @franbuehler, 👍 @themiddle, 👍 @redxanadu, 👍 @m4tteoP
+* **Discussion:** Come up with a plan to address old and stale issues (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215)) 👍 @dune73
 
-* **Discussion:** Projects - we earmark a certain amount of our annual budget to fund a few projects. What projects do we want to fund over the next year?
-
-* **Discussion:** Performance boosts by disabling many rules by tag. More tags = more overhead (more regex execution)? Is this an acceptably small performance hit? How should we use tags: should we document "users must not re-use CRS tags because CRS may disable entire tag categories"? Should we limit that certain tags must only be used within certain files, and enforce this with the linter? - 👍 @theseion, 👍 @airween, 👍 @themiddle, 👍 @redxanadu
-
-* **Workshop**: Try out the GSoC performance testing framework - 👍 @theseion, 👍 @airween, 👍 @dune73, 👍 @m4tteoP, 👍 @franbuehler
+* **Discussion:** Review Project organization into sub-projects 👍 @airween
 
 * **Workshop:** ‘Unix command’ rule set walkthrough (e.g. explanation of 932230, 932231, 932232, 932235… and friends and how they work, how they're linked, and how can we improve the documentation to better explain them to users?): 👍 @redxanadu
 
-* **Discussion:** Engine optimized rules - [chat](https://owasp.slack.com/archives/G01K88J8SDB/p1691653403755649) 👍 @airween 👍 @fzipi
+* **Discussion:** Projects - we earmark a certain amount of our annual budget to fund a few projects. What projects do we want to fund over the next year?
 
 * **Discussion:** Moving rules with FPs from PL1 to PL2 has made it challenging to smoothly transition to PL2 in production with version 4.0. We need to find a solution.
 
