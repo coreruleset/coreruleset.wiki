@@ -58,3 +58,8 @@ Besides the listed in the previous edition, we add:
 
 - Rule Language
 - DevOnDuty
+
+### Project Management
+
+- We still pay the full amount to Christian, taking into account the mean in the past 2 years is more than the threshold.
+- We need the support from OWASP for fundraising (they have stated in their September 2023 meet that they will be having a fundraising subproject/comittee)
