@@ -9,7 +9,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * Weeklong Project #3: [Status Page](DevRetreat23ProjectStatusPage)
 * Weeklong Project #4: [Cyclomatic Complexity](DevRetreat23ProjectCyclomaticComplexity)
 * Workshop / Discussion #1: Sunday afternoon, late: **Arrival, ModSec EOL, Coraza, dev retreat projects, Sponsoring and everything (preparation of roadmap discussion)** 
-* Workshop / Discussion #2: Monday afternoon, early: **[Roadmap discussion](RoadmapDiscussion), subproject review**
+* Workshop / Discussion #2: Monday afternoon, early: **[Roadmap discussion](DevRetreat23DiscussionRoadmap), subproject review**
 * Workshop / Discussion #3: Monday afternoon, late: **FIXME**
 * Workshop / Discussion #4: Wednesday afternoon, early: **FIXME**
 * Workshop / Discussion #5: Wednesday afternoon, late: **FIXME**
