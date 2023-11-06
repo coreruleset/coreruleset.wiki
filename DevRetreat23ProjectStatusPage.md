@@ -21,7 +21,7 @@
 
 ### Tasks
 
-[x] Do the math with regards to test coverage
+* [x] Do the math with regards to test coverage
 * [ ] Implement missing tests
 * [ ] Get pipeline / terraform 
 * [ ] Get Azure setup up and running
