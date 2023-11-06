@@ -20,7 +20,13 @@
 
 |Rule ID | Assigned To | Description |
 |--|--|--|
-| 920100-4 | theMiddle | - |
+| 920100-4 | theMiddle | Return a 400 bad request (reproduced using netcat, it doesn't seems effective using curl here) ```http
+CONNECT 1.2.3.4:80 HTTP/1.1
+Accept: text/xml,application/xml,application/xhtml+xml,text/html;q=0.9,text/plain;q=0.8,image/png,*/*;q=0.5
+Connection: close
+Host: localhost
+User-Agent: OWASP CRS test agent
+```|
 | 920100-8 | theMiddle | - |
 | 920100-14 | theMiddle | - |
 | 920100-16 | theMiddle | - |
