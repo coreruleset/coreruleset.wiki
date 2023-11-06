@@ -60,13 +60,13 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
   * What are the new features and how do you use them? 
   * Review/walkthrough of constructs like 'unix-shell-upto3' etc. so we all understand what they mean and how they work, for when writing and updating rules etc.
 
+* **Workshop:** Walkthrough of all the GitHub Lang / GitHub Workflow / Actions we use on the CRS repo. Plus discussion of how can we document these for the knowledge/awareness of all CRS devs? 👍 @airween, 👍 @franbuehler, 👍 @redxanadu
+
 * **Discussion:** Come up with a plan to address updating lists 👍 @fzipi, 👍 @franbuehler
 
 * **Discussion:** Policy or at least advice and guide when and how to do plugin releases (see [monthly meeting Aug 2023](https://github.com/coreruleset/coreruleset/issues/3252#issuecomment-1668414215)) - 👍 @theseion, 👍 @airween
 
 * **Discussion / ideas board:** Google Summer of Code: Potential project ideas etc. so we're slightly more ready for GSoC 2024 👍 @dune73 👍 @fzipi
-
-* **Workshop:** Walkthrough of all the GitHub Lang / GitHub Workflow / Actions we use on the CRS repo. Plus discussion of how can we document these for the knowledge/awareness of all CRS devs? 👍 @airween, 👍 @franbuehler, 👍 @redxanadu
 
 * **Discussion:** Engine optimized rules - [chat](https://owasp.slack.com/archives/G01K88J8SDB/p1691653403755649) 👍 @airween 👍 @fzipi
 
