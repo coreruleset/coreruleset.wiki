@@ -1,0 +1,11 @@
+## Roadmap for 2023 and onwards
+
+- Move away from using plain _SecRule_ language and use a structured format
+  - This implies we are going to generate the CRS in the future based in this format
+  - We need to have a parser to read the actual conf files, and write the CRS in the original format
+  
+- After the major v4.0 release, we want to have a minor version where we focus on:
+  - Cleanup old rules
+  - Have each rule better documented
+
+  
