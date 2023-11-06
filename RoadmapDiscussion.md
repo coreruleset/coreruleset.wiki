@@ -7,5 +7,10 @@
 - After the major v4.0 release, we want to have a minor version where we focus on:
   - Cleanup old rules
   - Have each rule better documented
+  - Performance tests included
 
-  
+- Release cycle:
+  - From BB, we learned that we should not postpone releases
+  - We'll have an LTS release for the v4 major releases. See [semantic versioning](https://semver.org/). MAJOR.MINOR.PATCH
+  - We cut monthly releases (if there were changes)
+ 
