@@ -14,8 +14,8 @@
 
 ### Links
 
-https://github.com/coreruleset/coreruleset/wiki/DevRetreat21StatusPage
-Link to test issue: https://github.com/coreruleset/coreruleset/issues/2953
+* https://github.com/coreruleset/coreruleset/wiki/DevRetreat21StatusPage
+* Link to test issue: https://github.com/coreruleset/coreruleset/issues/2953
 
 ### Tasks
 
