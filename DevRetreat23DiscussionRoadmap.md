@@ -50,16 +50,17 @@ In this scheme, the first digit represents the major release, the 2nd digit the 
 
 ### Meetings
 
-- The second meeting of the month will address stale PRs. They could be tagged or filter by TTL.
+- The second meeting of the month will address stale PRs. They could be tagged or filtered by TTL.
 
 ### Subprojects
 
 Besides the listed in the previous edition, we add:
 
 - Rule Language
+  - Decision: A new repo was created and once the initial information is gathered, it will be made public.
 - DevOnDuty
 
 ### Project Management
 
-- We still pay the full amount to Christian, taking into account the mean in the past 2 years is more than the threshold.
-- We need the support from OWASP for fundraising (they have stated in their September 2023 meet that they will be having a fundraising subproject/comittee)
+- We still pay the full amount to Christian, taking into account that the mean in the past 2 years is more than the threshold.
+- We need support from OWASP for fundraising (they have stated in their September 2023 meeting that they will be having a fundraising subproject/committee)
