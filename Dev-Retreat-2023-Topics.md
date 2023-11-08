@@ -10,11 +10,11 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * Weeklong Project #4: [Cyclomatic Complexity](DevRetreat23ProjectCyclomaticComplexity)
 * Workshop / Discussion #1: Sunday afternoon, late: **Arrival, ModSec EOL, Coraza, dev retreat projects, Sponsoring and everything (preparation of roadmap discussion)** 
 * Workshop / Discussion #2: Monday afternoon, early: **[Roadmap discussion](DevRetreat23DiscussionRoadmap), subproject review**
-* Workshop / Discussion #3: Monday afternoon, late: **FIXME**
-* Workshop / Discussion #4: Wednesday afternoon, early: **FIXME**
-* Workshop / Discussion #5: Wednesday afternoon, late: **FIXME**
-* Workshop / Discussion #6: Thursday afternoon, early: **FIXME**
-* Workshop / Discussion #7: Thursday afternoon, late: **FIXME**
+* Workshop / Discussion #3: Monday afternoon, late: Whatever we discussed here
+* Workshop / Discussion #4: Wednesday afternoon, early: Renaming the project
+* Workshop / Discussion #5: Wednesday afternoon, late: crs-toolchain, maybe GitHub workflow
+* Workshop / Discussion #6: Thursday afternoon, early: Performance testing framework
+* Workshop / Discussion #7: Thursday afternoon, late: Untangle bug that is stuck on the tags, ID question (performance impact; CRSv4 showstopper)
 * Workshop / Discussion #8: Saturday afternoon, early: **FIXME**
 * Workshop / Discussion #9: Saturday afternoon, late: **FIXME**
 
