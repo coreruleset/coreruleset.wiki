@@ -23,7 +23,7 @@ Open Security Rules (<-!-> Open-AppSec)
 Application Security Rules
 Frontline
 Smart Rules
-Q Application Security Rules (QASR)
+QASR Application Security Rules (QASR)
 
 Step 2: Vote on Core Rule Set variant name
 OWASP Core Rule Set
