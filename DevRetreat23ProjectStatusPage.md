@@ -87,7 +87,6 @@ The report JSON is a concatenated JSON file that contains static items that we d
       "fail": 44,
       "total": 119
     },
-    "run": 119,
     "success": [
       "911100-5",
       "913100-1",
@@ -102,22 +101,6 @@ The report JSON is a concatenated JSON file that contains static items that we d
       "920250-1",
       "920280-1",
       ...
-    ],
-    "skipped": [
-      "911100-1",
-      "911100-2",
-      "911100-3", 
-      ...     
-    ],
-    "ignored": [],
-    "forced-pass": [],
-    "forced-fail": [],
-    "runtime": {
-      "911100-5": 447333206,
-      "913100-1": 408786126,
-      "920100-16": 411696750,
-      ...
-    },
-    "TotalTime": 51221818351
+    ]
   }
 }
