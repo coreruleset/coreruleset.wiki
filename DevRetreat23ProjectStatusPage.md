@@ -2,7 +2,7 @@
 
 ### Description / Goals
 
-* See discussion in 2021
+* See [discussion in 2021](https://github.com/coreruleset/coreruleset/wiki/DevRetreat21StatusPage)
 
 ### Participants
 
