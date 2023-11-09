@@ -36,10 +36,6 @@ The report JSON is a concatenated JSON file that contains static items that we d
 
 ```
 { 
-  "tests": {
-    "successful": integer
-    "failed": integer
-  },
   "paranoia-levels": {
     "blocking-paranoia-level: "(full|limited|none)",
     "detection-paranoia-level: "(full|limited|none)"
@@ -79,4 +75,47 @@ The report JSON is a concatenated JSON file that contains static items that we d
   "logging": {
     "alert-message": "(full|partial|none)",
     "debug": "(full|partial|none)"
+  },
+  "live-tests": {
+    "metadata": {
+      "platform": "azure",
+      "commit": "foo",
+      "date": "2023-11-09 17:52:43",
+      "success": 75,
+      "fail": 44,
+      "total": 119
+    },
+    "run": 119,
+    "success": [
+      "911100-5",
+      "913100-1",
+      "920120-1",
+      "920170-2",
+      ...
+    ],
+    "failed": [
+      "920100-16",
+      "920180-1",
+      "920210-2",
+      "920250-1",
+      "920280-1",
+      ...
+    ],
+    "skipped": [
+      "911100-1",
+      "911100-2",
+      "911100-3", 
+      ...     
+    ],
+    "ignored": [],
+    "forced-pass": [],
+    "forced-fail": [],
+    "runtime": {
+      "911100-5": 447333206,
+      "913100-1": 408786126,
+      "920100-16": 411696750,
+      ...
+    },
+    "TotalTime": 51221818351
   }
+}
