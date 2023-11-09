@@ -22,11 +22,10 @@
 ### Tasks
 
 * [x] Do the math with regards to test coverage
-* [ ] Implement missing tests
-* [ ] Get pipeline / terraform 
+* [x] Implement missing tests
+* [x] Get pipeline / terraform up and running 
 * [x] Get Azure setup up and running
 * [ ] Define report JSON
-* [ ] Run tests
+* [x] Run tests
 * [ ] Minimal display
-
 
