@@ -75,31 +75,8 @@ The report JSON is a concatenated JSON file that contains static items that we d
     "tx_total_arg_length": "(yes|no)",
     "tx_max_file_size": "(yes|no)",
     "tx_combined_file_sizes": "(yes|no)"
+  },
+  "logging": {
+    "alert-message": "(full|partial|none)",
+    "debug": "(full|partial|none)"
   }
-       Setting variables (crs-setup.conf)
-        It must be possible to define which HTTP methods are allowed (tx.allowed_methods).
-        It must be possible to define which media types are allowed (tx.allowed_request_content_type).
-        It must be possible to define which HTTP versions are allowed (tx.allowed_http_versions).
-        It must be possible to define which file extensions are allowed (tx.restricted_extensions).
-        It must be possible to define forbidden request headers (tx.restricted_headers).
-        It must be possible to define which character encodings ("charsets") are permitted as part of the Content-Type header (tx.allowed_request_content_type_charset).
-        It must be possible to define a maximum permitted number of request arguments (tx.max_num_args).
-        It must be possible to define a maximum permitted length of an individual request argument name (tx.arg_name_length).
-        It must be possible to define a maximum permitted length of an individual request argument (tx.arg_length).
-        It must be possible to define a maximum permitted combined length of all request arguments (tx.total_arg_length).
-        It must be possible to define a maximum permitted uploaded file size (tx.max_file_size).
-        It must be possible to define a maximum permitted combined size of all uploaded files (tx.combined_file_sizes).
-    Logging
-        The implementation must expose at least as much per-transaction logging information as a full error log entry from the reference ModSecurity with Apache platform.
-        The implementation must provide access to audit logging functionality.
-        The implementation must provide access to debug logging functionality.
-
-
-
-```
-
- 
-
-
-
-
