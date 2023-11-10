@@ -6,6 +6,11 @@
 
 This site explains the values set in the static-description.yaml for Azure.
 
+### Links
+
+* [Supported versions: 3.2, 3.1, 3.0, or 2.2.9](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/application-gateway-crs-rulegroups-rules)
+
+
 ## Report JSON
 
 
