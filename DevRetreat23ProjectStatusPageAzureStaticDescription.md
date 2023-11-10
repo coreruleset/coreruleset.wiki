@@ -16,6 +16,9 @@ This site explains the values set in the static-description.yaml for Azure.
 
 ## Report JSON
 
+See [static-description.json on GitHub](https://github.com/coreruleset/status-page/blob/azure/static-description.json).
+
+
 
 ```
 {
