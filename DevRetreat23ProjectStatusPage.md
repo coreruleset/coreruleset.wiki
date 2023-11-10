@@ -108,3 +108,16 @@ The report JSON is a concatenated JSON file that contains static items that we d
     ]
   }
 }
+
+## Display
+
+For the MVP, we will be working with a static page or set of pages. The access will be top down / hierarchical. You enter on the platform overview and you can then drill down and eventuall jump to the rules or test repo.
+
+### Views
+
+#### View 1 : Platform Overview
+
+#### View 2 : Individual Platform
+
+#### View 3 : Tests of the Platform
+
