@@ -85,7 +85,6 @@ The report JSON is a concatenated JSON file that contains static items that we d
   },
   "live-tests": {
     "metadata": {
-      "platform": "azure",
       "commit": "foo",
       "date": "2023-11-09 17:52:43",
       "success": 75,
