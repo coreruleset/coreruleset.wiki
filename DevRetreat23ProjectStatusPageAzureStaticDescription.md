@@ -24,12 +24,12 @@ This site explains the values set in the static-description.yaml for Azure.
       "supported-crs-version": "<string>"
     }
     "paranoia-levels": {
-      "blocking-paranoia-level: "(full|limited|none)",
-      "detection-paranoia-level: "(full|limited|none)"
+      "blocking-paranoia-level": "(full|limited|none)",
+      "detection-paranoia-level": "(full|limited|none)"
     },
     "anomaly-scoring": {
-      "dynamic-inbound-threshold: "(yes|no)",
-      "dynamic-outbound-threshold: "(yes|no)"
+      "dynamic-inbound-threshold": "(yes|no)",
+      "dynamic-outbound-threshold": "(yes|no)"
     },
     "body": {
       "request-body-acccess": "(yes|no)",
@@ -43,7 +43,7 @@ This site explains the values set in the static-description.yaml for Azure.
       "exclude-tag-at-configtime": "(yes|partial|no)",
       "exclude-parameter-per-tag-at-configtime": "(yes|partial|no)",
       "exclude-tag-at-runtime": "(yes|partial|no)",
-      "exclude-parameter-per-tag-at-runtime": "(yes|partial|no)",
+      "exclude-parameter-per-tag-at-runtime": "(yes|partial|no)"
     },
     "variables": {
       "tx_allowed_methods": "(yes|no)",
