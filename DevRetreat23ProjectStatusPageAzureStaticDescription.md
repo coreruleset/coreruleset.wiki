@@ -18,50 +18,47 @@ This site explains the values set in the static-description.yaml for Azure.
 
 
 ```
-{ 
-  "static-description": {
-    "metadata": {
-      "platform": "<name>",
-      "supported-crs-version": "<string>"
-    }
+{
+"static-description": {
     "paranoia-levels": {
-      "blocking-paranoia-level": "(full|limited|none)",
-      "detection-paranoia-level": "(full|limited|none)"
+      "blocking-paranoia-level": "limited",
+      "detection-paranoia-level": "none"
     },
     "anomaly-scoring": {
-      "dynamic-inbound-threshold": "(yes|no)",
-      "dynamic-outbound-threshold": "(yes|no)"
+      "dynamic-inbound-threshold": "no",
+      "dynamic-outbound-threshold": "no"
     },
     "body": {
-      "request-body-acccess": "(yes|no)",
-      "response-body-acccess": "(yes|no)"
+      "request-body-acccess": "yes",
+      "response-body-acccess": "no"
     },
     "rule-exclusions": {
-      "exclude-rule-at-configtime": "(yes|partial|no)",
-      "exclude-parameter-per-rule-at-configtime": "(yes|partial|no)",
-      "exclude-rule-at-runtime": "(yes|partial|no)",
-      "exclude-parameter-per-rule-at-runtime": "(yes|partial|no)",
-      "exclude-tag-at-configtime": "(yes|partial|no)",
-      "exclude-parameter-per-tag-at-configtime": "(yes|partial|no)",
-      "exclude-tag-at-runtime": "(yes|partial|no)",
-      "exclude-parameter-per-tag-at-runtime": "(yes|partial|no)"
+      "exclude-rule-at-configtime": "yes",
+      "exclude-parameter-per-rule-at-configtime": "partial",
+      "exclude-rule-at-runtime": "no",
+      "exclude-parameter-per-rule-at-runtime": "no",
+      "exclude-tag-at-configtime": "no",
+      "exclude-parameter-per-tag-at-configtime": "no",
+      "exclude-tag-at-runtime": "no",
+      "exclude-parameter-per-tag-at-runtime": "no"
     },
     "variables": {
-      "tx_allowed_methods": "(yes|no)",
-      "tx_allowed_request_content_type": "(yes|no)",
-      "tx_allowed_http_versions": "(yes|no)",
-      "tx_restricted_extensions": "(yes|no)",
-      "tx_restricted_headers": "(yes|no)",
-      "tx_allowed_request_content_type_charset": "(yes|no)",
-      "tx_max_num_args": "(yes|no)",
-      "tx_arg_name_length": "(yes|no)",
-      "tx_arg_length": "(yes|no)",
-      "tx_total_arg_length": "(yes|no)",
-      "tx_max_file_size": "(yes|no)",
-      "tx_combined_file_sizes": "(yes|no)"
+      "tx_allowed_methods": "no",
+      "tx_allowed_request_content_type": "no",
+      "tx_allowed_http_versions": "no",
+      "tx_restricted_extensions": "no",
+      "tx_restricted_headers": "no",
+      "tx_allowed_request_content_type_charset": "no",
+      "tx_max_num_args": "no",
+      "tx_arg_name_length": "no",
+      "tx_arg_length": "no",
+      "tx_total_arg_length": "no",
+      "tx_max_file_size": "no",
+      "tx_combined_file_sizes": "no"
     },
     "logging": {
-      "alert-message": "(full|partial|none)",
-      "debug": "(full|partial|none)"
+      "alert-message": "full",
+      "debug": "none"
     }
+  }
 }
