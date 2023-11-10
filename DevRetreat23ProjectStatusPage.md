@@ -38,8 +38,9 @@ The report JSON is a concatenated JSON file that contains static items that we d
 { 
   "static-description": {
     "metadata": {
-      "platform": "<name>",
-      "supported-crs-version": "<string>"
+      "platform": "<string>",
+      "crs-version": "<string>",
+      "paranoia-level": "<string>"
     }
     "paranoia-levels": {
       "blocking-paranoia-level: "(full|limited|none)",
