@@ -25,7 +25,7 @@
 * [x] Implement missing tests
 * [x] Get pipeline / terraform up and running 
 * [x] Get Azure setup up and running
-* [ ] Define report JSON
+* [x] Define report JSON
 * [x] Run tests
 * [ ] Minimal display
 
@@ -37,6 +37,10 @@ The report JSON is a concatenated JSON file that contains static items that we d
 ```
 { 
   "static-description": {
+    "metadata": {
+      "platform": "<name>",
+      "supported-crs-version": "<string>"
+    }
     "paranoia-levels": {
       "blocking-paranoia-level: "(full|limited|none)",
       "detection-paranoia-level: "(full|limited|none)"
