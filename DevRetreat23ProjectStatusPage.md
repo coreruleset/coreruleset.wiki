@@ -43,12 +43,12 @@ The report JSON is a concatenated JSON file that contains static items that we d
       "paranoia-level": "<string>"
     }
     "paranoia-levels": {
-      "blocking-paranoia-level: "(full|limited|none)",
-      "detection-paranoia-level: "(full|limited|none)"
+      "blocking-paranoia-level": "(full|limited|none)",
+      "detection-paranoia-level": "(full|limited|none)"
     },
     "anomaly-scoring": {
-      "dynamic-inbound-threshold: "(yes|no)",
-      "dynamic-outbound-threshold: "(yes|no)"
+      "dynamic-inbound-threshold": "(yes|no)",
+      "dynamic-outbound-threshold": "(yes|no)"
     },
     "body": {
       "request-body-acccess": "(yes|no)",
