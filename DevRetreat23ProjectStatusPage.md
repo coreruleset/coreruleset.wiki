@@ -188,6 +188,9 @@ draft = false
 ### Launch of local hugo
 
 ```
+$ git clone git@github.com:coreruleset/status-page.git crs-status-page
+$ cd crs-status-page
+$ git submodule update --init --recursive
 $ cd display
 $ hugo server
 ```
