@@ -11,6 +11,9 @@ So we decided to go with the minimal version and team LASR promises to add the r
 
 **We agree unanimously that we want to drop ModSecurity from the name and use CRS mainly.**
 
+This is a minimal change that we communicate, but it will not lead to account and domain changes. Also the rules are not being touched.
+
+
 
 
 
@@ -36,6 +39,7 @@ Application Security Rules
 Frontline
 Smart Rules
 QASR Application Security Rules (QASR)
+LASR (L7ASR)
 
 Step 2: Vote on Core Rule Set variant name
 OWASP Core Rule Set
@@ -53,6 +57,7 @@ Step 3: Final Vote:
 
 
 # Pros and cons
+
 ## LASR
 
 |**Pros**             | **Cons**  |
