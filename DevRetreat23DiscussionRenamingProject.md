@@ -38,3 +38,25 @@ Step 3: Final Vote:
 - <new cool name 2>
 - <new cool name 3>
 ```
+
+
+# Pros and cons
+## LASR
+
+|**Pros**             | **Cons**  |
+|-----------------|----------------|
+| Iconic acronym   | lasr.org not available |
+| Communicates what we do | GitHub name not available |
+| Has security in the name | Not the “coolest” name |
+| No similar name with security context | Need to rename lots of things |
+| New identity, independent of ModSecurity |
+
+## CRS
+
+|**Pros**             | **Cons**           |
+|-----------------|----------------|
+| Known in the community | Not very memorable |
+| Need to rename only few things | Name clash with Christian Relief Services |
+|                 | crs.org not available |
+|                 | “Name change” probably not clear. As long as it’s CRS, it will be associated with ModSecurity (for some at least) |
+|                 | No clear meaning anymore (“core” of what?) |
