@@ -1,5 +1,7 @@
 ## Cyclomatic Complexity
 
+**This project started on Monday, but came to a relative fast end, when it was discovered that Cyclomatic Complexity was a fixed term used in computer science and that it was not possible to do this with ModSec unless implementing it diligently for SecLang. A different approach would be based on the GSoC performance testing framework. So the project stopped.**
+
 ### Description / Goals
 
 Incorporating the Cyclomatic Complexity score into all rules based on the number of variables, the type of operators used, the count of transformation functions, as well as the quantity of ctl, setvar operations, and chain occurrences.
