@@ -33,6 +33,15 @@ Welcome to the coreruleset wiki!
 ### Dev-Retreat-2023 Budapest
 * [Dev Retreat in Budapest Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2023)
 * [Dev Retreat Topics](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2023-Topics)
+  * [Project: Implementing a testsuite to test rules for FPs on a scale](DevRetreat23ProjectQuantitativeTesting)
+  * [Project: Bringing the ModSecurity v3 + Nginx and Coraza Tests into our CI](DevRetreat23ProjectPlatformSpecificTesting)
+  * [Project: Status Page](DevRetreat23ProjectStatusPage)
+  * [Project: Cyclomatic Complexity](DevRetreat23ProjectCyclomaticComplexity)
+  * [Roadmap Discussion](DevRetreat23DiscussionRoadmap)
+  * [Release Plan Discussion](https://github.com/coreruleset/coreruleset/wiki/DevRetreat23DiscussionRoadmap#release-cycle) (Part of Roadmap Discussion) 
+  * [Renaming Discussion](DevRetreat23DiscussionRenamingProject)
+  * [Probability Score Discussion](DevRetreat23DiscussionFpProbabilityScore)
+  * [Changelog Updates Discussion](DevRetreat23DiscussionChangelogUpdates)
 
 ### Dev-Retreat-2022 Varese
 * [Dev Retreat in Varese Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2022)
