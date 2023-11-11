@@ -49,7 +49,9 @@ Step 3: Final Vote:
 | Communicates what we do | GitHub name not available |
 | Has security in the name | Not the “coolest” name |
 | No similar name with security context | Need to rename lots of things |
-| New identity, independent of ModSecurity |
+| New identity, independent of ModSecurity | Big name change may delay release |
+| | Big name change is piling up big changes coming with ModSec, new release plan, new rule language, more then many can chew |
+
 
 ## CRS
 
@@ -57,6 +59,6 @@ Step 3: Final Vote:
 |-----------------|----------------|
 | Known in the community | Not very memorable |
 | Need to rename only few things | Name clash with Christian Relief Services |
-|                 | crs.org not available |
-|                 | “Name change” probably not clear. As long as it’s CRS, it will be associated with ModSecurity (for some at least) |
+| We can concentrate on development again | crs.org not available |
+| Option to play around with meaning  | “Name change” probably not clear. As long as it’s CRS, it will be associated with ModSecurity (for some at least) |
 |                 | No clear meaning anymore (“core” of what?) |
