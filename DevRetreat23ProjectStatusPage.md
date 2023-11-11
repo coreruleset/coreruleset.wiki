@@ -180,3 +180,12 @@ draft = false
         {{ .Content }}
 
 ```
+
+### Launch of local hugo
+
+```
+$ cd display
+$ hugo server
+```
+
+http://localhost:1313/test/
