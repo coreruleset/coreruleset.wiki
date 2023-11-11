@@ -4,7 +4,7 @@
 
 * See [Project Status Page 2023](https://github.com/coreruleset/coreruleset/wiki/DevRetreat23ProjectStatusPage/)
 
-This site explains the values set in the static-description.yaml for Azure.
+This site explains the values set in the static-description.json for Azure.
 
 ### More Info
 
