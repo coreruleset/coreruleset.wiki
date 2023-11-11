@@ -50,10 +50,10 @@ Step 3: Final Vote:
 | Has security in the name | Not the “coolest” name |
 | No similar name with security context | Need to rename lots of things |
 | New identity, independent of ModSecurity | Clash with other cyber products / projects using Laser name or metaphor |
-| | Big name change may delay release |
+| Vendors can not cheat by using "core rule set" and making users think they are using "Core Rule Set" | Big name change may delay release |
 | | Will harm uptake / adoption of release |
 | | Big name change is piling up big changes coming with ModSec, new release plan, new rule language, more then many can chew |
-
+| | LASER has an aggressive connotation but we're a "defensive" project |
 
 ## CRS
 
