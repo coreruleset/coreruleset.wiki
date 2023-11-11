@@ -51,6 +51,7 @@ Step 3: Final Vote:
 | No similar name with security context | Need to rename lots of things |
 | New identity, independent of ModSecurity | Big name change may delay release |
 | | Big name change is piling up big changes coming with ModSec, new release plan, new rule language, more then many can chew |
+| | Will harm uptake / adoption of big release |
 
 
 ## CRS
