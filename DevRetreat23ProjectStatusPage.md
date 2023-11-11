@@ -146,6 +146,8 @@ draft = false
 ```
 * Layout in layout folder `layout/page/crs-status-page.html`
 ```
+        ...
+
 	{{ range $.Site.Data.crsstatus }}
 	  <div>
 	    <h3>Overview</h3>
@@ -178,6 +180,8 @@ draft = false
 	{{ end }}
 
         {{ .Content }}
+
+        ...
 
 ```
 
