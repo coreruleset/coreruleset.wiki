@@ -27,7 +27,7 @@
 * [x] Get Azure setup up and running
 * [x] Define report JSON
 * [x] Run tests
-* [ ] Minimal display
+* [x] Minimal display
 
 
 ## Report JSON
@@ -122,9 +122,61 @@ For the MVP, we will be working with a static page or set of pages. The access w
 
 ### Views
 
-#### View 1 : Platform Overview
+The target is probably a page with 3 hierarchical views:
 
-#### View 2 : Individual Platform
+* Platform Overview
+* Individual Platform 
+* Tests of the Platform
 
-#### View 3 : Tests of the Platform
+For the the MVP, we have the view of the individual platform including the list of tests.
 
+### Implementation
+
+* Hugo rendering the JSON via the hugo `range` function within a layout.
+* Saved in the status page repo in subfolder `display`
+* Hugo setup following the quickstart tutorial: https://gohugo.io/getting-started/quick-start/
+* Minimal page `test.md`
+```
++++
+title = 'CRS Support on Azure'
+layout = 'crs-status-page'
+date = 2023-11-11T08:47:34+01:00
+draft = false
++++
+```
+* Layout in layout folder `layout/page/crs-status-page.html`
+```
+	{{ range $.Site.Data.crsstatus }}
+	  <div>
+	    <h3>Overview</h3>
+	    <div>Paranoia level support (blocking): {{ .staticdescription.paranoialevels.blockingparanoialevel }}</div>
+	    <div>Paranoia level support (detection): {{ .staticdescription.paranoialevels.detectionparanoialevel }}</div>
+	    <div>Anomaly scoring (inbound): {{ .staticdescription.anomalyscoring.dynamicinboundthreshold }}</div>
+	    <div>Anomaly scoring (outbound): {{ .staticdescription.anomalyscoring.dynamicoutboundthreshold }}</div>
+	    <div>CRS version (commit): {{ .livetests.metadata.commit }}</div>
+	    <div>Date of testrun: {{ .livetests.metadata.date }}</div>
+	    <div>Total number of tests executed: {{ .livetests.metadata.total }}</div>
+	    <div>Number of successful tests: {{ .livetests.metadata.success }}</div>
+	    <div>Number of fail tests: {{ .livetests.metadata.fail }}</div>
+	  </div>
+	  <h3>Individual Tests</h3>
+	{{ end }}
+
+	{{ range $v := $.Site.Data.crsstatus }}
+		<ul>
+		{{ range $key, $value := .livetests.tests }}
+			<li>
+				{{ $key }} 
+				{{ if ( eq $value "success" ) }} 
+					{{ emojify ":check_mark_button:" }} 
+				{{ else }}
+					{{ emojify ":fire:" }} 
+				{{ end }}
+			</li>
+		{{ end }}
+		</ul>
+	{{ end }}
+
+        {{ .Content }}
+
+```
