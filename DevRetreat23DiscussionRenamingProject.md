@@ -7,7 +7,7 @@ We discussed a new name on at least 4 occasions. We mostly agreed that ModSecuri
 So we decided to go with the minimal version and team LASR promises to add the renaming discussion to the agenda next year. In the meantime, the following resolution found a majority.
 
 
-**After much discussion, we are not able to settle on a completely new name.***
+**After much discussion, we are not able to settle on a completely new name.**
 
 **We agree unanimously that we want to drop ModSecurity from the name and use CRS mainly.**
 
