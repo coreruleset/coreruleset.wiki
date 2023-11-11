@@ -2,6 +2,18 @@
 
 Our long name "OWASP ModSecurity Core Rule Set" does not cover Coraza and all the non-ModSec WAFs. Additionally, Core Rule Set did not really catch on with our audience.
 
+We discussed a new name on at least 4 occasions. We mostly agreed that ModSecurity should be removed and that "CRS" / "Core Rule Set" would be better. But half of the attendees wanted to adopt a completely new name. Among dozens of new names, "LASR" / "Layer 7 Application Security Rules" was seen as the best contender. Yet we did not manage to reconcile the two parties and we did not find a solution.
+
+So we decided to go with the minimal version and team LASR promises to add the renaming discussion to the agenda next year. In the meantime, the following resolution found a majority.
+
+
+**After much discussion, we are not able to settle on a completely new name.***
+
+**We agree unanimously that we want to drop ModSecurity from the name and use CRS mainly.**
+
+
+
+
 Date: 2023-11-08<br/>
 
 Participants: 9 Dev Retreat participants
