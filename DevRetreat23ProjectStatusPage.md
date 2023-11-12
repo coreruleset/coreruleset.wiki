@@ -195,4 +195,5 @@ $ cd display
 $ hugo server
 ```
 
-http://localhost:1313/test/
+http://localhost:1313/azure/
+http://localhost:1313/cloudflare/
