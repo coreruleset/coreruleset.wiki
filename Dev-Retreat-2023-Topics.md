@@ -15,8 +15,8 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * Workshop / Discussion #5: Wednesday afternoon, late: crs-toolchain, maybe GitHub workflow
 * Workshop / Discussion #6: Thursday afternoon, early: Performance testing framework
 * Workshop / Discussion #7: Thursday afternoon, late: Untangle bug that is stuck on the tags, ID question (performance impact; CRSv4 showstopper)
-* Workshop / Discussion #8: Saturday afternoon, early: **FIXME**
-* Workshop / Discussion #9: Saturday afternoon, late: **FIXME**
+* Workshop / Discussion #8: Saturday afternoon, early: **[Renaming the project](DevRetreat23DiscussionGSoC2024)**
+* Workshop / Discussion #9: Saturday afternoon, late: **[Dev Retreat 2024](DevRetreat23DiscussionDevRetreat2024)**
 
 
 ## Freeform list of topics we want to address
