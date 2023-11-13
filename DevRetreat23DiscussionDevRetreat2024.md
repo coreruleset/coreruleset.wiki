@@ -1,4 +1,10 @@
-# Dev Retreat 2024
+# Review of Dev Retreat 2023 and Ideas for Dev Retreat 2024
+
+## Review
+
+* Good balance of work and fun
+* Comfortable hotel
+* Interesting activities in the city
 
 ## Thoughts and ideas about Dev Retreat 2024
 
