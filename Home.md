@@ -42,6 +42,8 @@ Welcome to the coreruleset wiki!
   * [Renaming Discussion](DevRetreat23DiscussionRenamingProject)
   * [Probability Score Discussion](DevRetreat23DiscussionFpProbabilityScore)
   * [Changelog Updates Discussion](DevRetreat23DiscussionChangelogUpdates)
+  * [Google Summer of Code Ideas Discussion](DevRetreat23DiscussionGSoC2024)
+  * [Dev Retreat 2024 Discussion](DevRetreat23DiscussionDevRetreat2024)
 
 ### Dev-Retreat-2022 Varese
 * [Dev Retreat in Varese Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2022)
