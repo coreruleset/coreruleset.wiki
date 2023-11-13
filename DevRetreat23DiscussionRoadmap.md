@@ -36,13 +36,13 @@ Here is a scheme with example release numbers:
 ```
 			Standard Releases	LTS1		LTS2
 			[new rules]		[no new rules]	[no new rules]
-	December	4.0.0	
+	December	4.0.0					3.3.6 LTS
 	January		4.1.0			4.0.1 LTS
 	February	4.2.0			
-	March		4.3.0			4.0.2 LTS	3.3.6
-	April		4.4.0			4.0.3 LTS	3.3.7
+	March		4.3.0			4.0.2 LTS	
+	April		4.4.0			4.0.3 LTS	3.3.7 LTS
 	...
-	March 2024				4.15.0 LTS	4.0.8
+	March 2024	4.15.0			4.15.0 LTS	4.0.8 LTS         (The 3.3.x release is now EOL)
 
 In this scheme, the first digit represents the major release, 
 the 2nd digit the monthly minor release, the 3rd digit 
