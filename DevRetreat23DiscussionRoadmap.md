@@ -44,7 +44,9 @@ Here is a scheme with example release numbers:
 	...
 	March 2024				4.15.0 LTS	4.0.8
 
-In this scheme, the first digit represents the major release, the 2nd digit the monthly minor release, the 3rd digit the patch release where we fix false positive and breaking bugs.
+In this scheme, the first digit represents the major release, 
+the 2nd digit the monthly minor release, the 3rd digit 
+the patch release where we fix false positive and breaking bugs.
 
 ```
 
