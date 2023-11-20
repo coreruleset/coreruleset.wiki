@@ -192,7 +192,7 @@ $ git clone git@github.com:coreruleset/status-page.git crs-status-page
 $ cd crs-status-page
 $ git submodule update --init --recursive
 $ cd display
-$ hugo server
+$ hugo server --config hugo.toml
 ```
 
 http://localhost:1313/azure/
