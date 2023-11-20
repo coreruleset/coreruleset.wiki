@@ -194,6 +194,7 @@ $ git submodule update --init --recursive
 $ cd display
 $ hugo server --config hugo.toml
 ```
+To access this PoC use: http://localhost:1313/test/
 
 http://localhost:1313/azure/
 http://localhost:1313/cloudflare/
