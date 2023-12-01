@@ -72,6 +72,7 @@ We merged FIXME PRs since the last monthly project chat.
 
 ## Separate 2nd Meeting (Monday, 2023-12-18)
 
+* coreruleset/secrules_parsing#43
 * FIXME: Agenda to be defined
 
 ## How to get to our slack and join the meeting?
