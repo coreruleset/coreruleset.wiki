@@ -19,7 +19,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Rules
 
-* FIXME: Please fill in
+* Additional tests implemented. We have 80% coverage for PL1 with isolated tests now (see status page) 
 
 #### CRS Sandbox
 
@@ -62,6 +62,7 @@ A blog post to counter Open-AppSec's FUD campaign is in the making.
 
 #### CRS Status Page
 
+* 80% coverage for PL1 with isolated tests accomplished 
 * We have a fully automated PoC for Azure and a manual setup for Cloudflare. Details in https://github.com/coreruleset/coreruleset/wiki/DevRetreat23ProjectStatusPage
 
 
