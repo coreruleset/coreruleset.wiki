@@ -11,8 +11,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * [OpenCRE](https://www.opencre.org/) got in touch with us. They are interested in our CAPEC tagging.
 * [modsecurity-cli](https://github.com/AvalZ/modsecurity-cli) to test rules on the fly if you do not want to use the crs sandbox
 * ModSecurity community is getting nervous: [Blog Post 1 with some traction (in Spanish)](https://blog.elhacker.net/2023/11/alternativas-final-proyecto-modsecurity-waf.html), [Blog Post 2 by OpenAppSec continuing FUD campaign](https://www.openappsec.io/post/transitioning-from-modsecurity-waf-to-open-appsec-at-it-creation-netherlands)
-* [New ModSec + CRS installation guide von Fedora](https://www.linuxcapable.com/install-modsecurity-owasp-core-rule-set-with-nginx-on-fedora-linux/)
-* 
+* [New ModSec + CRS installation guide from Fedora](https://www.linuxcapable.com/install-modsecurity-owasp-core-rule-set-with-nginx-on-fedora-linux/)
 
 
 ### Inside development
@@ -31,7 +30,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Plugins
 
-* FIXME: Please fill in
+* A couple of fixes to WP and NextCloud
 
 #### Documentation and Public Relations
 
@@ -50,7 +49,7 @@ A blog post to counter Open-AppSec's FUD campaign is in the making.
 
 #### Tools
 
-* FIXME: Please fill in
+* Proposal for changelog update automation (https://github.com/coreruleset/coreruleset/pull/3400)
 
 #### Testing incl. Seaweed and many future plans
 
