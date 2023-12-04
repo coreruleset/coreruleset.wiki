@@ -19,7 +19,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Rules
 
-* Additional tests implemented. We have 80% coverage for PL1 with isolated tests now (see status page) 
+* Additional tests implemented. We have 80% coverage for PL1 with isolated tests now (see status page)
 
 #### CRS Sandbox
 
@@ -54,6 +54,7 @@ A blog post to counter Open-AppSec's FUD campaign is in the making.
 
 #### Testing incl. Seaweed and many future plans
 
+* ModSecurity3 and Coraza are getting better test coverage with the goal to integrate them into the CI/CD pipeline. Additional deviations of ModSecurity3 identified.
 * Quantitative testing made big progress during dev retreat: First overview of open problems in https://github.com/coreruleset/coreruleset/issues/3392
 
 #### Containers
