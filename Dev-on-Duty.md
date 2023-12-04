@@ -25,12 +25,13 @@
 | Week 45<br/>6 Nov - 12 Nov  | All-Stars     |                     |                    | GH: <br/>SO: [#1 (AH)](https://stackoverflow.com/questions/77434547/rate-limit-on-a-per-ip-basis-using-modsecurity/77436610), [#2 (AH)](https://security.stackexchange.com/questions/273029/modsecurity-crs-allow-header-accept-charset/273080#273080)<br/>ML: <br/> TW: <br/> Slack: |
 | Week 46<br/>13 Nov - 19 Nov | @azurit       | Nov 13, 19:26 CET   |                    | GH: [#22](https://github.com/coreruleset/wordpress-rule-exclusions-plugin/issues/22)<br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 47<br/>20 Nov - 26 Nov | @franbuehler  | Nov 20, 08:45 CET   |                    | GH: [#3387](https://github.com/coreruleset/coreruleset/issues/3387), [#3388](https://github.com/coreruleset/coreruleset/pull/3388) <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 48<br/>27 Nov - 3 Dec  | @airween      | Nov 27, 13:21 CET   |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 48<br/>27 Nov - 3 Dec  | @airween      | Nov 27, 13:21 CET   |                    | GH: [#3389](https://github.com/coreruleset/coreruleset/issues/3389)<br/>SO: [#1](https://stackoverflow.com/questions/77583424/is-it-safe-to-remove-modsecurity-multipart-unmatched-boundary-rule-for-springboo)<br/>ML: <br/> TW: <br/> Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1701627742528689) |
 | Week 49<br/>4 Dec - 10 Dec  | @redxanadu    |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 50<br/>11 Dec - 17 Dec | @dune73       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 51<br/>18 Dec - 24 Dec | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 52<br/>25 Dec - 31 Dec | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 01<br/>1 Jan - 7 Jan   | @m4tteop      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 02<br/>8 Jan - 14 Jan  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 
 ## Schedule 2023 1st and 2nd quarter
 
