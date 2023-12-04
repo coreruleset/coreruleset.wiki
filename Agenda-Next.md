@@ -78,14 +78,42 @@ A blog post to counter Open-AppSec's FUD campaign is in the making.
 
 ### PRs that have been merged since the last meeting
 
-* #FIXME
+* #3391
+* #3388
+* #3380
+* #3379
+* #3302
+* #3373
+* #3374
+* #3372
+* #3370
+* #3360
+* #3365
+* #3361
+* #3362
+* #3366
+* #3367
+* #3363
+* #3357
+* #3358
+* #3352
+* #3356
+* #3350
 
-We merged FIXME PRs since the last monthly project chat.
+We merged 21 PRs since the last monthly project chat.
 
-### Open issues and PRs
+## Open PRs
 
-* As of Monday, we have FIXME open issues.
-* As of Monday, we have FIXME open pull requests.
+### Open PRs marked *DRAFT* or *work in progress* or *needs action*
+
+* #3395
+* #3394
+* #3400
+* #3378
+* #3201
+* #3347
+* #3292
+* #2637
 
 ## Separate 2nd Meeting (Monday, 2023-12-18)
 
