@@ -8,7 +8,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
-* [FIXME](FIXME)
+* [OpenCRE](https://www.opencre.org/) got in touch with us. They are interested in our CAPEC tagging.
 
 ### Inside development
 
@@ -22,7 +22,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Security
 
-* FIXME: Please fill in
+* Project is discussing a security finding. Fix is unclear so far.
 
 #### Plugins
 
@@ -30,11 +30,16 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* FIXME: Please fill in
+* Blog: https://coreruleset.org/20231130/meet-the-crs-team-felipe-the-team-player-on-the-other-side-of-the-atlantic/
+* Blog: https://coreruleset.org/20231128/discussions-excursions-and-hard-work-crs-developer-retreat-2023-days-2-7/
+* Blog: https://coreruleset.org/20231109/meet-the-crs-team-andrew-the-technical-writer-who-loves-eurovision-and-doom-ii/
+* Blog: https://coreruleset.org/20231105/universe-domination-plans-in-budapest-the-crs-developer-retreat-2023-day-1/
+* Blog: https://coreruleset.org/20231026/crs-version-4-0-0-release-candidate-2-available/
 
 #### Project Administration and Sponsor relationships
 
-* FIXME: Please fill in
+* Swiss Post signed up as sponsor
+* OWASP changed the payment provider for reimbursements. So far all looks OK for us.
 
 #### Tools
 
@@ -42,7 +47,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Testing incl. Seaweed and many future plans
 
-* FIXME: Please fill in
+* Quantitative testing made big progress during dev retreat: First overview of open problems in https://github.com/coreruleset/coreruleset/issues/3392
 
 #### Containers
 
@@ -50,7 +55,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Status Page
 
-* FIXME: Please fill in
+* We have a fully automated PoC for Azure and a manual setup for Cloudflare. Details in https://github.com/coreruleset/coreruleset/wiki/DevRetreat23ProjectStatusPage
 
 
 ## Project discussions and decisions
