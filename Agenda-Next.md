@@ -22,7 +22,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Sandbox
 
-* FIXME: Please fill in
+* We fixed one problem with the sandbox where the filesystem got full from executions. Cleaning up and adding more disk solved the problem.
 
 #### Security
 
@@ -58,7 +58,7 @@ A blog post to counter Open-AppSec's FUD campaign is in the making.
 
 #### Containers
 
-* FIXME: Please fill in
+* No changes since last meeting.
 
 #### CRS Status Page
 
