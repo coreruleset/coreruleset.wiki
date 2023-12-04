@@ -58,6 +58,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * Course of action around security issue V3E (issue documented in private security tracker repo, technical details discussed in private dev channel, discussion about course of action during chat)
 * Discuss improvement of security process (Vulnerability Disclosure Process? Establishing a Security Team?)
 * Define threshold for FPs for CRSv4 (see #3392)
+* Backport of fixes in 3.3.5 to 3.2.4.
  
 
 ## Rules development, key project numbers
