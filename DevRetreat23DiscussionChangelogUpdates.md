@@ -17,4 +17,4 @@ This was a 20 minute group discussion.
 
 ## PR / Issue to implement this
 
-* JC volunteered to work on this
+* JC volunteered to work on this (Update: in the end Max implemented it in PR https://github.com/coreruleset/coreruleset/pull/3400)
