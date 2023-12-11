@@ -27,7 +27,7 @@
 | Week 47<br/>20 Nov - 26 Nov | @franbuehler  | Nov 20, 08:45 CET   |                    | GH: [#3387](https://github.com/coreruleset/coreruleset/issues/3387), [#3388](https://github.com/coreruleset/coreruleset/pull/3388) <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 48<br/>27 Nov - 3 Dec  | @airween      | Nov 27, 13:21 CET   |                    | GH: [#3389](https://github.com/coreruleset/coreruleset/issues/3389)<br/>SO: [#1](https://stackoverflow.com/questions/77583424/is-it-safe-to-remove-modsecurity-multipart-unmatched-boundary-rule-for-springboo)<br/>ML: <br/> TW: <br/> Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1701627742528689) |
 | Week 49<br/>4 Dec - 10 Dec  | @redxanadu    | 4 Dec, 13:20 UTC    |                    | GH: [#3402](https://github.com/coreruleset/coreruleset/issues/3402)<br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 50<br/>11 Dec - 17 Dec | @dune73       | 11 Dec, 12:00 CET   |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 50<br/>11 Dec - 17 Dec | @dune73       | 11 Dec, 12:00 CET   |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: [#1](https://app.slack.com/client/T04T40NHX/CBKGH8A5P)|
 | Week 51<br/>18 Dec - 24 Dec | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 52<br/>25 Dec - 31 Dec | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 01<br/>1 Jan - 7 Jan   | @m4tteop      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
