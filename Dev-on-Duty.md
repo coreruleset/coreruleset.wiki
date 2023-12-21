@@ -33,6 +33,26 @@
 | Week 01<br/>1 Jan - 7 Jan   | @m4tteop      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 02<br/>8 Jan - 14 Jan  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 03<br/>15 Jan - 21 Jan | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 04<br/>22 Jan - 28 Jan | @Xhoenix  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 05<br/>29 Jan - 4 Feb | @Xhoenix  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 06<br/>5 Feb - 11 Feb | @Xhoenix  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 07<br/>12 Feb - 18 Feb | @Xhoenix  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 08<br/>19 Feb - 25 Feb | @Xhoenix  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 09<br/>26 Feb - 3 Mar | @Xhoenix  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 10<br/>4 Mar - 10 Mar | @Xhoenix  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 11<br/>11 Mar - 17 Mar | @Xhoenix  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 12<br/>18 Mar - 24 Mar | @Xhoenix  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 13<br/>25 Mar - 31 Mar | @Xhoenix  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+
+
+
+
+
+
+
+
+
+
 
 
 ## Schedule 2023 1st and 2nd quarter
