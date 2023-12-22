@@ -34,7 +34,7 @@
 | Week 02<br/>8 Jan - 14 Jan  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 03<br/>15 Jan - 21 Jan | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 04<br/>22 Jan - 28 Jan | @Xhoenix  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 04<br/>29 Jan - 4 Feb | n.n  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 04<br/>29 Jan - 4 Feb | @azurit  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 04<br/>5 Feb - 11 Feb | n.n  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 04<br/>12 Feb - 18 Feb | n.n  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 08<br/>19 Feb - 25 Feb | @Xhoenix  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
