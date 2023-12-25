@@ -29,7 +29,7 @@
 | Week 49<br/>4 Dec - 10 Dec  | @redxanadu    | 4 Dec, 13:20 UTC    |                    | GH: [#3402](https://github.com/coreruleset/coreruleset/issues/3402)<br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 50<br/>11 Dec - 17 Dec | @dune73       | 11 Dec, 12:00 CET   |                    | GH: <br/>SO: [#1](https://stackoverflow.com/questions/77640491/apache2-webdav-large-file-error-413-request-entity-too-large), [#2](https://stackoverflow.com/questions/77649710/wordpress-open-accordion-code-snippet-request-failed-with-status-code-418-on-dr#comment136900375_77649710)<br/>ML: <br/> TW: <br/> Slack: [#1](https://app.slack.com/client/T04T40NHX/CBKGH8A5P), [#2](https://app.slack.com/client/T04T40NHX/CBKGH8A5P) |
 | Week 51<br/>18 Dec - 24 Dec | @franbuehler  | 18 Dec, 08:55 CET   |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
-| Week 52<br/>25 Dec - 31 Dec | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
+| Week 52<br/>25 Dec - 31 Dec | @azurit       | Dec 25, 10:19 CET   |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 01<br/>1 Jan - 7 Jan   | @m4tteop      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 02<br/>8 Jan - 14 Jan  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
 | Week 03<br/>15 Jan - 21 Jan | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/> TW: <br/> Slack: |
