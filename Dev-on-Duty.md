@@ -4,7 +4,7 @@
 
 | *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                  |
 | --------------------------- | ------------- | ------------------- | ------------------ | ------------------------------------------ |
-| Week 1<br/>1 Jan - 7 Jan    | @m4tteop      | 1 Jan, 10:00 CET    |                    | GH: [#3453](https://github.com/coreruleset/coreruleset/issues/3453) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 1<br/>1 Jan - 7 Jan    | @m4tteop      | 1 Jan, 10:00 CET    |                    | GH: [#3453](https://github.com/coreruleset/coreruleset/issues/3453), [#3455](https://github.com/coreruleset/coreruleset/issues/3455) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 2<br/>8 Jan - 14 Jan   | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 3<br/>15 Jan - 21 Jan  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 4<br/>22 Jan - 28 Jan  | @xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
