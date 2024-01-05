@@ -12,7 +12,7 @@
 | Week 6<br/>5 Feb - 11 Feb   | @m4tteop      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 7<br/>12 Feb - 18 Feb  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 8<br/>19 Feb - 25 Feb  | @xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 9<br/>26 Feb - 3 Mar   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 9<br/>26 Feb - 3 Mar   | @franbuehler     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 10<br/>4 Mar - 10 Mar  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 11<br/>11 Mar - 17 Mar | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 12<br/>18 Mar - 24 Mar | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
