@@ -1,6 +1,6 @@
 This is the Agenda for the two Monthly CRS Chats.
 
-The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2024-01-08, at 20:30 CET. That's the 2nd Monday of the month (moved fro 1st due to beginning of the year). A separate issue chat is happening at the same location, same time on Monday, 2024-01-22. That's the 4th Monday of the month (also moved). Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2024-01-08, at 20:30 CET. That's the 2nd Monday of the month (moved fro 1st due to beginning of the year). A separate issue chat is happening at the same location, same time on Monday, 2024-01-15. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
