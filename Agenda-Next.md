@@ -47,6 +47,9 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Containers
 
+* New version will be out today, notable changes:
+  - Lua support
+  - Nginx version updated to 1.25
 * There is a proposal to merge a new version with [OpenResty support](https://github.com/coreruleset/modsecurity-crs-docker/pull/118)
 
 #### CRS Status Page
