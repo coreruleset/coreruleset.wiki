@@ -4,7 +4,7 @@ The general chat is going to happen on https://owasp.slack.com in the channel #c
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
-## What happend in the meantime since the chat last month
+## What happened in the meantime since the chat last month
 
 ### Outside development
 
@@ -19,7 +19,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Sandbox
 
-* FIXME
+* No news here.
 
 #### Security
 
@@ -43,11 +43,11 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Testing incl. Seaweed and many future plans
 
-* FIXME
+* No news here.
 
 #### Containers
 
-* No changes since last meeting.
+* There is a proposal to merge a new version with [OpenResty support](https://github.com/coreruleset/modsecurity-crs-docker/pull/118)
 
 #### CRS Status Page
 
@@ -61,15 +61,59 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### PRs that have been merged since the last meeting
 
-* FIXME
+* #3425
+* #3445
+* #3457
+* #3452
+* #3448
+* #3446
+* #3444
+* #3440
+* #3438
+* #3436
+* #3434
+* #3433
+* #3432
+* #3427
+* #3430
+* #3429
+* #3426
+* #3409
+* #3424
+* #3423
+* #3421
+* #3422
+* #3395
+* #3420
+* #3417
+* #3418
+* #3416
+* #3378
+* #3405
+* #3407
 
-We merged FIXME PRs since the last monthly project chat.
+We merged 30 PRs since the last monthly project chat.
 
 ## Open PRs
 
 ### Open PRs marked *DRAFT* or *work in progress* or *needs action*
 
-* FIXME
+* #3464
+* #3461
+* #3465
+* #3437
+* #3394
+* #3450
+* #3292
+* #3443
+* #3435
+* #3410
+* #3201
+* #3411
+* #3431
+* #3347
+* #2637
+
 
 ## Separate 2nd Meeting (Monday, 2024-01-22)
 
