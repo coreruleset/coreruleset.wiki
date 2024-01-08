@@ -5,17 +5,17 @@
 | *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                  |
 | --------------------------- | ------------- | ------------------- | ------------------ | ------------------------------------------ |
 | Week 1<br/>1 Jan - 7 Jan    | @m4tteop      | 1 Jan, 10:00 CET    |                    | GH: [#3453](https://github.com/coreruleset/coreruleset/issues/3453), [#3455](https://github.com/coreruleset/coreruleset/issues/3455), [#3394](https://github.com/coreruleset/coreruleset/pull/3394#issuecomment-1878602642), [#3459](https://github.com/coreruleset/coreruleset/issues/3459), [#3463](https://github.com/coreruleset/coreruleset/issues/3463) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1704467859493259) |
-| Week 2<br/>8 Jan - 14 Jan   | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 2<br/>8 Jan - 14 Jan   | @airween      | 8 Jan, 09:24 CET    |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 3<br/>15 Jan - 21 Jan  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 4<br/>22 Jan - 28 Jan  | @xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 5<br/>29 Jan - 4 Feb   | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 6<br/>5 Feb - 11 Feb   | @m4tteop      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 7<br/>12 Feb - 18 Feb  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 7<br/>12 Feb - 18 Feb  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 8<br/>19 Feb - 25 Feb  | @xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 9<br/>26 Feb - 3 Mar   | @franbuehler     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 9<br/>26 Feb - 3 Mar   | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 10<br/>4 Mar - 10 Mar  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 11<br/>11 Mar - 17 Mar | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 12<br/>18 Mar - 24 Mar | @franbuehler     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 11<br/>11 Mar - 17 Mar | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 12<br/>18 Mar - 24 Mar | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 13<br/>25 Mar - 31 Mar | @xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Schedule 2023
