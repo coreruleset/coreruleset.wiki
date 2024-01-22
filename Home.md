@@ -10,7 +10,8 @@ Welcome to the coreruleset wiki!
 ## Developers and Development
 * [[Developer Links]]
 * [[Dev-on-Duty]]
-* [Dev-on-Duty Response Templates](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty:-Response-Templates)
+  * [Dev-on-Duty Response Templates](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty:-Response-Templates)
+  * [Dev on Duty Archive](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty-Archive)
 * [[Onboarding of Developers]]
 * [[CRS Bug Bounty]]
 * [[Technical Decisions and Best Practices]]
