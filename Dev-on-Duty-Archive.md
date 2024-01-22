@@ -4,9 +4,9 @@ Please **do not delete** the information here. This information is a useful snap
 
 **Quick links:**
 
-- [2021](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty-Archive#schedule-2021)
-- [2022](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty-Archive#schedule-2022)
-- [2023](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty-Archive#schedule-2023)
+- [Schedule 2021](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty-Archive#schedule-2021)
+- [Schedule 2022](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty-Archive#schedule-2022)
+- [Schedule 2023](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty-Archive#schedule-2023)
 
 ---
 
