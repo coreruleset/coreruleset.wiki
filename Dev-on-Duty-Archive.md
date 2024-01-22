@@ -1,4 +1,4 @@
-Here lives the archive of previous years of Dev on Duty.
+Here lives the archive of previous years of [Dev on Duty](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty).
 
 Please **do not delete** the information here. This information is a useful snapshot of the effectiveness of the Dev on Duty programme. The developers may also need access to these records to track payments, for tax reasons, etc.
 
