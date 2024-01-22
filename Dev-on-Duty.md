@@ -98,3 +98,7 @@ Starting Oct 2021, we agreed on 200 USD per week of duty. Payment will be organi
 ## Response Templates
 
 -> [[Dev-on-Duty:-Response-Templates]]
+
+## Archived/Historical Data
+
+The historical Dev on Duty schedules covering previous years are kept in a [separate archive document](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty-Archive) for tidiness.
