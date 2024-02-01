@@ -13,3 +13,7 @@ This is a list of steps to onboard new CRS project developers.
 * Add bank account to list (list is with dune73)
 * Add to list of developer links at [[Developer Links]]
 * Invite to google shared folder.
+
+## Offboarding: Essentially the list above
+
+Be careful about CONTRIBUTORS file. Wait until after the next release or some other approach. Needs to be discussed on a 1:1 base.
