@@ -1,6 +1,5 @@
 | **Dev**                        | **Issues and PRs assigned** |
 | ------------------------------ | ------------- |
-| Andrea Menin / theMiddleBlue   | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3AtheMiddleBlue) |
 | Andrew Howe / RedXanadu        | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3ARedXanadu) |
 | Chaim Sanders / csanders-git   | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Acsanders-git) |
 | Christian Folini / dune73      | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Adune73) |
