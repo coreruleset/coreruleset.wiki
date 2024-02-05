@@ -9,7 +9,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 ### Outside development
 
 * The new OWASP ModSecurity project maintains a page with [weekly status updates](https://owasp.org/www-project-modsecurity/tab_news)
-* OWASP ModSecurity has released version 3.0.12, a security fix for CVE-2024-1019. [Releae Notes](https://owasp.org/www-project-modsecurity/tab_cves#cve-2024-1019-2024-01-30). All ModSecurity v3 users are advised to update to 3.0.12.
+* OWASP ModSecurity has released version 3.0.12, a security fix for CVE-2024-1019. [Release Notes](https://owasp.org/www-project-modsecurity/tab_cves#cve-2024-1019-2024-01-30). All ModSecurity v3 users are advised to update to 3.0.12.
 * CRS developer Andrea theMiddle Menin has left the project and [published a blog post](https://blog.sicuranext.com/modsecurity-path-confusion-bugs-bypass/) disclosing a bug affecting CRS users running CRS v4.0.0-RC1 and v4.0.0-RC2. Users running nightly are not affected. Users on the RC releases are advised to update to nightly. 
 
 ### Inside development
@@ -69,6 +69,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * GSoC 2024: Are we taking part again - the question is in fact open
 * CRS v4 Release Plan
+  - are plugins included in this plan? if yes, which ones?
 * #3531 -> PR tries to solve natural language FP in 932236 at PL2 (#3511). BUT if we remove the start of string `^`, 8 tests are failing. Is the removing of `^` safe enough and do we want to adjust the tests (some of them BB)? @franbuehler could work on this from Saturday on again or someone else can take it if that's too late.
 
 ## Rules development, key project numbers
