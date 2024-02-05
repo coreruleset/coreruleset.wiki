@@ -16,7 +16,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Rules
 
-* Hard technical bugs with v4 are fixed, what remains is work on FPs and non-critical bugs.
+* Hard technical bugs with v4 are fixed, what remains is work on FPs (only major rule left is 932236, is being actively discussed) and non-critical bugs.
 
 #### CRS Sandbox
 
@@ -26,7 +26,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * :wrench: Longstanding problem V3E has been fixed.
 * Another decoding problem is on the table. Security implications, but CRS users on stable releases are not affected. We hear OWASP ModSecurity is planning for a solution.
-* It has been brought to our attention that Andrea theMiddle Menin has reported security issues that he has reported to CRS before in bug bounty programs. The situation is a bit delicate but with this pulling out of the CRS project the situation is cleared up.
+* It has been brought to our attention that Andrea theMiddle Menin has reported security issues that he has reported to CRS before in bug bounty programs. The situation is a bit delicate but with his pulling out of the CRS project the situation is cleared up.
 
 #### Plugins
 
