@@ -16,15 +16,17 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Rules
 
-* FIXME: Please fill in
+* Hard technical bugs with v4 are fixed, what remains is work on FPs and non-critical bugs.
 
 #### CRS Sandbox
 
-* FIXME: Please fill in
+* With Andrea theMiddle Menin pulling out of the project, the Sandbox is a bit in limbo. Development has stalled for several months anyways, but we need to re-organize that.
 
 #### Security
 
-* FIXME: Please fill in
+* Londstanding problem V3E has been fixed.
+* Another decoding problem is on the table. Security implications, but CRS users on stable releases are not affected. We hear OWASP ModSecurity is planning for a solution.
+* It has been brought to our attention that Andrea theMiddle Menin has reported security issues that he has reported to CRS before in bug bounty programs. The situation is a bit delicate but with this pulling out of the CRS project the situation is cleared up.
 
 #### Plugins
 
@@ -36,7 +38,9 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Project Administration and Sponsor relationships
 
-* FIXME: Please fill in
+* F5 / NGINX has stopped CRS sponsoring. This was expected since they focused more and more on the F5 WAF commercially.
+* Sponsoring of United Security Providers from Switzerland has not been properly announced. But their logo is on the website.
+* We need to fill 2-3 vacant sponsoring positions to make up for lost sponsoring
 
 #### Tools
 
@@ -44,7 +48,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Testing incl. Seaweed and many future plans
 
-* FIXME: Please fill in
+* Quantitative testing for false positive on ARGS proves to be very, very helpful.
 
 #### Containers
 
@@ -52,7 +56,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Status Page
 
-* FIXME: Please fill in
+* On hold until CRSv4 is out
 
 
 ## Project discussions and decisions
