@@ -8,7 +8,9 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
-* [FIXME](FIXME)
+* The new OWASP ModSecurity project maintains a page with [weekly status updates](https://owasp.org/www-project-modsecurity/tab_news)
+* OWASP ModSecurity has released version 3.0.12, a security fix for CVE-2024-1019. [Releae Notes](https://owasp.org/www-project-modsecurity/tab_cves#cve-2024-1019-2024-01-30). All ModSecurity v3 users are advised to update to 3.0.12.
+* CRS developer Andrea theMiddle Menin has left the project and [published a blog post](https://blog.sicuranext.com/modsecurity-path-confusion-bugs-bypass/) disclosing a bug affecting CRS users running CRS v4.0.0-RC1 and v4.0.0-RC2. Users running nightly are not affected. Users on the RC releases are advised to update to nightly. 
 
 ### Inside development
 
