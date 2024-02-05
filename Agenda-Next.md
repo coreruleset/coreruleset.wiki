@@ -37,6 +37,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * :memo: Blog post: [A new silver sponsor for CRS: Swiss Post](https://coreruleset.org/20240111/a-new-silver-sponsor-for-crs-swiss-post/)
 * :memo: Blog post: [Welcome the newest addition to the OWASP family: ModSecurity!](https://coreruleset.org/20240115/welcome-the-newest-addition-to-the-owasp-family-modsecurity/)
 * :mega: CRS got a [shout-out from the CISO of Swiss Post](https://digital-solutions.post.ch/en/e-government/blog/from-bug-bounty-programmes-to-open-source-solutions-and-quantum-computers-what-will-2024-look-like-for-cybersecurity) (the Swiss national post service).
+* :pencil2: The CRS team assisted with the [write-up of the ModSecurity CVE, 2024-1019](https://owasp.org/www-project-modsecurity/tab_cves#cve-2024-1019-2024-01-30).
 
 #### Project Administration and Sponsor relationships
 
