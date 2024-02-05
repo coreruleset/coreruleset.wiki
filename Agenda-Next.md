@@ -1,126 +1,78 @@
 This is the Agenda for the two Monthly CRS Chats.
 
-The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2024-01-08, at 20:30 CET. That's the 2nd Monday of the month (moved fro 1st due to beginning of the year). A separate issue chat is happening at the same location, same time on Monday, 2024-01-15. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2024-02-05, at 20:30 CET. That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2024-02-19. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
-## What happened in the meantime since the chat last month
+## What happend in the meantime since the chat last month
 
 ### Outside development
 
-* FIXME
-
+* [FIXME](FIXME)
 
 ### Inside development
 
 #### Rules
 
-* FIXME
+* FIXME: Please fill in
 
 #### CRS Sandbox
 
-* No news here.
+* FIXME: Please fill in
 
 #### Security
 
-* FIXME
+* FIXME: Please fill in
 
 #### Plugins
 
-* FIXME
+* FIXME: Please fill in
 
 #### Documentation and Public Relations
 
-* FIXME
+* FIXME: Please fill in
 
 #### Project Administration and Sponsor relationships
 
-* FIXME
+* FIXME: Please fill in
 
 #### Tools
 
-* Changelog automation is in effect
+* FIXME: Please fill in
 
 #### Testing incl. Seaweed and many future plans
 
-* No news here.
+* FIXME: Please fill in
 
 #### Containers
 
-* New version will be out today, notable changes:
-  - Lua support
-  - Nginx version updated to 1.25
-* There is a proposal to merge a new version with [OpenResty support](https://github.com/coreruleset/modsecurity-crs-docker/pull/118)
+* FIXME: Please fill in
 
 #### CRS Status Page
 
-* FIXME
+* FIXME: Please fill in
+
 
 ## Project discussions and decisions
 
-* https://github.com/coreruleset/coreruleset/issues/3325. Discuss proposed solution to multi-byte character handling
+* FIXME: Please fill in
 
 ## Rules development, key project numbers
 
 ### PRs that have been merged since the last meeting
 
-* #3425
-* #3445
-* #3457
-* #3452
-* #3448
-* #3446
-* #3444
-* #3440
-* #3438
-* #3436
-* #3434
-* #3433
-* #3432
-* #3427
-* #3430
-* #3429
-* #3426
-* #3409
-* #3424
-* #3423
-* #3421
-* #3422
-* #3395
-* #3420
-* #3417
-* #3418
-* #3416
-* #3378
-* #3405
-* #3407
+* #FIXME
 
-We merged 30 PRs since the last monthly project chat.
+We merged FIXME PRs since the last monthly project chat.
 
-## Open PRs
+### Open issues and PRs
 
-### Open PRs marked *DRAFT* or *work in progress* or *needs action*
+* As of Monday, we have FIXME open issues.
+* As of Monday, we have FIXME open pull requests.
 
-* #3464
-* #3461
-* #3465
-* #3437
-* #3394
-* #3450
-* #3292
-* #3443
-* #3435
-* #3410
-* #3201
-* #3411
-* #3431
-* #3347
-* #2637
+## Separate 2nd Meeting (Monday, 2024-02-19)
 
-
-## Separate 2nd Meeting (Monday, 2024-01-22)
-
-* FIXME
+* FIXME: Agenda to be defined
 
 ## How to get to our slack and join the meeting?
 
