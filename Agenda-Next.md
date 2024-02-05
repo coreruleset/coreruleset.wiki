@@ -58,7 +58,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 ## Project discussions and decisions
 
 * CRS v4 Release Plan
-* #3531 -> PR tries to solve natural language FP in 932236 at PL2 (#3511). BUT if we remove the start of string `^`, 8 tests are failing. Is the removing of `^` safe enough and do we want to adjust the tests (some of them BB)?
+* #3531 -> PR tries to solve natural language FP in 932236 at PL2 (#3511). BUT if we remove the start of string `^`, 8 tests are failing. Is the removing of `^` safe enough and do we want to adjust the tests (some of them BB)? @franbuehler could work on this from Saturday on again or someone else can take it if that's too late.
 
 ## Rules development, key project numbers
 
