@@ -58,7 +58,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * big cleanup of variables
 * improvements to encryption (proper separation of frontend / proxy encryption)
 * use non-priviledged nginx image
-* remove the option to se the user at runtime (never worked properly and doesn't make much sense for containers)
+* remove the option to set the user at runtime (never worked properly and doesn't make much sense for containers)
 
 #### CRS Status Page
 
