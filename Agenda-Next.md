@@ -51,7 +51,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Testing incl. Seaweed and many future plans
 
-* Quantitative testing for false positive on ARGS proves to be very, very helpful.
+* Quantitative testing for false positive on ARGS proves to be very, very helpful, with [lots of improvements](https://github.com/coreruleset/coreruleset/issues/3392#issuecomment-1927152671) made by the team.
 
 #### Containers
 
