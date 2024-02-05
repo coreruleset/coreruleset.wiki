@@ -24,13 +24,13 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Security
 
-* :wrench: Londstanding problem V3E has been fixed.
+* :wrench: Longstanding problem V3E has been fixed.
 * Another decoding problem is on the table. Security implications, but CRS users on stable releases are not affected. We hear OWASP ModSecurity is planning for a solution.
 * It has been brought to our attention that Andrea theMiddle Menin has reported security issues that he has reported to CRS before in bug bounty programs. The situation is a bit delicate but with this pulling out of the CRS project the situation is cleared up.
 
 #### Plugins
 
-* FIXME: Please fill in
+* FP fixes for NextCloud
 
 #### Documentation and Public Relations
 
@@ -47,7 +47,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Tools
 
-* FIXME: Please fill in
+* improved generation of go-ftw schemas, now ready to implement logic for running nginx test suite
 
 #### Testing incl. Seaweed and many future plans
 
@@ -55,7 +55,10 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Containers
 
-* FIXME: Please fill in
+* big cleanup of variables
+* improvements to encryption (proper separation of frontend / proxy encryption)
+* use non-priviledged nginx image
+* remove the option to se the user at runtime (never worked properly and doesn't make much sense for containers)
 
 #### CRS Status Page
 
