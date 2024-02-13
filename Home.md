@@ -15,6 +15,7 @@ Welcome to the coreruleset wiki!
 * [[Onboarding of Developers]]
 * [[CRS Bug Bounty]]
 * [[Technical Decisions and Best Practices]]
+* [[Updating Word lists in data files and rules]]
 * temporary [[CRSv4 Changelog list]] / [[CRSv4 Changelog]]
 
 
