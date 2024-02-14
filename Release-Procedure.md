@@ -34,6 +34,7 @@ crs-toolchain chore update-copyright -y 2024 -v 4.0.0
 ```
 
 * Update the copyright year in the LICENSE file by hand
+* Update `tx.crs_setup_version` in the `crs-setup.conf.example` file to match the release.
 * Always do a `git diff` before you push and look for anomalies.
 * Now the code is 'final' for the release. 
 * Run tests. Make sure that a vanilla request does not trigger any rules due to messup (problem with 3.0.1 release)
