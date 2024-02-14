@@ -15,14 +15,18 @@ The original issue was https://github.com/coreruleset/coreruleset/issues/2621. W
 
 - Update `java-classes.data`
 
-### Scanners/Crawlers
+### Scanners
 
-- TBC
+- Update `scanners-user-agents.data` used in 913100, 913110
 
 ### RCE Rules
 
-- TBC
+- `rules/lfi-os-files.data`
+- `rules/restricted-files.data`
+- `rules/restricted-upload.data`
 
+And helper script files:
+- `util/fp-finder/english-extended.txt`
 
 ### Windows
 
