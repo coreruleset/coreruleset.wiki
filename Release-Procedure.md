@@ -68,6 +68,7 @@ cd util/change-version
 * In [GitHub branches settings](https://github.com/coreruleset/coreruleset/settings/branches), add the same protections to the new branch as the old branch.
 * ~In `.github/workflows/nightly.yml`, change the nightly builds to use the new branch: `commit: v3.4/dev`~ Not needed anymore.
 * Always do a `git diff` before you push and look for anomalies.
+* [later] If base branch was moved, you should update all PRs in the list to be against the new dev branch.
 
 ## Release (RC or final)
 
