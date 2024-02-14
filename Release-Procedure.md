@@ -51,9 +51,9 @@ crs-toolchain chore update-copyright -y 2024 -v 4.0.0
 
 Here we are assuming that we are creating a major release for v3.2, and moving development to v3.3.
 
-* Create a new branch `v3.2/main` forked off v3.2/dev. Bug fixes will go here.
-* Create a new branch `v3.3/dev` forked off v3.2/dev. New development will continue here.
-* **Work on the new `v3.3/dev` branch from now on**, and ensure that the versions are new here as well.
+* ~ Create a new branch `v3.2/main` forked off v3.2/dev. Bug fixes will go here.~ Not needed. We use `main` now for development.
+* ~Create a new branch `v3.3/dev` forked off v3.2/dev. New development will continue here.~ Not needed.
+* **Work on the `main` branch from now on**, and ensure that the versions are new here as well.
 * In `crs-setup.conf.example` (tx.crs_setup_version), update CRS version to next version `xyz` (y=y+1)
 * In `CONTRIBUTING.MD`, update CRS version to next version `vx.y/dev` (see the line: "Base any changes on the latest dev branch (e.g., `v3.4/dev`)."
 * In rules, update CRS version to next version `x.y.z-dev` (usually y=y+1 unless major version change), using [change-version python script by airween](https://github.com/coreruleset/coreruleset/tree/v3.4/dev/util/change-version)
@@ -66,7 +66,7 @@ cd util/change-version
 ```
 * In [GitHub branches settings](https://github.com/coreruleset/coreruleset/settings/branches), set the new dev branch as the default branch.
 * In [GitHub branches settings](https://github.com/coreruleset/coreruleset/settings/branches), add the same protections to the new branch as the old branch.
-* In `.github/workflows/nightly.yml`, change the nightly builds to use the new branch: `commit: v3.4/dev`
+* ~In `.github/workflows/nightly.yml`, change the nightly builds to use the new branch: `commit: v3.4/dev`~ Not needed anymore.
 * Always do a `git diff` before you push and look for anomalies.
 
 ## Release (RC or final)
