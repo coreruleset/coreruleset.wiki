@@ -71,21 +71,11 @@ cd util/change-version
 
 ## Release (RC or final)
 
-* Create a tag:
-```
-cd ~/dev/coreruleset
-git checkout v3.4/dev
-git pull
-git checkout v3.4/main  # main is always what we release.
-git merge v3.4/dev      # main follows dev 100% so this should not give conflicts.
-git tag v3.4.1          # this is the version you are going to release.
-git push --tags
-```
-
 * [Create a new release draft](https://github.com/coreruleset/coreruleset/releases/new). 
-* Tag: Use format `v3.2.0-rc1` for a release candidate or `v3.2.0` for final; always use three digits.
+* Create a new Tag: Use format `v3.2.0-rc1` for a release candidate or `v3.2.0` for final; always use three digits.
+* The Tag must be created from the branch for development, normally `main`.
 * Release title: v3.2.0-rc1
-* Write: This is the OWASP ModSecurity Core Rule Set version 3.2 RC1. **In case there is really important news, such as dependency on a new ModSecurity/Coraza version, then please add a blurb about this in the release description.** [See for instance this one](https://github.com/coreruleset/coreruleset/releases/tag/v3.3.4)
+* Write: This is the OWASP CRS version 3.2 RC1. **In case there is really important news, such as dependency on a new ModSecurity/Coraza version, then please add a blurb about this in the release description.** [See for instance this one](https://github.com/coreruleset/coreruleset/releases/tag/v3.3.4)
 * In case of a RC, enable the 'pre-release' checkbox.
 * Press Publish on the release; GitHub will automatically create .tar.gz and .zip files of the source and add it to the release.
 * [Sign the zip and tar.gz files with the CRS PGP private key](https://wiki.debian.org/Creating%20signed%20GitHub%20releases). The project leads have the PGP keypair, if someone else is doing the release then ask for the keypair via a secure channel (e.g. WhatsApp, Signal) 
