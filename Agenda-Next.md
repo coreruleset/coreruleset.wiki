@@ -38,6 +38,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Tools
 
+* :hammer_and_wrench: crs-toolchain milestone version 2.0.0 released.
+  * Are there breaking changes? What are the changes / new features?
 * FIXME: Please fill in
 
 #### Testing incl. Seaweed and many future plans
