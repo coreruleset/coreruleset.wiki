@@ -11,7 +11,7 @@
 | Week 5<br/>29 Jan - 4 Feb   | @azurit       | 29 Jan, 08:46 CET   |                    | GH: [#3523](https://github.com/coreruleset/coreruleset/issues/3523), [#3524](https://github.com/coreruleset/coreruleset/issues/3524), [#3510](https://github.com/coreruleset/coreruleset/issues/3510), [#3455](https://github.com/coreruleset/coreruleset/issues/3455)<br/>SO: <br/>ML: [#1](https://sourceforge.net/p/mod-security/mailman/message/58732356/)<br/>TW: <br/>Slack: |
 | Week 6<br/>5 Feb - 11 Feb   | @m4tteop      | 5 Feb, 09:40 CET    |                    | GH: <br/>SO: [#1](https://stackoverflow.com/questions/77968251/modsecurity-with-owasp-crs-blocks-erddap-queries-containing-and-characte) <br/>ML: <br/>TW: <br/>Slack: |
 | Week 7<br/>12 Feb - 18 Feb  | @airween      | 12 Feb, 07:27 CET   |                    | GH: [#3554](https://github.com/coreruleset/coreruleset/issues/3554), [#3556](https://github.com/coreruleset/coreruleset/issues/3556)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 8<br/>19 Feb - 25 Feb  | @xhoenix      | 19 Feb, 08:30 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 8<br/>19 Feb - 25 Feb  | @xhoenix      | 19 Feb, 08:30 CET   |                    | GH: [#3576](https://github.com/coreruleset/coreruleset/issues/3576)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 9<br/>26 Feb - 3 Mar   | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 10<br/>4 Mar - 10 Mar  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 11<br/>11 Mar - 17 Mar | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
