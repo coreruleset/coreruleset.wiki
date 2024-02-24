@@ -30,7 +30,9 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* FIXME: Please fill in
+* :memo: Blog post: CRS 4 release blog post - [Let CRS 4 be your valentine!](https://coreruleset.org/20240214/let-crs-4-be-your-valentine/)
+* :memo: Blog post: Obituary for Walter - [The OWASP CRS project mourns the death of Co-Leader Walter Hop](https://coreruleset.org/20240218/the-owasp-crs-project-mourns-the-death-of-co-leader-walter-hop/)
+* :pencil2: In draft: _New feature spotlight: Early blocking_
 
 #### Project Administration and Sponsor relationships
 
