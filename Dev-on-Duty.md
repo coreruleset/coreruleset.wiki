@@ -20,7 +20,7 @@
 | Week 14<br/>1 Apr - 7 Apr   | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 15<br/>8 Apr - 14 Apr  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 16<br/>15 Apr - 21 Apr | @Xhoenix           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 17<br/>22 Apr - 28 Apr | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 17<br/>22 Apr - 28 Apr | @franbuehler       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Duties
 
