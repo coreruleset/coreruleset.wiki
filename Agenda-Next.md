@@ -50,7 +50,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Containers
 
-* FIXME: Please fill in
+* Published v4 images two weeks after the v4 release (we were in the process of doing it and then forgot)
 
 #### CRS Status Page
 
@@ -59,7 +59,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* FIXME: Please fill in
+* Plugin changelogs: do we really need them?
 
 ## Rules development, key project numbers
 
