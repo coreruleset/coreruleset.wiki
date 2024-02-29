@@ -16,7 +16,7 @@
 | Max Leske / theseion           | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Atheseion) |
 | Paul Beckett / 53cur3M3        | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3A53cur3M3) |
 | Simon Studer / studersi        | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Astudersi) |
-| Walter Hop / lifeforms         | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3Alifeforms) |
+| Esad Cetiner / EsadCetiner     | [assigned](https://github.com/coreruleset/coreruleset/issues?q=is%3Aopen+assignee%3AEsadCetiner) |
 
 ## Other useful links
 
