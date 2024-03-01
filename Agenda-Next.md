@@ -8,7 +8,9 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
-* [FIXME](FIXME)
+* [OWASP CRS co-lead Walter Hop has died](https://coreruleset.org/20240218/the-owasp-crs-project-mourns-the-death-of-co-leader-walter-hop/)
+* [Release of CRS v4](https://coreruleset.org/20240214/let-crs-4-be-your-valentine/)
+* [Blog post on Early Blocking](https://coreruleset.org/20240227/new-feature-spotlight-early-blocking/)
 
 ### Inside development
 
@@ -30,19 +32,17 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* :memo: Blog post: CRS 4 release blog post - [Let CRS 4 be your valentine!](https://coreruleset.org/20240214/let-crs-4-be-your-valentine/)
-* :memo: Blog post: Obituary for Walter - [The OWASP CRS project mourns the death of Co-Leader Walter Hop](https://coreruleset.org/20240218/the-owasp-crs-project-mourns-the-death-of-co-leader-walter-hop/)
-* :pencil2: In draft: _New feature spotlight: Early blocking_
+* FIXME
 
 #### Project Administration and Sponsor relationships
 
-* FIXME: Please fill in
+* All sponsors were notified of our CRS release. The Swiss Post CISO congratulated the project on the release.
 
 #### Tools
 
 * :test_tube: Nginx (modsec3-nginx) regression test suite status is INSERT PROJECT STATUS HERE.
-* :hammer_and_wrench: crs-toolchain milestone version 2.0.0 released.
-  * Are there breaking changes? What are the changes / new features?
+* :hammer_and_wrench: crs-toolchain milestone version 2.1.0 released.
+  * Are there breaking changes? What are the changes / new features? FIXME
 
 #### Testing incl. Seaweed and many future plans
 
@@ -54,12 +54,13 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Status Page
 
-* FIXME: Please fill in
+* No news yet, but time to get going
 
 
 ## Project discussions and decisions
 
 * Plugin changelogs: do we really need them?
+* We need to discuss the order or transformations t:urlDecodeUni / t:utf8toUnicode (#3450)
 
 ## Rules development, key project numbers
 
