@@ -11,6 +11,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * [OWASP CRS co-lead Walter Hop has died](https://coreruleset.org/20240218/the-owasp-crs-project-mourns-the-death-of-co-leader-walter-hop/)
 * [Release of CRS v4](https://coreruleset.org/20240214/let-crs-4-be-your-valentine/)
 * [Blog post on Early Blocking](https://coreruleset.org/20240227/new-feature-spotlight-early-blocking/)
+* Team welcomes new developer Esad Cetiner / @EsadCetiner
 
 ### Inside development
 
