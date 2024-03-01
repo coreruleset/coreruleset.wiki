@@ -40,7 +40,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* FIXME
+* :memo: Three new blog posts published (moved to _Outside development_ section above)
 
 #### Project Administration and Sponsor relationships
 
