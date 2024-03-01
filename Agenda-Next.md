@@ -69,6 +69,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 ## Project discussions and decisions
 
 * Release 4.1.0
+  * LTS release?
 * Plugin changelogs: do we really need them?
 * We need to discuss the order of transformations t:urlDecodeUni / t:utf8toUnicode (#3450)
 
