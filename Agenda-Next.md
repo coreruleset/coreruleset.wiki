@@ -23,8 +23,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * feat: move HTTP header rules to phase 1 (932161 PL2, 932205 PL2, 932206 PL2, 932237 PL3) (Esad Cetiner) [#3570]
 * fix: prevent FPs against names due to "cron" (932260 PL1, 932236 PL2, 932237 PL3, 932239 PL2) (@superlgn) [#3578]
 * chore: add Esad Cetiner to list of developers (@EsadCetiner) [#3589]
-
-
+* fix: add missing tags and ver action (various rules) (Jozef Sudolský) [#3571]
+* fix: adding more missing tags and ver actions (Jozef Sudolský) [#3593]
 
 #### CRS Sandbox
 
