@@ -71,7 +71,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * Release 4.1.0
   * LTS release?
-* Do we want to allocate budget for maintenance of virtual envs (sandbox, upcoming status page)
+* Do we want to allocate budget for maintenance of virtual envs (sandbox, upcoming status page)?
 * Plugin changelogs: do we really need them?
 * We need to discuss the order of transformations t:urlDecodeUni / t:utf8toUnicode (#3450)
 
