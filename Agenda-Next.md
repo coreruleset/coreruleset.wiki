@@ -45,7 +45,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Project Administration and Sponsor relationships
 
-* All sponsors were notified of our CRS release. The Swiss Post CISO congratulated the project on the release.
+* :mega: All sponsors were notified of our CRS release. The Swiss Post CISO congratulated the project on the release.
 * OWASP HQ is behind with reimbursement requests. Some requests for developer retreat still not paid out, but we see movement.
 
 #### Tools
