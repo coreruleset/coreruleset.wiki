@@ -37,7 +37,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 #### Plugins
 
 * v4 container images revealed that plugin tests were all being run at paranoia level 1
-* updated Nextcloud plugin tests and rules to work at paranoia level 4
+* Updated Nextcloud plugin tests and rules to work at paranoia level 4
 
 #### Documentation and Public Relations
 
@@ -69,6 +69,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
+* Brief explanation what is really going on with the nextcloud plugin development (huge eruption of traffic)
 * Release 4.1.0
   * LTS release?
 * Do we want to allocate budget for maintenance of virtual envs (sandbox, upcoming status page)?
