@@ -28,11 +28,11 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Sandbox
 
-* FIXME: Please fill in
+* With Andrea leaving the project, the Sandbox has to be transferred. @fzipi is in charge and plans to deploy anew.
 
 #### Security
 
-* FIXME: Please fill in
+* The OWASP ModSecurity project has invited OWASP CRS to a SecLang round table to talk about URI decoding behavior across various implementations.
 
 #### Plugins
 
@@ -71,6 +71,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * Release 4.1.0
   * LTS release?
+* Do we want to allocate budget for maintenance of virtual envs (sandbox, upcoming status page)
 * Plugin changelogs: do we really need them?
 * We need to discuss the order of transformations t:urlDecodeUni / t:utf8toUnicode (#3450)
 
