@@ -32,7 +32,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Security
 
-* The OWASP ModSecurity project has invited OWASP CRS to a SecLang round table to talk about URI decoding behavior across various implementations.
+* :incoming_envelope: The OWASP ModSecurity project has invited OWASP CRS to a SecLang round table to talk about URI decoding behavior across various implementations.
 
 #### Plugins
 
