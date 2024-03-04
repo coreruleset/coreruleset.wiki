@@ -28,7 +28,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Sandbox
 
-* With Andrea leaving the project, the Sandbox has to be transferred. @fzipi is in charge and plans to deploy anew.
+* :arrows_clockwise: With Andrea leaving the project, the Sandbox has to be transferred. @fzipi is in charge and plans to deploy anew.
 
 #### Security
 
