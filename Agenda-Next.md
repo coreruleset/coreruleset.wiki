@@ -37,7 +37,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 #### Plugins
 
 * :mag: v4 container images revealed that plugin tests were all being run at paranoia level 1
-* Updated Nextcloud plugin tests and rules to work at paranoia level 4
+* :arrow_up: Updated Nextcloud plugin tests and rules to work at paranoia level 4
 
 #### Documentation and Public Relations
 
