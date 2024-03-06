@@ -13,7 +13,7 @@
 | Week 7<br/>12 Feb - 18 Feb  | @airween      | 12 Feb, 07:27 CET   |                    | GH: [#3554](https://github.com/coreruleset/coreruleset/issues/3554), [#3556](https://github.com/coreruleset/coreruleset/issues/3556)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 8<br/>19 Feb - 25 Feb  | @xhoenix      | 19 Feb, 08:30 CET   |                    | GH: [#3576](https://github.com/coreruleset/coreruleset/issues/3576) [#3583](https://github.com/coreruleset/coreruleset/issues/3583)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 9<br/>26 Feb - 3 Mar   | @franbuehler  | 26 Feb, 08:30 CET   |                    | GH: [#3592](https://github.com/coreruleset/coreruleset/issues/3592) answered by azurit <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 10<br/>4 Mar - 10 Mar  | @azurit       | 4 Mar, 10:50 CET    |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 10<br/>4 Mar - 10 Mar  | @azurit       | 4 Mar, 10:50 CET    |                    | GH: [#3603](https://github.com/coreruleset/coreruleset/issues/3603)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 11<br/>11 Mar - 17 Mar | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 12<br/>18 Mar - 24 Mar | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 13<br/>25 Mar - 31 Mar | @dune73       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
