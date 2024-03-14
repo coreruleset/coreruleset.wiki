@@ -7,6 +7,9 @@ Docker Container: https://github.com/coreruleset/modsecurity-crs-docker/
 An assessment by @dune73 / Christian Folini in March 2024 revealed the container has not been properly hardened.
 This page is a work in progress on the work to get this hardening done.
 
+The work and the documentation below happens under the assumption that this is non-commercial use of the CIS Apache 2.4 Benchmark, which is allowed under the license.
+
+
 
 ## 1.1 L1 Ensure the Pre-Installation Planning Checklist Has Been Implemented (Manual)
 
@@ -17,10 +20,13 @@ This page is a work in progress on the work to get this hardening done.
 This depends on the local installation.
 
 The only thing we can sign off is the following:
+
+```
 * Harden the underlying Operating System of the web server, by minimizing
-listening network services, applying proper patches and hardening the
-configurations as recommended in the appropriate Center for Internet Security
-benchmark for the platform.
+  listening network services, applying proper patches and hardening the
+  configurations as recommended in the appropriate Center for Internet Security
+  benchmark for the platform.
+```
 
 **Plan:**
 
@@ -163,7 +169,7 @@ FIXME
 
 **Evidence:**
 
-The server runs as a non-root users.
+The server runs as a non-root user.
 
 ## 3.2 L1 Ensure the Apache User Account Has an Invalid Shell (Automated)
 
@@ -269,10 +275,12 @@ Write access is limited to the root group.
 
 The special purpose application writeable directories are properly restricted.
 
+```bash
 drwxr-xr-x    2 www-data root          4096 März  6 17:53 /tmp/modsecurity/data/
 drwxr-xr-x    2 www-data root          4096 März  6 17:53 /tmp/modsecurity/tmp/
 drwxr-xr-x    2 www-data root          4096 März  6 17:53 /tmp/modsecurity/upload/
 drwxrwxr-x    1 root     root          4096 Jan 27 00:53 /usr/local/apache2/cgi-bin/
+```
 
 The unwanted cgi-bin folder will be addressed separately.
 
