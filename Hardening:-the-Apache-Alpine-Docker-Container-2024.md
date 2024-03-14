@@ -54,11 +54,11 @@ The Alpine Linux binaries have been used. ModSecurity is being compiled during t
 
 There are several additional authentication and authorization modules.
 
-authn_core_module enabled
-authn_file_module enabled
-authz_groupfile_module enabled
-authz_host_module enabled (unsure if needed)
-authz_user_module (unsure if needed)
+* authn_core_module enabled
+* authn_file_module enabled
+* authz_groupfile_module enabled
+* authz_host_module enabled (unsure if needed)
+* authz_user_module (unsure if needed)
 
 
 **Plan:**
