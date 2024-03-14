@@ -29,6 +29,7 @@ Welcome to the coreruleset wiki!
 * [[Log4J Lessons Learnt]]
 * [[Google Summer of Code 2022]]
 * [[Paid project coordination]]
+* [[Docker Hardening: the Apache Alpine Docker Container 2024]]
 
 ## Dev-Retreats
 
