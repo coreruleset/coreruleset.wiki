@@ -44,7 +44,7 @@ This is a single use docker container.
 
 **Evidence:**
 
-The Alpine Linux binary has been used.
+The Alpine Linux binaries have been used. ModSecurity is being compiled during the build and CRS downloaded from the latest stable tag.
 
 ## 2.1 L1 Ensure Only Necessary Authentication and Authorization Modules Are Enabled (Manual)
 
