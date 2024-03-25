@@ -55,7 +55,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* FIXME: Please fill in
+* [#3623](https://github.com/coreruleset/coreruleset/issues/3623) -> do we want to handle this long accept-encoding header in CRS and allow a value of 100 instead of 50 OR do we say that the user has to write an exclusion rule for this exotic use-case?
 
 ## Rules development, key project numbers
 
