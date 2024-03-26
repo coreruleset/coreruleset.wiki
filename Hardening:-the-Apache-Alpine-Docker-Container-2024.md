@@ -30,7 +30,7 @@ The only thing we can sign off is the following:
 
 **Plan:**
 
-FIXME
+Write a document with the minimal thing we think they need to do here.
 
 **Pull Request:**
 
@@ -69,7 +69,7 @@ There are several additional authentication and authorization modules.
 
 **Plan:**
 
-FIXME
+Remove unnecessary modules. Check the server still comes up.
 
 **Pull Request:**
 
@@ -101,7 +101,7 @@ The status_module is loaded.
 
 **Plan:**
 
-FIXME
+Limit the status modules to localhost. Talk to CIS Benchmark editor to see if the benchmark can be updated.
 
 **Pull Request:**
 
@@ -117,7 +117,7 @@ The autoindex_module is enabled.
 
 **Plan:**
 
-FIXME
+Disable module.
 
 **Pull Request:**
 
@@ -157,7 +157,7 @@ The Auth Basic and the Auth Digest modules are enabled.
 
 **Plan:**
 
-FIXME
+Disable Auth Basic and Auth Digest modules.
 
 **Pull Request:**
 
@@ -197,7 +197,7 @@ A lot of files are owned by non existing user 504.
 
 **Plan:**
 
-FIXME
+Find out the root cause of this problem and fix or assign files to root.
 
 **Pull Request:**
 
@@ -316,11 +316,11 @@ This is configured as required by the Benchmark.
 
 This is configured as required by the Benchmark.
 
-FIXME: 1 "none" is lowercase vs 2 "None"
+But 1 "none" is lowercase vs 2 "None"
 
 **Plan:**
 
-FIXME
+Fix typos.
 
 **Pull Request:**
 
@@ -336,7 +336,7 @@ We do Options Indexes FollowSymLinks for DocumentRoot
 
 **Plan:**
 
-FIXME
+Remove option Indexes and check if container works without FollowSymLinks. If it does not, then use SymLinksIfOwnerMatch.
 
 **Pull Request:**
 
@@ -352,7 +352,7 @@ Options Indexes and FollowSymLinks is active for DocumentRoot
 
 **Plan:**
 
-FIXME
+Remove option Indexes and check if container works without FollowSymLinks. If it does not, then use SymLinksIfOwnerMatch.
 
 **Pull Request:**
 
@@ -381,7 +381,14 @@ There is the following default content
 
 **Plan:**
 
-FIXME
+Remove:
+* index.html
+* icons folder
+* build folder
+* cgi-bin folder
+* error folder (extended with includes)
+
+Install simplified error documents. Think about displaying unique-ID on the error page via SSI and think about discreet CRS corporate design.
 
 **Pull Request:**
 
@@ -397,7 +404,7 @@ Printenv is present
 
 **Plan:**
 
-FIXME
+Remove printenv and other CGI content.
 
 **Pull Request:**
 
@@ -413,7 +420,7 @@ test-cgi is present
 
 **Plan:**
 
-FIXME
+Remove test-cgi and other CGI content.
 
 **Pull Request:**
 
@@ -438,7 +445,7 @@ TraceEnable is not set. The default applies, which is "on".
 
 **Plan:**
 
-FIXME
+Disable TRACE via TraceEnable.
 
 **Pull Request:**
 
@@ -488,7 +495,7 @@ CRS works with an extensive deny-list.
 
 **Plan:**
 
-FIXME
+Discuss this in the team. Maybe talk to CIS benchmark editor to see if this is acceptable.
 
 **Pull Request:**
 
@@ -505,7 +512,7 @@ the anomaly score high enough to block a request.
 
 **Plan:**
 
-FIXME
+Talk to CIS Benchmark editor to see if this is acceptable.
 
 **Pull Request:**
 
@@ -517,11 +524,11 @@ FIXME
 
 **Evidence:**
 
-The webserver listens indiscriminantly on all IPs configured for the container.
+The webserver listens indiscriminatly on all IPs configured for the container.
 
 **Plan:**
 
-FIXME
+Check if this is possible to restrict for the docker container. If not, talk to CIS benchmark editor to see if this is acceptable.
 
 **Pull Request:**
 
@@ -537,7 +544,7 @@ Neither Content-Security-Policy nor X-Frame-Options are configured
 
 **Plan:**
 
-FIXME
+Provide X-Frame-Options header and also provide a minimal Content-Security-Policy.
 
 **Pull Request:**
 
@@ -553,7 +560,7 @@ No Referrer-Policy is defined.
 
 **Plan:**
 
-FIXME
+Set default Referrer-Policy header.
 
 **Pull Request:**
 
@@ -569,7 +576,7 @@ No Permissions-Policy is set appropriately.
 
 **Plan:**
 
-FIXME
+Set default Permissions-Policy.
 
 **Pull Request:**
 
@@ -581,11 +588,11 @@ FIXME
 
 **Evidence:**
 
-Loglevel is set twice and it's both on the severity warn.
+Loglevel is set twice and it's both on the severity warn and not on `LogLevel notice core:info` as CIS recommends.
 
 **Plan:**
 
-FIXME
+Discuss with team and then ideally set on CIS recommendation.
 
 **Pull Request:**
 
@@ -598,11 +605,11 @@ FIXME
 **Evidence:**
 
 CIS recommends logging the Error-Log together with the system logs via syslog. The CRS docker container
-centralizes the logs via docker mechanisms. It is questionable wether the CIS advice is really better than what CRS is doing.
+centralizes the logs via docker mechanisms. It is questionable whether the CIS advice is really better than what CRS is doing.
 
 **Plan:**
 
-FIXME
+Discuss with team.
 
 **Pull Request:**
 
@@ -619,7 +626,7 @@ on the container itself.
 
 **Plan:**
 
-FIXME
+Review access log format.
 
 **Pull Request:**
 
@@ -635,7 +642,7 @@ Since the logs are sent outside the container, their rotation and retention depe
 
 **Plan:**
 
-FIXME
+Point this out in documentation.
 
 **Pull Request:**
 
@@ -684,7 +691,7 @@ and replace the default one.
 
 **Plan:**
 
-FIXME
+Document this properly.
 
 **Pull Request:**
 
@@ -701,7 +708,7 @@ key and replace the default one.
 
 **Plan:**
 
-FIXME
+Document this properly.
 
 **Pull Request:**
 
@@ -757,7 +764,7 @@ Redirect is disabled by default.
 
 **Plan:**
 
-FIXME
+Enable mandatory redirect while keeping exceptions if necessary.
 
 **Pull Request:**
 
@@ -781,7 +788,7 @@ HTTP Strict Transport Security is not enabled.
 
 **Plan:**
 
-FIXME
+Enable STS for host with maxage. Ignore inclusion of subdomains and preload setting, but make it configurable. Document accordingly.
 
 **Pull Request:**
 
@@ -798,7 +805,7 @@ ciphers TLS_AES_256_GCM_SHA384 and TLS_AES_128_GCM_SHA256.
 
 **Plan:**
 
-FIXME
+Remove bad ciphers.
 
 **Pull Request:**
 
@@ -832,7 +839,7 @@ Icons, cgi-bin, build, extensive error folder are present.
 
 **Plan:**
 
-FIXME
+See above 5.4.
 
 **Pull Request:**
 
@@ -856,7 +863,7 @@ The Timeout is set to 60 (in 2 redundant instances)
 
 **Plan:**
 
-FIXME
+Remove redundancy and set timeout to 10.
 
 **Pull Request:**
 
@@ -912,7 +919,7 @@ The LimitRequestLine directive is not set.
 
 **Plan:**
 
-FIXME
+Set to secure default value and make it configureble.
 
 **Pull Request:**
 
@@ -928,7 +935,7 @@ The LimitRequestFields directive is not set.
 
 **Plan:**
 
-FIXME
+Set to secure default value and make it configureble.
 
 **Pull Request:**
 
@@ -944,7 +951,7 @@ The LimitRequestFieldsize directive is not set.
 
 **Plan:**
 
-FIXME
+Set to secure default value and make it configureble.
 
 **Pull Request:**
 
@@ -960,7 +967,7 @@ The LimitRequestBody directive is not set and the ModSecurity SecRequestBodyLimi
 
 **Plan:**
 
-FIXME
+Set to secure default value and make it configureble.
 
 **Pull Request:**
 
@@ -976,11 +983,11 @@ SELinux is not configured.
 
 **Plan:**
 
-FIXME
+No plan to introduce SELinux. AppArmor will be enabled instead.
 
 **Pull Request:**
 
-FIXME
+n.n.
 
 ## 11.2 L2 Ensure Apache Processes Run in the httpd\_t Confined Context (Automated)
 
@@ -992,11 +999,11 @@ SELinux is not configured.
 
 **Plan:**
 
-FIXME
+No plan to introduce SELinux. AppArmor will be enabled instead.
 
 **Pull Request:**
 
-FIXME
+n.n.
 
 ## 11.3 L2 Ensure the httpd\_t Type is Not in Permissive Mode (Automated)
 
@@ -1008,11 +1015,11 @@ SELinux is not configured.
 
 **Plan:**
 
-FIXME
+No plan to introduce SELinux. AppArmor will be enabled instead.
 
 **Pull Request:**
 
-FIXME
+n.n.
 
 ## 11.4 L2 Ensure Only the Necessary SELinux Booleans are Enabled (Manual)
 
@@ -1024,11 +1031,11 @@ SELinux is not configured.
 
 **Plan:**
 
-FIXME
+No plan to introduce SELinux. AppArmor will be enabled instead.
 
 **Pull Request:**
 
-FIXME
+n.n.
 
 ## 12.1 L2 Ensure the AppArmor Framework Is Enabled (Automated)
 
@@ -1040,7 +1047,7 @@ AppArmor is not configured.
 
 **Plan:**
 
-FIXME
+Discuss AppArmor with team and introduce if yes.
 
 **Pull Request:**
 
@@ -1056,11 +1063,11 @@ AppArmor is not configured.
 
 **Plan:**
 
-FIXME
+See 12.1.
 
 **Pull Request:**
 
-FIXME
+See 12.1.
 
 ## 12.3 L2 Ensure Apache AppArmor Profile is in Enforce Mode (Automated)
 
@@ -1072,8 +1079,8 @@ AppArmor is not configured.
 
 **Plan:**
 
-FIXME
+See 12.1.
 
 **Pull Request:**
 
-FIXME
+See 12.1.
