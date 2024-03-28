@@ -1,0 +1,11 @@
+# Where do we currently have release policies / release notes?
+
+We have multiple places where we currently describe a release policy / release cadence.
+
+We should have a single source of truth.
+
+List:
+
+- Wiki page: https://github.com/coreruleset/coreruleset/wiki/Release-Policy
+
+# DRAFT New Release Policy
