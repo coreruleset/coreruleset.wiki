@@ -2,7 +2,7 @@
 
 We have multiple places where we currently describe a release policy / release cadence.
 
-We should have a *single source of truth*.
+We should have a *single source of truth*, and if necessary we link to it from multiple places.
 
 **List:**
 
