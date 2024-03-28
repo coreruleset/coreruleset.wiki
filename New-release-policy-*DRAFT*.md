@@ -7,5 +7,9 @@ We should have a *single source of truth*.
 **List:**
 
 - Wiki page: https://github.com/coreruleset/coreruleset/wiki/Release-Policy
+- Website release page(?)
+- Website downloads page(?)
+- GitHub Security page(?)
+- Documentation: in multiple places here?(?)
 
 ## DRAFT The New Release Policy
