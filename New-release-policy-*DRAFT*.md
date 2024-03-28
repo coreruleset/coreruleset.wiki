@@ -2,9 +2,9 @@
 
 We have multiple places where we currently describe a release policy / release cadence.
 
-We should have a single source of truth.
+We should have a *single source of truth*.
 
-List:
+**List:**
 
 - Wiki page: https://github.com/coreruleset/coreruleset/wiki/Release-Policy
 
