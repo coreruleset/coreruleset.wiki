@@ -1,4 +1,4 @@
-# Where do we currently have release policies / release notes?
+## Where do we currently have release policies / release notes?
 
 We have multiple places where we currently describe a release policy / release cadence.
 
@@ -8,4 +8,4 @@ List:
 
 - Wiki page: https://github.com/coreruleset/coreruleset/wiki/Release-Policy
 
-# DRAFT New Release Policy
+## DRAFT The New Release Policy
