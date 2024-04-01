@@ -22,7 +22,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Security
 
-* FIXME: Please fill in
+* No news on this front.
 
 #### Plugins
 
@@ -30,7 +30,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* FIXME: Please fill in
+* We are working on a new version for the website.
 
 #### Project Administration and Sponsor relationships
 
@@ -38,7 +38,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Tools
 
-* 
+* crs-toolchain version 2.2.0 with fixes available.
 
 #### Testing incl. Seaweed and many future plans
 
