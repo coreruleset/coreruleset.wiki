@@ -38,15 +38,15 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Tools
 
-* FIXME: Please fill in
+* 
 
 #### Testing incl. Seaweed and many future plans
 
-* FIXME: Please fill in
+* No updates on this front.
 
 #### Containers
 
-* FIXME: Please fill in
+* We are testing the Alpine Apache image using the CIS Benchmark for Apache
 
 #### CRS Status Page
 
@@ -56,6 +56,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 ## Project discussions and decisions
 
 * [#3623](https://github.com/coreruleset/coreruleset/issues/3623) -> do we want to handle this long accept-encoding header in CRS and allow a value of 100 instead of 50 OR do we say that the user has to write an exclusion rule for this exotic use-case?
+* release policy - we need to update the existing policy to reflect what we are pushing now.
 
 ## Rules development, key project numbers
 
