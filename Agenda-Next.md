@@ -59,14 +59,41 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * release policy - we need to update the existing policy to reflect what we are pushing now.
 
 ## Rules development, key project numbers
-
 ### PRs that have been merged since the last meeting
 
-* #FIXME
+* #3626
+* #3627
+* #3625
+* #3621
+* #3622
+* #3617
+* #3620
+* #3618
+* #3619
+* #3615
+* #3614
+* #3613
+* #3612
+* #3601
+* #3606
+* #3604
+* #3600
+* #3599
+* #3602
+* #3598
+* #3485
 
-We merged FIXME PRs since the last monthly project chat.
+We merged 21 PRs since the last monthly project chat.
 
-### Open issues and PRs
+## Open PRs
+
+### Open PRs marked *DRAFT* or *work in progress* or *needs action*
+
+* #2637
+* #3292
+* #3635
+* #3595
+* #3450
 
 * As of Monday, we have FIXME open issues.
 * As of Monday, we have FIXME open pull requests.
