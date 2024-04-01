@@ -57,6 +57,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * [#3623](https://github.com/coreruleset/coreruleset/issues/3623) -> do we want to handle this long accept-encoding header in CRS and allow a value of 100 instead of 50 OR do we say that the user has to write an exclusion rule for this exotic use-case?
 * release policy - we need to update the existing policy to reflect what we are pushing now.
+* Azurit has a series of additional plugins he wants to bet listed or made official. How do we go about this in an effective manner?
+* Hardening of the Apache Alpine docker container according to CIS benchmark (see https://docs.google.com/document/d/1Li2LNSWXSAKOHr5VmO0UgEyMsFQO-Cb915S69GiJ1Lo/edit) 
 
 ## Rules development, key project numbers
 ### PRs that have been merged since the last meeting
