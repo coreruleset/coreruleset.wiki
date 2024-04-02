@@ -2,7 +2,7 @@ This page is supposed to summarise steps needed to create and integrate a new pl
 
 ### Plugin developers
 
-1. Read the template plugin documentation at https://github.com/coreruleset/template-plugin) repository and read everything.
+1. Read all the documentation in the template plugin repository at https://github.com/coreruleset/template-plugin.
 1. You can create your plugin starting directly from our template [here](https://github.com/new?template_name=template-plugin&template_owner=coreruleset).
 1. You can start doing commits directly into your repository now.
 1. Use only the `LICENSE` file from https://github.com/coreruleset/template-plugin/blob/main/LICENSE.
