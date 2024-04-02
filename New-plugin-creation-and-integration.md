@@ -4,10 +4,10 @@ This page is supposed to summarise steps needed to create and integrate a new pl
 
 1. Read all the documentation in the template plugin repository at https://github.com/coreruleset/template-plugin.
 1. You can create your plugin starting directly from our template [here](https://github.com/new?template_name=template-plugin&template_owner=coreruleset).
-1. You can start doing commits directly into your repository now.
+1. Start doing commits directly into your repository created from the plugin template.
 1. Use only the `LICENSE` file from https://github.com/coreruleset/template-plugin/blob/main/LICENSE.
 1. Don't forget to create at least `CONTRIBUTORS.md`, `INSTALL` and `README.md` files.
-1. Write basic **tests** for your plugin, if it is _exceptions based_ (e.g. removes rules from CRS). Learn how tests will be executed using our [github action](https://github.com/coreruleset/crs-plugin-test-action?tab=readme-ov-file#crs-plugin-test-github-action) also.
+1. Write basic **tests** for your plugin, if it is _exceptions based_ (e.g. removes rules from CRS). If you are adding a new Lua based plugin, tests can be a little tricky for now. Learn how tests will be executed using our [github action](https://github.com/coreruleset/crs-plugin-test-action?tab=readme-ov-file#crs-plugin-test-github-action) also.
 
 ### To publish your plugin
 
