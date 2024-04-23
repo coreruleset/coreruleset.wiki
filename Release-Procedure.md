@@ -1,12 +1,14 @@
 # Step by Step Guide Through CRS release
 
-## Preparation
-
-👉 Send communications on internal channels when you start the release process. This should signal a merge freeze, so you can work without interruptions 👈 
-
 Let's use as an example here the release semantic version `4.2.0`.
 
-0. Pre-reqs: all [changelog changes are merged](https://github.com/coreruleset/coreruleset/pulls?q=is%3Apr+%22chore%3A+changelog+updates%22+in%3Atitle+is%3Aopen). If needed, run https://github.com/coreruleset/coreruleset/actions/workflows/update-changelog.yaml workflow.
+## Preparation
+
+👉 Send communications on internal channels when you start the release process. This should signal a merge freeze, so you can work without interruptions 👈
+
+- Send this text in the `#coreruleset-devs` channel in slack: `Started releasing v4.2.0`. The release will involve approvals, so better to let the team know.
+- all [changelog changes are merged](https://github.com/coreruleset/coreruleset/pulls?q=is%3Apr+%22chore%3A+changelog+updates%22+in%3Atitle+is%3Aopen). If needed, run https://github.com/coreruleset/coreruleset/actions/workflows/update-changelog.yaml workflow.
+- 
 
 ## Release
 
