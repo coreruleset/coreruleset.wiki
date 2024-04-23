@@ -6,12 +6,13 @@
 
 Let's use as an example here the release semantic version `4.2.0`.
 
+0. Pre-reqs: all [changelog changes are merged](https://github.com/coreruleset/coreruleset/pulls?q=is%3Apr+%22chore%3A+changelog+updates%22+in%3Atitle+is%3Aopen). If needed, run https://github.com/coreruleset/coreruleset/actions/workflows/update-changelog.yaml workflow.
 1. Create a new branch for the release. Will contain all the changes needed for releasing. Name the branch `release/v4.2.0`.
 2. Update `CHANGES.md` file with the content in `.changes-pending.md`. Add the version as h3 title, and the date of the release.
   * Important changes
   * New functionality and detections
   * Stuff without impact on rules like docs and tools
-  * Clean the `.changes-pending.md` file afterwards: `: truncate -s 0 .changes-pending.md`
+  * Clean the `.changes-pending.md` file afterwards: `truncate -s 0 .changes-pending.md`
 3. Check if `SPONSORS.md` file is still current
 4. Check if `SECURITY.md` file points to latest security policy version, in the latest branch. Check also if the security policy must be updated with the new supported version, and remove the oldest one.
 5. Add new contributors to `CONTRIBUTORS.md` sorted by last name, or username if the real name is unknown (e.g. `git shortlog -s v4.2.0..main`) Go to new contributors' GitHub profile pages and see if they have a real name. [This must be automated]
