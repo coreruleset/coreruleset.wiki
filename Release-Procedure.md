@@ -7,12 +7,15 @@
 Let's use as an example here the release semantic version `4.2.0`.
 
 0. Pre-reqs: all [changelog changes are merged](https://github.com/coreruleset/coreruleset/pulls?q=is%3Apr+%22chore%3A+changelog+updates%22+in%3Atitle+is%3Aopen). If needed, run https://github.com/coreruleset/coreruleset/actions/workflows/update-changelog.yaml workflow.
+
+## Release
+
 1. Create a new branch for the release. Will contain all the changes needed for releasing. Name the branch `release/v4.2.0`.
 2. Update `CHANGES.md` file with the content in `.changes-pending.md`. Add the version as h3 title, and the date of the release.
-  * Important changes
-  * New functionality and detections
-  * Stuff without impact on rules like docs and tools
-  * Clean the `.changes-pending.md` file afterwards: `truncate -s 0 .changes-pending.md`
+* ⭐ Important changes
+* 🆕 New functionality and detections
+* 📝 Stuff without impact on rules like docs and tools
+* 🧹 Clean the `.changes-pending.md` file afterwards: `truncate -s 0 .changes-pending.md`
 3. Check if `SPONSORS.md` file is still current
 4. Check if `SECURITY.md` file points to latest security policy version, in the latest branch. Check also if the security policy must be updated with the new supported version, and remove the oldest one.
 5. Add new contributors to `CONTRIBUTORS.md` sorted by last name, or username if the real name is unknown (e.g. `git shortlog -s v4.2.0..main`) Go to new contributors' GitHub profile pages and see if they have a real name. [This must be automated]
@@ -60,7 +63,7 @@ cd util/change-version
 * Always do a `git diff` before you push and look for anomalies.
 * [later] If base branch was moved, you should update all PRs in the list to be against the new dev branch.
 
-## Release (RC or final)
+## (Old) Release (RC or final)
 
 * [Create a new release draft](https://github.com/coreruleset/coreruleset/releases/new). 
 * Create a new Tag: Use format `v3.2.0-rc1` for a release candidate or `v3.2.0` for final; always use three digits.
