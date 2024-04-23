@@ -29,6 +29,7 @@ crs-toolchain chore update-copyright -y 2024 -v 4.2.0
 7. Commit your changes and push the new branch. Create PR for the new branch and look for approvals.
 8. After merging the branch `release/v4.2.0` to main you can do the release
   - perform the [release from the github interface](https://github.com/coreruleset/coreruleset/releases/new).
+9. Sign the release using GPG. There is a script for that in [this gist]().
 9. Post release
   - after the release, we need to change main to have the new dev release number. so we rename in main to `v4.2.1-dev`. Perform step 6. again, but with the updated dev release number. Call your branch `post-release/v4.2.1-dev`.
   - 💡 You can create both `release/...` and `post-release/...` branches at the same time from main. Then after merging the `release` branch to main you will have conflicts in the `post-release` one (of course, you changed the same). You can rebase the `post-release` branch by using `git rebase -X theirs main` (yes, `theirs` is _your_ branch in this case)
