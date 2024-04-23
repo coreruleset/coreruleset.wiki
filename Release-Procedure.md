@@ -127,27 +127,16 @@ We need to update also:
 - The CRS container at https://github.com/coreruleset/modsecurity-crs-docker
 - The sandbox (after the previous step is done)
 
-## Announcement
-
-* Prepare blog post (use the last release blog post as a template)
-
-### Release Candidate
-
-* Post to OWASP slack channel
-* Tweet
-* Linkedin
-* Inform sponsors
-
 ## Publications and announcements
 
 * [OWASP page](https://owasp.org/www-project-modsecurity-core-rule-set/): update with new version: update the link and the link text in info.md ([GitHub repo](https://github.com/OWASP/www-project-modsecurity-core-rule-set))
-* CRS WordPress: update home page with new version and release date
-* CRS WordPress: update CRS installation page (versions, zip, tar.gz, SHA sums (`sha1sum`), CHANGES, INSTALL, KNOWN_BUGS)
-* CRS WordPress: Publish blog post
+* CRS Website: update https://github.com/coreruleset/website/blob/main/config/_default/params.yaml#L16
+* CRS Website: Publish blog post (use the last release blog post as a template)
 * Inform sponsors (@dune73)
 * Announce blog post on OWASP #coreruleset slack channel
-* Announce blog post on Twitter with CoreRuleSet account (may require 2FA to log in: speak to Alessandro and/or @dune73 for help)
-* Announce blog post on LinkedIn with CoreRuleSet account
+* Announce blog post on OWASP #project-modsecurity slack channel
+* Announce blog post on Twitter with CRS account (may require 2FA to log in: speak to Alessandro and/or @dune73 for help)
+* Announce blog post on LinkedIn with CRS account
 * Ask for retweets via the OWASP #amplify slack channel
-* Send release message to CRS mailing list: modsecurity-core-rule-set-project@owasp.org (typically just a plain text copy of the release blog post)
+* Send release message to CRS Google Group: modsecurity-core-rule-set-project@owasp.org (typically just a plain text copy of the release blog post)
 * Crosspost release message to ModSecurity mailing list: mod-security-users@lists.sourceforge.net
