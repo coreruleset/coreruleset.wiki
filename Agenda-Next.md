@@ -76,6 +76,7 @@ We merged 21 FIXME since the last monthly project chat.
 ## Separate 2nd Meeting (Monday, 2024-05-20)
 
 * https://github.com/coreruleset/coreruleset/issues/2500
+* https://github.com/coreruleset/coreruleset/issues/2751
 
 ## How to get to our slack and join the meeting?
 
