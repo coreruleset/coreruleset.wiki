@@ -26,7 +26,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Plugins
 
-* FIXME: Please fill in
+* Fake Bot Plugin: marked as 'tested', version 1.0.0 released
+* Google OAuth2 Plugin: version 1.0.0 released
 
 #### Documentation and Public Relations
 
