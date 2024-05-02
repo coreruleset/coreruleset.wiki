@@ -61,6 +61,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * [#3683](https://github.com/coreruleset/coreruleset/pull/3683) - introduction of new labels to automate changelog generation for release notes
 * What will happen if we merge lfi-os-files.data and restricted-files.data into one file?
+* https://github.com/coreruleset/coreruleset/issues/2127
 
 ## Rules development, key project numbers
 
