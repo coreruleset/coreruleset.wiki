@@ -4,7 +4,7 @@ The general chat is going to happen on https://owasp.slack.com in the channel #c
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
-## What happend in the meantime since the chat last month
+## What happened in the meantime since the chat last month
 
 ### Outside development
 
@@ -18,7 +18,9 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Sandbox
 
-* FIXME: Please fill in
+* A lot of work have been done to restore the Sandbox using the latest container versions
+  - now it should be blocking using 403 back again
+  - started the effort to bring back Coraza to the sandbox
 
 #### Security
 
@@ -34,7 +36,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* FIXME: Please fill in
+* New website is live!
+  - still need to fix some cross postings
 
 #### Project Administration and Sponsor relationships
 
@@ -46,7 +49,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Testing incl. Seaweed and many future plans
 
-* FIXME: Please fill in
+* Seaweed was failing on older python versions
+  - trying to catch up and use regular nuclei + simpler scripting (jq? yq?)
 
 #### Containers
 
@@ -55,7 +59,6 @@ Archived previous meetings and their decision are [here](https://github.com/core
 #### CRS Status Page
 
 * FIXME: Please fill in
-
 
 ## Project discussions and decisions
 
@@ -68,14 +71,49 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### PRs that have been merged since the last meeting
 
-* FIXME: Please fill in
+* #3688
+* #3689
+* #3691
+* #3690
+* #3663
+* #3685
+* #3686
+* #3681
+* #3682
+* #3680
+* #3674
+* #3678
+* #3671
+* #3664
+* #3677
+* #3669
+* #3667
+* #3668
+* #3665
+* #3648
+* #3649
+* #3662
+* #3660
+* #3661
+* #3657
+* #3653
+* #3651
 
-
-We merged 21 FIXME since the last monthly project chat.
+We merged 27 PRs since the last monthly project chat.
 
 ## Open PRs
 
 ### Open PRs marked *DRAFT* or *work in progress* or *needs action*
+
+* #2637
+* #3292
+* #3450
+* #3687
+* #3646
+* #3645
+* #3683
+* #3638
+* #3650
 
 * As of Monday, we have FIXME open issues.
 * As of Monday, we have FIXME open pull requests.
