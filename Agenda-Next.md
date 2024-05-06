@@ -45,7 +45,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Tools
 
-* FIXME: Please fill in
+* Nearly done with platform overrides
 
 #### Testing incl. Seaweed and many future plans
 
