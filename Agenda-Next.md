@@ -66,6 +66,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * What will happen if we merge lfi-os-files.data and restricted-files.data into one file?
 * https://github.com/coreruleset/coreruleset/issues/2127
 * https://github.com/coreruleset/coreruleset/issues/3297
+* https://github.com/coreruleset/coreruleset/issues/3239
 
 ## Rules development, key project numbers
 
