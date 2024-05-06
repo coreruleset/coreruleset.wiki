@@ -54,7 +54,9 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Containers
 
-* FIXME: Please fill in
+* New versions out with:
+  - removed modsecurity setup override and now we use the default modsecurity.conf-recommended as base.
+  - new variables have been introduced to support this change, now making everything in that file configurable with env vars.
 
 #### CRS Status Page
 
@@ -66,7 +68,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * What will happen if we merge lfi-os-files.data and restricted-files.data into one file?
 * https://github.com/coreruleset/coreruleset/issues/2127
 * https://github.com/coreruleset/coreruleset/issues/3297
-* https://github.com/coreruleset/coreruleset/issues/3239
+* https://github.com/coreruleset/coreruleset/issues/3239 Looks like we never got into the next steps needed here.
 
 ## Rules development, key project numbers
 
