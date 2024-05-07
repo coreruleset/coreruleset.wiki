@@ -25,8 +25,13 @@
 | Week 19<br/>6 May - 12 May  | @airween      | 06 May, 09:17 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 20<br/>13 May - 19 May | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 21<br/>20 May - 26 May | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 22<br/>27 May - 2 June | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 23<br/>3 May - 9 June  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 22<br/>27 May - 2 Jun  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 23<br/>3 Jun  - 9 Jun  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 24<br/>10 Jun - 16 Jun | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 25<br/>17 Jun - 23 Jun | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 26<br/>24 Jun - 30 Jun | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 27<br/>1 Jul - 7 Jul   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 28<br/>8 Jul - 14 Jul  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Duties
 
