@@ -26,7 +26,7 @@
 | Week 20<br/>13 May - 19 May | @Xhoenix      | 13 May, 9:30 CEST                |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 21<br/>20 May - 26 May | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 22<br/>27 May - 2 Jun  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 23<br/>3 Jun  - 9 Jun  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 23<br/>3 Jun  - 9 Jun  | @airween      |                     |                    | GH: [#3696](https://github.com/coreruleset/coreruleset/issues/3696), [#3698](https://github.com/coreruleset/coreruleset/issues/3698)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 24<br/>10 Jun - 16 Jun | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 25<br/>17 Jun - 23 Jun | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 26<br/>24 Jun - 30 Jun | @franbuehler |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
