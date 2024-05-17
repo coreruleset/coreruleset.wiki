@@ -23,11 +23,11 @@
 | Week 17<br/>22 Apr - 28 Apr | @franbuehler  | 22 Apr, 09:25 CEST  |                    | GH: [#3679](https://github.com/coreruleset/coreruleset/issues/3679) answered by @dune73 and @theseion <br/>SO: [#1](https://stackoverflow.com/questions/78341495/modsecurity-waf-log-configuration/78377946#78377946), [#2](https://stackoverflow.com/questions/78389890/update-user-meta-containing-an-url-triggers-modsecurity-rule/78390400#78390400) <br/>ML: <br/>TW: <br/>Slack: |
 | Week 18<br/>29 Apr - 5 May  | @azurit       | 29 Apr, 08:40 CET   |                    | GH: [#3688](https://github.com/coreruleset/coreruleset/pull/3688) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1714394375019539), [#2](https://owasp.slack.com/archives/CBKGH8A5P/p1714491766415629) |
 | Week 19<br/>6 May - 12 May  | @airween      | 06 May, 09:17 CEST  |                    | GH: [#3696](https://github.com/coreruleset/coreruleset/issues/3696), [#3698](https://github.com/coreruleset/coreruleset/issues/3698)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 20<br/>13 May - 19 May | @Xhoenix      | 13 May, 9:30 CEST   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 20<br/>13 May - 19 May | @Xhoenix      | 13 May, 9:30 CEST   |                    | GH:[#3704](https://github.com/coreruleset/coreruleset/issues/3704)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 21<br/>20 May - 26 May | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 22<br/>27 May - 2 Jun  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 23<br/>3 Jun  - 9 Jun  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 24<br/>10 Jun - 16 Jun | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 24<br/>10 Jun - 16 Jun | @Xhoenix           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 25<br/>17 Jun - 23 Jun | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 26<br/>24 Jun - 30 Jun | @franbuehler |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 27<br/>1 Jul - 7 Jul   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
