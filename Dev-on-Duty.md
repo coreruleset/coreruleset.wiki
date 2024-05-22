@@ -24,7 +24,7 @@
 | Week 18<br/>29 Apr - 5 May  | @azurit       | 29 Apr, 08:40 CET   |                    | GH: [#3688](https://github.com/coreruleset/coreruleset/pull/3688) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1714394375019539), [#2](https://owasp.slack.com/archives/CBKGH8A5P/p1714491766415629) |
 | Week 19<br/>6 May - 12 May  | @airween      | 06 May, 09:17 CEST  |                    | GH: [#3696](https://github.com/coreruleset/coreruleset/issues/3696), [#3698](https://github.com/coreruleset/coreruleset/issues/3698)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 20<br/>13 May - 19 May | @Xhoenix      | 13 May, 9:30 CEST   |                    | GH:[#3704](https://github.com/coreruleset/coreruleset/issues/3704)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 21<br/>20 May - 26 May | @azurit       | 20 May, 07:35 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1716272961971559) |
+| Week 21<br/>20 May - 26 May | @azurit       | 20 May, 07:35 CET   |                    | GH: [#3711](https://github.com/coreruleset/coreruleset/issues/3711)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1716272961971559) |
 | Week 22<br/>27 May - 2 Jun  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 23<br/>3 Jun  - 9 Jun  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 24<br/>10 Jun - 16 Jun | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
