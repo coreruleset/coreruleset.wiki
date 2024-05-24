@@ -20,7 +20,7 @@ Let's use as an example here the release semantic version `4.2.0`.
 3. Check if `SPONSORS.md` file is still current
 4. Check if `SECURITY.md` file points to latest security policy version, in the latest branch. Check also if the security policy must be updated with the new supported version, and remove the oldest one.
 5. Add new contributors to `CONTRIBUTORS.md` sorted by last name, or username if the real name is unknown (e.g. `git shortlog -s v4.2.0..main`) Go to new contributors' GitHub profile pages and see if they have a real name. [This must be automated]
-6. [Update copyright year and version in all the files. 
+6. Update copyright year and version in all the files. 
   - [AUTOMATED] This can be done automatically using `crs-toolchain`:
 ```
 crs-toolchain chore update-copyright -y 2024 -v 4.2.0
@@ -30,50 +30,15 @@ crs-toolchain chore update-copyright -y 2024 -v 4.2.0
     - `tx.crs_setup_version` in the `crs-setup.conf.example` file to match the release
     - all the `rules/*.conf{.example}` files
 * Always do a `git diff` before you push and look for anomalies.
-7. Commit your changes and push the new branch. Create PR for the new branch and look for approvals.
+7. Commit your changes and push the new branch. Create PR for the new branch and look for approvals (tag core-developers group).
 8. After merging the branch `release/v4.2.0` to main you can do the release
   - perform the [release from the github interface](https://github.com/coreruleset/coreruleset/releases/new).
 9. Sign the release using GPG. There is a script for that in [this gist](https://gist.github.com/fzipi/c7a8a32f782d254b50dc17a1e9089420): confirm you have the `gh` cli tool, run.
-9. Post release
-  - after the release, we need to change main to have the new dev release number. so we rename in main to `v4.2.1-dev`. Perform step 6. again, but with the updated dev release number. Call your branch `post-release/v4.2.1-dev`.
-  - 💡 You can create both `release/...` and `post-release/...` branches at the same time from main. Then after merging the `release` branch to main you will have conflicts in the `post-release` one (of course, you changed the same). You can rebase the `post-release` branch by using `git rebase -X theirs main` (yes, `theirs` is _your_ branch in this case)
+10. Post release: updating text in files to have the new `-dev` version.
+  - pull main branch and create a new branch `post-release/v4.3.0-dev`
+  - Perform step 6. again, with the updated dev release version. E.g. `crs-toolchain chore update-copyright -y 2024 -v 4.3.0-dev`
   - repeat step 7. for the new branch
-
-## New branch (obsolete)
-
-👉 We use `main` branch now.
-
-Here we are assuming that we are creating a major release for v3.2, and moving development to v3.3.
-
-* ~ Create a new branch `v3.2/main` forked off v3.2/dev. Bug fixes will go here.~ Not needed. We use `main` now for development.
-* ~Create a new branch `v3.3/dev` forked off v3.2/dev. New development will continue here.~ Not needed.
-* **Work on the `main` branch from now on**, and ensure that the versions are new here as well.
-* In `crs-setup.conf.example` (tx.crs_setup_version), update CRS version to next version `xyz` (y=y+1)
-* In `CONTRIBUTING.MD`, update CRS version to next version `vx.y/dev` (see the line: "Base any changes on the latest dev branch (e.g., `v3.4/dev`)."
-* In rules, update CRS version to next version `x.y.z-dev` (usually y=y+1 unless major version change), using [change-version python script by airween](https://github.com/coreruleset/coreruleset/tree/v3.4/dev/util/change-version)
-```
-python3 -m pip install --user --upgrade msc_pyparser
-cd util/change-version
-./change-version.py "../../rules/*.conf" ../../rules/ "OWASP_CRS/3.4.0-dev" "3.4.0-dev"
-./change-version.py "../../rules/*.conf.example" ../../rules/ "OWASP_CRS/3.4.0-dev" "3.4.0-dev"
-./change-version.py "../../crs-setup.conf.example" ../../ "OWASP_CRS/3.4.0-dev" "3.4.0-dev"
-```
-* ~In [GitHub branches settings](https://github.com/coreruleset/coreruleset/settings/branches), set the new dev branch as the default branch.~
-* ~In [GitHub branches settings](https://github.com/coreruleset/coreruleset/settings/branches), add the same protections to the new branch as the old branch.~
-* ~In `.github/workflows/nightly.yml`, change the nightly builds to use the new branch: `commit: v3.4/dev`~ Not needed anymore.
-* Always do a `git diff` before you push and look for anomalies.
-* [later] If base branch was moved, you should update all PRs in the list to be against the new dev branch.
-
-## (Old) Release (RC or final)
-
-* [Create a new release draft](https://github.com/coreruleset/coreruleset/releases/new). 
-* Create a new Tag: Use format `v3.2.0-rc1` for a release candidate or `v3.2.0` for final; always use three digits.
-* The Tag must be created from the branch for development, normally `main`.
-* Release title: v3.2.0-rc1
-* Write: This is the OWASP CRS version 3.2 RC1. **In case there is really important news, such as dependency on a new ModSecurity/Coraza version, then please add a blurb about this in the release description.** [See for instance this one](https://github.com/coreruleset/coreruleset/releases/tag/v3.3.4)
-* In case of a RC, enable the 'pre-release' checkbox.
-* Press Publish on the release; GitHub will automatically create .tar.gz and .zip files of the source and add it to the release.
-* Now you need to GPG sign the release next.
+11. Now after merging the release version dev, main is open for merges again.
 
 ### Automated signing process 🆕 
 
@@ -129,14 +94,13 @@ Then test and push the old release.
 ## After releasing
 
 We need to update also:
-- OWASP wiki/webpage with the latest release: https://github.com/OWASP/www-project-modsecurity-core-rule-set
-- The CRS container at https://github.com/coreruleset/modsecurity-crs-docker
+- [CRS Website](https://github.com/coreruleset/website/blob/74186a9943249a3cab98eff0378bab52961babbe/config/_default/params.yaml#L16)
+- [OWASP webpage](https://github.com/OWASP/www-project-modsecurity-core-rule-set/blob/bcb936375a6a84f52b5f49bf59ac0ae0659b2324/info.md?plain=1#L8)
+- The [CRS container](https://github.com/coreruleset/modsecurity-crs-docker). Easiest way is to trigger a [Renovate Run](https://github.com/coreruleset/modsecurity-crs-docker/issues/240)
 - The sandbox (after the previous step is done)
 
 ## Publications and announcements
 
-* [OWASP page](https://owasp.org/www-project-modsecurity-core-rule-set/): update with new version: update the link and the link text in info.md ([GitHub repo](https://github.com/OWASP/www-project-modsecurity-core-rule-set))
-* CRS Website: update https://github.com/coreruleset/website/blob/main/config/_default/params.yaml#L16
 * CRS Website: Publish blog post (use the last release blog post as a template)
 * Inform sponsors (@dune73)
 * Announce blog post on OWASP #coreruleset slack channel
