@@ -131,6 +131,8 @@ We merged 27 PRs since the last monthly project chat.
 * https://github.com/coreruleset/coreruleset/issues/2500
 * https://github.com/coreruleset/coreruleset/issues/2751
 
+* https://github.com/coreruleset/coreruleset/issues/3721 (fp with `space(` -> question: extend rule to match `space(\d` - I (franbuehler) would say no, not so common fp!
+
 ## How to get to our slack and join the meeting?
 
 If you are not yet on the OWASP Slack, here is your invite: https://owasp.org/slack/invite .
