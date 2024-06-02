@@ -1,4 +1,4 @@
-Welcome to the coreruleset wiki!
+Welcome to the CRS Project wiki!
 
 ## Descriptions of Procedures and Techniques
 
@@ -32,6 +32,9 @@ Welcome to the coreruleset wiki!
 * [[Hardening: the Apache Alpine Docker Container 2024]]
 
 ## Dev-Retreats
+
+### Dev-Retreat-2024 London
+* [Dev Retreat in London Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2024)
 
 ### Dev-Retreat-2023 Budapest
 * [Dev Retreat in Budapest Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2023)
