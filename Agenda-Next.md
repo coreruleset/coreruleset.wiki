@@ -1,6 +1,6 @@
 This is the Agenda for the two Monthly CRS Chats.
 
-The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2024-05-06, at 20:30 CEST. That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2024-05-20. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2024-06-03, at 20:30 CEST. That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2024-06-17. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
@@ -41,8 +41,7 @@ Blog posts that mention OWASP CRS  found by dev-on-duty, to be added for the nex
 
 #### Documentation and Public Relations
 
-* New website is live!
-  - still need to fix some cross postings
+* FIXME: Please fill in
 
 #### Project Administration and Sponsor relationships
 
@@ -54,22 +53,20 @@ Blog posts that mention OWASP CRS  found by dev-on-duty, to be added for the nex
 
 #### Testing incl. Seaweed and many future plans
 
-* Seaweed was failing on older python versions
-  - trying to catch up and use regular nuclei + simpler scripting (jq? yq?)
+* Seaweed is back reporting
+  - need to fix multiple steps tests
+  - waf must always return 200 OK to receive some attacks
 
 #### Containers
 
-* New versions out with:
-  - removed modsecurity setup override and now we use the default modsecurity.conf-recommended as base.
-  - new variables have been introduced to support this change, now making everything in that file configurable with env vars.
+* New version out with updated CRS v4.3.0
 
 #### CRS Status Page
 
-* FIXME: Please fill in
+* Azure run failed and should be checked.
 
 ## Project discussions and decisions
 
-* [#3683](https://github.com/coreruleset/coreruleset/pull/3683) - introduction of new labels to automate changelog generation for release notes
 * What will happen if we merge lfi-os-files.data and restricted-files.data into one file?
 * https://github.com/coreruleset/coreruleset/issues/2127
 * https://github.com/coreruleset/coreruleset/issues/3297
@@ -77,61 +74,11 @@ Blog posts that mention OWASP CRS  found by dev-on-duty, to be added for the nex
 
 ## Rules development, key project numbers
 
-### PRs that have been merged since the last meeting
+TBF
 
-* #3688
-* #3689
-* #3691
-* #3690
-* #3663
-* #3685
-* #3686
-* #3681
-* #3682
-* #3680
-* #3674
-* #3678
-* #3671
-* #3664
-* #3677
-* #3669
-* #3667
-* #3668
-* #3665
-* #3648
-* #3649
-* #3662
-* #3660
-* #3661
-* #3657
-* #3653
-* #3651
+## Separate 2nd Meeting (Monday, 2024-06-17)
 
-We merged 27 PRs since the last monthly project chat.
-
-## Open PRs
-
-### Open PRs marked *DRAFT* or *work in progress* or *needs action*
-
-* #2637
-* #3292
-* #3450
-* #3687
-* #3646
-* #3645
-* #3683
-* #3638
-* #3650
-
-* As of Monday, we have FIXME open issues.
-* As of Monday, we have FIXME open pull requests.
-
-## Separate 2nd Meeting (Monday, 2024-05-20)
-
-* https://github.com/coreruleset/coreruleset/issues/2500
-* https://github.com/coreruleset/coreruleset/issues/2751
-
-* https://github.com/coreruleset/coreruleset/issues/3721 (fp with `space(` -> question: extend rule to match `space(\d` - I (franbuehler) would say no, not so common fp!
+TBF
 
 ## How to get to our slack and join the meeting?
 
