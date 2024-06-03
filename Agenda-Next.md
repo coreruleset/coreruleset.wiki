@@ -33,6 +33,8 @@ Blog posts that mention OWASP CRS  found by dev-on-duty, to be added for the nex
 
 #### Plugins
 
+* Finally we finished https://github.com/coreruleset/coreruleset/issues/3051
+  * Official plugins are tested now.
 * [Fake Bot Plugin](https://github.com/coreruleset/fake-bot-plugin)
   * marked as 'tested'
   * version 1.0.0 released
