@@ -29,7 +29,7 @@ Blog posts that mention OWASP CRS  found by dev-on-duty, to be added for the nex
 
 #### Security
 
-* FIXME: Please fill in
+* New report by @azurit
 
 #### Plugins
 
@@ -52,6 +52,9 @@ Blog posts that mention OWASP CRS  found by dev-on-duty, to be added for the nex
 #### Tools
 
 * Nearly done with platform overrides
+* Moved to Albedo in CRS and plugin tests
+* Released v1.0.1 of go-ftw with support for the newest ftw-tests-schema
+* Discussion to rename go-ftw
 
 #### Testing incl. Seaweed and many future plans
 
