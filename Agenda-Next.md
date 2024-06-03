@@ -73,8 +73,41 @@ Blog posts that mention OWASP CRS  found by dev-on-duty, to be added for the nex
 * https://github.com/coreruleset/coreruleset/issues/3239 Looks like we never got into the next steps needed here.
 
 ## Rules development, key project numbers
+### PRs that have been merged since the last meeting
 
-TBF
+* #3714
+* #3719
+* #3718
+* #3706
+* #3717
+* #3716
+* #3705
+* #3687
+* #3638
+* #3699
+* #3703
+* #3646
+* #3700
+* #3645
+* #3701
+* #3707
+* #3709
+* #3708
+* #3702
+
+We merged 19 PRs since the last monthly project chat.
+
+## Open PRs
+
+### Open PRs marked *DRAFT* or *work in progress* or *needs action*
+
+* #3727
+* #3720
+* #3713
+* #3715
+* #3712
+* #3650
+
 
 ## Separate 2nd Meeting (Monday, 2024-06-17)
 
