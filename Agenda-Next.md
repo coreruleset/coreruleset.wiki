@@ -115,6 +115,7 @@ We merged 19 PRs since the last monthly project chat.
 * https://github.com/coreruleset/coreruleset/issues/2751
 * https://github.com/coreruleset/coreruleset/issues/2686
 * https://github.com/coreruleset/coreruleset/issues/2502
+* https://github.com/coreruleset/coreruleset/pull/3713
 
 ## How to get to our slack and join the meeting?
 
