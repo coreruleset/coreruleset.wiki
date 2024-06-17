@@ -35,13 +35,7 @@ Blog posts that mention OWASP CRS  found by dev-on-duty, to be added for the nex
 
 #### Plugins
 
-* Finally we finished https://github.com/coreruleset/coreruleset/issues/3051
-  * Official plugins are tested now.
-* [Fake Bot Plugin](https://github.com/coreruleset/fake-bot-plugin)
-  * marked as 'tested'
-  * version 1.0.0 released
-* [Google OAuth2 Plugin](https://github.com/coreruleset/google-oauth2-plugin)
-  * version 1.0.0 released
+* FIXME: Please fill in
 
 #### Documentation and Public Relations
 
@@ -118,7 +112,9 @@ We merged 19 PRs since the last monthly project chat.
 
 ## Separate 2nd Meeting (Monday, 2024-06-17)
 
-TBF
+* https://github.com/coreruleset/coreruleset/issues/2751
+* https://github.com/coreruleset/coreruleset/issues/2686
+* https://github.com/coreruleset/coreruleset/issues/2502
 
 ## How to get to our slack and join the meeting?
 
