@@ -7,16 +7,15 @@ Let's use as an example here the release semantic version `4.2.0`.
 👉 Send communications on internal channels when you start the release process. This should signal a merge freeze, so you can work without interruptions 👈
 
 - Send this text in the `#coreruleset-devs` channel in slack: `Started releasing v4.2.0`. The release will involve approvals, so better to let the team know.
-- all [changelog changes are merged](https://github.com/coreruleset/coreruleset/pulls?q=is%3Apr+%22chore%3A+changelog+updates%22+in%3Atitle+is%3Aopen). If needed, run https://github.com/coreruleset/coreruleset/actions/workflows/update-changelog.yaml workflow.
+- all [changes have proper tags for the release](https://github.com/coreruleset/coreruleset/pulls?q=is%3Apr+is%3Aclosed+sort%3Aupdated). If there are PRs without tags, add them.
 
 ## Release
 
 1. Create a new branch for the release. Will contain all the changes needed for releasing. Name the branch `release/v4.2.0`.
-2. Update `CHANGES.md` file with the content in `.changes-pending.md`. Add the version as h3 title, and the date of the release.
+2. Simulate creating a new release, use the "Generate Release Notes" and use as base the previous release. Update `CHANGES.md` file with the content from the generated release notes. Add the version as h3 title, and the date of the release.
 * ⭐ Important changes
 * 🆕 New functionality and detections
 * 📝 Stuff without impact on rules like docs and tools
-* 🧹 Clean the `.changes-pending.md` file afterwards: `truncate -s 0 .changes-pending.md`
 3. Check if `SPONSORS.md` file is still current
 4. Check if `SECURITY.md` file points to latest security policy version, in the latest branch. Check also if the security policy must be updated with the new supported version, and remove the oldest one.
 5. Add new contributors to `CONTRIBUTORS.md` sorted by last name, or username if the real name is unknown (e.g. `git shortlog -s v4.2.0..main`) Go to new contributors' GitHub profile pages and see if they have a real name. [This must be automated]
