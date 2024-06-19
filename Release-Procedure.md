@@ -8,6 +8,8 @@ Let's use as an example here the release semantic version `4.2.0`.
 
 - Send this text in the `#coreruleset-devs` channel in slack: `Started releasing v4.2.0`. The release will involve approvals, so better to let the team know.
 - all [changes have proper tags for the release](https://github.com/coreruleset/coreruleset/pulls?q=is%3Apr+is%3Aclosed+sort%3Aupdated). If there are PRs without tags, add them.
+  - to get the latest release date: `gh release list --json publishedAt --exclude-pre-releases -L 1 -q '.[] | .publishedAt'`
+  - then use that date to list merged PRs using: `https://github.com/coreruleset/coreruleset/pulls?q=is%3Apr+is%3Aclosed+merged%3A%3E2024-05-24` (replace the date from the previous step)
 
 ## Release
 
