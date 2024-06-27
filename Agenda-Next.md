@@ -55,6 +55,7 @@ Blog posts that mention OWASP CRS found by dev-on-duty, to be added for the next
 ## Project discussions and decisions
 
 * Who wants to take on https://github.com/coreruleset/coreruleset/issues/3415 ?
+* Should CRS get involved with a new edition of the OWASP WAF Evaluation Criteria (-> https://owasp.org/www-project-wafec/)
 
 ## Rules development, key project numbers
 
