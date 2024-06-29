@@ -10,7 +10,10 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 Blog posts that mention OWASP CRS found by dev-on-duty, to be added for the next meeting (external references):
 
-* [ModSec-Learn: Boosting ModSecurity with Machine Learning](https://arxiv.org/abs/2406.13547): did not check the linked [open source code](https://github.com/pralab/modsec-learn) and the [dataset ](https://github.com/pralab/http-traffic-dataset) yet. Direct link to PDF: https://arxiv.org/pdf/2406.13547.
+* [ModSec-Learn: Boosting ModSecurity with Machine Learning](https://arxiv.org/abs/2406.13547)
+   * I did not check the linked [open source code](https://github.com/pralab/modsec-learn) and the [dataset ](https://github.com/pralab/http-traffic-dataset) yet. 
+   * Direct link to [pdf](https://arxiv.org/pdf/2406.13547). 
+   * Link to [tweet](https://twitter.com/realmofresearch/status/1806920302531871076).
 
 ### Inside development
 
