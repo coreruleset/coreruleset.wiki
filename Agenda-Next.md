@@ -47,7 +47,8 @@ Blog posts that mention OWASP CRS found by dev-on-duty, to be added for the next
 
 #### Testing incl. Seaweed and many future plans
 
-* FIXME: Please fill in
+* Updates on Seaweed were presented at the CRS Summit
+  - new version based on docker-compose and Golang for parsing results
 
 #### Containers
 
@@ -59,12 +60,37 @@ Blog posts that mention OWASP CRS found by dev-on-duty, to be added for the next
 
 ## Project discussions and decisions
 
+* CRS November summit updates - dates have a slight change, but place remains the same.
 * Who wants to take on https://github.com/coreruleset/coreruleset/issues/3415 ?
 * Should CRS get involved with a new edition of the OWASP WAF Evaluation Criteria (-> https://owasp.org/www-project-wafec/)
 
 ## Rules development, key project numbers
 
-<Paste results from generate-crs-agenda script>
+### PRs that have been merged since the last meeting
+
+* #3740
+* #3748
+* #3747
+* #3742
+* #3739
+* #3713
+* #3712
+* #3731
+
+We merged 8 PRs since the last monthly project chat.
+
+## Open PRs
+
+### Open PRs marked *DRAFT* or *work in progress* or *needs action*
+
+* #3735
+* #3369
+* #3720
+* #3715
+* #3650
+* #3741
+* #3734
+* #3727
 
 ## Separate 2nd Meeting (Monday, 2024-07-15)
 
