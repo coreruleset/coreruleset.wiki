@@ -53,7 +53,7 @@ Blog posts that mention OWASP CRS found by dev-on-duty, to be added for the next
 
 #### Containers
 
-* TBF
+* Issue with running Docker test containers in vanilla CRS repo following changes to make containers root-less. A solution has been found and is pending.
 
 #### CRS Status Page
 
