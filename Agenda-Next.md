@@ -36,7 +36,7 @@ Blog posts that mention OWASP CRS found by dev-on-duty, to be added for the next
 #### Documentation and Public Relations
 
 * v4.4 release was deemed too small to require a blog post + announcements, social media, etc.
-  * Probably requires a new policy, as the old release policy mandated blog post + mailing list announcements etc. for each release
+  * Probably requires a new policy, as the current release policy procedure document asks for publication of a blog post + mailing list announcements etc. for a release
 
 #### Project Administration and Sponsor relationships
 
