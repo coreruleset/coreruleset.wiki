@@ -33,7 +33,7 @@
 | Week 27<br/>1 Jul - 7 Jul   | @airween      | 01July, 10:05 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 28<br/>8 Jul - 14 Jul  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 29<br/>15 Jul - 21 Jul | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 30<br/>22 Jul - 28 Jul | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 30<br/>22 Jul - 28 Jul | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 31<br/>29 Jul - 4 Aug  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 32<br/>5 Aug - 11 Aug  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 33<br/>12 Aug - 18 Aug | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
