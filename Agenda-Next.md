@@ -1,19 +1,16 @@
+# Title: Monthly Chat Agenda FIXME (2024-FIXME and 2024-FIXME)
+
 This is the Agenda for the two Monthly CRS Chats.
 
-The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2024-07-01, at 20:30 CEST. That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2024-07-15. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2024-FIXME, at 20:30 CET. That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2024-FIXME. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
-## What happened in the meantime since the chat last month
+## What happend in the meantime since the chat last month
 
 ### Outside development
 
-Blog posts that mention OWASP CRS found by dev-on-duty, to be added for the next meeting (external references):
-
-* [ModSec-Learn: Boosting ModSecurity with Machine Learning](https://arxiv.org/abs/2406.13547)
-   * I did not check the linked [open source code](https://github.com/pralab/modsec-learn) and the [dataset ](https://github.com/pralab/http-traffic-dataset) yet. 
-   * Direct link to [pdf](https://arxiv.org/pdf/2406.13547). 
-   * Link to [tweet](https://twitter.com/realmofresearch/status/1806920302531871076).
+* [FIXME](FIXME)
 
 ### Inside development
 
@@ -35,8 +32,7 @@ Blog posts that mention OWASP CRS found by dev-on-duty, to be added for the next
 
 #### Documentation and Public Relations
 
-* v4.4 release was deemed too small to require a blog post + announcements, social media, etc.
-  * Probably requires a new policy, as the current release procedure document asks for publication of a blog post + mailing list announcements etc. for a release
+* FIXME: Please fill in
 
 #### Project Administration and Sponsor relationships
 
@@ -48,52 +44,37 @@ Blog posts that mention OWASP CRS found by dev-on-duty, to be added for the next
 
 #### Testing incl. Seaweed and many future plans
 
-* Updates on Seaweed were presented at the CRS Summit
-  - new version based on docker-compose and Golang for parsing results
+* FIXME: Please fill in
 
 #### Containers
 
-* Issue with running Docker test containers in vanilla CRS repo following changes to make containers root-less. A solution has been found and is pending.
+* FIXME: Please fill in
 
 #### CRS Status Page
 
-* Azure run failed and should be checked.
+* FIXME: Please fill in
+
 
 ## Project discussions and decisions
 
-* CRS November summit updates - dates have a slight change, but place remains the same.
-* Who wants to take on https://github.com/coreruleset/coreruleset/issues/3415 ?
-* Should CRS get involved with a new edition of the OWASP WAF Evaluation Criteria (-> https://owasp.org/www-project-wafec/)
+* FIXME: Please fill in
 
 ## Rules development, key project numbers
 
 ### PRs that have been merged since the last meeting
 
-* #3740
-* #3748
-* #3747
-* #3742
-* #3739
-* #3713
-* #3712
-* #3731
+* #FIXME
 
-We merged 8 PRs since the last monthly project chat.
+We merged FIXME PRs since the last monthly project chat.
 
-## Open PRs
+### Open issues and PRs
 
-### Open PRs marked *DRAFT* or *work in progress* or *needs action*
+* As of Monday, we have FIXME open issues.
+* As of Monday, we have FIXME open pull requests.
 
-* #3735
-* #3369
-* #3720
-* #3715
-* #3650
-* #3741
-* #3734
-* #3727
+## Separate 2nd Meeting (Monday, 2024-FIXME)
 
-## Separate 2nd Meeting (Monday, 2024-07-15)
+* FIXME: Agenda to be defined
 
 ## How to get to our slack and join the meeting?
 
