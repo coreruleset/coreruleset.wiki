@@ -57,6 +57,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 ## Project discussions and decisions
 
 * LTS release when?
+  * We want to get integrators on board with v4 and using it: currently they're all sticking with v3
 * FIXME: Please fill in
 
 ## Rules development, key project numbers
