@@ -54,9 +54,9 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * FIXME: Please fill in
 
-
 ## Project discussions and decisions
 
+* LTS release when?
 * FIXME: Please fill in
 
 ## Rules development, key project numbers
@@ -72,7 +72,7 @@ We merged FIXME PRs since the last monthly project chat.
 * As of Monday, we have FIXME open issues.
 * As of Monday, we have FIXME open pull requests.
 
-## Separate 2nd Meeting (Monday, 2024-FIXME)
+# Separate 2nd Meeting (Monday, 2024-FIXME)
 
 * FIXME: Agenda to be defined
 
