@@ -1,4 +1,4 @@
-# Title: Monthly Chat Agenda FIXME (2024-FIXME and 2024-FIXME)
+# Title: Monthly Chat Agenda August 2024 (2024-FIXME and 2024-FIXME)
 
 This is the Agenda for the two Monthly CRS Chats.
 
