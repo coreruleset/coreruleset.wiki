@@ -19,7 +19,7 @@ Let's use as an example here the release semantic version `4.2.0`.
 * 🆕 New functionality and detections
 * 📝 Stuff without impact on rules like docs and tools
 3. Check if `SPONSORS.md` file is still current
-4. Check if `SECURITY.md` file points to latest security policy version, in the latest branch. Check also if the security policy must be updated with the new supported version, and remove the oldest one.
+4. Check if `SECURITY.md` file points to latest security policy version, in the latest branch. Check also if the security policy must be updated with the new supported version, and remove the oldest one. For v4, the last supported until we release an LTS will be the one you are releasing now.
 5. Add new contributors to `CONTRIBUTORS.md` sorted by last name, or username if the real name is unknown (e.g. `git shortlog -s v4.2.0..main`) Go to new contributors' GitHub profile pages and see if they have a real name. [This must be automated]
 6. Update copyright year and version in all the files. 
   - [AUTOMATED] This can be done automatically using `crs-toolchain`:
