@@ -1,8 +1,8 @@
-# Title: Monthly Chat Agenda August 2024 (2024-FIXME and 2024-FIXME)
+# Title: Monthly Chat Agenda August 2024 (2024-08-05 and 2024-08-19)
 
 This is the Agenda for the two Monthly CRS Chats.
 
-The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2024-FIXME, at 20:30 CET. That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2024-FIXME. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2024-08-05, at 20:30 CET. That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2024-08-19. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
@@ -58,6 +58,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * LTS release when?
   * We want integrators to be able to get on board with v4 so that v4 sees widespread use: currently they're all sticking with v3
+* Support offering for potential sponsors. One of the big players has approached CRS to provide support. This brings a lot of challenges to CRS. But it has the potential to solve the problem that the current sponsoring we receive is marketing budget and marketing budget is very volatile as we have witnessed. Contractual support on the other hand is business and sponsors are less likely to cancel it over budget cuts (see Azure, Edgio, AVI/VMWare/Broadcom).
 * FIXME: Please fill in
 
 ## Rules development, key project numbers
