@@ -58,7 +58,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * LTS release when?
   * We want integrators to be able to get on board with v4 so that v4 sees widespread use: currently they're all sticking with v3
-* Support offering for potential sponsors. One of the big players has approached CRS to provide support. This brings a lot of challenges to CRS. But it has the potential to solve the problem that the current sponsoring we receive is marketing budget and marketing budget is very volatile as we have witnessed. Contractual support on the other hand is business and sponsors are less likely to cancel it over budget cuts (see Azure, Edgio, AVI/VMWare/Broadcom).
+* Support offering for potential sponsors. One of the big players has approached CRS to provide support. This brings a lot of challenges to CRS. But it has the potential to solve the problem that the current sponsoring we receive is marketing budget and marketing budget is very volatile as we have witnessed (see Azure, Edgio, AVI/VMWare/Broadcom). Contractual support on the other hand is business and sponsors are less likely to cancel it over budget cuts. Or at least that's what I think.
 * FIXME: Please fill in
 
 ## Rules development, key project numbers
