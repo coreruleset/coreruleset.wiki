@@ -1,1 +1,118 @@
-Placeholder
+## Topics
+
+See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2024-Topics
+
+## Dates
+
+* Fri Nov 1st - Fri Nov 8th, London, then CenterParcs Woburn Forest, just outside London, UK
+
+## The venue
+
+Friday 1th - 4th - TBD - Around London, TBD
+Monday 4th - 8th at CenterParcs Woburn Forest
+
+### Location
+
+[Center Parcs Woburn Forest](https://www.centerparcs.co.uk/discover-center-parcs/holiday-locations/woburn-forest.html)
+Woburn Forest, Bedford, MK45 2HZ.<br>
+([Map](https://www.openstreetmap.org/#map=15/52.0245/-0.5371))
+
+### Getting there
+
+#### Airports :airplane:
+
+*
+
+#### Trains :bullettrain_front:
+
+##### Train journey from 
+
+### Food 
+
+see below
+
+## Weather forecast
+
+## Daily Schedules
+
+### Schedule X : We work in the venue all day, Sunday, Monday, Wednesday, Thursday, Saturday
+
+| *Timeslot*  | *Topic* | *Remarks* |
+|-------------|---------|-----------|
+| 0800 - 0900 | Breakfast |         |
+| 0900 - 1230 | Big Projects |      |
+| 1230 - 1400 | Extended lunch time | |
+| 1400 - 1600 | Small projects / workshops |  | |
+| 1600 - 1630 | Afternoon break | |
+| 1630 - 1830 | Small projects / workshops | |
+| 1830 - 2000 | Extended supper time | |
+| 2000 - open end | Internal fun activity or project work at your leisure | |
+
+| *Timeslot*  | *Topic* | *Remarks* |
+|-------------|---------|-----------|
+| 0800 - 0900 | Breakfast |     |
+| 0900 - 1230 | Big Projects | |
+| 1230 - 1330 | Lunch time | |
+| 1330 - 2000 or open end | External fun activity | Mybe returning before 2000, or afterwards |
+| 2000 - open end | Small projects / workshops | If returning before 2000 |
+
+
+## Participants / Capacity
+
+| Name                          | Role   | Length of Stay  | Diet       | Self-declaration of contribution to project since last dev retreat | 
+|-------------------------------|--------|-----------------|------------|--------------------------------------------------------------------|
+| Felipe Zipitria @fzipi        | dev    | X      | standard   | Tool maintenance and development, sandbox, containers maintainer, website, docs. |
+| Christian Folini @dune73      | dev    | X      | standard   |  |
+| Max Leske @theseion           | dev    | X      |            | |
+| Franziska Bühler @franbuehler | dev    | X      |            | |
+| Andrew Howe @redXanadu        | dev    | X      | vegan      | |
+| Ervin Hegedüs @airween        | dev    | X      | standard   | |
+| Matteo Pace @M4tteoP          | dev    | X      | standard (no cheese) |   |
+| Jozef Sudolský @azurit        | dev    | X       | Beer. Lots of beer. |  |
+| Jitendra Patros               | dev  |    |            |  |
+| Alessandro Monachesi          | PR     | X      |       | does not apply (hired PR person) |
+| José Carlos Chávez            | guest  | X       | Ginger beer and indian food | does not apply |
+| Juan Pablo Tosso              | guest  | X   |        | does not apply |
+
+### Minimal contribution to qualify for participation as developer
+
+For 2023 onward all we do is asking developers to state where they think they contributed to the project.
+
+One thing we would like to avoid is people feeling it's obvious they contributed a ton and they do not want to declare this themselves. It's important every writes a few items or the plan does not work and we need to become stricter. So please fill out said column.
+
+### Venue capacity / meal plan
+
+| *Day*       | *Beds* | *Breakfast 08:00* | *Lunch 12:30* | *Dinner 19:00* | *Remarks* |
+|-------------|--------|-------------------|---------------|----------------|-----------|
+| 11.01 - Fri |     12 |                 - |             ? |             12 |  |
+| 11.02 - Sat |     10 |                12 |            11 |             10 |           |
+| 11.03 - Sun |     10 |                10 |            10 |             10 |  |
+| 11.04 - Mon |      9 |                10 |             9 |              9 |           |
+| 11.05 - Tue |      9 |                 9 |             9 |              9 |           |
+| 11.06 - Wed |      9 |                 9 |             9 |              9 |  |
+| 11.07 - Thu |      8 |                 9 |             9 |              8 |  |
+| 11.08 - Fri |        |                 8 |               |                |           |
+
+
+### Special diets
+
+*Collect from participation list above before the start of the event.*
+
+* There is a plan to eat dinner outside at least two times during the week.
+* Ginger beer on Sunday 5
+
+
+### Room plan
+
+| *Room Number*  | *People*              | *Remarks* |
+|----------------|-----------------------|-----------|
+
+*to be updated*
+
+### Power connector type
+
+In the UK the used power connector type is [G](https://www.worldstandards.eu/electricity/plugs-and-sockets/g/).
+
+### Currency, paying
+
+The official currency is Sterling (a.k.a Poung) (GBP). Actually (2024.07.10) 1 EURO is X.
