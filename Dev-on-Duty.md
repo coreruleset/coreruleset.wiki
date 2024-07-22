@@ -75,6 +75,8 @@ Before you can start your duty for the first time, you need to do following step
 
 We cover the following keywords / queries on Stack Overflow and Security Stack Exchange. Feel free to concentrate on CRS related questions and skip the ModSecurity stuff if it gets too much:
 
+* [SE: owasp-crs](https://security.stackexchange.com/questions/tagged/owasp-crs)
+* [SO: owasp-crs](https://stackoverflow.com/questions/tagged/owasp-crs)
 * [SO: Core Rule Set](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22core%20rule%20set%22)
 * [SO: CoreRuleSet](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+coreruleset)
 * [SO: Mod Security](https://stackoverflow.com/search?tab=newest&q=is%3Aquestion+%22mod%20security%22)
