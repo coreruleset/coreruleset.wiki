@@ -37,6 +37,7 @@
 | Week 31<br/>29 Jul - 4 Aug  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 32<br/>5 Aug - 11 Aug  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 33<br/>12 Aug - 18 Aug | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 34<br/>19 Aug - 25 Aug | @Xhoenix  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Duties
 
