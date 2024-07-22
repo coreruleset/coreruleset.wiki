@@ -33,7 +33,7 @@
 | Week 27<br/>1 Jul - 7 Jul   | @airween      | 01 July, 10:05 CEST |                    | GH: <br/>SO: [#1](https://stackoverflow.com/questions/78692028/how-to-allow-specific-content-types-in-mod-security), [#2](https://security.stackexchange.com/questions/277703/modsecurity-crs-access-denied-with-response-200)<br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1719910849235039) |
 | Week 28<br/>8 Jul - 14 Jul  | @airween      | 08 July, 09:49 CEST |                    | GH: [#51](https://github.com/coreruleset/wordpress-rule-exclusions-plugin/issues/51), [#3770](https://github.com/coreruleset/coreruleset/issues/3770)<br/>SO: [#1](https://stackoverflow.com/questions/78723233/post-raw-html-data-via-ajax-to-server-with-modsecurity)<br/>ML: -<br/>TW: -<br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1720481076597729) |
 | Week 29<br/>15 Jul - 21 Jul | @azurit       | 15 July, 08:30 CET  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1721486940184129) |
-| Week 30<br/>22 Jul - 28 Jul | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 30<br/>22 Jul - 28 Jul | @Xhoenix      |   22 July, 06:50 CET                  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 31<br/>29 Jul - 4 Aug  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 32<br/>5 Aug - 11 Aug  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 33<br/>12 Aug - 18 Aug | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
