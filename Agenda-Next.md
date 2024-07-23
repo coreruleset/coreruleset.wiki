@@ -61,7 +61,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * Support offering for potential sponsors. One of the big players has approached CRS to provide support. This brings a lot of challenges to CRS. But it has the potential to solve the problem that the current sponsoring we receive is marketing budget and marketing budget is very volatile as we have witnessed (see Azure, Edgio, AVI/VMWare/Broadcom). Contractual support on the other hand is business and sponsors are less likely to cancel it over budget cuts. Or at least that's what I think.
 * There was a survey internally about what leaders think about a Contributor License Agreement (CLA). CLA is a legal document that defines the terms under which a license is granted by a contributor to an open source project. It is used to protect a project from future legal issues. Please review the Individual Contributor License Agreement (ICLA) https://apache.org/licenses/icla.pdf
 or, if applicable, the Corporate Contributor License Agreement (CCLA) https://apache.org/licenses/cla-corporate.pdf from the Apache Foundation. Additional information related to open source contributor and/or copyright agreements can be found here: https://yahoo.github.io/oss-guide/docs/resources/what-is-cla.html 
-* FIXME: Please fill in
+* #3770: how much HTML do we want to detect?
 
 ## Rules development, key project numbers
 
