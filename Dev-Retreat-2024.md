@@ -111,7 +111,7 @@ One thing we would like to avoid is people feeling it's obvious they contributed
 
 ### Power connector type
 
-In the UK the used power connector type is [G](https://www.worldstandards.eu/electricity/plugs-and-sockets/g/).
+The UK uses three-pin [Type G](https://www.worldstandards.eu/electricity/plugs-and-sockets/g/) power plugs and sockets (the same as Ireland).
 
 ### Currency, paying
 
