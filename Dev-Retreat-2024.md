@@ -115,7 +115,7 @@ The UK uses three-pin [Type G](https://www.worldstandards.eu/electricity/plugs-a
 
 ### Currency, paying
 
-The official currency is British pound / pound sterling (GBP) (£).
+The official currency is the British pound / pound sterling (GBP) (£).
 
 Using cash is becoming very rare. Like much of the world, contactless card payments are supported almost everywhere (including [pay as you go on the London Underground](https://tfl.gov.uk/fares/how-to-pay-and-where-to-buy-tickets-and-oyster/pay-as-you-go/touching-in-and-out)).
 
