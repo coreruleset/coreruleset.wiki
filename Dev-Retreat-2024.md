@@ -115,4 +115,8 @@ In the UK the used power connector type is [G](https://www.worldstandards.eu/ele
 
 ### Currency, paying
 
-The official currency is Sterling (a.k.a Poung) (GBP). Actually (2024.07.10) 1 EURO is X.
+The official currency is British pound / pound sterling (GBP) (£).
+
+Using cash is becoming very rare. Like much of the world, contactless card payments are supported almost everywhere (including [pay as you go on the London Underground](https://tfl.gov.uk/fares/how-to-pay-and-where-to-buy-tickets-and-oyster/pay-as-you-go/touching-in-and-out)).
+
+As of 29 July, via Google: 1 GBP = 1.19 EUR = 1.14 CHF
