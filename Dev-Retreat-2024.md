@@ -120,3 +120,9 @@ The official currency is the British pound / pound sterling (GBP) (£).
 Using cash is becoming very rare. Like much of the world, contactless card payments are supported almost everywhere (including [pay as you go on the London Underground](https://tfl.gov.uk/fares/how-to-pay-and-where-to-buy-tickets-and-oyster/pay-as-you-go/touching-in-and-out)).
 
 As of 29 July, via Google: 1 GBP = 1.19 EUR = 1.14 CHF
+
+#### Tipping culture
+
+Tipping is generally _not_ expected in the UK. The assumption is that service staff are paid sufficiently to not require tips (although low pay is increasingly an issue in the UK.)
+
+The only exceptions to this likely to be encountered are eating at a restaurant (you may already find a ~10% 'service charge' automatically added to the bill, so there's no need to add an additional tip unless you receive spectacular service) and maybe taxi journeys (consider rounding up to the nearest pound, e.g. a £9.30 bill becomes £10).
