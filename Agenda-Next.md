@@ -40,7 +40,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Tools
 
-* FIXME: Please fill in
+* Test and test override files now have JSON schemas on schemastore.org
 
 #### Testing incl. Seaweed and many future plans
 
@@ -62,6 +62,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * There was a survey internally about what leaders think about a Contributor License Agreement (CLA). CLA is a legal document that defines the terms under which a license is granted by a contributor to an open source project. It is used to protect a project from future legal issues. Please review the Individual Contributor License Agreement (ICLA) https://apache.org/licenses/icla.pdf
 or, if applicable, the Corporate Contributor License Agreement (CCLA) https://apache.org/licenses/cla-corporate.pdf from the Apache Foundation. Additional information related to open source contributor and/or copyright agreements can be found here: https://yahoo.github.io/oss-guide/docs/resources/what-is-cla.html 
 * #3770: how much HTML do we want to detect?
+* #3780: new rule or add to existing rule? -> performance overhead vs. rule complexity (and ReDos)
 
 ## Rules development, key project numbers
 
