@@ -26,6 +26,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 ### Workshops / Discussions
 
 * ✅ **Discussion:** 
+* We currently try to avoid new rules at all costs. The "cost" comes with complexity, maintenance overhead and an increased potential for ReDos and rule bypasses. Can we come up with a metric to make the decision easier? Is the cost for new rules really that high?
 
 * ✅ **Workshop:** Github reviews
   * How to do reviews, add suggestions?
