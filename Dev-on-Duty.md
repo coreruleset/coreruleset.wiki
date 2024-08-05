@@ -34,10 +34,11 @@
 | Week 28<br/>8 Jul - 14 Jul  | @airween      | 08 July, 09:49 CEST |                    | GH: [#51](https://github.com/coreruleset/wordpress-rule-exclusions-plugin/issues/51), [#3770](https://github.com/coreruleset/coreruleset/issues/3770)<br/>SO: [#1](https://stackoverflow.com/questions/78723233/post-raw-html-data-via-ajax-to-server-with-modsecurity)<br/>ML: -<br/>TW: -<br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1720481076597729) |
 | Week 29<br/>15 Jul - 21 Jul | @azurit       | 15 July, 08:30 CET  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1721486940184129) |
 | Week 30<br/>22 Jul - 28 Jul | @Xhoenix      | 22 July, 06:50 CET  |                    | GH: [#3775](https://github.com/coreruleset/coreruleset/issues/3775#issuecomment-2247593532)<br/>SO: [SE](https://security.stackexchange.com/a/277931/308763), [SO](https://stackoverflow.com/a/78793265/23281797), [SE](https://security.stackexchange.com/a/278012/308763) <br/>ML: <br/>TW: <br/>Slack: [discussion](https://security.stackexchange.com/a/278012/308763)|
-| Week 31<br/>29 Jul - 4 Aug  | @airween      | 29 July, 08:37 CEST |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 31<br/>29 Jul - 4 Aug  | @airween      | 29 July, 08:37 CEST |                    | GH: -<br/>SO: -<br/>ML: -<br/>TW: -<br/>Slack: -|
 | Week 32<br/>5 Aug - 11 Aug  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 33<br/>12 Aug - 18 Aug | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 34<br/>19 Aug - 25 Aug | @Xhoenix  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 34<br/>19 Aug - 25 Aug | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 35<br/>26 Aug - 01 Sep | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Duties
 
