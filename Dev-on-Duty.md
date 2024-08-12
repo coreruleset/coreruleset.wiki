@@ -38,8 +38,12 @@
 | Week 32<br/>5 Aug - 11 Aug  | @azurit       | 05 Aug, 10:48 CET   |                    | GH: <br/>SO: [#1](https://stackoverflow.com/questions/78845099/modsecurity-sql-injection-false-positive-on-aspnetcore-antiforgery-cookie), [#2](https://stackoverflow.com/questions/78849115/sql-character-anomaly-detection-error-in-owasp-crs-with-next-auth-callback-url-v)<br/>ML: <br/>TW: <br/>Slack: |
 | Week 33<br/>12 Aug - 18 Aug | @franbuehler  | 12 Aug, 08:50 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 34<br/>19 Aug - 25 Aug | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 35<br/>26 Aug - 01 Sep | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 36<br/>02 Set - 08 Sep | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 35<br/>26 Aug - 1 Sep  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 36<br/>2 Sep - 8 Sep   | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 37<br/>9 Sep - 15 Sep  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 38<br/>16 Sep - 22 Sep | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 39<br/>23 Sep - 29 Sep | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 40<br/>30 Sep - 6 Oct  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Duties
 
