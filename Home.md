@@ -13,6 +13,7 @@ Welcome to the CRS Project wiki!
   * [Dev-on-Duty Response Templates](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty:-Response-Templates)
   * [Dev on Duty Archive](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty-Archive)
 * [[Onboarding of Developers]]
+* [[Project for CDN testing CRS rules]]
 * [[CRS Bug Bounty]]
 * [[Technical Decisions and Best Practices]]
 * [[Updating Word lists in data files and rules]]
