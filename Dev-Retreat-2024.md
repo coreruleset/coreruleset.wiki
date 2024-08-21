@@ -55,6 +55,11 @@ The entrance to Center Parcs, Woburn Forest is 500 yards on the right.
 
 see below
 
+## External activities
+
+We are gathering two or three activities to do as a group while @ the retreat. Some options:
+- [Let's crack some enigmas!](https://bletchleypark.org.uk/plan-a-visit/groups-2/)
+
 ## Weather forecast
 
 ## Daily Schedules
