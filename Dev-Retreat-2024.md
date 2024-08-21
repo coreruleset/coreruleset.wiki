@@ -93,7 +93,6 @@ see below
 | Ervin Hegedüs @airween        | dev    | X      | standard   | |
 | Matteo Pace @M4tteoP          | dev    | X      | standard (no cheese) |   |
 | Jozef Sudolský @azurit        | dev    | X       | Beer. Lots of beer. |  |
-| Jitendra Patros               | dev  |    |            |  |
 | Alessandro Monachesi          | PR     | X      |       | does not apply (hired PR person) |
 | José Carlos Chávez            | guest  | X       | Ginger beer and indian food | does not apply |
 | Juan Pablo Tosso              | guest  | X   |        | does not apply |
@@ -123,8 +122,6 @@ One thing we would like to avoid is people feeling it's obvious they contributed
 *Collect from participation list above before the start of the event.*
 
 * There is a plan to eat dinner outside at least two times during the week.
-* Ginger beer on Sunday 5
-
 
 ### Room plan
 
