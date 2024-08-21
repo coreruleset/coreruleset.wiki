@@ -13,19 +13,43 @@ Monday 4th - 8th at CenterParcs Woburn Forest
 
 ### Location
 
-[Center Parcs Woburn Forest](https://www.centerparcs.co.uk/discover-center-parcs/holiday-locations/woburn-forest.html)
+[Woburn Forest Center Parcs, Bedfordshire](https://www.centerparcs.co.uk/discover-center-parcs/holiday-locations/woburn-forest.html)
 Woburn Forest, Bedford, MK45 2HZ.<br>
 ([Map](https://www.openstreetmap.org/#map=15/52.0245/-0.5371))
 
+The summit venue at Woburn Forest is a prime location for networks, being in close proximity to the M1 and just 50 minutes away from London by rail. There are 365 acres of natural woodland to enjoy, as well as the new conference centre, with views across the lake, which will host the summit working sessions.
+
 ### Getting there
 
-#### Airports :airplane:
+#### Airports ✈️ 
 
-*
+* [Heathrow Airport](https://www.heathrow.com/) - The trip from Heathrow to St. Pancras is direct on the Piccadilly line. Other options are https://www.heathrow.com/transport-and-directions/by-rail-or-train/st-pancras
+* [Gatwick Airport](https://www.gatwickairport.com/) - Pick the train from Gatwick to Flitwick (14 stops, 90 minutes).
+* [Luton Airport](https://www.london-luton.co.uk/) - This is the nearest airport to the Venue. Same as above, use the train to get to Flitwick.
 
-#### Trains :bullettrain_front:
+#### Trains 🚅 
 
-##### Train journey from 
+Thameslink offer a service from London St Pancras International to Flitwick Train Station which takes approximately 50 minutes. Flitwick station is approximately 3 miles, or a 10 minute transfer away, taxis are available at the station*. There are discounted tickets if you go to https://www.thameslinkrailway.com/centerparcs
+
+For further rail information visit [www.nationalrail.co.uk.](http://www.nationalrail.co.uk/)
+
+#### By Road 🚗 
+
+If you’re using a sat nav to get to Woburn Forest, the address you need is: Woburn Forest, Bedford, MK45 2HZ.
+
+**From the North using the M1**
+
+Leave at junction 13, take the second exit on the roundabout and then turn right at the traffic signals onto the A507 which is signposted to Ampthill. Continue on the A507 for 4 miles to Millbrook roundabout. Take the third exit into Fordfield Road. The entrance to Center Parcs, Woburn Forest is 500 yards on the right.
+
+**From the South using the M1**
+
+Leave at junction 13, NOT at junction 12 as suggested by some "Sat Navs". Take the third exit on the roundabout for the A507, continue through the next roundabout and turn right at the traffic signals onto the A507 signposted to Ampthill. Continue on the A507 for 4 miles to Millbrook roundabout. Take the third exit into Fordfield Road. The entrance to Center Parcs, Woburn Forest is 500 yards on the right.
+
+**From the East and West using the M1**
+
+We recommend you use the A421 [past Milton Keynes and Bedford] then take the A507 signposted to Ampthill for 4 miles taking the third exit at Millbrook roundabout into Fordfield Road.
+
+The entrance to Center Parcs, Woburn Forest is 500 yards on the right.
 
 ### Food 
 
