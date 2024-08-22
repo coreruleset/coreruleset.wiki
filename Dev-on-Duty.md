@@ -45,6 +45,8 @@
 | Week 39<br/>23 Sep - 29 Sep | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 40<br/>30 Sep - 6 Oct  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 41<br/>7 Oct - 13 Oct  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 42<br/>14 Oct - 20 Oct | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 43<br/>21 Oct - 27 Oct | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Duties
 
