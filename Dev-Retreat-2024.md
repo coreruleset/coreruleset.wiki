@@ -75,6 +75,11 @@ We are gathering two or three activities to do as a group while @ the retreat. S
   - Think dinosaur skeletons, fossils, and all things nature
 - [Science Museum](https://www.sciencemuseum.org.uk/)
   - Interactive science/art exhibitions
+- [The Postal Museum](https://www.postalmuseum.org/)
+  - 500 years of postal history and "ride on Mail Rail, London’s secret Post Office underground railway" (I'm told that the tiny train is fun)
+- [St Paul's Cathedral](https://www.stpauls.co.uk/)
+- [The British Museum](https://www.britishmuseum.org/)
+  - Large collection of artefacts stolen by the British Empire, if that's your sort of thing
 
 ## Weather
 
