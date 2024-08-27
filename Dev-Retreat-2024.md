@@ -58,7 +58,23 @@ see below
 ## External activities
 
 We are gathering two or three activities to do as a group while @ the retreat. Some options:
+
+### Near Woburn
+
 - [Let's crack some enigmas!](https://bletchleypark.org.uk/plan-a-visit/groups-2/)
+
+### London
+
+- [Tate Modern](https://www.tate.org.uk/visit/tate-modern)
+  - Large gallery of modern and contemporary art
+- [V&A _(Victoria and Albert Museum)_](https://www.vam.ac.uk/)
+  - "The world's largest museum of applied arts, decorative arts and design"
+- [The Royal Observatory (& Planetarium)](https://www.rmg.co.uk/royal-observatory/)
+  - Home of Greenwich Mean Time (GMT) & the Prime Meridian (0° longitude)
+- [Natural History Museum](https://www.nhm.ac.uk/)
+  - Think dinosaur skeletons, fossils, and all things nature
+- [Science Museum](https://www.sciencemuseum.org.uk/)
+  - Interactive science/art exhibitions
 
 ## Weather forecast
 
