@@ -76,7 +76,14 @@ We are gathering two or three activities to do as a group while @ the retreat. S
 - [Science Museum](https://www.sciencemuseum.org.uk/)
   - Interactive science/art exhibitions
 
-## Weather forecast
+## Weather
+
+|                          | November |
+| ------------------------ | -------- |
+| Mean daily max temp (°C) | 10.3     |
+| Mean daily min temp (°C) | 4.1      |
+
+### Forecast
 
 ## Daily Schedules
 
