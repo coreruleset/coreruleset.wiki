@@ -78,6 +78,8 @@ We are gathering two or three activities to do as a group while @ the retreat. S
 
 ## Weather
 
+### Woburn climate data
+
 |                          | November |
 | ------------------------ | -------- |
 | Mean daily max temp (°C) | 10.3     |
