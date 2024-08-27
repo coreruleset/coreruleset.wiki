@@ -61,7 +61,8 @@ We are gathering two or three activities to do as a group while @ the retreat. S
 
 ### Near Woburn
 
-- [Let's crack some enigmas!](https://bletchleypark.org.uk/plan-a-visit/groups-2/)
+- [Bletchley Park](https://bletchleypark.org.uk/plan-a-visit/groups-2/)
+  - Let's crack some enigmas! WWII, the Engima machine, Alan Turing, Colossus: the world's first programmable digital electronic computer…
 
 ### London
 
