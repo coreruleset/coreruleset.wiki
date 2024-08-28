@@ -34,17 +34,18 @@ crs-toolchain chore update-copyright -y 2024 -v 4.2.0
 7. Commit your changes and push the new branch. Create PR for the new branch and look for approvals (tag core-developers group).
 8. After merging the branch `release/v4.2.0` to main you can do the release
   - perform the [release from the github interface](https://github.com/coreruleset/coreruleset/releases/new).
-9. 🆕 Add new files to the release, only with the rules and plugins files. This is to allow people to get a smaller version of the CRS.
-9. Sign the release using GPG. There is a script for that in [this gist](https://gist.github.com/fzipi/c7a8a32f782d254b50dc17a1e9089420): confirm you have the `gh` cli tool, run.
-10. Post release: updating text in files to have the new `-dev` version.
+9. 🆕 Add new files to the release, only with the rules and plugins files. This is to allow people to get a smaller version of the CRS. This release is called "minimal".
+10. Sign the release using GPG. There is a script for that in [this gist](https://gist.github.com/fzipi/c7a8a32f782d254b50dc17a1e9089420): confirm you have the `gh` cli tool, run.
+11. Steps 9 and 10 can be done with this gist: https://gist.github.com/fzipi/2d58181f2b5d9d627c256e397850ce92
+12. Post release: updating text in files to have the new `-dev` version.
   - pull main branch and create a new branch `post-release/v4.3.0-dev`
   - Perform step 6. again, with the updated dev release version. E.g. `crs-toolchain chore update-copyright -y 2024 -v 4.3.0-dev`
   - repeat step 7. for the new branch
-11. Now after merging the release version dev, main is open for merges again.
+13. Now after merging the release version dev, main is open for merges again.
 
 ### Automated signing process 🆕 
 
-Use https://gist.github.com/fzipi/c7a8a32f782d254b50dc17a1e9089420
+- Use https://gist.github.com/fzipi/c7a8a32f782d254b50dc17a1e9089420
 
 ### Manual signing process
 
