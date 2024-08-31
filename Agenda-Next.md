@@ -56,7 +56,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* 
+* https://github.com/coreruleset/coreruleset/pull/3720
+* https://github.com/coreruleset/coreruleset/pull/3715
 
 ## Rules development, key project numbers
 
