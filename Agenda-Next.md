@@ -40,7 +40,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Tools
 
-* Test and test override files now have JSON schemas on schemastore.org
+* :test_tube: Test and test override files now have JSON schemas on schemastore.org
 
 #### Testing incl. Seaweed and many future plans
 
