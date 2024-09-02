@@ -32,7 +32,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* Our friends over at [OWASP ModSecurity](https://github.com/owasp-modsecurity/ModSecurity/) have taken control of [modsecurity.org](http://modsecurity.org/) which is live again after several years! They've published a [new blog post](https://modsecurity.org/20240830/modsecurity.org-website-available-again/) to mark the occasion.
+* :tada: Our friends over at [OWASP ModSecurity](https://github.com/owasp-modsecurity/ModSecurity/) have taken control of [modsecurity.org](http://modsecurity.org/) which is live again after several years! They've published a [new blog post](https://modsecurity.org/20240830/modsecurity.org-website-available-again/) to mark the occasion.
 
 #### Project Administration and Sponsor relationships
 
