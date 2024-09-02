@@ -56,7 +56,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* (:arrow_down: What is the project discussion/decision we need to make here? Or do we move these to the issues chat so we have something to discuss then?)
+* (↓ What is the project discussion/decision we need to make here? Or do we move these to the issues chat so we have something to discuss then?)
 * https://github.com/coreruleset/coreruleset/pull/3720
 * https://github.com/coreruleset/coreruleset/pull/3715
 
