@@ -24,7 +24,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Security
 
-* We released 4.6.0 and 3.3.6 that fixes some potential problems with multipart headers.
+* :wrench: We released 4.6.0 and 3.3.6 that fixes some potential problems with multipart headers.
 
 #### Plugins
 
