@@ -24,7 +24,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Security
 
-* FIXME: Please fill in
+* We released 4.6.0 and 3.3.6 that fixes some potential problems with multipart headers.
 
 #### Plugins
 
@@ -48,11 +48,11 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Containers
 
-* FIXME: Please fill in
+* A new release with 4.6.0 was relased.
 
 #### CRS Status Page
 
-* FIXME: Please fill in
+* No news on this front.
 
 ## Project discussions and decisions
 
