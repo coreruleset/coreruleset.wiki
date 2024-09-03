@@ -23,7 +23,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ### Weeklong Projects
 
-* **Project:** (Could be a workshop, instead) Fully document the Unix RCE rules (how they function, how they fit together, the pattern meanings, instructions/tips for their ongoing maintenance, etc.)
+* **Project:** (Could be a workshop, instead) Fully document the Unix RCE rules (how they function, how they fit together, the pattern meanings, instructions/tips for their ongoing maintenance, etc. Currently we rely on 1 or 2 devs who just know how they work, and the rules are hard to understand at present.)
 
 ### Workshops / Discussions
 
