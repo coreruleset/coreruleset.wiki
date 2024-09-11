@@ -37,3 +37,9 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Workshop:** Revisit response rules.
   * While this doesn't pretend to be a major overhaul, we need to find out if we are doing a good job on how we detect information disclosure and exposures. (@fzipi)
+
+* **Workshop:** Review rule's documentation
+  * Some rules don't have any reason why do they work as they work, eg. [900200](https://github.com/coreruleset/coreruleset/blob/main/crs-setup.conf.example#L462-L470). We should review and complete them. (@airween)
+
+* **Workshop:** Inspect rule set performance
+  * CRS4 performs worse than CRS3, eg. with same request the process time is much higher. We should inspect the reason. (@airween)
