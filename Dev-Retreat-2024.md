@@ -176,7 +176,7 @@ The official currency is the British pound / pound sterling (GBP) (£).
 
 Using cash is becoming very rare. Like much of the world, contactless card payments are supported almost everywhere (including [pay as you go on the London Underground](https://tfl.gov.uk/fares/how-to-pay-and-where-to-buy-tickets-and-oyster/pay-as-you-go/touching-in-and-out)).
 
-As of 29 July, via Google: 1 GBP = 1.19 EUR = 1.14 CHF
+As of 16 September, via Google: 1 GBP = 1.19 EUR = 1.11 CHF
 
 #### Tipping culture
 
