@@ -1,8 +1,8 @@
-# Title: Monthly Chat Agenda September 2024 (2024-09-02 and 2024-09-16)
+# Title: Monthly Chat Agenda October 2024 (2024-10-07 and 2024-10-21)
 
 This is the Agenda for the two Monthly CRS Chats.
 
-The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2024-09-02 at 20:30 CET. That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2024-09-16. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2024-10-07, at 20:30 CET. That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2024-10-21. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
@@ -20,11 +20,11 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Sandbox
 
-* Coraza is about to debut in the Sandbox in the next weeks.
+* FIXME: Please fill in
 
 #### Security
 
-* :wrench: We released 4.6.0 and 3.3.6 that fixes some potential problems with multipart headers.
+* FIXME: Please fill in
 
 #### Plugins
 
@@ -32,7 +32,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* :tada: Our friends over at [OWASP ModSecurity](https://github.com/owasp-modsecurity/ModSecurity/) have taken control of [modsecurity.org](http://modsecurity.org/) which is live again after several years! They've published a [new blog post](https://modsecurity.org/20240830/modsecurity.org-website-available-again/) to mark the occasion.
+* FIXME: Please fill in
 
 #### Project Administration and Sponsor relationships
 
@@ -40,7 +40,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Tools
 
-* :test_tube: Test and test override files now have JSON schemas on schemastore.org
+* FIXME: Please fill in
 
 #### Testing incl. Seaweed and many future plans
 
@@ -48,17 +48,16 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Containers
 
-* A new release with 4.6.0 was relased.
+* FIXME: Please fill in
 
 #### CRS Status Page
 
-* No news on this front.
+* FIXME: Please fill in
+
 
 ## Project discussions and decisions
 
-* (↓ Is it possible to clarify/state what the project discussion or decision is that we need to make here? Or should we move these issues to the issues chat so that we will have something to discuss at the issues chat?)
-* https://github.com/coreruleset/coreruleset/pull/3720
-* https://github.com/coreruleset/coreruleset/pull/3715
+* FIXME: Please fill in
 
 ## Rules development, key project numbers
 
@@ -73,7 +72,7 @@ We merged FIXME PRs since the last monthly project chat.
 * As of Monday, we have FIXME open issues.
 * As of Monday, we have FIXME open pull requests.
 
-# Separate 2nd Meeting (Monday, 2024-09-16)
+# Separate 2nd Meeting (Monday, 2024-10-21)
 
 * FIXME: Agenda to be defined
 
