@@ -23,7 +23,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ### Weeklong Projects
 
-* **Project:** (Could be a workshop, instead) Fully document the Unix RCE rules (how they function, how they fit together, the pattern meanings, instructions/tips for their ongoing maintenance, etc. Currently we rely on 1 or 2 devs who just know how they work, and the rules are hard to understand at present.)
+* **Project:** (Could be a workshop, instead) Full walk-through of the Unix RCE rules (how they function, how they fit together, the pattern meanings, instructions/tips for their ongoing maintenance, etc. Currently we rely on 1 or 2 devs who just know how they work, and the rules are hard to understand at present.) We can then/also fully document them for future development and users.
 
 * **Project:** Rethinking the meaning of "changing the PL". Example: Imagine for a moment that we have only two PLs. Then imagine that if we set the PL to 1, we would not disable the PL2 rules, but lower the anomaly score. We would basically be saying: run all the rules but be less confident, because at PL1 we don't know much about the traffic.
 
