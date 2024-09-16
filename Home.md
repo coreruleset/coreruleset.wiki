@@ -36,6 +36,7 @@ Welcome to the CRS Project wiki!
 
 ### Dev-Retreat-2024 London
 * [Dev Retreat in London Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2024)
+* [Dev Retreat Topics](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2024-Topics)
 
 ### Dev-Retreat-2023 Budapest
 * [Dev Retreat in Budapest Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2023)
