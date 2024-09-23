@@ -44,7 +44,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Testing incl. Seaweed and many future plans
 
-* FIXME: Please fill in
+* No news here.
 
 #### Containers
 
@@ -57,7 +57,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* FIXME: Please fill in
+* Proposal: (fzipi) I think we should move code utils out of the main repo, and documentation to the docs. For tools, we cannot test them properly, and they are related but they could be siblings to other major tools like ftw or the toolchain. Other stuff should be in the docs.
 
 ## Rules development, key project numbers
 
