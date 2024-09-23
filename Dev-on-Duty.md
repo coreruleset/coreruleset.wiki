@@ -44,7 +44,7 @@
 | Week 38<br/>16 Sep - 22 Sep | @xhoenix      |   16 Sep, 8:08 IST               |                    | GH: [#3750](https://github.com/coreruleset/coreruleset/issues/3750) [#3824](https://github.com/coreruleset/coreruleset/issues/3824#issuecomment-2366012394)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1726851665869439?thread_ts=1726851665.869439&cid=CBKGH8A5P) |
 | Week 39<br/>23 Sep - 29 Sep | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 40<br/>30 Sep - 6 Oct  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 41<br/>7 Oct - 13 Oct  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 41<br/>7 Oct - 13 Oct  | @Xhoenix           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 42<br/>14 Oct - 20 Oct | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 43<br/>21 Oct - 27 Oct | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 44<br/>28 Oct - 3 Nov  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
