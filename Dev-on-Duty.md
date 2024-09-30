@@ -42,11 +42,11 @@
 | Week 36<br/>2 Sep - 8 Sep   | @azurit       | 02 Sep, 10:14 CET   |                    | GH: [#3811](https://github.com/coreruleset/coreruleset/issues/3811)<br/>SO: [#1](https://stackoverflow.com/questions/78957686/ingress-nginx-modsecurity-allowed-request-content-type-is-not-recognized/)<br/>ML: <br/>TW: <br/>Slack: |
 | Week 37<br/>9 Sep - 15 Sep  | @redxanadu    | 9 Sep, 09:15 BST    |                    | GH: [#3816](https://github.com/coreruleset/coreruleset/issues/3816), [#3818](https://github.com/coreruleset/coreruleset/pull/3818), [#3820](https://github.com/coreruleset/coreruleset/issues/3820), [#3821](https://github.com/coreruleset/coreruleset/issues/3821#issuecomment-2351600919)<br/>SO: [#1](https://stackoverflow.com/questions/78957686/ingress-nginx-modsecurity-allowed-request-content-type-is-not-recognized/78973536#78973536)<br/>ML: <br/>TW: <br/>Slack: |
 | Week 38<br/>16 Sep - 22 Sep | @xhoenix      | 16 Sep, 8:08 IST    |                    | GH: [#3750](https://github.com/coreruleset/coreruleset/issues/3750) [#3824](https://github.com/coreruleset/coreruleset/issues/3824#issuecomment-2366012394)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1726851665869439?thread_ts=1726851665.869439&cid=CBKGH8A5P) |
-| Week 39<br/>23 Sep - 29 Sep | @airween      | 23 Sep, 08:13 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 39<br/>23 Sep - 29 Sep | @airween      | 23 Sep, 08:13 CEST  |                    | GH: -<br/>SO: -<br/>ML: -<br/>TW: -<br/>Slack: -|
 | Week 40<br/>30 Sep - 6 Oct  | @azurit       | 30 Sep, 07:20 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 41<br/>7 Oct - 13 Oct  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 42<br/>14 Oct - 20 Oct | @azurtit      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 43<br/>21 Oct - 27 Oct | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 43<br/>21 Oct - 27 Oct | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 44<br/>28 Oct - 3 Nov  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 45<br/>4 Nov - 10 Nov  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
