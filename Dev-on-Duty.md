@@ -45,7 +45,7 @@
 | Week 39<br/>23 Sep - 29 Sep | @airween      | 23 Sep, 08:13 CEST  |                    | GH: -<br/>SO: -<br/>ML: -<br/>TW: -<br/>Slack: -|
 | Week 40<br/>30 Sep - 6 Oct  | @azurit       | 30 Sep, 07:20 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 41<br/>7 Oct - 13 Oct  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 42<br/>14 Oct - 20 Oct | @azurtit      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 42<br/>14 Oct - 20 Oct | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 43<br/>21 Oct - 27 Oct | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 44<br/>28 Oct - 3 Nov  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 45<br/>4 Nov - 10 Nov  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
