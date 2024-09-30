@@ -60,9 +60,9 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * Proposal: (fzipi) I think we should move code utils out of the main repo, and documentation to the docs. For tools, we cannot test them properly, and they are related but they could be siblings to other major tools like ftw or the toolchain. Other stuff should be in the docs.
 * When should we / do we want to: retire old CRS rules/detections
   * This was briefly discussed at a previous meeting. The general consensus was that we want to actively retire old rules/detections.
-  * After the original discussion: a comment from team Coraza re: seeing very old Apache vulnerabilities still being actively exploited today.
-  * Occasionally, there are reports / conference talks etc. that share the experience that very old vulnerabilities (10-15+ years old) continue to be actively exploited and still cause real world problems.
-  * The question is: Do we *definitely* want to start removing old detections? Is this wise?
+  * After the original discussion: a [comment](https://owasp.slack.com/archives/CBKGH8A5P/p1722675011104349) from a Coraza developer re: a report that old vulnerabilities are much more actively exploited and problematic than new vulnerabilities.
+  * Occasionally, there are other reports / conference talks etc. that share the experience that very old vulnerabilities (10-15+ years old) continue to be actively exploited and still cause real world problems. Consider also: legacy systems (plenty of these still in prod.), systems/devices that cannot be updated (lots of IoT endpoints, embedded devices, etc.).
+  * The question here is: *Do we* definitely *want to start removing old detections? Is this wise?*
     * Possible idea: Metadata: tag old rules/detections (e.g. 'old-vuln'). On by default, can disable if desired (if user doesn't care about old vulns. and wants maximum performance)
     * Possible idea: Plugin: move old rules/detections to an optional plugin. Off by default, can add old rules if desired.
 
