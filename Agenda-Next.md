@@ -58,6 +58,11 @@ Archived previous meetings and their decision are [here](https://github.com/core
 ## Project discussions and decisions
 
 * Proposal: (fzipi) I think we should move code utils out of the main repo, and documentation to the docs. For tools, we cannot test them properly, and they are related but they could be siblings to other major tools like ftw or the toolchain. Other stuff should be in the docs.
+* When to retire old rules?
+  * Previously discussed briefly at a meeting. General consensus was that we want to actively retire old rules/detections.
+  * After the original discussion: comment from Team Coraza re: very old Apache vulnerabilities still actively exploited today.
+  * Occasionally there are reports / conference talks etc. sharing that very old vulnerabilities (10-15+ years old) continue to be actively exploited and cause real world problems still.
+  * The question is: Do we *definitely* want to start removing old detections? Is this wise?
 
 ## Rules development, key project numbers
 
