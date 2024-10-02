@@ -27,10 +27,15 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Project:** Rethinking the meaning of "changing the PL". Example: Imagine for a moment that we have only two PLs. Then imagine that if we set the PL to 1, we would not disable the PL2 rules, but lower the anomaly score. We would basically be saying: run all the rules but be less confident, because at PL1 we don't know much about the traffic.
 
+* **Project:** Implement Quantitative testing as a CI/CD action. Use the results from the discussion to gather the numbers that we want to use as thresholds
+
 ### Workshops / Discussions
 
 * **Discussion:** 
   * We currently try to avoid new rules at all costs. The "cost" comes with complexity, maintenance overhead and an increased potential for ReDos and rule bypasses. Can we come up with a metric to make the decision easier? Is the cost for new rules really that high?
+
+* **Discussion:** 
+  * We defined Quantitative testing as a new measure that we can use to compare between rule changes. Can we come up with a metric to make the decision on what is a reasonable threshold for saying something is "worse" or "better"?
 
 * **Workshop:** Github reviews
   * How to do reviews, add suggestions, tag people in an efficient way. (@fzipi)
