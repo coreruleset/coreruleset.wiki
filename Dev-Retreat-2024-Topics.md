@@ -27,7 +27,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Project:** Rethinking the meaning of "changing the PL". Example: Imagine for a moment that we have only two PLs. Then imagine that if we set the PL to 1, we would not disable the PL2 rules, but lower the anomaly score. We would basically be saying: run all the rules but be less confident, because at PL1 we don't know much about the traffic.
 
-* **Project:** Implement Quantitative testing as a CI/CD action. Use the results from the discussion to gather the numbers that we want to use as thresholds.
+* **Project:** Implement Quantitative testing as a CI/CD action. Use the results from the discussion to gather the numbers that we want to use as thresholds. (@fzipi)
 
 ### Workshops / Discussions
 
@@ -35,7 +35,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
   * We currently try to avoid new rules at all costs. The "cost" comes with complexity, maintenance overhead and an increased potential for ReDos and rule bypasses. Can we come up with a metric to make the decision easier? Is the cost for new rules really that high?
 
 * **Discussion:** 
-  * We defined Quantitative testing as a new measure that we can use to compare between rule changes. Can we come up with a metric to make the decision on what is a reasonable threshold for saying something is "worse" or "better"?
+  * We defined Quantitative testing as a new measure that we can use to compare between rule changes. Can we come up with a metric to make the decision on what is a reasonable threshold for saying something is "worse" or "better"? (@fzipi)
 
 * **Workshop:** Github reviews
   * How to do reviews, add suggestions, tag people in an efficient way. (@fzipi)
@@ -43,7 +43,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * **Workshop:** Revisit response rules.
   * While this doesn't pretend to be a major overhaul, we need to find out if we are doing a good job on how we detect information disclosure and exposures. (@fzipi)
 
-* **Workshop:** Review regexes prone to ReDOS. Apply tooling to identify them and create tickets or solve.
+* **Workshop:** Review regexes prone to ReDOS. Apply tooling to identify them and create tickets or solve. (@fzipi)
 
 * **Workshop:** Review rule's documentation
   * Some rules don't have any reason why do they work as they work, eg. [900200](https://github.com/coreruleset/coreruleset/blob/main/crs-setup.conf.example#L462-L470). We should review and complete them. (@airween)
