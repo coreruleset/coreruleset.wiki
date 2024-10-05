@@ -8,15 +8,15 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * Weeklong Project #2: 
 * Weeklong Project #3: 
 * Weeklong Project #4: 
-* Workshop / Discussion #1: Sunday afternoon, late: 
-* Workshop / Discussion #2: Monday afternoon, early: 
-* Workshop / Discussion #3: Monday afternoon, late: 
-* Workshop / Discussion #4: Wednesday afternoon, early: 
-* Workshop / Discussion #5: Wednesday afternoon, late: 
-* Workshop / Discussion #6: Thursday afternoon, early: 
-* Workshop / Discussion #7: Thursday afternoon, late:
-* Workshop / Discussion #8: Saturday afternoon, early: 
-* Workshop / Discussion #9: Saturday afternoon, late:
+* Workshop / Discussion #1: Friday 1st Nov afternoon, late: 
+* Workshop / Discussion #2: Saturday 2th Nov afternoon, early: 
+* Workshop / Discussion #3: Sunday 3th afternoon, late: 
+* Workshop / Discussion #4: Monday 4th afternoon, early: 
+* Workshop / Discussion #5: Monday 4th afternoon, late: 
+* Workshop / Discussion #6: Tuesday 5th afternoon, early: 
+* Workshop / Discussion #7: Tuesday 5th afternoon, late:
+* Workshop / Discussion #8: Wednesday 6th afternoon, early: 
+* Workshop / Discussion #9: Wednesday 6th afternoon, late:
 
 
 ## Freeform list of topics we want to address
