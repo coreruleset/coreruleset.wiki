@@ -10,7 +10,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
-* [FIXME](FIXME)
+* OWASP Project summit is happening in Center Parcs. See the new website.
 
 ### Inside development
 
@@ -20,7 +20,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Sandbox
 
-* FIXME: Please fill in
+* Ongoing work: I've teamed with my colleague RB (@nitrocode) to update the AWS setting for the Sandbox. He will also add his expertise on enhancing the setup (if this can be doneO.
 
 #### Security
 
@@ -36,7 +36,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Project Administration and Sponsor relationships
 
-* FIXME: Please fill in
+* We invited sponsors to the CRS developer retreat in the UK
 
 #### Tools
 
@@ -48,15 +48,16 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Containers
 
-* FIXME: Please fill in
+* modsecurity nginx had the geoip/maxmind libraries fixed
 
 #### CRS Status Page
 
-* FIXME: Please fill in
+* No news here.
 
 
 ## Project discussions and decisions
 
+* ⚠️ We need to decide which discussions/projects are the ones to focus on the developer retreat, so go to the [2024 retreat topics](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2024-Topics) and add your 👍 to the topic you would like to work while there. Or propose yours! Deadline will be Oct 20th so we can have the agenda filled before our issues chat.
 * Proposal: (fzipi) I think we should move code utils out of the main repo, and documentation to the docs. For tools, we cannot test them properly, and they are related but they could be siblings to other major tools like ftw or the toolchain. Other stuff should be in the docs.
 * When should we / do we want to: retire old CRS rules/detections
   * We could have a full discussion/workshop about this at the dev retreat, if we need more time than 1 meeting (or if this is controversial).
