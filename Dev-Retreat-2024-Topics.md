@@ -40,6 +40,9 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * **Workshop:** Github reviews
   * How to do reviews, add suggestions, tag people in an efficient way. (@fzipi)
 
+* **Workshop:** Updates on new CRS Language
+  * I've been working on the rules language. I'll present the state of the art and next steps. (@fzipi)
+
 * **Workshop:** Revisit response rules.
   * While this doesn't pretend to be a major overhaul, we need to find out if we are doing a good job on how we detect information disclosure and exposures. (@fzipi)
 
