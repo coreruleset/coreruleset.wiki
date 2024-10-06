@@ -10,7 +10,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
-* OWASP Project summit is happening in Center Parcs. See the new website.
+* CRS dev retreat is happening partially within the OWASP Project summit in Center Parcs. More information in the website https://owaspprojectsummit.org/
 
 ### Inside development
 
