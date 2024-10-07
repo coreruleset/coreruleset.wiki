@@ -13,6 +13,7 @@ https://owasporg.atlassian.net/servicedesk/customer/portals -> "Payment Approval
 
 Fill it out as follows:
 
+```
 Payment Amount: FIXME
 Payment Currency: USD or local currency
 Budget Type: Project
@@ -21,3 +22,4 @@ Payment Information: On Invoice
 Bank Information: On invoice
 Description: OWASP CRS Dev-on-Duty FIXME:quater (e.g 2024.2).
 Contact Info: On invoice
+``
