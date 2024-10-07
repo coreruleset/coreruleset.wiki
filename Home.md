@@ -9,9 +9,10 @@ Welcome to the CRS Project wiki!
 
 ## Developers and Development
 * [[Developer Links]]
-* [[Dev-on-Duty]]
-  * [Dev-on-Duty Response Templates](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty:-Response-Templates)
+* [[Dev on Duty]]
+  * [Dev on Duty Response Templates](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty:-Response-Templates)
   * [Dev on Duty Archive](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty-Archive)
+  * [Dev on Duty Invoicing](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty-Invoicing)
 * [[Onboarding of Developers]]
 * [[Project for CDN testing CRS rules]]
 * [[CRS Bug Bounty]]
