@@ -4,7 +4,7 @@ We submit our Invoices to OWASP after every quater.
 
 Submit this after the quater has finished for Q1-3, but before the end of the year for Q4 (so it shows up in the books for the correct year).
 
-Here is a template you can use to create your invoice. And here a filled out example.
+In our Google Drive (Folder Finances -> Dev on Duty) there are is a template and a filled out example you can use for the invoice: https://drive.google.com/drive/u/2/folders/1-8CiT66gIAQRNVIjJXTaOKcL_Q4pMhp9
 
 
 You then have to submit the invoice via the following form: 
