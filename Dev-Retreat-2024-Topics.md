@@ -29,6 +29,8 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 * **Project:** Implement Quantitative testing as a CI/CD action. Use the results from the discussion to gather the numbers that we want to use as thresholds. (@fzipi)
 
+* **Project:** Implement ReDOS testing as a CI/CD action. Use the results from the discussion to see how to implement it.
+
 ### Workshops / Discussions
 
 * **Discussion:** 
@@ -46,7 +48,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * **Workshop:** Revisit response rules.
   * While this doesn't pretend to be a major overhaul, we need to find out if we are doing a good job on how we detect information disclosure and exposures. (@fzipi)
 
-* **Workshop:** Review regexes prone to ReDOS. Apply tooling to identify them and create tickets or solve. (@fzipi)
+* **Workshop:** Review regexes prone to ReDOS. Apply tooling to identify them and create tickets or solve. Identify how we want to see this in a ReDOS ci/cd action (@fzipi).
 
 * **Workshop:** Review rule's documentation
   * Some rules don't have any reason why do they work as they work, eg. [900200](https://github.com/coreruleset/coreruleset/blob/main/crs-setup.conf.example#L462-L470). We should review and complete them. (@airween)
