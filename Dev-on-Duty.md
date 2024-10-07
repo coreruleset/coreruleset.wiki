@@ -1,5 +1,8 @@
 *Dev on Duty* is a program where the CRS project assigns a team member the role to be a first responder for incoming new issues.
 
+-> [Infos on Invoicing](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty-Invoicing)
+
+
 ## Schedule 2024
 
 | *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                  |
