@@ -21,6 +21,8 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ## Freeform list of topics we want to address
 
+Vote with: 👍
+
 ### Weeklong Projects
 
 * **Project:** (Could be a workshop, instead) Full walk-through of the Unix RCE rules (how they function, how they fit together, the pattern meanings, instructions/tips for their ongoing maintenance, etc. Currently we rely on 1 or 2 devs who just know how they work, and the rules are hard to understand at present.) We can then/also fully document them for future development and users.
