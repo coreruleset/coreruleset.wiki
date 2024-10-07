@@ -1,0 +1,23 @@
+With Christian retiring, getting paid for dev-on-duty weeks is getting a bit more complicated.
+
+We submit our Invoices to OWASP after every quater.
+
+Submit this after the quater has finished for Q1-3, but before the end of the year for Q4 (so it shows up in the books for the correct year).
+
+Here is a template you can use to create your invoice. And here a filled out example.
+
+
+You then have to submit the invoice via the following form: 
+
+https://owasporg.atlassian.net/servicedesk/customer/portals -> "Payment Approval and Request Service Desk" -> "Invoice and Contract Requests" -> "Submit an Invoice for OWASP to Review and Pay"
+
+Fill it out as follows:
+
+Payment Amount: FIXME
+Payment Currency: USD or local currency
+Budget Type: Project
+Budget: OWASP ModSecurity Core Rule Set (CRS)
+Payment Information: On Invoice
+Bank Information: On invoice
+Description: OWASP CRS Dev-on-Duty FIXME:quater (e.g 2024.2).
+Contact Info: On invoice
