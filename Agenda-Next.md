@@ -11,6 +11,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 ### Outside development
 
 * CRS dev retreat is happening partially within the OWASP Project summit in Center Parcs. More information in the website https://owaspprojectsummit.org/
+* ⚠️ We need to decide which discussions/projects are the ones to focus on the developer retreat, so go to the [2024 retreat topics](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2024-Topics) and add your 👍 to the topic you would like to work while there. Or propose yours! Deadline will be Oct 20th so we can have the agenda filled before our issues chat.
 
 ### Inside development
 
@@ -54,11 +55,10 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * No news here.
 
-
 ## Project discussions and decisions
 
-* ⚠️ We need to decide which discussions/projects are the ones to focus on the developer retreat, so go to the [2024 retreat topics](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2024-Topics) and add your 👍 to the topic you would like to work while there. Or propose yours! Deadline will be Oct 20th so we can have the agenda filled before our issues chat.
-* Proposal: (fzipi) I think we should move code utils out of the main repo, and documentation to the docs. For tools, we cannot test them properly, and they are related but they could be siblings to other major tools like ftw or the toolchain. Other stuff should be in the docs.
+* Proposal: if we add your handle/name after the proposals here on this very list it is easy to know who will lead the discussion. Otherwise we start asking, while at the meeting "who add this here?".
+* Proposal: move code utils out of the main repo, and any documentation to the docs. For tools, we cannot test them properly, and they are related but they could be siblings to other major tools like ftw or the toolchain. Other stuff should be in the docs.
 * When should we / do we want to: retire old CRS rules/detections
   * We could have a full discussion/workshop about this at the dev retreat, if we need more time than 1 meeting (or if this is controversial).
   * This was briefly discussed at a previous meeting. The general consensus was that we want to actively retire old rules/detections.
