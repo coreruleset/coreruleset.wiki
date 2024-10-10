@@ -4,12 +4,11 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ## Dates
 
-* Fri Nov 1st - Fri Nov 8th, London, then CenterParcs Woburn Forest, just outside London, UK
+* Fri Nov 1st - Fri Nov 8th, CenterParcs Woburn Forest, Bedfordshire, UK
 
 ## The venue
 
-Friday 1th - 4th - TBD - Around London, TBD
-Monday 4th - 8th at CenterParcs Woburn Forest
+Friday 1th - 8th at CenterParcs Woburn Forest
 
 ### Location
 
@@ -32,6 +31,16 @@ The summit venue at Woburn Forest is a prime location for networks, being in clo
 Thameslink offer a service from London St Pancras International to Flitwick Train Station which takes approximately 50 minutes. Flitwick station is approximately 3 miles, or a 10 minute transfer away, taxis are available at the station*. There are discounted tickets if you go to https://www.thameslinkrailway.com/centerparcs
 
 For further rail information visit [www.nationalrail.co.uk.](http://www.nationalrail.co.uk/)
+
+| Origin | Dest | ⏲️  | Changes |
+|-|-|:-:|:-:|
+| Luton Airport (LUA) | Flitwick (FLT) | 0:28 | 1 |
+| Gatwick Airport (GTW) | Flitwick (FLT) | 1:34 or 1:52 | 0 ✅ |
+| Heathrow Terminals 2&3 (HXX) | Flitwick (FLT) | 1:45 or 1:48 | 1 |
+| Heathrow Terminal 4 (HAF) | Flitwick (FLT) | 1:54 or 1:55 | 1 |
+| Heathrow Terminal 5 (HWV) | Flitwick (FLT) | 1:50 | 1  |
+
+✅   Gatwick is on a direct line to Flitwick, so it's not so bad to get from. Usually it's a bit harder than Heathrow.
 
 #### By Road 🚗 
 
