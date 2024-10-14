@@ -48,7 +48,7 @@
 | Week 39<br/>23 Sep - 29 Sep | @airween      | 23 Sep, 08:13 CEST  |                    | GH: -<br/>SO: -<br/>ML: -<br/>TW: -<br/>Slack: -|
 | Week 40<br/>30 Sep - 6 Oct  | @azurit       | 30 Sep, 07:20 CET   |                    | GH: <br/>SO: [#1](https://security.stackexchange.com/questions/278983/how-to-put-specific-rules-in-owasp-core-ruleset-in-detection-mode/)<br/>ML: <br/>TW: <br/>Slack: |
 | Week 41<br/>7 Oct - 13 Oct  | @Xhoenix      | 7 Oct, 09:30 IST    |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1728713197816969?thread_ts=1728713197.816969&cid=CBKGH8A5P) |
-| Week 42<br/>14 Oct - 20 Oct | @azurit       | 14 Oct, 07:20 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 42<br/>14 Oct - 20 Oct | @azurit       | 14 Oct, 07:20 CET   |                    | GH: [#3859](https://github.com/coreruleset/coreruleset/issues/3859)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 43<br/>21 Oct - 27 Oct | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 44<br/>28 Oct - 3 Nov  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 45<br/>4 Nov - 10 Nov  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
