@@ -31,6 +31,7 @@ Vote with your name.
 
 * **Project:** Rethinking the meaning of "changing the PL". Example: Imagine for a moment that we have only two PLs. Then imagine that if we set the PL to 1, we would not disable the PL2 rules, but lower the anomaly score. We would basically be saying: run all the rules but be less confident, because at PL1 we don't know much about the traffic.<br>
 @theseion<br>
+@airween<br>
 
 * **Project:** Implement Quantitative testing as a CI/CD action. Use the results from the discussion to gather the numbers that we want to use as thresholds.<br>
 @fzipi<br>
@@ -44,6 +45,7 @@ Vote with your name.
 * **Discussion:** 
   * We currently try to avoid new rules at all costs. The "cost" comes with complexity, maintenance overhead and an increased potential for ReDos and rule bypasses. Can we come up with a metric to make the decision easier? Is the cost for new rules really that high?<br>
 @theseion<br>
+@airween<br>
 
 * **Discussion:** 
   * We defined Quantitative testing as a new measure that we can use to compare between rule changes. Can we come up with a metric to make the decision on what is a reasonable threshold for saying something is "worse" or "better"?<br>
@@ -58,6 +60,8 @@ Vote with your name.
 * **Workshop:** Updates on new CRS Language
   * I've been working on the rules language. I'll present the state of the art and next steps.<br>
 @fzipi<br>
+@airween<br>
+(@marcstern also wants to participate)
 
 * **Workshop:** Revisit response rules.
   * While this doesn't pretend to be a major overhaul, we need to find out if we are doing a good job on how we detect information disclosure and exposures.<br>
