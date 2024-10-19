@@ -55,6 +55,8 @@ Vote with your name.
 
 * **Discussion:** Status Page. What is the status of the status page? What are the next steps for this important project? 👍
 
+* **Discussion / Ideas board:** Google Summer of Code (GSoC). Do we want to actively pursue this in 2025 or not? What ideas do we have to put forward?
+
 * **Workshop:** Github reviews
   * How to do reviews, add suggestions, tag people in an efficient way.<br>
 @fzipi<br>
