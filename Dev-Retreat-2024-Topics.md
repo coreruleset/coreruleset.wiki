@@ -53,6 +53,8 @@ Vote with your name.
 @theseion<br>
 @m4tteoP<br>
 
+* **Discussion:** Status Page. What is the status of the status page? What are the next steps for this important project? 👍
+
 * **Workshop:** Github reviews
   * How to do reviews, add suggestions, tag people in an efficient way.<br>
 @fzipi<br>
