@@ -38,7 +38,7 @@ Vote with your name.
 @theseion<br>
 @m4tteoP<br>
 
-* **Project:** Implement ReDOS testing as a CI/CD action. Use the results from the discussion to see how to implement it.
+* **Project:** Implement ReDOS testing as a CI/CD action. Use the results from the discussion to see how to implement it. 👍
 
 ### Workshops / Discussions
 
