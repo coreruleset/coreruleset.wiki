@@ -57,6 +57,9 @@ Vote with your name.
 
 * **Discussion / Ideas board:** Google Summer of Code (GSoC). Do we want to actively pursue this in 2025 or not? What ideas do we have to put forward?
 
+* **Discussion**: **List updates**. We still need to process the list updates for the reponses. What's next? How do we keep up with this task?
+@fzipi<br>
+
 * **Workshop:** Github reviews
   * How to do reviews, add suggestions, tag people in an efficient way.<br>
 @fzipi<br>
