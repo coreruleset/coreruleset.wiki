@@ -37,6 +37,7 @@ Vote with your name.
 @fzipi<br>
 @theseion<br>
 @m4tteoP<br>
+@dune73<br>
 
 * **Project:** Implement ReDOS testing as a CI/CD action. Use the results from the discussion to see how to implement it. 👍
 
@@ -49,14 +50,18 @@ Vote with your name.
   * We currently try to avoid new rules at all costs. The "cost" comes with complexity, maintenance overhead and an increased potential for ReDos and rule bypasses. Can we come up with a metric to make the decision easier? Is the cost for new rules really that high?<br>
 @theseion<br>
 @airween<br>
+@dune73<br>
 
 * **Discussion:** 
   * We defined Quantitative testing as a new measure that we can use to compare between rule changes. Can we come up with a metric to make the decision on what is a reasonable threshold for saying something is "worse" or "better"?<br>
 @fzipi<br>
 @theseion<br>
 @m4tteoP<br>
+@dune73<br>
 
 * **Discussion:** Status Page. What is the status of the status page? What are the next steps for this important project? 👍
+@dune73 (+1 on the discussion at the retreat, I think doing it should no longer be a dev retreat topic)
+
 
 * **Discussion / Ideas board:** Google Summer of Code (GSoC). Do we want to actively pursue this in 2025 or not? What ideas do we have to put forward?
 
@@ -84,6 +89,7 @@ Vote with your name.
   * Some rules don't have any reason why do they work as they work, eg. [900200](https://github.com/coreruleset/coreruleset/blob/main/crs-setup.conf.example#L462-L470). We should review and complete them.<br>
 @airween<br>
 @theseion<br>
+@dune73<br>
 
 * **Workshop:** Inspect rule set performance
   * CRS4 performs worse than CRS3, eg. with same request the process time is much higher. We should inspect the reason.<br>
