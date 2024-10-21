@@ -38,6 +38,7 @@ Vote with your name.
 @theseion<br>
 @m4tteoP<br>
 @dune73<br>
+@franbuehler<br>
 
 * **Project:** Implement ReDOS testing as a CI/CD action. Use the results from the discussion to see how to implement it. 👍
 
@@ -51,6 +52,7 @@ Vote with your name.
 @theseion<br>
 @airween<br>
 @dune73<br>
+@franbuehler<br>
 
 * **Discussion:** 
   * We defined Quantitative testing as a new measure that we can use to compare between rule changes. Can we come up with a metric to make the decision on what is a reasonable threshold for saying something is "worse" or "better"?<br>
@@ -58,6 +60,7 @@ Vote with your name.
 @theseion<br>
 @m4tteoP<br>
 @dune73<br>
+@franbuehler<br>
 
 * **Discussion:** Status Page. What is the status of the status page? What are the next steps for this important project? 👍
 @dune73 (+1 on the discussion at the retreat, I think doing it should no longer be a dev retreat topic)
