@@ -49,10 +49,10 @@
 | Week 40<br/>30 Sep - 6 Oct  | @azurit       | 30 Sep, 07:20 CET   |                    | GH: <br/>SO: [#1](https://security.stackexchange.com/questions/278983/how-to-put-specific-rules-in-owasp-core-ruleset-in-detection-mode/)<br/>ML: <br/>TW: <br/>Slack: |
 | Week 41<br/>7 Oct - 13 Oct  | @Xhoenix      | 7 Oct, 09:30 IST    |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1728713197816969?thread_ts=1728713197.816969&cid=CBKGH8A5P) |
 | Week 42<br/>14 Oct - 20 Oct | @azurit       | 14 Oct, 07:20 CET   |                    | GH: [#3859](https://github.com/coreruleset/coreruleset/issues/3859), [#3860](https://github.com/coreruleset/coreruleset/issues/3860)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1728976136136659) |
-| Week 43<br/>21 Oct - 27 Oct | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 43<br/>21 Oct - 27 Oct | @airween      | 21 Oct, 12:16 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 44<br/>28 Oct - 3 Nov  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 45<br/>4 Nov - 10 Nov  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 46<br/>11 Nov - 17 Nov | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 46<br/>11 Nov - 17 Nov | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 47<br/>18 Nov - 24 Nov | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 48<br/>25 Nov - 1 Dec  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 49<br/>2 Dec - 8 Dec   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
