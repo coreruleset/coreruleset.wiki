@@ -131,7 +131,7 @@ We are gathering two or three activities to do as a group while @ the retreat. S
 | Name                          | Role   | Length of Stay  | Diet       | Self-declaration of contribution to project since last dev retreat | 
 |-------------------------------|--------|-----------------|------------|--------------------------------------------------------------------|
 | Felipe Zipitria @fzipi        | dev    | X      | standard   | Tool maintenance and development, sandbox, containers maintainer, website, docs. |
-| Christian Folini @dune73      | dev    | X      | standard   |  |
+| Christian Folini @dune73      | dev    | X      | standard   | Not nearly enough, but I ran after sponsors and coordinate with OWASP HQ a lot. |
 | Max Leske @theseion           | dev    | 1 - 8  | standard   | Tool and container maintenance, automation, worked on some rules |
 | Franziska Bühler @franbuehler | dev    | X      |            | |
 | Andrew Howe @redXanadu        | dev    | X      | vegan      | |
