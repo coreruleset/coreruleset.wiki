@@ -133,7 +133,7 @@ We are gathering two or three activities to do as a group while @ the retreat. S
 | Felipe Zipitria @fzipi        | dev    | X      | standard   | Tool maintenance and development, sandbox, containers maintainer, website, docs. |
 | Christian Folini @dune73      | dev    | X      | standard   | Not nearly enough, but I ran after sponsors and coordinate with OWASP HQ a lot. |
 | Max Leske @theseion           | dev    | 1 - 8  | standard   | Tool and container maintenance, automation, worked on some rules |
-| Franziska Bühler @franbuehler | dev    | X      |            | |
+| Franziska Bühler @franbuehler | dev    | 0      | -          | Unfortunately, won't attend |
 | Andrew Howe @redXanadu        | dev    | X      | vegan      | |
 | Ervin Hegedüs @airween        | dev    | X      | standard   | |
 | Matteo Pace @M4tteoP          | dev    | X      | standard (no cheese) |   |
