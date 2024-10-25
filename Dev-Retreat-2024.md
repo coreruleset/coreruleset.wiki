@@ -102,6 +102,14 @@ We are gathering two or three activities to do as a group while @ the retreat. S
 
 ### Forecast
 
+| Day       | Fri 1 Nov | Sat 2 Nov | Sun 3 Nov | Mon 4 Nov | Tue 5 Nov | Wed 6 Nov | Thu 7 Nov | Fri 8 Nov | Sat 9 Nov |
+| --------- | --------- | --------- | --------- | --------- | --------- | --------- | --------- | --------- | --------- |
+| Weather   | 🌥️        | ☀️         | ☀️        | 🌥️        | 🌥️         | ☀️        | ☀️        | TBD       | TBD       |
+| High (°C) | 12        | 10        | 11        | 11        | 11        | 11        | 11        | TBD       | TBD       |
+| Low (°C)  | 4         | 2         | 3         | 5         | 5         | 5         | 4         | TBD       | TBD       |
+
+_([Data source](https://www.bbc.co.uk/weather/2633710))_
+
 ## Daily Schedules
 
 ### Schedule X : We work in the venue all day, Sunday, Monday, Wednesday, Thursday, Saturday
