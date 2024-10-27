@@ -13,7 +13,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * Social #1: Saturday 2th Nov afternoon: We Go to Bletchey Part!
 * Workshop #1: Sunday 3th morning, afternoon: Implement Quantitative testing as a CI/CD action. Use the results from the discussion to gather the numbers that we want to use as thresholds.
 * Discussion #4: Monday 4th morning: Rethinking the meaning of "changing the PL".
-* Workshop #2: Monday 4th afternoon, late: Updates on new CRS Language
+* Workshop #2: Monday 4th afternoon, late: Updates on new CRS Language (Shared session with ModSecurity and/or Coraza)
 * Discussion #5: Tuesday 5th morning: ReDOS: problems, what to do.
 * Social #2: Tuesday 5th afternoon, late: TBD
 * Workshop #3: Wednesday 6th morning: Review rule's documentation
