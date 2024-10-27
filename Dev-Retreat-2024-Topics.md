@@ -8,7 +8,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * Weeklong Project #2: ReDOS
 * Weeklong Project #3: 
 * Weeklong Project #4: 
-* Discussion #1: Friday 1st Nov afternoon, late: Roadmap 2024-2025. Include Status Page discussion, Lists updates and LTS releasing.
+* Discussion #1: Friday 1st Nov afternoon, late: Arrival, Roadmap 2024-2025. Include Status Page discussion, Lists updates and LTS releasing.
 * Discussion #2: Saturday 2th Nov morning: Discussion Quantitative Testing.
 * Social #1: Saturday 2th Nov afternoon: We Go to Bletchey Part!
 * Workshop #1: Sunday 3th morning, afternoon: Implement Quantitative testing as a CI/CD action. Use the results from the discussion to gather the numbers that we want to use as thresholds.
