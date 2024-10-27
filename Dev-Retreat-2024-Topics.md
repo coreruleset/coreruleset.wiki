@@ -8,16 +8,22 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * Weeklong Project #2: ReDOS
 * Weeklong Project #3: 
 * Weeklong Project #4: 
-* Discussion #1: Friday 1st Nov afternoon, late: Arrival, Roadmap 2024-2025. Include Status Page discussion, Lists updates and LTS releasing.
-* Discussion #2: Saturday 2th Nov morning: Discussion Quantitative Testing.
-* Social #1: Saturday 2th Nov afternoon: We Go to Bletchey Part!
-* Workshop #1: Sunday 3th morning, afternoon: Implement Quantitative testing as a CI/CD action. Use the results from the discussion to gather the numbers that we want to use as thresholds.
-* Discussion #4: Monday 4th morning: Rethinking the meaning of "changing the PL".
-* Workshop #2: Monday 4th afternoon, late: Updates on new CRS Language (Shared session with ModSecurity and/or Coraza)
-* Discussion #5: Tuesday 5th morning: ReDOS: problems, what to do.
-* Social #2: Tuesday 5th afternoon, late: TBD
-* Workshop #3: Wednesday 6th morning: Review rule's documentation
-* Workshop / Discussion #9: Wednesday 6th afternoon, late: Inspect rule set performance
+
+## Tentative Schedule
+
+| Day | Time | Title | Description |
+|:-:|:-:|-|-|
+| Friday 1st | Afternoon, late | Discussion #1 | **Arrival** Roadmap 2024-2025. Include Status Page discussion, Lists updates and LTS releasing |
+| Saturday 2th | Morning | Discussion #2 | Discussion Quantitative Testing |
+| Saturday 2th | Afternoon | Workshop #1 | Implement Quantitative testing as a CI/CD action. Use the results from the discussion to gather the numbers that we want to use as thresholds. |
+| Sunday 3th | Morning | Social #1 | We Go to Bletchey Part! |
+| Sunday 3th | Afternoon | TBF | TBF |
+| Monday 4th | Morning | Discussion #4 | Rethinking the meaning of "changing the PL". |
+| Monday 4th | Afternoon | Workshop #2 | Updates on new CRS Language (Shared session with ModSecurity and/or Coraza) |
+| Tuesday 5th | morning | Discussion #5 | ReDOS: problems, what to do. |
+| Tuesday 5th | Afternoon | Social #2 | TBD |
+| Wednesday 6th | Morning | Workshop #3 | Review rule's documentation |
+| Wednesday 6th | Afternoon | Workshop / Discussion #9 | Inspect rule set performance |
 
 
 ## Freeform list of topics we want to address
