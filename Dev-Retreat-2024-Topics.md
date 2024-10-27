@@ -4,19 +4,20 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ## Selected Topics
 
-* Weeklong Project #1: 
-* Weeklong Project #2: 
+* Weeklong Project #1: Quantitative Testing
+* Weeklong Project #2: ReDOS
 * Weeklong Project #3: 
 * Weeklong Project #4: 
-* Workshop / Discussion #1: Friday 1st Nov afternoon, late: 
-* Workshop / Discussion #2: Saturday 2th Nov afternoon, early: 
-* Workshop / Discussion #3: Sunday 3th afternoon, late: 
-* Workshop / Discussion #4: Monday 4th afternoon, early: 
-* Workshop / Discussion #5: Monday 4th afternoon, late: 
-* Workshop / Discussion #6: Tuesday 5th afternoon, early: 
-* Workshop / Discussion #7: Tuesday 5th afternoon, late:
-* Workshop / Discussion #8: Wednesday 6th afternoon, early: 
-* Workshop / Discussion #9: Wednesday 6th afternoon, late:
+* Discussion #1: Friday 1st Nov afternoon, late: Roadmap 2024-2025. Include Status Page discussion, Lists updates and LTS releasing.
+* Discussion #2: Saturday 2th Nov morning: Discussion Quantitative Testing.
+* Social #1: Saturday 2th Nov afternoon: We Go to Bletchey Part!
+* Workshop #1: Sunday 3th morning, afternoon: Implement Quantitative testing as a CI/CD action. Use the results from the discussion to gather the numbers that we want to use as thresholds.
+* Discussion #4: Monday 4th morning: Rethinking the meaning of "changing the PL".
+* Workshop #2: Monday 4th afternoon, late: Updates on new CRS Language
+* Discussion #5: Tuesday 5th morning: ReDOS: problems, what to do.
+* Social #2: Tuesday 5th afternoon, late: TBD
+* Workshop #3: Wednesday 6th morning: Review rule's documentation
+* Workshop / Discussion #9: Wednesday 6th afternoon, late: Inspect rule set performance
 
 
 ## Freeform list of topics we want to address
@@ -29,11 +30,11 @@ Vote with your name.
 @theseion<br>
 @m4tteoP<br>
 
-* **Project:** Rethinking the meaning of "changing the PL". Example: Imagine for a moment that we have only two PLs. Then imagine that if we set the PL to 1, we would not disable the PL2 rules, but lower the anomaly score. We would basically be saying: run all the rules but be less confident, because at PL1 we don't know much about the traffic.<br>
+* **Project:** ✅ Rethinking the meaning of "changing the PL". Example: Imagine for a moment that we have only two PLs. Then imagine that if we set the PL to 1, we would not disable the PL2 rules, but lower the anomaly score. We would basically be saying: run all the rules but be less confident, because at PL1 we don't know much about the traffic.<br>
 @theseion<br>
 @airween<br>
 
-* **Project:** Implement Quantitative testing as a CI/CD action. Use the results from the discussion to gather the numbers that we want to use as thresholds.<br>
+* **Project:** ✅ Implement Quantitative testing as a CI/CD action. Use the results from the discussion to gather the numbers that we want to use as thresholds.<br>
 @fzipi<br>
 @theseion<br>
 @m4tteoP<br>
@@ -44,7 +45,7 @@ Vote with your name.
 
 ### Workshops / Discussions
 
-* **Discussion:** 
+* **Discussion:** ✅ 
  * Roadmap 2024-2025. As usual, we look at what next for the project. @fzipi
 
 * **Discussion:** 
@@ -54,7 +55,7 @@ Vote with your name.
 @dune73<br>
 @franbuehler<br>
 
-* **Discussion:** 
+* **Discussion:** ✅ 
   * We defined Quantitative testing as a new measure that we can use to compare between rule changes. Can we come up with a metric to make the decision on what is a reasonable threshold for saying something is "worse" or "better"?<br>
 @fzipi<br>
 @theseion<br>
@@ -62,20 +63,20 @@ Vote with your name.
 @dune73<br>
 @franbuehler<br>
 
-* **Discussion:** Status Page. What is the status of the status page? What are the next steps for this important project? 👍
+* **Discussion:** ✅ Status Page. What is the status of the status page? What are the next steps for this important project? 👍
 @dune73 (+1 on the discussion at the retreat, I think doing it should no longer be a dev retreat topic)
 
 
 * **Discussion / Ideas board:** Google Summer of Code (GSoC). Do we want to actively pursue this in 2025 or not? What ideas do we have to put forward?
 
-* **Discussion**: **List updates**. We still need to process the list updates for the reponses. What's next? How do we keep up with this task?
+* **Discussion**: ✅ **List updates**. We still need to process the list updates for the reponses. What's next? How do we keep up with this task?
 @fzipi<br>
 
 * **Workshop:** Github reviews
   * How to do reviews, add suggestions, tag people in an efficient way.<br>
 @fzipi<br>
 
-* **Workshop:** Updates on new CRS Language
+* **Workshop:** ✅ Updates on new CRS Language
   * I've been working on the rules language. I'll present the state of the art and next steps.<br>
 @fzipi<br>
 @airween<br>
