@@ -104,9 +104,11 @@ We are gathering two or three activities to do as a group while @ the retreat. S
 
 | Day       | Fri 1 Nov | Sat 2 Nov | Sun 3 Nov | Mon 4 Nov | Tue 5 Nov | Wed 6 Nov | Thu 7 Nov | Fri 8 Nov | Sat 9 Nov |
 | --------- | --------- | --------- | --------- | --------- | --------- | --------- | --------- | --------- | --------- |
-| Weather   | 🌥️        | ☀️         | ☀️        | 🌥️        | 🌥️         | ☀️        | ☀️        | TBD       | TBD       |
-| High (°C) | 12        | 10        | 11        | 11        | 11        | 11        | 11        | TBD       | TBD       |
-| Low (°C)  | 4         | 2         | 3         | 5         | 5         | 5         | 4         | TBD       | TBD       |
+| Weather   | Mist      | ☁️        | 🌥️         | 🌥️        | Mist      | Mist      | Mist      | Mist      | 🌧️        |
+| High (°C) | 13        | 12        | 12        | 13        | 13        | 12        | 12        | 13        | 12        |
+| Low (°C)  | 7         | 5         | 5         | 4         | 5         | 5         | 6         | 7         | 6         |
+
+_Updated 2024-10-28_
 
 _([Data source](https://www.bbc.co.uk/weather/2633710))_
 
