@@ -97,8 +97,8 @@ Then test and push the old release.
 ## After releasing
 
 We need to update also:
-- [CRS website](https://github.com/coreruleset/website/blob/main/config/_default/params.yaml#L16) (update both `latest_major_version` and `prev_major_version`)
-- [OWASP webpage](https://github.com/OWASP/www-project-modsecurity-core-rule-set/blob/bcb936375a6a84f52b5f49bf59ac0ae0659b2324/info.md?plain=1#L8)
+- [CRS website](https://github.com/coreruleset/website/blob/main/config/_default/params.yaml#L16) (update both `latest_major_version` and `prev_major_version` as needed)
+- [OWASP webpage](https://github.com/OWASP/www-project-modsecurity-core-rule-set/blob/master/info.md?plain=1#L8) (update with new version: update both the link and the link text)
 - The [CRS container](https://github.com/coreruleset/modsecurity-crs-docker). Easiest way is to trigger a [Renovate Run](https://github.com/coreruleset/modsecurity-crs-docker/issues/240)
 - The sandbox (after the previous step is done)
 
