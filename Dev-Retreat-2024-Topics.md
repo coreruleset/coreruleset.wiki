@@ -14,7 +14,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 | Day | Time | Title | Description |
 |:-:|:-:|-|-|
 | Friday 1st | Afternoon, late | Discussion #1 | **Arrival** Roadmap 2024-2025. Include Status Page discussion, Lists updates and LTS releasing |
-| Saturday 2th | Morning | Discussion #2 | Discussion Quantitative Testing |
+| Saturday 2th | Morning | Discussion #2 | [Discussion Quantitative Testing](https://github.com/coreruleset/coreruleset/wiki/Discussion-Quantitative-Testing) |
 | Saturday 2th | Afternoon | Workshop #1 | Implement Quantitative testing as a CI/CD action. Use the results from the discussion to gather the numbers that we want to use as thresholds. |
 | Sunday 3th | Morning | Social #1 | We Go to Bletchey Part! |
 | Sunday 3th | Afternoon | TBF | TBF |
@@ -61,7 +61,7 @@ Vote with your name.
 @dune73<br>
 @franbuehler<br>
 
-* **Discussion:** ✅ 
+* **Discussion:** ✅ [Quantitative testing](https://github.com/coreruleset/coreruleset/wiki/Discussion-Quantitative-Testing)
   * We defined Quantitative testing as a new measure that we can use to compare between rule changes. Can we come up with a metric to make the decision on what is a reasonable threshold for saying something is "worse" or "better"?<br>
 @fzipi<br>
 @theseion<br>
