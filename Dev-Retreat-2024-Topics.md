@@ -36,7 +36,7 @@ Vote with your name.
 @theseion<br>
 @m4tteoP<br>
 
-* **Project:** ✅ Rethinking the meaning of "changing the PL". Example: Imagine for a moment that we have only two PLs. Then imagine that if we set the PL to 1, we would not disable the PL2 rules, but lower the anomaly score. We would basically be saying: run all the rules but be less confident, because at PL1 we don't know much about the traffic.<br>
+* **Project:** 👉 Rethinking the meaning of "changing the PL". Example: Imagine for a moment that we have only two PLs. Then imagine that if we set the PL to 1, we would not disable the PL2 rules, but lower the anomaly score. We would basically be saying: run all the rules but be less confident, because at PL1 we don't know much about the traffic.<br>
 @theseion<br>
 @airween<br>
 
@@ -75,14 +75,14 @@ Vote with your name.
 
 * **Discussion / Ideas board:** Google Summer of Code (GSoC). Do we want to actively pursue this in 2025 or not? What ideas do we have to put forward?
 
-* **Discussion**: ✅ **List updates**. We still need to process the list updates for the reponses. What's next? How do we keep up with this task?
+* **Discussion**: 👉 **List updates**. We still need to process the list updates for the reponses. What's next? How do we keep up with this task?
 @fzipi<br>
 
 * **Workshop:** Github reviews
   * How to do reviews, add suggestions, tag people in an efficient way.<br>
-@fzipi<br>
+@fzipi<br> ✅ Done
 
-* **Workshop:** ✅ Updates on new CRS Language
+* **Workshop:** 👉 Updates on new CRS Language
   * I've been working on the rules language. I'll present the state of the art and next steps.<br>
 @fzipi<br>
 @airween<br>
