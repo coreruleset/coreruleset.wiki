@@ -21,3 +21,59 @@
 
 1. We need to setup a base number for false positives. Run 10K, 100K, 300K and 1M and set the expected numbers. Numbers might be per-language.
 1. Publish the number, it will probably be defined by version?
+
+
+## Preliminary Results
+
+New gist with script ftw-quantitative-wrapper.sh that wraps the quantitative testing functionality for the 12 most widely used languages plus Hungarian and Slovak.
+
+https://gist.github.com/dune73/2a93fb9a9a53ecb02994e5e73eeb82ed
+
+<pre>
+Language Source     Year Sample Ratio (#FPs/sample-size)
+
+ara-ae   web        2017    10K 0.0701
+ara      news       2022    10K 0.0534
+ara      wikipedia  2021    10K 0.0547
+ben-bd   web        2017    10K 0.0118
+ben      news       2020    10K 0.0010
+ben      wikipedia  2021    10K 0.0160
+cmn      wikipedia  2021    10K 0.0173
+deu-com  web        2021    10K 0.0190
+deu      news       2023    10K 0.0039
+deu      wikipedia  2021    10K 0.0128
+eng      news       2023    10K 0.0406
+eng-uk   web-public 2018    10K 0.0201
+eng      wikipedia  2016    10K 0.0275
+fra-ch   web        2020    10K 0.0262
+fra      news       2023    10K 0.0404
+fra      wikipedia  2021    10K 0.0156
+hin-in   web        2015    10K 0.0198
+hin      news       2022    10K 0.0242
+hin      wikipedia  2021    10K 0.0410
+hun-hu   web        2019    10K 0.0106
+hun      news       2023    10K 0.0034
+hun      wikipedia  2021    10K 0.0159
+ind-com  web        2018    10K 0.0139
+ind      news       2022    10K 0.0100
+ind      wikipedia  2021    10K 0.0171
+ita-ch   web        2020    10K 0.0241
+ita      news       2023    10K 0.0392
+ita      wikipedia  2021    10K 0.0139
+por      news       2022    10K 0.0618
+por-pt   web        2015    10K 0.0305
+por      wikipedia  2021    10K 0.0185
+rus      news       2022    10K 0.0349
+rus      web        2002    10K 0.0070
+rus      wikipedia  2021    10K 0.0072
+slk      news       2020    10K 0.0172
+slk-sk   web        2016    10K 0.0176
+slk      wikipedia  2021    10K 0.0121
+spa      news       2023    10K 0.0441
+spa      web        2016    10K 0.0174
+spa      wikipedia  2021    10K 0.0196
+urd      newscrawl  2016    10K 0.0190
+urd      wikipedia  2021    10K 0.0198
+</pre>
+
+Details about rules affected in the gist above.
