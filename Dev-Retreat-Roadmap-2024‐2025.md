@@ -36,14 +36,14 @@ This was a 120 minute group discussion.
 
 - Rules 👍
 - LTS ?
-- CRS Sandbox (==)
+- CRS Sandbox 👉 Must be kept working and updated
 - Plugins 👍 
 - Documentation and Public Relations 👍 
-- Project Administration and Sponsor relationships ?
+- Project Administration and Sponsor 💯 
 - Tools 👍 
 - Testing incl. Seaweed and many future plans ?
 - Containers 👍 
-- Status Page ?
+- Status Page 👉 We move the sub-project outside CRS 
 
 ### Project Management
 
