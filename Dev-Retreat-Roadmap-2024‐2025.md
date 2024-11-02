@@ -47,4 +47,6 @@ This was a 120 minute group discussion.
 
 ### Project Management
 
-- Felipe?
+- Felipe
+  - Representation: felipe will commit to try to engage more in OWASP conferences to extend networking
+  - Reach out to Universities
