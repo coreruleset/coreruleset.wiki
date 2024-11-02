@@ -77,3 +77,5 @@ urd      wikipedia  2021    10K 0.0198
 </pre>
 
 Details about rules affected in the gist above.
+
+Many of the higher ratios might be caused by an encoding problem either in the rules 920220 / 920221 or the ftw routines. Team is investigating.
