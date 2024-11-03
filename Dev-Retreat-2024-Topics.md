@@ -17,7 +17,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 | Saturday 2th | Morning | Discussion #2 | [Discussion Quantitative Testing](https://github.com/coreruleset/coreruleset/wiki/Discussion-Quantitative-Testing) |
 | Saturday 2th | Afternoon | Workshop #1 | Implement Quantitative testing as a CI/CD action. Use the results from the discussion to gather the numbers that we want to use as thresholds. |
 | Sunday 3th | Morning | Social #1 | We Go to Bletchey Part! |
-| Sunday 3th | Afternoon | TBF | TBF |
+| Sunday 3th | Afternoon | Discussion #3 | We met with OWASP Director of Projects and we planned the next steps as a project |
 | Monday 4th | Morning | Discussion #4 | Rethinking the meaning of "changing the PL". |
 | Monday 4th | Afternoon | Workshop #2 | Updates on new CRS Language (Shared session with ModSecurity and/or Coraza) |
 | Tuesday 5th | morning | Discussion #5 | ReDOS: problems, what to do. |
