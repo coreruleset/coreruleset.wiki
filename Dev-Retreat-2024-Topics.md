@@ -9,7 +9,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 * Weeklong Project #3: 
 * Weeklong Project #4: 
 
-## Tentative Schedule
+## Schedule
 
 | Day | Time | Title | Description |
 |:-:|:-:|-|-|
