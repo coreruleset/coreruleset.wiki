@@ -79,3 +79,38 @@ urd      wikipedia  2021    10K 0.0198
 Details about rules affected in the gist above.
 
 Many of the higher ratios might be caused by an encoding problem either in the rules 920220 / 920221 or the ftw routines. Team is investigating.
+
+## Matches by rule across all findings
+
+```
+921130 1
+930120 1
+932160 1
+933100 1
+933210 1
+941100 1
+941160 1
+941170 1
+941390 1
+942140 1
+942230 1
+932230 2
+932130 4
+932260 4
+941130 4
+942190 4
+942540 4
+932250 5
+932370 5
+942360 8
+941310 12
+930110 13
+932235 13
+933160 15
+932380 16
+942151 18
+932125 25
+942100 2039
+920220 3850
+920221 3850
+```
