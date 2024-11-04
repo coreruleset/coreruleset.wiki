@@ -1,0 +1,12 @@
+# Project Packing List
+
+* CRS Stickers
+* CRS Posters
+* CRS Banner (to put outside lodge when doing joint OWASP Retreats)
+* Tape (to put stuff on walls and windows)
+* Sharpies
+* Paper
+* String (for banner, lamp cables and you never know)
+* Local Power Extension cable
+* Local multiplugs
+* Palinka
