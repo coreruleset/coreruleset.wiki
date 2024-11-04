@@ -10,3 +10,5 @@
 * Local Power Extension cable
 * Local multiplugs
 * Palinka
+* Dalmuti Game
+* More Games
