@@ -35,6 +35,8 @@ Welcome to the CRS Project wiki!
 
 ## Dev-Retreats
 
+* [Dev-Retreat-Packing-List](Dev-Retreat-Packing-List)
+
 ### Dev-Retreat-2024 Woburn
 * [Dev Retreat in Woburn Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2024)
 * [Dev Retreat Topics](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2024-Topics)
