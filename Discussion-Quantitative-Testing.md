@@ -83,34 +83,34 @@ Many of the higher ratios might be caused by an encoding problem either in the r
 ## Matches by rule across all findings
 
 ```
-921130 1
-930120 1
-932160 1
-933100 1
-933210 1
-941100 1
-941160 1
-941170 1
-941390 1
-942140 1
-942230 1
-932230 2
-932130 4
-932260 4
-941130 4
-942190 4
-942540 4
-932250 5
-932370 5
-942360 8
-941310 12
-930110 13
-932235 13
-933160 15
-932380 16
-942151 18
-932125 25
-942100 2039
-920220 3850
-920221 3850
+921130 1 HTTP Response Splitting Attack
+930120 1 OS File Access Attempt
+932160 1 Remote Command Execution: Unix Shell Code Found
+933100 1 PHP Injection Attack: PHP Open Tag Found
+933210 1 PHP Injection Attack: Variable Function Call Found
+941100 1 XSS Attack Detected via libinjection
+941160 1 NoScript XSS InjectionChecker: HTML Injection
+941170 1 NoScript XSS InjectionChecker: Attribute Injection
+941390 1 Javascript method detected
+942140 1 SQL Injection Attack: Common DB Names Detected
+942230 1 Detects conditional SQL injection attempts
+932230 2 Remote Command Execution: Unix Command Injection (2-3 chars)
+932130 4 Remote Command Execution: Unix Shell Expression Found
+932260 4 Remote Command Execution: Direct Unix Command Execution
+941130 4 XSS Filter - Category 3: Attribute Vector
+942190 4 Detects MSSQL code execution and information gathering attempts
+942540 4 SQL Authentication bypass (split query)
+932250 5 Remote Command Execution: Direct Unix Command Execution
+932370 5 Remote Command Execution: Windows Command Injection
+942360 8 Detects concatenated basic SQL injection and SQLLFI attempts
+941310 12 US-ASCII Malformed Encoding XSS Filter - Attack Detected
+930110 13 Path Traversal Attack (/../) or (/.../)
+932235 13 Remote Command Execution: Unix Command Injection (command without evasion)
+933160 15 PHP Injection Attack: High-Risk PHP Function Call Found
+932380 16 Remote Command Execution: Windows Command Injection
+942151 18 SQL Injection Attack: SQL function name detected
+932125 25 Remote Command Execution: Windows Powershell Alias Command Injection
+942100 2039 SQL Injection Attack Detected via libinjection
+920220 3850 URL Encoding Abuse Attack Attempt
+920221 3850 URL Encoding Abuse Attack Attempt
 ```
