@@ -12,6 +12,6 @@
 * Palinka
 * Dalmuti Game
 * More Games
-* Room Microphone for group meetings 
-* Room camera (optional)
+* Room Microphone for group calls 
+* Room camera for group calls (optional)
 * USB Extension
