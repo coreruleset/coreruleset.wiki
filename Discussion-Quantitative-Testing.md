@@ -109,8 +109,8 @@ Many of the higher ratios might be caused by an encoding problem either in the r
 933160 15 PHP Injection Attack: High-Risk PHP Function Call Found
 932380 16 Remote Command Execution: Windows Command Injection
 942151 18 SQL Injection Attack: SQL function name detected
-932125 25 Remote Command Execution: Windows Powershell Alias Command Injection
-942100 2039 SQL Injection Attack Detected via libinjection
-920220 3850 URL Encoding Abuse Attack Attempt
-920221 3850 URL Encoding Abuse Attack Attempt
+932125 25 Remote Command Execution: Windows Powershell Alias Command Injection  (Issue 3928)
+942100 2039 SQL Injection Attack Detected via libinjection (This is very hard in terms of FPs, but the project decided before we do not want to get involved here) 
+920220 3850 URL Encoding Abuse Attack Attempt (Issue 3926)
+920221 3850 URL Encoding Abuse Attack Attempt (Issue 3926)
 ```
