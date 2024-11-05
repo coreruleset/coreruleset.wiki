@@ -13,3 +13,5 @@
 * Dalmuti Game
 * More Games
 * Room Microphone for group meetings 
+* Room camera (optional)
+* USB Extension
