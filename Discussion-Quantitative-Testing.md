@@ -103,9 +103,9 @@ Many of the higher ratios might be caused by an encoding problem either in the r
 932250 5 Remote Command Execution: Direct Unix Command Execution
 932370 5 Remote Command Execution: Windows Command Injection
 942360 8 Detects concatenated basic SQL injection and SQLLFI attempts
-941310 12 US-ASCII Malformed Encoding XSS Filter - Attack Detected
+941310 12 US-ASCII Malformed Encoding XSS Filter - Attack Detected (Issue 3933)
 930110 13 Path Traversal Attack (/../) or (/.../) (ModSec issue 3294, Coraza issue 1193)
-932235 13 Remote Command Execution: Unix Command Injection (command without evasion) (Issues 3932)
+932235 13 Remote Command Execution: Unix Command Injection (command without evasion) (Issue 3932)
 933160 15 PHP Injection Attack: High-Risk PHP Function Call Found (Issue 3931)
 932380 16 Remote Command Execution: Windows Command Injection (Issue 3930)
 942151 18 SQL Injection Attack: SQL function name detected (Issue 3929)
