@@ -12,3 +12,4 @@
 * Palinka
 * Dalmuti Game
 * More Games
+* Room Microphone for group meetings 
