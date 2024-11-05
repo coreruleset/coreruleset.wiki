@@ -15,3 +15,7 @@
 * Room Microphone for group calls 
 * Room camera for group calls (optional)
 * USB Extension
+* Bluetooth speaker (optional)
+* Audio cable for bluetooth speaker (optional; when connected to notebook)
+
+Fireplace ambient: https://www.youtube.com/watch?v=pFrdrhZEgiw (Celtic Tavern)
