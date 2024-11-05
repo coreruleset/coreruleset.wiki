@@ -19,7 +19,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 | Sunday 3th | Morning | Social #1 | We Go to Bletchey Part! |
 | Sunday 3th | Afternoon | Discussion #3 | We met with OWASP Director of Projects and we planned the next steps as a project |
 | Monday 4th | Morning | Discussion #4 | Rethinking the meaning of "changing the PL". |
-| Monday 4th | Afternoon | Workshop #2 | [[ReDOS]]: problems, what to do. |
+| Monday 4th | Afternoon | Workshop #2 | [ReDOS](https://github.com/coreruleset/coreruleset/wiki/ReDOS-working-session-2024): problems, what to do. |
 | Tuesday 5th | Morning | Social #2 | Archery! |
 | Tuesday 5th | Afternoon | Discussion #5 | Updates on new CRS Language (Shared session with ModSecurity and/or Coraza) |
 | Wednesday 6th | Morning | Workshop #3 | Review rule's documentation |
