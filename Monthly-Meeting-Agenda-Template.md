@@ -1,4 +1,4 @@
-## Title:  Monthly Chat Agenda FIXME (2024-FIXME and 2024-FIXME)
+## Title: Monthly Chat Agenda FIXME (2024-FIXME and 2024-FIXME)
 
 ## Generator Script
 
@@ -9,11 +9,11 @@ Script to fill the links to PRs etc: https://gist.github.com/fzipi/212a31996a955
 ```
 This is the Agenda for the two Monthly CRS Chats.
 
-The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2024-FIXME, at 20:30 CET. That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2024-FIXME. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2024-FIXME, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2024-FIXME. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
-## What happend in the meantime since the chat last month
+## What happened in the meantime since the chat last month
 
 ### Outside development
 
@@ -88,5 +88,4 @@ We merged FIXME PRs since the last monthly project chat.
 If you are not yet on the OWASP Slack, here is your invite: https://owasp.org/slack/invite .
 
 Everybody is welcome to join our community chat.
-
 ```
