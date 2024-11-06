@@ -21,7 +21,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 | Monday 4th | Morning | Discussion #4 | Rethinking the meaning of "changing the PL". |
 | Monday 4th | Afternoon | Workshop #2 | [ReDOS](https://github.com/coreruleset/coreruleset/wiki/ReDOS-working-session-2024): problems, what to do. |
 | Tuesday 5th | Morning | Social #2 | Archery! |
-| Tuesday 5th | Afternoon | Discussion #5 | Updates on new CRS Language (Shared session with ModSecurity and/or Coraza) |
+| Tuesday 5th | Afternoon | Discussion #5 | [Updates on new CRS Language](https://github.com/coreruleset/coreruleset/wiki/Workshop:-Updates-on-new-CRS-Language) (Shared session with ModSecurity and/or Coraza) |
 | Wednesday 6th | Morning | Workshop #3 | [Review rule's documentation](https://github.com/coreruleset/coreruleset/wiki/Rule-documentation-2024) |
 | Wednesday 6th | Afternoon | Workshop / Discussion #9 | Inspect rule set performance |
 
