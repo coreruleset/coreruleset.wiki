@@ -79,6 +79,7 @@ We merged FIXME PRs since the last monthly project chat.
 
 ### Open issues and PRs
 
+* Issue [#3914](https://github.com/coreruleset/coreruleset/issues/3914) FP with rule 942360.
 * As of Monday, we have FIXME open issues.
 * As of Monday, we have FIXME open pull requests.
 
