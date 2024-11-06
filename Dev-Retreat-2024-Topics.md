@@ -95,7 +95,7 @@ Vote with your name.
 * **Workshop:** Review regexes prone to ReDOS. Apply tooling to identify them and create tickets or solve. Identify how we want to see this in a ReDOS ci/cd action.<br>
 @fzipi<br>
 
-* **Workshop:** Review rule's documentation
+* **Workshop:** ✅ Review rule's documentation
   * Some rules don't have any reason why do they work as they work, eg. [900200](https://github.com/coreruleset/coreruleset/blob/main/crs-setup.conf.example#L462-L470). We should review and complete them.<br>
 @airween<br>
 @theseion<br>
