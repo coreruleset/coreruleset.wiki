@@ -15,7 +15,7 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 |:-:|:-:|-|-|
 | Friday 1st | Afternoon, late | Discussion #1 | **Arrival** Roadmap 2024-2025. Include Status Page discussion, Lists updates and LTS releasing |
 | Saturday 2th | Morning | Discussion #2 | [Discussion Quantitative Testing](https://github.com/coreruleset/coreruleset/wiki/Discussion-Quantitative-Testing) |
-| Saturday 2th | Afternoon | Workshop #1 | Implement Quantitative testing as a CI/CD action. Use the results from the discussion to gather the numbers that we want to use as thresholds. |
+| Saturday 2th | Afternoon | Workshop #1 | [Implement Quantitative testing as a CI/CD action](https://github.com/coreruleset/coreruleset/actions/runs/11645130116). Use the results from the discussion to gather the numbers that we want to use as thresholds. |
 | Sunday 3th | Morning | Social #1 | We Go to Bletchey Part! |
 | Sunday 3th | Afternoon | Discussion #3 | We met with OWASP Director of Projects and we planned the next steps as a project |
 | Monday 4th | Morning | Discussion #4 | Rethinking the meaning of "changing the PL". |
