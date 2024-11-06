@@ -44,6 +44,7 @@ Welcome to the CRS Project wiki!
   * [LTS Release via Sponsoring](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2024-Topic:-LTS)
   * [Quantitative Discussion](https://github.com/coreruleset/coreruleset/wiki/Discussion-Quantitative-Testing)
   * [ReDOS Working Session](https://github.com/coreruleset/coreruleset/wiki/ReDOS-working-session-2024)
+  * [Review rule's documentation](https://github.com/coreruleset/coreruleset/wiki/Rule-documentation-2024)
 
 ### Dev-Retreat-2023 Budapest
 * [Dev Retreat in Budapest Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2023)
