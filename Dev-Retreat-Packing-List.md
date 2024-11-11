@@ -6,7 +6,7 @@
 * Tape (to put stuff on walls and windows)
 * Sharpies
 * Paper
-* Poster size paper to put on wall or plastic film that sticks to walls
+* Poster size paper to put on wall or plastic film that sticks to walls (Dry Erase Whiteboard Sticker Wall)
 * String (for banner, lamp cables and you never know)
 * Local Power Extension cable
 * Local multiplugs
