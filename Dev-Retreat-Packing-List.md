@@ -6,6 +6,7 @@
 * Tape (to put stuff on walls and windows)
 * Sharpies
 * Paper
+* Poster size paper to put on wall or plastic film that sticks to walls
 * String (for banner, lamp cables and you never know)
 * Local Power Extension cable
 * Local multiplugs
@@ -17,5 +18,6 @@
 * USB Extension
 * Bluetooth speaker (optional)
 * Audio cable for bluetooth speaker (optional; when connected to notebook)
+* 
 
 Fireplace ambient: https://www.youtube.com/watch?v=pFrdrhZEgiw (Celtic Tavern)
