@@ -48,5 +48,5 @@ This was a 120 minute group discussion.
 ### Project Management
 
 - Felipe
-  - Representation: felipe will commit to try to engage more in OWASP conferences to extend networking
+  - Representation: Felipe will commit to represent CRS in OWASP conferences to increase networking opportunities. This will imply using CRS funds for getting there.
   - Reach out to Universities
