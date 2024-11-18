@@ -57,11 +57,6 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * FIXME: Please fill in
 
-#### CRS Status Page
-
-* FIXME: Please fill in
-
-
 ## Project discussions and decisions
 
 * FIXME: Please fill in
