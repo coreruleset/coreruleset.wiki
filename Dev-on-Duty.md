@@ -52,11 +52,13 @@
 | Week 43<br/>21 Oct - 27 Oct | @airween      | 21 Oct, 12:16 CEST  |                    | GH: [#3896](https://github.com/coreruleset/coreruleset/issues/3896), [#3897](https://github.com/coreruleset/coreruleset/issues/3897), [#3899](https://github.com/coreruleset/coreruleset/issues/3899)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1729880419517889)|
 | Week 44<br/>28 Oct - 3 Nov  | @Xhoenix      | 28 Oct, 08:30 IST   |                    | GH:[#3914](https://github.com/coreruleset/coreruleset/issues/3914),[#3916](https://github.com/coreruleset/coreruleset/issues/3916),[#3918](https://github.com/coreruleset/coreruleset/issues/3918),[#3900](https://github.com/coreruleset/coreruleset/issues/3900) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1730367137864489?thread_ts=1730360837.237449&cid=CBKGH8A5P) |
 | Week 45<br/>4 Nov - 10 Nov  | @azurit       | 5 Nov, 10:30 CET    |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1730922878207509) |
-| Week 46<br/>11 Nov - 17 Nov | @airween      | 11 Nov, 08:52 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 46<br/>11 Nov - 17 Nov | @airween      | 11 Nov, 08:52 CET   |                    | GH: [#3935](https://github.com/coreruleset/coreruleset/issues/3935), [#3936](https://github.com/coreruleset/coreruleset/issues/3936), [#3937](https://github.com/coreruleset/coreruleset/issues/3937), [#3938](https://github.com/coreruleset/coreruleset/issues/3938)<br/>SO: [#1](https://security.stackexchange.com/questions/279378/how-to-log-custom-http-headers-in-modsecurity-warning-while-using-owasp-core-rul), [#2](https://stackoverflow.com/questions/79192526/setting-up-apache-http-server-audit-log-rotate)<br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1731448690583329) |
 | Week 47<br/>18 Nov - 24 Nov | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 48<br/>25 Nov - 1 Dec  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 49<br/>2 Dec - 8 Dec   | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 50<br/>9 Dec - 15 Dec  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 51<br/>16 Dec - 22 Dec |               |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 52<br/>23 Dec - 29 Dec |               |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Duties
 
