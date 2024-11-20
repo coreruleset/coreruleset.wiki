@@ -1,8 +1,8 @@
-# Title: Monthly Chat Agenda November 2024 (2024-11-04 and 2024-11-18)
+# Title: Monthly Chat Agenda December 2024 (2024-12-02 and 2024-12-16)
 
 This is the Agenda for the two Monthly CRS Chats.
 
-The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2024-11-04, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2024-11-18. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2024-12-02, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. A separate issue chat is happening at the same location, same time on Monday, 2024-12-16. That's the 3rd Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
@@ -10,8 +10,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
-* The annual, in person CRS developer meetup took place in Woburn, UK from 1-8 November: [CRS Dev Retreat 2024](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2024)
-* The monthly, online project discussion chat did not take place as a majority of the developer team were at the CRS retreat
+* 
 
 ### Inside development
 
@@ -33,7 +32,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* FIXME: Please fill in
+* There is an open PR to update the documentation: 
 
 #### Project Administration and Sponsor relationships
 
@@ -55,7 +54,6 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * FIXME: Please fill in
 
-
 ## Project discussions and decisions
 
 * FIXME: Please fill in
@@ -73,9 +71,8 @@ We merged FIXME PRs since the last monthly project chat.
 * As of Monday, we have FIXME open issues.
 * As of Monday, we have FIXME open pull requests.
 
-## Separate 2nd Meeting (Monday, 2024-11-18)
+## Separate 2nd Meeting (Monday, 2024-12-16)
 
-* Issue [#3914](https://github.com/coreruleset/coreruleset/issues/3914) FP with rule 942360.
 * FIXME: Add more issues to discuss at the issues chat meeting
 
 ## How to get to our slack and join the meeting?
