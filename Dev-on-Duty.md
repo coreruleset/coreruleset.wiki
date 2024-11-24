@@ -2,7 +2,6 @@
 
 -> [Infos on Invoicing](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty-Invoicing)
 
-
 ## Schedule 2024
 
 | *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                  |
@@ -60,6 +59,15 @@
 | Week 51<br/>16 Dec - 22 Dec | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 52<br/>23 Dec - 29 Dec | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 53<br/>30 Dec - 5 Jan  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+
+## Schedule 2025
+
+| *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                  |
+| --------------------------- | ------------- | ------------------- | ------------------ | ------------------------------------------ |
+| Week 1<br/>6 Jan - 12 Jan   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 2<br/>13 Jan - 19 Jan  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 3<br/>20 Jan - 26 Jan  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 4<br/>27 Jan - 2 Feb   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Duties
 
