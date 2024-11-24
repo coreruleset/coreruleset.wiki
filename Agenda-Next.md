@@ -32,7 +32,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* There is an open PR to update the documentation: 
+* There is an open PR to update the documentation: https://github.com/coreruleset/documentation/pull/137
 
 #### Project Administration and Sponsor relationships
 
