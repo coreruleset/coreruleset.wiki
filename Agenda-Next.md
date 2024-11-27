@@ -20,7 +20,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Sandbox
 
-* FIXME: Please fill in
+* A new check for availability has been setup using cronitor.io
 
 #### Security
 
@@ -36,13 +36,9 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Project Administration and Sponsor relationships
 
-* FIXME: Please fill in
+* Google renewed their support! 🎉
 
 #### Tools
-
-* FIXME: Please fill in
-
-#### Testing incl. Seaweed and many future plans
 
 * FIXME: Please fill in
 
@@ -50,13 +46,9 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * FIXME: Please fill in
 
-#### CRS Status Page
-
-* FIXME: Please fill in
-
 ## Project discussions and decisions
 
-* FIXME: Please fill in
+* Release cadence (again). How impactful is to make monthly releases, now that we don't commit too many PRs? Does it make sense to switch to Quarterly releases, as it was proposed?
 
 ## Rules development, key project numbers
 
