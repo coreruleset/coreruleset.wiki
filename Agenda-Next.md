@@ -48,7 +48,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* Release cadence (again). How impactful is to make monthly releases, now that we don't commit too many PRs? Does it make sense to switch to Quarterly releases, as it was proposed?
+* Release cadence (again). How impactful is to make monthly releases, now that we don't commit too many PRs? Does it make sense to switch to Quarterly releases, as it was proposed? _(AH: As was proposed by who? This was sold to the group as the way forwards, why the proposed turn-around? Why was this not discussed at Woburn?)_
 
 ## Rules development, key project numbers
 
