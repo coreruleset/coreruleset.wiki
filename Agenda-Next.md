@@ -12,6 +12,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * [OWASP announced](https://infosec.exchange/@owasp/113436841820652063) that load balancer vendor and [CRS integrator](https://www.skudonet.com/knowledge-base/howtos/waf-logs/) SKUDONET are now an OWASP "Silver Start-Up Corporate Supporter". We should reach out to them if we haven't done so already.
 
+* Blog post mentioning ModSecurity and the CRS: https://www.linuxjournal.com/content/fortifying-linux-web-applications-mastering-owasp-zap-and-modsecurity-optimal-security
+
 ### Inside development
 
 #### Rules
