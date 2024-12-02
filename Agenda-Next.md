@@ -50,20 +50,41 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* Release cadence (again). How impactful is to make monthly releases, now that we don't commit too many PRs? Does it make sense to switch to Quarterly releases, as it was proposed? _(AH: As was proposed by who? This was sold to the group as the way forwards, why the proposed turn-around? Why was this not discussed at Woburn?)_
+* Release cadence (again). How impactful is to make monthly releases, now that we don't commit too many PRs? Does it make sense to switch to Quarterly releases, as it was proposed? _(AH: As was proposed by who? This was sold to the group as the way forwards, why the proposed turn-around? Why was this not discussed at Woburn?)_ FZ: this was questioned again by Jose Carlos Chávez in https://owasp.slack.com/archives/CBKGH8A5P/p1731943800556089, after Woburn.
 
 ## Rules development, key project numbers
 
 ### PRs that have been merged since the last meeting
 
-* #FIXME
+### PRs that have been merged since the last meeting
 
-We merged FIXME PRs since the last monthly project chat.
+* #3949
+* #3948
+* #3947
+* #3946
+* #3945
+* #3941
+* #3944
+* #3942
+* #3927
 
-### Open issues and PRs
+We merged 9 PRs since the last monthly project chat.
 
-* As of Monday, we have FIXME open issues.
-* As of Monday, we have FIXME open pull requests.
+## Open PRs
+
+### Open PRs marked *DRAFT* or *work in progress* or *needs action*
+
+* #3735
+* #3925
+* #3840
+* #3813
+* #3917
+* #3901
+* #3881
+* #3720
+* #3815
+* #3780
+* #3730
 
 ## Separate 2nd Meeting (Monday, 2024-12-16)
 
