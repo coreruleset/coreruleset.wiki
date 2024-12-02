@@ -26,7 +26,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Security
 
-* FIXME: Please fill in
+* We have some new reports to address, in particular TR7-241111.
 
 #### Plugins
 
