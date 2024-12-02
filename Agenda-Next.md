@@ -38,7 +38,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Project Administration and Sponsor relationships
 
-* Google renewed their support! 🎉
+* Let's discuss our organisational setup. We only have one leader now but used to have three. Also, @fzipi can't do everything and we don't want him to burn out.
 
 #### Tools
 
