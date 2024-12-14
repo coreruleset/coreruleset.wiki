@@ -48,7 +48,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* FIXME: Please fill in
+* [Shall we include utf-16 as a default, approved allowed charset?](https://github.com/coreruleset/coreruleset/issues/3896)
 
 ## Rules development, key project numbers
 
@@ -65,11 +65,6 @@ We merged 9 PRs since the last monthly project chat.
 ### Open PRs marked *DRAFT* or *work in progress* or *needs action*
 
 * FIXME: Please fill in
-
-
-## Separate 2nd Meeting (Monday, 2024-12-16)
-
-* FIXME: Add more issues to discuss at the issues chat meeting
 
 ## How to get to our slack and join the meeting?
 
