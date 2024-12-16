@@ -56,7 +56,7 @@
 | Week 48<br/>25 Nov - 1 Dec  | @franbuehler  | 25 Nov, 10:15 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 49<br/>2 Dec - 8 Dec   | @azurit       | 2 Dec, 10:00 CET    |                    | GH: <br/>SO: [#1](https://security.stackexchange.com/questions/279727/modsecurity-is-not-blocking-attacks-in-sent-in-raw-json-data). [#2](https://stackoverflow.com/questions/79261386/how-to-reduce-overall-anomaly-score-for-specific-path-when-multiple-rules-crs-ru) <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1733130072428219), [#2](https://owasp.slack.com/archives/CBKGH8A5P/p1733229789508629), [#3](https://owasp.slack.com/archives/CBKGH8A5P/p1733328226444259) |
 | Week 50<br/>9 Dec - 15 Dec  | @airween      | 09 Dec, 10:34 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 51<br/>16 Dec - 22 Dec | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 51<br/>16 Dec - 22 Dec | @Xhoenix      | 16 Dec, 08:44 IST                |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 52<br/>23 Dec - 29 Dec | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 53<br/>30 Dec - 5 Jan  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
