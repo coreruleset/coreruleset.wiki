@@ -57,16 +57,16 @@
 | Week 49<br/>2 Dec - 8 Dec   | @azurit       | 2 Dec, 10:00 CET    |                    | GH: <br/>SO: [#1](https://security.stackexchange.com/questions/279727/modsecurity-is-not-blocking-attacks-in-sent-in-raw-json-data). [#2](https://stackoverflow.com/questions/79261386/how-to-reduce-overall-anomaly-score-for-specific-path-when-multiple-rules-crs-ru) <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1733130072428219), [#2](https://owasp.slack.com/archives/CBKGH8A5P/p1733229789508629), [#3](https://owasp.slack.com/archives/CBKGH8A5P/p1733328226444259) |
 | Week 50<br/>9 Dec - 15 Dec  | @airween      | 09 Dec, 10:34 CET   |                    | GH: [#3953](https://github.com/coreruleset/coreruleset/issues/3953)<br/>SO: [#1](https://stackoverflow.com/questions/79261386/how-to-reduce-overall-anomaly-score-for-specific-path-when-multiple-rules-crs-ru), [#2](https://stackoverflow.com/questions/79267516/exclude-crs-rules-for-some-specific-urls/79269589#79269589), [#3](https://stackoverflow.com/questions/79272685/reduced-resource-consumption-for-modsecurity), [#4](https://security.stackexchange.com/questions/279817/how-to-make-modsecurity-log-to-audit-log-only-when-the-request-is-returning-with)<br/>ML: -<br/>TW: [#1](https://x.com/idr00t/status/1867242205100056901)<br/>Slack: - |
 | Week 51<br/>16 Dec - 22 Dec | @Xhoenix      | 16 Dec, 08:44 IST   |                    | GH:[3958](https://github.com/coreruleset/coreruleset/issues/3958) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 52<br/>23 Dec - 29 Dec | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 52<br/>23 Dec - 29 Dec | @azurit       | 23 Dec, 11:10 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 53<br/>30 Dec - 5 Jan  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Schedule 2025
 
 | *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                  |
 | --------------------------- | ------------- | ------------------- | ------------------ | ------------------------------------------ |
-| Week 1<br/>6 Jan - 12 Jan   | @franbuehler    |                     | Q1 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 2<br/>13 Jan - 19 Jan  | Xhoenix          |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 3<br/>20 Jan - 26 Jan  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 1<br/>6 Jan - 12 Jan   | @franbuehler  |                     | Q1 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 2<br/>13 Jan - 19 Jan  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 3<br/>20 Jan - 26 Jan  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 4<br/>27 Jan - 2 Feb   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 5<br/>3 Feb - 9 Feb    | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 6<br/>10 Feb - 16 Feb  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
