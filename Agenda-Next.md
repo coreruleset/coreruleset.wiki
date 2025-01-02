@@ -20,11 +20,11 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Sandbox
 
-* FIXME: Please fill in
+* No news here.
 
 #### Security
 
-* FIXME: Please fill in
+* We still have some pending issues to triage.
 
 #### Plugins
 
