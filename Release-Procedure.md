@@ -31,7 +31,7 @@ crs-toolchain chore update-copyright -y 2024 -v 4.2.0
     - `tx.crs_setup_version` in the `crs-setup.conf.example` file to match the release
     - all the `rules/*.conf{.example}` files
 * Always do a `git diff` before you push and look for anomalies.
-7. Commit your changes and push the new branch. Create PR for the new branch and look for approvals (tag core-developers group).
+7. Commit your changes and push the new branch. Create PR for the new branch and look for approvals (tag core-developers group). Add labels to the PR: `release:ignore` (so it won't come listed in the next release notes), and `release` (so we can find all release PRs).
 8. After merging the branch `release/v4.2.0` to main you can do the release
   - perform the [release from the github interface](https://github.com/coreruleset/coreruleset/releases/new).
 9. 🆕 Add new files to the release, only with the rules and plugins files. This is to allow people to get a smaller version of the CRS. This release is called "minimal".
@@ -40,7 +40,7 @@ crs-toolchain chore update-copyright -y 2024 -v 4.2.0
 12. Post release: updating text in files to have the new `-dev` version.
   - pull main branch and create a new branch `post-release/v4.3.0-dev`
   - Perform step 6. again, with the updated dev release version. E.g. `crs-toolchain chore update-copyright -y 2024 -v 4.3.0-dev`
-  - repeat step 7. for the new branch
+  - repeat step 7. for the new branch, now using the label `post-release` instead of `release`. Keep the `release:ignore`.
 13. Now after merging the release version dev, main is open for merges again.
 
 ### Automated signing process 🆕 
