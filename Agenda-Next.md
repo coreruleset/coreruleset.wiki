@@ -59,20 +59,42 @@ Archived previous meetings and their decision are [here](https://github.com/core
   * Encourage participation (few people want to voluntarily attend long meetings…)
 
 ## Rules development, key project numbers
-
 ### PRs that have been merged since the last meeting
 
-### PRs that have been merged since the last meeting
+* #3974
+* #3972
+* #3971
+* #3969
+* #3970
+* #3963
+* #3968
+* #3967
+* #3966
+* #3959
+* #3957
+* #3956
+* #3955
+* #3965
 
-* FIXME: Please fill in
-
-We merged 9 PRs since the last monthly project chat.
+We merged 14 PRs since the last monthly project chat.
 
 ## Open PRs
 
 ### Open PRs marked *DRAFT* or *work in progress* or *needs action*
 
-* FIXME: Please fill in
+* #3735
+* #3813
+* #3917
+* #3901
+* #3925
+* #3650
+* #3973
+* #3840
+* #3960
+* #3881
+* #3720
+* #3780
+* #3730
 
 ## How to get to our slack and join the meeting?
 
