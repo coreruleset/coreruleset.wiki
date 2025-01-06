@@ -1,8 +1,8 @@
-# Title: Monthly Chat Agenda January 2025 (2025-01-06 and 2025-01-20)
+# Title: Monthly Chat Agenda January 2025 (2025-01-06)
 
-This is the Agenda for the two Monthly CRS Chats.
+This is the Agenda for the Monthly CRS Chat.
 
-The general chat is going to happen on https://owasp.slack.com in the channel #coreruleset on the first Monday of the month (usually), at 20:30 CET (CEST during summer in the Northern Hemisphere). A separate issue chat is happening at the same location on the third Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The chat is going to happen on https://owasp.slack.com in the channel #coreruleset on the first Monday of the month (usually), at 20:30 CET (CEST during summer in the Northern Hemisphere). Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
@@ -32,7 +32,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* FIXME: Please fill in
+* We still have pending the documentation refactoring PR.
 
 #### Project Administration and Sponsor relationships
 
@@ -40,11 +40,11 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Tools
 
-* FIXME: Please fill in
+* New go-ftw version 1.2 is out! 🎉 
 
 #### Containers
 
-* FIXME: Please fill in
+* Nginx container has a new configuration when WAF returns 403 for CORS preflights.
 
 ## Project discussions and decisions
 
