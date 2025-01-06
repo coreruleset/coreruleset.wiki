@@ -2,7 +2,19 @@
 
 -> [Infos on Invoicing](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty-Invoicing)
 
-## Schedule 2024
+## Schedule 2025
+
+| *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                  |
+| --------------------------- | ------------- | ------------------- | ------------------ | ------------------------------------------ |
+| Week 1<br/>6 Jan - 12 Jan   | @franbuehler  | 6 Jan, 07:41 CET    | Q1 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 2<br/>13 Jan - 19 Jan  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 3<br/>20 Jan - 26 Jan  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 4<br/>27 Jan - 2 Feb   | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 5<br/>3 Feb - 9 Feb    | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 6<br/>10 Feb - 16 Feb  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 7<br/>17 Feb - 23 Feb  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+
+## Archived 2024
 
 | *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                  |
 | --------------------------- | ------------- | ------------------- | ------------------ | ------------------------------------------ |
@@ -58,19 +70,8 @@
 | Week 50<br/>9 Dec - 15 Dec  | @airween      | 09 Dec, 10:34 CET   | Pending with OWASP | GH: [#3953](https://github.com/coreruleset/coreruleset/issues/3953)<br/>SO: [#1](https://stackoverflow.com/questions/79261386/how-to-reduce-overall-anomaly-score-for-specific-path-when-multiple-rules-crs-ru), [#2](https://stackoverflow.com/questions/79267516/exclude-crs-rules-for-some-specific-urls/79269589#79269589), [#3](https://stackoverflow.com/questions/79272685/reduced-resource-consumption-for-modsecurity), [#4](https://security.stackexchange.com/questions/279817/how-to-make-modsecurity-log-to-audit-log-only-when-the-request-is-returning-with)<br/>ML: -<br/>TW: [#1](https://x.com/idr00t/status/1867242205100056901)<br/>Slack: - |
 | Week 51<br/>16 Dec - 22 Dec | @Xhoenix      | 16 Dec, 08:44 IST   | Pending with OWASP | GH:[3958](https://github.com/coreruleset/coreruleset/issues/3958) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 52<br/>23 Dec - 29 Dec | @azurit       | 23 Dec, 11:10 CET   | Pending with OWASP | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1735232238810889) |
-| Week 53<br/>30 Dec - 5 Jan  | @airween      | 30 Dec, 09:34 CET   | Pending with OWASP | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 53<br/>30 Dec - 5 Jan  | @airween      | 30 Dec, 09:34 CET   | Pending with OWASP | GH: <br/>SO: [#1](https://stackoverflow.com/questions/79325388/how-can-i-update-modsecurity-rules-in-real-time-for-nginx-without-restarting-the), [#2](https://stackoverflow.com/questions/79324815/modsecurity-access-denied-question-i-bypassed-the-rule-but-would-like-to-know-w/79326239#79326239), [#3](https://stackoverflow.com/questions/79327547/nginx-apache-ssl-errors-ssl-do-handshake-failed-and-modsecurity-access-den)<br/>ML: <br/>TW: [#1](https://x.com/IamAirWeen/status/1874897234309038266)<br/>Slack: |
 
-## Schedule 2025
-
-| *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                  |
-| --------------------------- | ------------- | ------------------- | ------------------ | ------------------------------------------ |
-| Week 1<br/>6 Jan - 12 Jan   | @franbuehler  |      6 Jan, 07:41 CET        | Q1 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 2<br/>13 Jan - 19 Jan  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 3<br/>20 Jan - 26 Jan  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 4<br/>27 Jan - 2 Feb   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 5<br/>3 Feb - 9 Feb    | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 6<br/>10 Feb - 16 Feb  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 7<br/>17 Feb - 23 Feb  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Duties
 
