@@ -51,7 +51,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * [Shall we include utf-16 as a default, approved allowed charset?](https://github.com/coreruleset/coreruleset/issues/3896)
 * Proposal: use lowercase in all rules that ignore case. If we decide 👍 , then create a follow-up issue to change the rules that do not comply, and add documentation in the contribution page.
 * There is a dataset with AI prompt injections at https://huggingface.co/datasets/hackaprompt/hackaprompt-dataset. This could be a base to develop AI prompt injection rules, possibly as a plugin. The guys behind the data set are interested in a call. Who from CRS would like to join?
-* LTS update (this should be a standing item on the agenda up until the LTS release)
+* LTS status update (this should be a standing item on the agenda up until the LTS release)
 * :watch: Timeliness for future project meetings: We should make a fresh effort to keep project meetings within time.
   We should *aim* for and advertise 60 minute meetings and have a cut-off time of 90 minutes for flexibility (e.g. discussion of a more complex topic). If 2 or 3 people need a longer chat on a tricky topic, have the chat outside of the project meeting. Reasons:
   * Respect everybody's time
