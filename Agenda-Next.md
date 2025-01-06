@@ -50,6 +50,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * [Shall we include utf-16 as a default, approved allowed charset?](https://github.com/coreruleset/coreruleset/issues/3896)
 * Proposal: use lowercase in all rules that ignore case. If we decide 👍 , then create a follow-up issue to change the rules that do not comply, and add documentation in the contribution page.
+* There is a dataset with AI prompt injections at https://huggingface.co/datasets/hackaprompt/hackaprompt-dataset. This could be a base to develop AI prompt injection rules, possibly as a plugin. The guys behind the data set are interested in a call. Who from CRS would like to join?
 
 ## Rules development, key project numbers
 
