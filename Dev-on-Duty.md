@@ -6,7 +6,7 @@
 
 | *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                  |
 | --------------------------- | ------------- | ------------------- | ------------------ | ------------------------------------------ |
-| Week 1<br/>6 Jan - 12 Jan   | @franbuehler  | 6 Jan, 07:41 CET    | Q1 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 1<br/>6 Jan - 12 Jan   | @franbuehler  | 6 Jan, 07:41 CET    | Q1 start           | GH: [#320](https://github.com/coreruleset/modsecurity-crs-docker/issues/320) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 2<br/>13 Jan - 19 Jan  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 3<br/>20 Jan - 26 Jan  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 4<br/>27 Jan - 2 Feb   | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
