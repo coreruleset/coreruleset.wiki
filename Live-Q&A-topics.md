@@ -2,6 +2,10 @@
 
 **Note:** Hopefully the attendees will bring questions. But, we should make sure that we have at least some pre-prepared topics and questions ready in case we have a very silent room on the night.
 
+- Getting involved & getting started
+  - What skills does someone need to join CRS?
+  - How can someone get started?
+  - How should someone register their interest in helping the project?
 - LTS update & discussion
   - Review/summary - What is the LTS plan:
     - Why we want to do this
@@ -24,4 +28,4 @@
   - Compared to commercial rule set offerings, what are we missing?
   - Any cool ideas for stuff we could look into?
     - New body processors? (GraphQL?)
-    - New protocol awareness? (WebSockets? HTTP/[2,3] awareness?)
+    - New protocol awareness? (WebSockets? HTTP/[2,3] protocol-level awareness?)
