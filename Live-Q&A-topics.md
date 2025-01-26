@@ -20,3 +20,8 @@
   - What rule categories do you think are in need of attention and why?
   - Talk about cool rules ideas/projects you'd like to see if we have the time and resources
     - Get people excited, encourage people to join and continue the discussion
+- "Competitor analysis"
+  - Compared to commercial rule set offerings, what are we missing?
+  - Any cool ideas for stuff we could look into?
+    - New body processors? (GraphQL?)
+    - New protocol awareness? (WebSockets? HTTP/[2,3] awareness?)
