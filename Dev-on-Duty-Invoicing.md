@@ -22,4 +22,6 @@ Payment Information: On Invoice
 Bank Information: On invoice
 Description: OWASP CRS Dev-on-Duty FIXME:quater (e.g 2024.2).
 Contact Info: On invoice
-``
+```
+
+**Important:** Tag Felipe or Max in the payment request. This speeds up the process of getting the payment requests approved.
