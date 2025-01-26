@@ -6,14 +6,14 @@
   - What skills does someone need to join CRS?
   - How can someone get started?
   - How should someone register their interest in helping the project?
+- PCI DSS 4.0.1 discussion
+  - Comes into effect on 31 March (very soon after this call takes place!)
+    - It will now say "you need a WAF"! Are you ready for the change? Can using CRS help you and your organisation?
 - Deploying CRS for absolute beginners _(aka "So you need a WAF: Where to start?")_
   - Imagine I'm _totally new_ to this: how do I start?
     - Deploy one of our Docker images ('Which image is right for me?' <- Discussion point)
     - If in doubt: read netnea tutorials and join CRS Slack channel: ask us questions!
       - Dev on Duty! Our awesome programme: ask us questions, we're here to help you succeed with CRS!
-- PCI DSS 4.0.1 discussion
-  - Comes into effect on 31 March
-    - It will now say "you need a WAF"! Are you ready for the change? Can CRS help you and your organisation?
 - Dev on Duty
   - _"Did you know we do this awesome programme?"_ (Most people will probably not be aware!)
   - Shout about this: unique for a FOSS project; big win for the wider community
