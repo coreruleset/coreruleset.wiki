@@ -7,3 +7,7 @@
     - Why we want to do this
     - Why should people care
     - What are the benefits (stability, reliable & mature product, etc.)
+- CRS versioning
+  - We changed to a rapid version release process recently
+  - How is this going?
+  - Community benefits: rapid releases -> rapid fixes, new rules, etc.
