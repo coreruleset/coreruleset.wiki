@@ -14,6 +14,10 @@
 - PCI DSS 4.0.1 discussion
   - Comes into effect on 31 March
     - It will now say "you need a WAF"! Are you ready for the change? Can CRS help you and your organisation?
+- Dev on Duty
+  - _"Did you know we do this awesome programme?"_ (Most people will probably not be aware!)
+  - Shout about this: unique for a FOSS project; big win for the wider community
+  - It emphasises the importance of sponsorship: "If your organisation uses CRS and wants to help us with sponsorship, get in touch: we'd love to have a conversation with you!"
 - LTS update & discussion
   - Review/summary - What is the LTS plan:
     - Why we want to do this
