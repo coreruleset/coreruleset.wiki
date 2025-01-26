@@ -8,7 +8,9 @@
   - How should someone register their interest in helping the project?
 - PCI DSS 4.0.1 discussion
   - Comes into effect on 31 March (very soon after this call takes place!)
-    - It will now say "you need a WAF"! Are you ready for the change? Can using CRS help you and your organisation?
+    - It will now say "you need a WAF"!
+      - Are you ready for the change?
+      - Can using CRS help you and your organisation?
 - Deploying CRS for absolute beginners _(aka "So you need a WAF: Where to start?")_
   - Imagine I'm _totally new_ to this: how do I start?
     - Deploy one of our Docker images ('Which image is right for me?' <- Discussion point)
