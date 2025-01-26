@@ -11,3 +11,4 @@
   - We changed to a rapid version release process recently
   - How is this going?
   - Community benefits: rapid releases -> rapid fixes, new rules, etc.
+  - Developer benefits: quicker to merge code, close issues & PRs
