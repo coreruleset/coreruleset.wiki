@@ -29,3 +29,7 @@
   - Any cool ideas for stuff we could look into?
     - New body processors? (GraphQL?)
     - New protocol awareness? (WebSockets? HTTP/[2,3] protocol-level awareness?)
+- Plugins
+  - Talk about the community efforts we've seen spring up around plugins (e.g. WordPress RE plugin)
+  - How can people get involved with plugin development?
+  - Any plugins we'd like to see become a reality?
