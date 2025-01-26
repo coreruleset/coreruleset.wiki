@@ -12,3 +12,11 @@
   - How is this going?
   - Community benefits: rapid releases -> rapid fixes, new rules, etc.
   - Developer benefits: quicker to merge code, close issues & PRs
+- Leadership changes
+  - Max steps up to leadership position:
+    - Ideas for the project?
+- Rules discussion
+  - What areas of security are we lacking (or totally missing) in rules?
+  - What rule categories do you think are in need of attention and why?
+  - Talk about cool rules ideas/projects you'd like to see if we have the time and resources
+    - Get people excited, encourage people to join and continue the discussion
