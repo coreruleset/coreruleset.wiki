@@ -6,6 +6,11 @@
   - What skills does someone need to join CRS?
   - How can someone get started?
   - How should someone register their interest in helping the project?
+- Deploying CRS for absolute beginners
+  - Imagine I'm _totally new_ to this: how do I start?
+    - Deploy one of our Docker images ('Which image is right for me?' <- Discussion point)
+    - If in doubt: read netnea tutorials and join CRS Slack channel: ask us questions!
+      - Dev on Duty! Our awesome programme: ask us questions, we're here to help you succeed with CRS!
 - LTS update & discussion
   - Review/summary - What is the LTS plan:
     - Why we want to do this
