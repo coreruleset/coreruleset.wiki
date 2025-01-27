@@ -14,7 +14,7 @@ Let's use as an example here the release semantic version `4.2.0`.
 ## Release
 
 1. Create a new branch for the release. Will contain all the changes needed for releasing. Name the branch `release/v4.2.0`.
-2. Simulate creating a new release, use the "Generate Release Notes" and use as base the previous release. Update `CHANGES.md` file with the content from the generated release notes. Add the version as h3 title, and the date of the release.
+2. Simulate creating a new release [here](https://github.com/coreruleset/coreruleset/releases/new), use the "Generate Release Notes" and use as base the previous release. Update `CHANGES.md` file with the content from the generated release notes. Add the version as h3 title, and the date of the release.
 * ⭐ Important changes
 * 🆕 New functionality and detections
 * 📝 Stuff without impact on rules like docs and tools
