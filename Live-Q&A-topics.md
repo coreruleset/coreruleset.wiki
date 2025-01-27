@@ -5,6 +5,7 @@
 - Getting involved & getting started
   - What skills does someone need to join CRS?
   - How can someone get started?
+    - How did _you_ get started? What's your CRS story? (Yes, this is repeating the Dev Portraits, but keep it short & assume the attendees haven't read all of our blog posts)
   - How should someone register their interest in helping the project?
 - PCI DSS 4.0.1 discussion
   - Comes into effect on 31 March (very soon after this call takes place!)
