@@ -10,7 +10,7 @@
 | Week 2<br/>13 Jan - 19 Jan  | @Xhoenix      | 09:35AM IST         |                    | GH: [#3979](https://github.com/coreruleset/coreruleset/issues/3979), [#3981](https://github.com/coreruleset/coreruleset/issues/3981)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 3<br/>20 Jan - 26 Jan  | @azurit       | 20 Jan, 07:30 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 4<br/>27 Jan - 2 Feb   | @airween      | 27 Jan, 09:33 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 5<br/>3 Feb - 9 Feb    | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 5<br/>3 Feb - 9 Feb    | @Xhoenix      |        07:42 IST       |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 6<br/>10 Feb - 16 Feb  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 7<br/>17 Feb - 23 Feb  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 8<br/>24 Feb - 2 Mar   | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
