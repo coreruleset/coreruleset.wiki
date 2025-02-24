@@ -13,10 +13,10 @@
 | Week 5<br/>3 Feb - 9 Feb    | @Xhoenix      | 3 Feb, 07:42 IST    |                    | GH: [#3991](https://github.com/coreruleset/coreruleset/issues/3991)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 6<br/>10 Feb - 16 Feb  | @azurit       | 10 Feb, 08:00 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 7<br/>17 Feb - 23 Feb  | @franbuehler  | 17 Feb, 08:40 CET   |                    | GH: <br/>SO: [#1](https://serverfault.com/questions/1173319/need-help-with-modsecurity-logs-detectiononly-vs-on-enforce/1173409#1173409) <br/>ML: <br/>TW: <br/>Slack: |
-| Week 8<br/>24 Feb - 2 Mar   | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 8<br/>24 Feb - 2 Mar   | @airween      | 24 Feb, 09:32 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 9<br/>3 Mar - 9 Mar    | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 10<br/>10 Mar - 16 Mar | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 11<br/>17 Mar - 23 Mar | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 11<br/>17 Mar - 23 Mar | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 12<br/>24 Mar - 30 Mar | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Archived 2024
