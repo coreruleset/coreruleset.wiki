@@ -1,4 +1,4 @@
-# Title: Monthly Chat Agenda February 2025 (2025-02-03)
+# Title: Monthly Chat Agenda March 2025 (2025-03-03)
 
 This is the Agenda for the Monthly CRS Chat.
 
@@ -32,11 +32,11 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* FIXME: Please fill in
+* We are planning to have an Open WAF day in Barcelona 2025, where [OWASP will hold the AppSec EU 2025](https://owasp.glueup.com/event/owasp-global-appsec-eu-2025-123983/).
 
 #### Project Administration and Sponsor relationships
 
-* FIXME: Please fill in
+* OWASP HQ still hasn't provided CRS with the balance from 2024. We are waiting on this for planning 2025.
 
 #### Tools
 
@@ -44,7 +44,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Containers
 
-* FIXME: Please fill in
+* New release has a new variant for `Read-only Root Filesystem` (only for nginx based images for now).
 
 ## Project discussions and decisions
 
