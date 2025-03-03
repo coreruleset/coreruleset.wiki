@@ -48,6 +48,11 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
+* Re-visiting this discussion: How does CRS want to approach `modsecurity.conf-recommended` in the future? The situation is clearly different, now, in 2025.
+  * In the past, there was friction with the engine's previous owner (e.g. CRS advocated for enabling rule 200006 (allow JSON subtypes) by default, but we were told 'no'.)
+  * We previously discussed the idea that one day CRS could handle everything from `modsecurity.conf-recommended` directly within CRS, so that all config would be in one place and CRS could control which "default" rules to enable/disable.
+  * There is also now the potential to work with team ModSecurity to come up with a solution (e.g. keep `modsecurity.conf-recommended` but change the defaults to be more sensible/CRS-friendly).
+  * This discussion follows on from issue 9EA-241022. We removed several default allowed content types (including some "+json" subtypes). The open question remaining was: do we want to enable 200006 by default? And, more broadly, what do we think about `modsecurity.conf-recommended` going forwards.
 * FIXME: Please fill in
 
 ## Rules development, key project numbers
