@@ -1,4 +1,4 @@
-# Title: Monthly Chat Agenda March 2025 (2025-03-03)
+# Title: Monthly Chat Agenda April 2025 (2025-04-07)
 
 This is the Agenda for the Monthly CRS Chat.
 
@@ -10,14 +10,13 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
-* https://github.com/owasp-modsecurity/ModSecurity-nginx/issues/336
-* we are applying for a DataDog OSS support subscription, for getting logs in and lower maintenance of the sandbox host.
+* FIXME: Please fill in
 
 ### Inside development
 
 #### Rules
 
-* 🆕 feat: prevent V1 cookie format - prevents cookie sandwich attacks
+* FIXME: Please fill in
 
 #### CRS Sandbox
 
@@ -25,7 +24,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Security
 
-* First fix for TR7-241111 in #4010
+* FIXME: Please fill in
 
 #### Plugins
 
@@ -37,7 +36,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Project Administration and Sponsor relationships
 
-* OWASP HQ still hasn't provided CRS with the balance from 2024. We are waiting on this for planning 2025. Note: Andrew Van Der Stock is aware of this.
+* FIXME: Please fill in
 
 #### Tools
 
@@ -45,60 +44,15 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Containers
 
-* New release has a new variant for `Read-only Root Filesystem` (only for nginx based images for now).
+* FIXME: Please fill in
 
 ## Project discussions and decisions
 
-* There's a long open PR for improving generic plugin testing setup: https://github.com/coreruleset/wordpress-rule-exclusions-plugin/pull/6
-* #3991: proposal to add more tags per rule
+* FIXME: Please fill in
 
 ## Rules development, key project numbers
 
 ### PRs that have been merged since the last meeting
-
-* #4027
-* #4026
-* #4025
-* #3735
-* #4000
-* #4023
-* #4024
-* #4022
-* #4021
-* #4016
-* #4010
-* #4009
-* #4008
-* #4006
-* #4007
-* #4004
-* #4003
-* #3994
-* #3995
-
-We merged 19 PRs since the last monthly project chat.
-
-## Open PRs
-
-### Open PRs marked *DRAFT* or *work in progress* or *needs action*
-
-* #4031
-* #3780
-* #4028
-* #4018
-* #3650
-* #3840
-* #3813
-* #4019
-* #4012
-* #4015
-* #3730
-* #3881
-* #3993
-* #3917
-* #3720
-* #3925
-* #3960
 
 ## How to get to our slack and join the meeting?
 
