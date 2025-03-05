@@ -90,7 +90,7 @@
 * Being a first responder to inquiries coming in via the **CRS Google Group Mailing list**.
 * Being a first responder to inquiries coming in via the **ModSecurity Mailing list** if they touch on CRS.
 * Being a first responder to inquiries coming in via the **#coreruleset channel on Slack**.
-* Being a first responder to inquiries coming in via **Stack Overflow / Stack Exchange** if they touch on CRS.
+* Being a first responder to inquiries coming in via **Stack Overflow / Stack Exchange / Server Fault** if they touch on CRS.
 * Being a first responder to inquiries (!) appearing on **Twitter**. See below for a list of queries. And no need to respond on links and what not. All we want to really address is support questions.
 
 First response means to respond within 24 hours and cover the following items:
@@ -132,6 +132,7 @@ We cover the following keywords / queries on Stack Overflow and Security Stack E
 * [SO RSS mod-security2](https://stackoverflow.com/questions/tagged/?tagnames=mod-security2&sort=active)
 * [SE: OWASP](https://security.stackexchange.com/questions/tagged/owasp)
 * [SE: mod-security](https://security.stackexchange.com/questions/tagged/mod-security)
+* [SV: mod-security](https://serverfault.com/questions/tagged/mod-security)
 
 It is also possible to search for questions created only during your duty using date filtering. Example search for keyword _CoreRuleSet_ is [here](https://stackoverflow.com/search?tab=newest&q=created:2021-04-12..2021-04-18+is:question+coreruleset).
 
