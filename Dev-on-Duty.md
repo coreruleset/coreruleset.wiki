@@ -21,8 +21,8 @@
 | Week 13<br/>31 Mar - 6 Apr  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 14<br/>7 Apr - 13 Apr  | @airween      |                     | Q2 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 15<br/>14 Apr - 20 Apr | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 16<br/>21 Apr - 27 Apr | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 17<br/>28 Apr - 4 May  | @franbuehler   |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 16<br/>21 Apr - 27 Apr | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 17<br/>28 Apr - 4 May  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 18<br/>5 May - 11 May  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Duties
