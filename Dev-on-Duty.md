@@ -15,7 +15,7 @@
 | Week 7<br/>17 Feb - 23 Feb  | @franbuehler  | 17 Feb, 08:40 CET   |                    | GH: <br/>SO: [#1](https://serverfault.com/questions/1173319/need-help-with-modsecurity-logs-detectiononly-vs-on-enforce/1173409#1173409) <br/>ML: <br/>TW: <br/>Slack: |
 | Week 8<br/>24 Feb - 2 Mar   | @airween      | 24 Feb, 09:32 CET   |                    | GH: [#4017](https://github.com/coreruleset/coreruleset/issues/4017)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 9<br/>3 Mar - 9 Mar    | @Xhoenix      | 03 Mar, 09:18 IST   |                    | GH: [#4034](https://github.com/coreruleset/coreruleset/issues/4034), [#4035](https://github.com/coreruleset/coreruleset/issues/4034), [#4039](https://github.com/coreruleset/coreruleset/issues/4034)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 10<br/>10 Mar - 16 Mar | @azurit       | 10 Mar, 09:24 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 10<br/>10 Mar - 16 Mar | @azurit       | 10 Mar, 09:24 CET   |                    | GH: [#75](https://github.com/coreruleset/wordpress-rule-exclusions-plugin/issues/75)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 11<br/>17 Mar - 23 Mar | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 12<br/>24 Mar - 30 Mar | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 13<br/>31 Mar - 6 Apr  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
