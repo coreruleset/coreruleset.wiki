@@ -50,6 +50,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
+* Consider adding support for Ruby as requested in issue [#4074](https://github.com/coreruleset/coreruleset/issues/4074)
 * FIXME: Please fill in
 
 ## Rules development, key project numbers
@@ -62,6 +63,7 @@ We merged FIXME PRs since the last monthly project chat.
 
 ### Open issues and PRs
 
+* #4074
 * As of Monday, we have FIXME open issues.
 * As of Monday, we have FIXME open pull requests.
 
