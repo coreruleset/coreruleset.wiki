@@ -1,6 +1,6 @@
 This is the Agenda for the Monthly CRS Chat.
 
-The chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2025-FIXME, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, April 7th, 2025, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
@@ -8,7 +8,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
-* [FIXME](FIXME)
+* The first [Open WAF Day](https://owasp2025globalappseceu.sched.com/event/1zCJN/open-waf-day-crs-modsecurity-coraza) is going to happen in OWASP Global AppSec EU 2025 in Barcelona on May 28th.
 
 ### Inside development
 
@@ -18,7 +18,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Sandbox
 
-* FIXME: Please fill in
+* Sandbox was fixed and now it is running with the lastest CRS version.
 
 #### Security
 
@@ -34,7 +34,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Project Administration and Sponsor relationships
 
-* FIXME: Please fill in
+* We are discussing with two potential sponsors for 2025
 
 #### Tools
 
@@ -42,7 +42,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Testing incl. Seaweed and many future plans
 
-* FIXME: Please fill in
+* No news here.
 
 #### Containers
 
