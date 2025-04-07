@@ -18,7 +18,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Sandbox
 
-* Sandbox was fixed and now it is running with the lastest CRS version.
+* :wrench: Sandbox was fixed and now it is running with the latest CRS version.
 
 #### Security
 
