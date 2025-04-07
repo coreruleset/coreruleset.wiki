@@ -18,7 +18,7 @@
 | Week 10<br/>10 Mar - 16 Mar | @azurit       | 10 Mar, 09:24 CET   |                    | GH: [#75](https://github.com/coreruleset/wordpress-rule-exclusions-plugin/issues/75)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 11<br/>17 Mar - 23 Mar | @airween      | 17 Mar, 11:08 CET   |                    | GH: -<br/>SO: [#1](https://stackoverflow.com/questions/79514190/403-forbidden-error-on-google-oauth-callback)<br/>ML: -<br/>TW: -<br/>Slack: -|
 | Week 12<br/>24 Mar - 30 Mar | @franbuehler  | 24 Mar, 08:20 CET   |                    | GH: [#4051](https://github.com/coreruleset/coreruleset/issues/4051) <br/>SO: [#1](https://stackoverflow.com/questions/79530046/modsecurity-apache-error-log-not-showing-modsecurity-access-denied-when-they/79530606#79530606) <br/>ML: <br/>TW: <br/>Slack: |
-| Week 13<br/>31 Mar - 6 Apr  | @Xhoenix      | 31 Mar, 08:50AM IST |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 13<br/>31 Mar - 6 Apr  | @Xhoenix      | 31 Mar, 08:50AM IST |                    | GH: <br/>SO: [#1](https://stackoverflow.com/a/79550003/23281797)<br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1743752065414899)|
 | Week 14<br/>7 Apr - 13 Apr  | @airween      |                     | Q2 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 15<br/>14 Apr - 20 Apr | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 16<br/>21 Apr - 27 Apr | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
