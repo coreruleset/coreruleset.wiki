@@ -34,8 +34,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Project Administration and Sponsor relationships
 
-* We are discussing with two potential sponsors for 2025
-* Q1 2025 ended last week: DoD payments for Q1 will be submitted this week
+* :speech_balloon: We are discussing with two potential sponsors for 2025
+* :writing_hand: Q1 2025 ended last week: DoD payments for Q1 will be submitted this week
 
 #### Tools
 
