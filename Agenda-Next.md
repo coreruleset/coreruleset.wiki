@@ -51,8 +51,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 ## Project discussions and decisions
 
 * Consider adding support for Ruby as requested in issue [#4074](https://github.com/coreruleset/coreruleset/issues/4074)
-* Should we add JavaScript methods `import` and `fetch` to 941390?
-  * They are common English words although there is only one known false positive according to `ftw quantitative`: `If you’re looking for a personal recommendation, if you’re willing to import (and perhaps wait around, as they often sell out line has been consistently excellent so far.`. There are already other common English words in the rule such as `alert`, `confirm`, and `prompt`. (See: https://github.com/coreruleset/coreruleset/pull/4076)
+* Should we add JavaScript methods `import` and `fetch` to 941390? PR [#4076](https://github.com/coreruleset/coreruleset/pull/4076)
+  * They are common English words although there is only one known false positive according to `ftw quantitative`: `If you’re looking for a personal recommendation, if you’re willing to import (and perhaps wait around, as they often sell out line has been consistently excellent so far.`. There are already other common English words in the rule such as `alert`, `confirm`, and `prompt`.
 * FIXME: Please fill in
 
 ## Rules development, key project numbers
