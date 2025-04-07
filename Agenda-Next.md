@@ -8,7 +8,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
-* :rocket: The first [Open WAF Day](https://owasp2025globalappseceu.sched.com/event/1zCJN/open-waf-day-crs-modsecurity-coraza) is going to happen in OWASP Global AppSec EU 2025 in Barcelona on May 28th!
+* :rocket: The first [Open WAF Day](https://owasp2025globalappseceu.sched.com/event/1zCJN/open-waf-day-crs-modsecurity-coraza) is going to happen in OWASP Global AppSec EU 2025 in Barcelona on Wednesday May 28th!
 
 ### Inside development
 
