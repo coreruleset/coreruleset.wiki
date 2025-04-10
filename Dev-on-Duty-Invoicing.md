@@ -25,3 +25,5 @@ Contact Info: On invoice
 ```
 
 **Important:** Tag Felipe or Max in the payment request. This speeds up the process of getting the payment requests approved.
+
+You may not have sufficient access rights to be able to tag them, however. If that is the case then message Felipe or Max with links to the relevant requests instead.
