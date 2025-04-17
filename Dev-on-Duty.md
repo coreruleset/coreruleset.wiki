@@ -31,6 +31,7 @@
 | Week 23<br/>9 Jun - 15 Jun  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 24<br/>16 Jun - 22 Jun | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 25<br/>23 Jun - 29 Jun | @franbuehler           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 25<br/>30 Jun - 6 Jul | @Xhoenix           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Duties
 
