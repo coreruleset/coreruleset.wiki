@@ -45,6 +45,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 ## Project discussions and decisions
 
 * How should we address the issue here? https://github.com/coreruleset/coreruleset/issues/3696
+* Should we add stricter sibling to 954100? https://github.com/coreruleset/coreruleset/pull/4094
 
 ## Rules development, key project numbers
 
