@@ -21,7 +21,7 @@
 | Week 13<br/>31 Mar - 6 Apr  | @Xhoenix      | 31 Mar, 08:50AM IST | Pending with OWASP | GH: <br/>SO: [#1](https://stackoverflow.com/a/79550003/23281797)<br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1743752065414899)|
 | Week 14<br/>7 Apr - 13 Apr  | @airween      | 07 Apr, 09:34 CEST  | Q2 start           | GH: <br/>SO: [#1](https://stackoverflow.com/questions/79563222/ingress-nginx-modsecurity-rule-not-getting-removed/79563787#79563787)<br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1744292038320939) |
 | Week 15<br/>14 Apr - 20 Apr | @azurit       | 14 Apr, 08:05 CET   |                    | GH: [#4098](https://github.com/coreruleset/coreruleset/issues/4098)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 16<br/>21 Apr - 27 Apr | @Xhoenix      |  21 Apr, 07:20 IST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 16<br/>21 Apr - 27 Apr | @Xhoenix      |  21 Apr, 07:20 IST  |                    | GH: [#4104](https://github.com/coreruleset/coreruleset/issues/4104)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 17<br/>28 Apr - 4 May  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 18<br/>5 May - 11 May  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 19<br/>12 May - 18 May | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
