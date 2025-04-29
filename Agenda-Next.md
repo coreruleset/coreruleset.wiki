@@ -8,6 +8,10 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
+#### Blog Posts mentioning CRS
+
+- [Linuxjournal: Fortifying Linux Web Applications: Mastering OWASP ZAP and ModSecurity for Optimal Security](https://www.linuxjournal.com/content/fortifying-linux-web-applications-mastering-owasp-zap-and-modsecurity-optimal-security)
+
 ### Inside development
 
 #### Rules
