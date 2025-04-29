@@ -22,27 +22,21 @@ Let's use as an example here the release semantic version `4.2.0`.
 4. Check if `SECURITY.md` file points to latest security policy version, in the latest branch. Check also if the security policy must be updated with the new supported version, and remove the oldest one. For v4, the last supported until we release an LTS will be the one you are releasing now.
 5. Add new contributors to `CONTRIBUTORS.md` sorted by last name, or username if the real name is unknown (e.g. `git shortlog -s v4.2.0..main`) Go to new contributors' GitHub profile pages and see if they have a real name. [This must be automated]
 6. Update copyright year and version in all the files. 
-  - [AUTOMATED] This can be done automatically using `crs-toolchain`:
 ```
 crs-toolchain chore update-copyright -y 2024 -v 4.2.0
 ```
-  - [MANUAL] Update content in files:
-    - the copyright year in the LICENSE file by hand
-    - `tx.crs_setup_version` in the `crs-setup.conf.example` file to match the release
-    - all the `rules/*.conf{.example}` files
 * Always do a `git diff` before you push and look for anomalies.
-7. Commit your changes and push the new branch. Create PR for the new branch and look for approvals (tag core-developers group). Add labels to the PR: `release:ignore` (so it won't come listed in the next release notes), and `release` (so we can find all release PRs).
-8. After merging the branch `release/v4.2.0` to main, create an annotated tag for the next release
-9. Use `git tag -a -s "chore: release v4.2.0" for the new annotated tag. Push the tag afterwards! `git push --tags`
-10. Perform the [release from the github interface](https://github.com/coreruleset/coreruleset/releases/new). Select the tag created the previous step.
-11. 🆕 Add new files to the release, only with the rules and plugins files. This is to allow people to get a smaller version of the CRS. This release is called "minimal".
-12. Sign the release using GPG. There is a script for that in [this gist](https://gist.github.com/fzipi/c7a8a32f782d254b50dc17a1e9089420): confirm you have the `gh` cli tool, run.
-13. Steps 9 and 10 can be done with this gist: https://gist.github.com/fzipi/2d58181f2b5d9d627c256e397850ce92
-14. Post release: updating text in files to have the new `-dev` version.
+7. Commit your changes and push the new branch. Create PR for the new branch and look for approvals (tag: `core-developers` group). Add labels to the PR: `release:ignore` (so it won't come listed in the next release notes), and `release` (so we can find all release PRs).
+8. After merging the branch `release/v4.2.0` to main, create an annotated tag for the next release. Use `git tag -a -s "chore: release v4.2.0"` for the new annotated tag. Push the tag afterwards! `git push --tags`
+9. Perform the [release from the github interface](https://github.com/coreruleset/coreruleset/releases/new). Select the tag created the previous step.
+10. 🆕 Add new files to the release, only with the rules and plugins files. This is to allow people to get a smaller version of the CRS. This release is called "minimal".
+11. Sign the release using GPG. There is a script for that in [this gist](https://gist.github.com/fzipi/c7a8a32f782d254b50dc17a1e9089420): confirm you have the `gh` cli tool, run.
+12. Steps 9 and 10 can be done with this gist: https://gist.github.com/fzipi/2d58181f2b5d9d627c256e397850ce92
+13. Post release: updating text in files to have the new `-dev` version.
   - pull main branch and create a new branch `post-release/v4.3.0-dev`
   - Perform step 6. again, with the updated dev release version. E.g. `crs-toolchain chore update-copyright -y 2024 -v 4.3.0-dev`
   - repeat step 7. for the new branch, now using the label `post-release` instead of `release`. Keep the `release:ignore`.
-15. Now after merging the release version dev, main is open for merges again.
+14. Now after merging the release version dev, main is open for merges again.
 
 ### Automated signing process 🆕 
 
@@ -96,6 +90,8 @@ Go to the old dev branch and do: `git cherry-pick -x abcdef` replacing this by t
 Then test and push the old release.
 
 ## After releasing
+
+👉 RenovateBot will take care of these below.
 
 We need to update also:
 - [CRS website](https://github.com/coreruleset/website/blob/main/config/_default/params.yaml#L16) (update both `latest_major_version` and `prev_major_version` as needed)
