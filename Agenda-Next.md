@@ -47,6 +47,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * How should we address the issue here? https://github.com/coreruleset/coreruleset/issues/3696
 * Should we add stricter sibling to 954100? https://github.com/coreruleset/coreruleset/pull/4094
 * Should we document `--enable-request-early`? https://github.com/owasp-modsecurity/ModSecurity/issues/3362
+* Should we drop `self`? https://github.com/coreruleset/coreruleset/pull/4111
 
 ## Rules development, key project numbers
 
