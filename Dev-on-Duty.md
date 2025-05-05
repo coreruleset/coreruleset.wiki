@@ -23,15 +23,16 @@
 | Week 15<br/>14 Apr - 20 Apr | @azurit       | 14 Apr, 08:05 CET   |                    | GH: [#4098](https://github.com/coreruleset/coreruleset/issues/4098)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 16<br/>21 Apr - 27 Apr | @Xhoenix      |  21 Apr, 07:20 IST  |                    | GH: [#4104](https://github.com/coreruleset/coreruleset/issues/4104)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 17<br/>28 Apr - 4 May  | @franbuehler  | 28 Apr, 11:00 CEST           |                    | GH: [#4110](https://github.com/coreruleset/coreruleset/issues/4110) <br/>SO: [#1](https://security.stackexchange.com/questions/281226/modsecurity-how-to-whitelist-all-cookies-except-a-few-specific-ones/281227#281227) <br/>ML: [#1](https://sourceforge.net/p/mod-security/mailman/mod-security-users/thread/dRCo-v56QWlZYlcu9VJ6BiK0N2mDVExK2MW4YuzlfzA-ntDlGSxHySEqRo7DZ6zgL_qJCzT5ATc-CBlXWoR_jb_dafXIO4WV8MvxZfrEVJk%3D%40protonmail.com/#msg59179109) <br/>TW: <br/>Slack: |
-| Week 18<br/>5 May - 11 May  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 18<br/>5 May - 11 May  | @airween      | 05 May, 09:53 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 19<br/>12 May - 18 May | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 20<br/>19 May - 25 May | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 21<br/>26 May - 1 Jun  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 22<br/>2 Jun - 8 Jun   | @Xhoenix           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 22<br/>2 Jun - 8 Jun   | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 23<br/>9 Jun - 15 Jun  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 24<br/>16 Jun - 22 Jun | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 25<br/>23 Jun - 29 Jun | @franbuehler           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 25<br/>30 Jun - 6 Jul | @Xhoenix           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 24<br/>16 Jun - 22 Jun | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 25<br/>23 Jun - 29 Jun | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 26<br/>30 Jun - 6 Jul  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 27<br/>7 Jul - 13 Jul  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Duties
 
