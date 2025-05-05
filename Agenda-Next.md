@@ -48,6 +48,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * Should we add stricter sibling to 954100? https://github.com/coreruleset/coreruleset/pull/4094
 * Should we document `--enable-request-early`? https://github.com/owasp-modsecurity/ModSecurity/issues/3362
 * Should we drop `self`? https://github.com/coreruleset/coreruleset/pull/4111
+* Should we use `pmFromFile` or regex for larger lists? There is already discussion here: [#3229](https://github.com/coreruleset/coreruleset/issues/3229)
 
 ## Rules development, key project numbers
 
