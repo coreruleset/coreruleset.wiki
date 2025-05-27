@@ -71,7 +71,6 @@ We merged FIXME PRs since the last monthly project chat.
 
 ### Open issues and PRs
 
-* Suggestion to reduce rule duplicates, to improve performance [#4149](https://github.com/coreruleset/coreruleset/issues/4149).
 * As of Monday, we have FIXME open issues.
 * As of Monday, we have FIXME open pull requests.
 
