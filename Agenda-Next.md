@@ -44,12 +44,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* How should we address the issue here? https://github.com/coreruleset/coreruleset/issues/3696
-* Suggestion to reduce rule duplicates, to improve performance [#4149](https://github.com/coreruleset/coreruleset/issues/4149).
-* Should we add stricter sibling to 954100? https://github.com/coreruleset/coreruleset/pull/4094
-* Should we document `--enable-request-early`? https://github.com/owasp-modsecurity/ModSecurity/issues/3362
-* Should we drop `self`? https://github.com/coreruleset/coreruleset/pull/4111
-* Should we use `pmFromFile` or regex for larger lists? There is already discussion here: [#3229](https://github.com/coreruleset/coreruleset/issues/3229)
+* We got [this PR](https://github.com/coreruleset/coreruleset/pull/4145) for SSTI at PL2: `@rx \{\{.*\}\}`. A very similar rule 941380 already exists at PL2: @rx `{{.*?}}`. Do we want to drop the rule 941380 and create this new rule in file 934-attack-generic instead of 941-xss? Or do we extend the existing rule 941380 with `t:removeWhiteSpace` and maybe other characteristics mentioned in the PR?
 
 ## Rules development, key project numbers
 
