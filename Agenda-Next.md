@@ -44,7 +44,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* We got [this PR](https://github.com/coreruleset/coreruleset/pull/4145) for SSTI at PL2: `@rx \{\{.*\}\}`. A very similar rule 941380 already exists at PL2: @rx `{{.*?}}`. Do we want to drop the rule 941380 and create this new rule in file 934-attack-generic instead of 941-xss? Or do we extend the existing rule 941380 with `t:removeWhiteSpace` and maybe other characteristics mentioned in the PR?
+* We got [this PR](https://github.com/coreruleset/coreruleset/pull/4145) for SSTI at PL2: `@rx \{\{.*\}\}`. A very similar rule [941380](https://github.com/coreruleset/coreruleset/blob/6a9bf20bd9aeb2e211a99d299dadd1a2afedcbef/rules/REQUEST-941-APPLICATION-ATTACK-XSS.conf#L1065C113-L1065C124) already exists at PL2: @rx `{{.*?}}`. Do we want to drop the rule 941380 and create this new rule in file 934-attack-generic instead of 941-xss? Or do we extend the existing rule 941380 with `t:removeWhiteSpace` and maybe other characteristics mentioned in the PR?
 
 ## Rules development, key project numbers
 
