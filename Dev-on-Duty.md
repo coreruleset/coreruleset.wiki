@@ -28,7 +28,7 @@
 | Week 20<br/>19 May - 25 May | @franbuehler  | 19 May, 07:45 CEST  |                    | GH: [#4137](https://github.com/coreruleset/coreruleset/issues/4137), [#4140](https://github.com/coreruleset/coreruleset/issues/4140), [#4145](https://github.com/coreruleset/coreruleset/pull/4145) <br/>SO: [#1](https://stackoverflow.com/questions/79632271/woocommerce-webhook-put-json-callback-from-inswitch-fails-with-empty-input-s) <br/>ML: <br/>TW: <br/>Slack: |
 | Week 21<br/>26 May - 1 Jun  | @Xhoenix      | 26 May, 08:30 IST   |                    | GH: [#4149](https://github.com/coreruleset/coreruleset/issues/4149) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 22<br/>2 Jun - 8 Jun   | @airween      | 02 Jun, 09:45 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 23<br/>9 Jun - 15 Jun  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 23<br/>9 Jun - 15 Jun  | @azurit       | 9 May, 09:50 CET    |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 24<br/>16 Jun - 22 Jun | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 25<br/>23 Jun - 29 Jun | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 26<br/>30 Jun - 6 Jul  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
