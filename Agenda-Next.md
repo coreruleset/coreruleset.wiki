@@ -52,6 +52,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
+* CRS v4 LTS update
+  * What work still needs to be completed here?
 * FIXME: Please fill in
 
 ## Rules development, key project numbers
