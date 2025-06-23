@@ -34,7 +34,7 @@
 | Week 26<br/>30 Jun - 6 Jul  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 27<br/>7 Jul - 13 Jul  | @airween      |                     | Q3 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 28<br/>14 Jul - 20 Jul | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 29<br/>21 Jul - 27 Jul | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 29<br/>21 Jul - 27 Jul | &airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 30<br/>28 Jul - 3 Aug  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 31<br/>4 Aug - 10 Aug  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 32<br/>11 Aug - 17 Aug | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
