@@ -30,7 +30,7 @@
 | Week 22<br/>2 Jun - 8 Jun   | @airween      | 02 Jun, 09:45 CEST  |                    | GH: [#4154](https://github.com/coreruleset/coreruleset/issues/4154)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 23<br/>9 Jun - 15 Jun  | @azurit       | 9 Jun, 09:50 CET    |                    | GH: [#4160](https://github.com/coreruleset/coreruleset/issues/4160)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 24<br/>16 Jun - 22 Jun | @airween      | 16 Jun, 09:40 CEST  |                    | GH: <br/>SO: <br/>ML: [#1](https://groups.google.com/a/owasp.org/d/msgid/modsecurity-core-rule-set-project/CAGy%2BNY2NZi%2B6b50Y45c5GCQKhQH1LCi4ECCCY-bHtfApQFL4Cw%40mail.gmail.com), [#2](https://groups.google.com/a/owasp.org/d/msgid/modsecurity-core-rule-set-project/CAKWgN_rVLhoKTXsivP_oK%3DPFb5Mfe%2BtZDBzBXdbq_nuoE8gzAQ%40mail.gmail.com)<br/>TW: <br/>Slack: |
-| Week 25<br/>23 Jun - 29 Jun | @franbuehler  | 23 Jun, 07:30 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 25<br/>23 Jun - 29 Jun | @franbuehler  | 23 Jun, 07:30 CEST  |                    | GH: [#4170](https://github.com/coreruleset/coreruleset/issues/4170) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 26<br/>30 Jun - 6 Jul  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 27<br/>7 Jul - 13 Jul  | @airween      |                     | Q3 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 28<br/>14 Jul - 20 Jul | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
