@@ -66,6 +66,8 @@ We merged FIXME PRs since the last monthly project chat.
 
 ### Open issues and PRs
 
+* Remove Rule Duplicates That Are Due to Modsecurity 2 httpd Regex Size Limitations (https://github.com/coreruleset/coreruleset/issues/4149)
+
 * As of Monday, we have FIXME open issues.
 * As of Monday, we have FIXME open pull requests.
 
