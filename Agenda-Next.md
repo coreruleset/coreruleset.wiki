@@ -20,7 +20,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Sandbox
 
-* FIXME: Please fill in
+* Sandbox was update to latest 4.16.0
 
 #### Security
 
