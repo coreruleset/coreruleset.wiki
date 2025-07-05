@@ -54,6 +54,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 * CRS v4 LTS update
   * What work still needs to be completed here? What help is needed to get this over the line?
+* https://github.com/coreruleset/coreruleset/pull/4179 -> Do we want to move rule 942430 from PL2 to PL3?
 * FIXME: Please fill in
 
 ## Rules development, key project numbers
