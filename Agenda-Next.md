@@ -1,8 +1,8 @@
-# Title: Monthly Chat Agenda July 2025 (2025-07-07)
+# Title: Monthly Chat Agenda FIXME (2025-FIXME)
 
 This is the Agenda for the Monthly CRS Chat.
 
-The chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2025-07-07, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2025-FIXME, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
@@ -10,8 +10,6 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
-* Release of ModSecurity v2.9.11
-  (see: https://modsecurity.org/20250701/dos-vulnerability-cve-2025-52891-2025-july/)
 * [FIXME](FIXME)
 
 ### Inside development
@@ -22,7 +20,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Sandbox
 
-* Sandbox was update to latest 4.16.0
+* FIXME: Please fill in
 
 #### Security
 
@@ -54,10 +52,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* CRS v4 LTS update
-  * What work still needs to be completed here? What help is needed to get this over the line?
-* https://github.com/coreruleset/coreruleset/pull/4179 -> Do we want to move rule 942430 from PL2 to PL3?
-* Remove Rule Duplicates That Are Due to Modsecurity 2 httpd Regex Size Limitations (https://github.com/coreruleset/coreruleset/issues/4149)
+* FIXME: Please fill in
 
 ## Rules development, key project numbers
 
