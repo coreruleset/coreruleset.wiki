@@ -10,6 +10,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
+* Release of ModSecurity v2.9.11
+  (see: https://modsecurity.org/20250701/dos-vulnerability-cve-2025-52891-2025-july/)
 * [FIXME](FIXME)
 
 ### Inside development
