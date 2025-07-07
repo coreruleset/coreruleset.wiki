@@ -1,6 +1,4 @@
-# (August Chat)
-
-# Title: Monthly Chat Agenda FIXME (2025-08-04)
+# Title: Monthly Chat Agenda August 2025 (2025-08-04)
 
 This is the Agenda for the Monthly CRS Chat.
 
