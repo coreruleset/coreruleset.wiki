@@ -52,6 +52,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
+- Should we add support for 3rd party WordPress plugins, can we test/maintain support for these plugins, or should we add support purely on a best effort basis with no guarantee that 3rd party plugins will work? https://github.com/coreruleset/wordpress-rule-exclusions-plugin/issues/80
+
 * FIXME: Please fill in
 
 ## Rules development, key project numbers
