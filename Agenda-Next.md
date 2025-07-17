@@ -52,7 +52,9 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-- Should we add support for 3rd party WordPress plugins, can we test/maintain support for these plugins, or should we add support purely on a best effort basis with no guarantee that 3rd party plugins will work? https://github.com/coreruleset/wordpress-rule-exclusions-plugin/issues/80
+* Should we add support for 3rd party WordPress plugins, can we test/maintain support for these plugins, or should we add support purely on a best effort basis with no guarantee that 3rd party plugins will work? https://github.com/coreruleset/wordpress-rule-exclusions-plugin/issues/80
+* How should we approach exotic rules that only benefit a tiny number of CRS users? As plugins? High paranoia level?
+  (Context: Do we want a PL 1 rule (enabled for all CRS users) that may be of use to a tiny number of users who run web-based LaTeX compilers? See: #4210)
 
 * FIXME: Please fill in
 
