@@ -10,7 +10,22 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
-* [FIXME](FIXME)
+* A new project was proposed to OWASP called "WAFControl (OWC)", which might be tightly coupled with CRS! 🎉 
+
+This is an excerpt of the proposal:
+> While OWASP provides powerful tools like CRS and ModSecurity, there is currently no
+official or widely adopted platform for visually managing and tuning WAF behavior in
+an integrated, secure, and user-friendly way. Existing solutions are often CLI-based,
+fragmented, or lack modern features. OWASP WAFControl fills this gap by offering a
+complete web-based GUI that automates CRS installation, enables visual rule editing and
+toggling, manages ModSecurity directives, and displays real-time attack data—without
+requiring deep technical expertise.
+What sets WAFControl apart is its roadmap for innovation: future versions will introduce
+enhanced rule customization (beyond CRS), AI-assisted rule recommendations, integrated
+system monitoring, alerting capabilities, and deeper analytics. It aims to become the first
+fully open-source platform that combines ModSecurity rule management, operational
+observability, and security intelligence in one unified dashboard—all accessible to both
+DevSecOps professionals and less technical users.
 
 ### Inside development
 
