@@ -2,7 +2,7 @@
 
 This is the Agenda for the Monthly CRS Chat.
 
-The chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2025-08-04, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2025-08-04, at 19:30 UTC. That's the 1st Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
@@ -43,7 +43,7 @@ DevSecOps professionals and less technical users.
 
 #### Plugins
 
-* FIXME: Please fill in
+* We are in the process of moving all plugin tests to the new format (@EsadCetiner)
 
 #### Documentation and Public Relations
 
@@ -59,11 +59,11 @@ DevSecOps professionals and less technical users.
 
 #### Testing incl. Seaweed and many future plans
 
-* FIXME: Please fill in
+* No news here.
 
 #### Containers
 
-* FIXME: Please fill in
+* We are working on relasing an updated container version for older v3.x versions.
 
 ## Project discussions and decisions
 
