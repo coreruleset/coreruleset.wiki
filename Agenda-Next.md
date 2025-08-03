@@ -55,7 +55,7 @@ DevSecOps professionals and less technical users.
 
 #### Tools
 
-* FIXME: Please fill in
+* Refactoring and improvements to toolchain
 
 #### Testing incl. Seaweed and many future plans
 
@@ -71,7 +71,7 @@ DevSecOps professionals and less technical users.
 * How should we approach exotic rules that only benefit a tiny number of CRS users? As plugins? High paranoia level?
   (Context: Do we want a PL 1 rule (enabled for all CRS users) that may be of use to a tiny number of users who run web-based LaTeX compilers? See: #4210)
 
-* FIXME: Please fill in
+* We could add a section to the Website and / or GitHub readme where we reference "friendly" projects, e.g., ModSecurity, Coraza, Etienne's AI rule explainer, Ervin's rule UI, etc.
 
 ## Rules development, key project numbers
 
