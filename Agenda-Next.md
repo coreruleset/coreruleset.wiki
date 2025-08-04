@@ -68,8 +68,9 @@ DevSecOps professionals and less technical users.
 ## Project discussions and decisions
 
 * Should we add support for 3rd party WordPress plugins, can we test/maintain support for these plugins, or should we add support purely on a best effort basis with no guarantee that 3rd party plugins will work? https://github.com/coreruleset/wordpress-rule-exclusions-plugin/issues/80
+
 * How should we approach exotic rules that only benefit a tiny number of CRS users? As plugins? High paranoia level?
-  (Context: Do we want a PL 1 rule (enabled for all CRS users) that may be of use to a tiny number of users who run web-based LaTeX compilers? See: #4210)
+  (Context: Do we want a PL 1 rule (enabled for all CRS users) that may be of use to a tiny number of users who run web-based LaTeX compilers? See: #4210) https://github.com/coreruleset/coreruleset/pull/4221
 
 * We could add a section to the Website and / or GitHub readme where we reference "friendly" projects, e.g., ModSecurity, Coraza, Etienne's AI rule explainer, Ervin's rule UI, etc.
 
