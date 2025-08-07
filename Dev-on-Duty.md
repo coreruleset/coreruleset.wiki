@@ -36,7 +36,7 @@
 | Week 28<br/>14 Jul - 20 Jul | @azurit       | 14 Jul, 10:04 CET   |                    | GH: [#4212](https://github.com/coreruleset/coreruleset/issues/4212)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 29<br/>21 Jul - 27 Jul | @airween      | 21 Jul, 11:29 CEST  |                    | GH: [#4213](https://github.com/coreruleset/coreruleset/issues/4213)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 30<br/>28 Jul - 3 Aug  | @azurit       | 28 Jul, 10:04 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 31<br/>4 Aug - 10 Aug  | @franbuehler  | 04 Aug, 14:00 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 31<br/>4 Aug - 10 Aug  | @franbuehler  | 04 Aug, 14:00 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1754583525515719) |
 | Week 32<br/>11 Aug - 17 Aug | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 33<br/>18 Aug - 24 Aug | @redxanadu    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 34<br/>25 Aug - 31 Aug | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
