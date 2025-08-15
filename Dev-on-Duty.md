@@ -46,6 +46,10 @@
 | Week 38<br/>22 Sep - 28 Sep | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 39<br/>29 Sep - 5 Oct  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 40<br/>6 Oct - 12 Oct  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 41<br/>13 Oct - 19 Oct | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 42<br/>20 Oct - 26 Oct | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 43<br/>27 Oct - 2 Nov  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 44<br/>3 Nov - 9 Nov   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Duties
 
@@ -138,7 +142,7 @@ This can auto-generate a schedule for a whole year if you wish.
 Change `start_week` and `end_week` as required. Note that this one-liner sets the shell locale to "C" to cause the months to be written in English.
 
 ```
-start_week=36 ; end_week=40 ; export LC_ALL="C" ; i=1 ; while [ $(date --date "$(date +%Y)-01-$i" +%A) != "Monday" ] ; do i=$((i+1)) ; done ; echo -e "\n| *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                  |" ; echo "| --------------------------- | ------------- | ------------------- | ------------------ | ------------------------------------------ |" ; while [ $start_week -le $end_week ] ; do printf "%-30s" "$(echo -n "| Week $start_week<br/>" ; date --date "$(date +%Y)-01-$i +$((start_week-1)) weeks" "+%-d %b - " | tr -d '\n' ; date --date "$(date +%Y)-01-$i +$((start_week-1)) weeks +6 days" "+%-d %b " | tr -d '\n')" ; echo "| ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |" ; start_week=$((start_week+1)) ; done ; echo
+start_week=45 ; end_week=50 ; export LC_ALL="C" ; i=1 ; while [ $(date --date "$(date +%Y)-01-$i" +%A) != "Monday" ] ; do i=$((i+1)) ; done ; echo -e "\n| *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                  |" ; echo "| --------------------------- | ------------- | ------------------- | ------------------ | ------------------------------------------ |" ; while [ $start_week -le $end_week ] ; do printf "%-30s" "$(echo -n "| Week $start_week<br/>" ; date --date "$(date +%Y)-01-$i +$((start_week-1)) weeks" "+%-d %b - " | tr -d '\n' ; date --date "$(date +%Y)-01-$i +$((start_week-1)) weeks +6 days" "+%-d %b " | tr -d '\n')" ; echo "| ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |" ; start_week=$((start_week+1)) ; done ; echo
 ```
 
 Variant to manually set a different year, i.e. to generate next year's schedule:
