@@ -27,3 +27,16 @@ Contact Info: On invoice
 **Important:** Tag Felipe or Max in the payment request. This speeds up the process of getting the payment requests approved.
 
 You may not have sufficient access rights to be able to tag them, however. If that is the case then message Felipe or Max with links to the relevant requests instead.
+
+## Payment Request Lifecycle
+
+The lifecycle of a payment request is as follows:
+
+1. Submitted
+1. Waiting for Approval
+1. Approved
+1. Payment Processing
+1. Paid
+1. Closed
+
+Some of these stages may take days, weeks, or even months(!) to advance. Sometimes, multiple stages are moved through in a single day. The OWASP wheels take time to turn: please make sure that the On Duty volunteers are aware that this can take a bit of time.
