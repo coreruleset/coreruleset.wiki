@@ -38,7 +38,7 @@
 | Week 30<br/>28 Jul - 3 Aug  | @azurit       | 28 Jul, 10:04 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 31<br/>4 Aug - 10 Aug  | @franbuehler  | 04 Aug, 14:00 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1754583525515719) |
 | Week 32<br/>11 Aug - 17 Aug | @airween      | 11 Aug, 09:37 CEST  |                    | GH: -<br/>SO: -<br/>ML: -<br/>TW: -<br/>Slack: -|
-| Week 33<br/>18 Aug - 24 Aug | @redxanadu    | 18 Aug, 09:50 BST   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 33<br/>18 Aug - 24 Aug | @redxanadu    | 18 Aug, 09:50 BST   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1755529130246699?thread_ts=1754836619.837259&cid=CBKGH8A5P) |
 | Week 34<br/>25 Aug - 31 Aug | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 35<br/>1 Sep - 7 Sep   | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 36<br/>8 Sep - 14 Sep  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
