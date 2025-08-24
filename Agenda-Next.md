@@ -10,6 +10,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
+* :memo: Blog post: 0xInfection published a delayed write-up of the 1337UP0522 Yahoo/Intigriti project (a blast from the past!) https://0xinfection.xyz/posts/breaking-the-waf-wall-modsecurity-crs/
 * [FIXME](FIXME)
 
 ### Inside development
