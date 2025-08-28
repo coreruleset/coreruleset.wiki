@@ -37,7 +37,7 @@ Welcome to the CRS Project wiki!
 
 * [Dev-Retreat-Packing-List](Dev-Retreat-Packing-List)
 
-### Dev-Retreat-2025 TBD
+### Dev-Retreat-2025 Bern
 * [Dev Retreat in TBD Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2025)
 * [Dev Retreat Topics](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2025-Topics)
   * [Project Status 2025](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-Roadmap-2025%E2%80%902026)
