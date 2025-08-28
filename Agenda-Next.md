@@ -37,7 +37,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Project Administration and Sponsor relationships
 
-* FIXME: Please fill in
+* We are reviewing sponsorship packages with OWASP based on our call with USP.
+* The process for invoicing our 2025 sponsors has started.
 
 #### Tools
 
