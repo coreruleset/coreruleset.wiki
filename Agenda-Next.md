@@ -46,7 +46,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Testing incl. Seaweed and many future plans
 
-* FIXME: Please fill in
+* No news here.
 
 #### Containers
 
