@@ -60,14 +60,42 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### PRs that have been merged since the last meeting
 
-* #FIXME
+* #4242
+* #4249
+* #4234
+* #4235
+* #4230
+* #3881
+* #4244
+* #4245
+* #4215
+* #4231
+* #4224
+* #4239
+* #4237
+* #4228
+* #3960
+* #4232
+* #4233
 
-We merged FIXME PRs since the last monthly project chat.
+We merged 17 PRs since the last monthly project chat.
 
-### Open issues and PRs
+## Open PRs
 
-* As of Monday, we have FIXME open issues.
-* As of Monday, we have FIXME open pull requests.
+### Open PRs marked *DRAFT* or *work in progress* or *needs action*
+
+* #4236
+* #4250
+* #3925
+* #4247
+* #4246
+* #3767
+* #3720
+* #4240
+* #4238
+* #3730
+* #4168
+* #3813
 
 ## How to get to our slack and join the meeting?
 
