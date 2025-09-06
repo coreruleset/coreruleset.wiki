@@ -46,7 +46,7 @@
 | Week 38<br/>22 Sep - 28 Sep | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 39<br/>29 Sep - 5 Oct  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 40<br/>6 Oct - 12 Oct  | ...           |                     | Q4 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 41<br/>13 Oct - 19 Oct | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 41<br/>13 Oct - 19 Oct | @franbuehler    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 42<br/>20 Oct - 26 Oct | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 43<br/>27 Oct - 2 Nov  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 44<br/>3 Nov - 9 Nov   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
