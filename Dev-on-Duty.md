@@ -41,14 +41,14 @@
 | Week 33<br/>18 Aug - 24 Aug | @redxanadu    | 18 Aug, 09:50 BST   |                    | GH: [#31](https://github.com/coreruleset/phpmyadmin-rule-exclusions-plugin/issues/31#issuecomment-3198350746) <br/>SO: <br/>ML: <br/>TW: [#1](https://tech.lgbt/@xanadu/115085760711633888)<br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1755529130246699?thread_ts=1754836619.837259&cid=CBKGH8A5P), [#2](https://owasp.slack.com/archives/C069PCXSW12/p1755603899095329) |
 | Week 34<br/>25 Aug - 31 Aug | @azurit       | 25 Aug, 09:04 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 35<br/>1 Sep - 7 Sep   | @franbuehler  | 01 Sept, 10:00 CEST |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 36<br/>8 Sep - 14 Sep  | @airween      | 08 Sept, 09:53 CEST |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 36<br/>8 Sep - 14 Sep  | @airween      | 08 Sept, 09:53 CEST |                    | GH: -<br/>SO: [#1](https://stackoverflow.com/questions/79760485/slider-revolution-button-link-always-redirects-to-homepage-instead-of-custom-url)<br/>ML: -<br/>TW: -<br/>Slack: -|
 | Week 37<br/>15 Sep - 21 Sep | @azurit       | 15 Sep, 09:04 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 38<br/>22 Sep - 28 Sep | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 39<br/>29 Sep - 5 Oct  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 39<br/>29 Sep - 5 Oct  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 40<br/>6 Oct - 12 Oct  | ...           |                     | Q4 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 41<br/>13 Oct - 19 Oct | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 42<br/>20 Oct - 26 Oct | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 43<br/>27 Oct - 2 Nov  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 43<br/>27 Oct - 2 Nov  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 44<br/>3 Nov - 9 Nov   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Duties
