@@ -41,7 +41,6 @@ Welcome to the CRS Project wiki!
 * [Dev Retreat in TBD Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2025)
 * [Dev Retreat Topics](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2025-Topics)
   * [Project Status 2025](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-Roadmap-2025%E2%80%902026)
-  * [LTS Release](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2025-LTS-Release)
 
 ### Dev-Retreat-2024 Woburn
 * [Dev Retreat in Woburn Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2024)
