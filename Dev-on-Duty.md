@@ -42,8 +42,8 @@
 | Week 34<br/>25 Aug - 31 Aug | @azurit       | 25 Aug, 09:04 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 35<br/>1 Sep - 7 Sep   | @franbuehler  | 01 Sept, 10:00 CEST |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 36<br/>8 Sep - 14 Sep  | @airween      | 08 Sept, 09:53 CEST |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 37<br/>15 Sep - 21 Sep | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 38<br/>22 Sep - 28 Sep | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 37<br/>15 Sep - 21 Sep | @azurit       | 15 Sep, 09:04 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 38<br/>22 Sep - 28 Sep | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 39<br/>29 Sep - 5 Oct  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 40<br/>6 Oct - 12 Oct  | ...           |                     | Q4 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 41<br/>13 Oct - 19 Oct | @franbuehler    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
