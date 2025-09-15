@@ -16,6 +16,6 @@ TBD
 
 * **Discussion:** LTS release
 
-* **Discussion:** Dev-on-Duty programme
+* **Discussion:** Dev-on-Duty programme. Do the rota participants want to continue with this? With the unfortunate decline in Stack Overflow and friends, it seems like people don't ask us very many CRS questions any more.
 
 * **Workshop:** Example
