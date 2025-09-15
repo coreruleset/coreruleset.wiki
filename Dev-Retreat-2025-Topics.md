@@ -14,6 +14,8 @@ TBD
 
 ### Workshops / Discussions
 
-* **Discussion:** Example
+* **Discussion:** LTS release
+
+* **Discussion:** Dev-on-Duty programme
 
 * **Workshop:** Example
