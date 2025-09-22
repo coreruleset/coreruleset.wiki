@@ -17,5 +17,5 @@ Christian will deliver the following services in return:
 
 After Christian stepped down from leadership of the project, we agreed initially in the following:
 
-- Felipe doesn't want direct monthly sums for project coordination. Instead, he will be using, if needed, money from the project to perform relationship with the community at OWASP events. This might involve talking with potential sponsort, and interating on a daily basis with OWASP HQ.
+- Felipe doesn't want direct monthly sums for project coordination. Instead, he will be using, if needed, money from the project to perform relationship with the community at OWASP events. This might involve travel expenses, with the purpose of representing CRS for talking with potential sponsors and interating on a daily basis with OWASP HQ.
 - After Max joined as co-leader, we agreed that it is more TZ efficient if he can lead the monthly meeting.
