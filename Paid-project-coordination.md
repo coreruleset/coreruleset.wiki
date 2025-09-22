@@ -1,6 +1,6 @@
 # Paid Project Coordination
 
-The OWASP CRS project is paying Christian Folini a relatively small monthly sum for project coordination.
+The OWASP CRS project used to pay Christian Folini a relatively small monthly sum for project coordination.
 
 Christian will deliver the following services in return:
 
@@ -13,3 +13,9 @@ Christian will deliver the following services in return:
 * Setting up the agenda for the regular CRS meetings
 * Lead the regular CRS meetings (unless agreed differently)
 
+# Post Christian leaving leadership
+
+After Christian stepped down from leadership of the project, we agreed initially in the following:
+
+- Felipe doesn't want direct monthly sums for project coordination. Instead, he will be using, if needed, money from the project to perform relationship with the community at OWASP events. This might involve talking with potential sponsort, and interating on a daily basis with OWASP HQ.
+- After Max joined as co-leader, we agreed that it is more TZ efficient if he can lead the monthly meeting.
