@@ -44,7 +44,7 @@
 | Week 36<br/>8 Sep - 14 Sep  | @airween      | 08 Sept, 09:53 CEST |                    | GH: -<br/>SO: [#1](https://stackoverflow.com/questions/79760485/slider-revolution-button-link-always-redirects-to-homepage-instead-of-custom-url)<br/>ML: -<br/>TW: -<br/>Slack: -|
 | Week 37<br/>15 Sep - 21 Sep | @azurit       | 15 Sep, 09:04 CET   |                    | GH: [#4266](https://github.com/coreruleset/coreruleset/pull/4266), [#4265](https://github.com/coreruleset/coreruleset/pull/4265), [#4267](https://github.com/coreruleset/coreruleset/issues/4267), [#4268](https://github.com/coreruleset/coreruleset/pull/4268)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 38<br/>22 Sep - 28 Sep | @azurit       | 22 Sep, 07:50 CET   |                    | GH: [#4272](https://github.com/coreruleset/coreruleset/pull/4272), [#4264](https://github.com/coreruleset/coreruleset/pull/4264)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 39<br/>29 Sep - 5 Oct  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 39<br/>29 Sep - 5 Oct  | @airween      | 29 Sep, 09:09 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 40<br/>6 Oct - 12 Oct  | @azurit       |                     | Q4 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 41<br/>13 Oct - 19 Oct | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 42<br/>20 Oct - 26 Oct | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
