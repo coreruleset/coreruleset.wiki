@@ -102,13 +102,16 @@ Bern has three public indoor swimmin pools. They're all a 20-30 minutes from the
 
 ## Weather
 
-### Bern Climate Data
+### Bern Climate
+
+The weather in Bern will be chilly, so pack warm clothes, shoes, gloves, a warm jacket, a warm cap (e.g., a beanie). It is possible that it might snow or rain, and in either case the streets may be slippery, so ideally your shoes should have a bit of grip.\
+Consider bringing a down jacket or thick jumper that you can wear in rooms that aren't well heated.
 
 - November Mean Daily High: 7°C
 - November Mean Daily Low: 1°C
 
 
-### Weaher Forecast
+### Weather Forecast
 
 [Forecast by MeteoSchweiz](https://www.meteoswiss.admin.ch/local-forecasts/bern/3010.html#forecast-tab=detail-view).
 
