@@ -10,7 +10,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### Outside development
 
-* [FIXME](FIXME)
+* :memo: Blog post: [CRS dev franbuehler joins netnea, the company of dune73](https://www.netnea.com/cms/2025/10/06/franziska-buhler-joins-netnea/)
 
 ### Inside development
 
