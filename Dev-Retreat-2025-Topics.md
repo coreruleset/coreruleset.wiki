@@ -10,17 +10,20 @@ TBD
 
 ### Weeklong Projects
 
-* **Project:** Rewrite CRS linter
-* **Project:** New SecLang design and updates
-* **Project:** Review new seclang-parser
-* **Project:** CRS self-documentation
+* 🏗️ **Project:** Rewrite CRS linter
+* 🏗️ **Project:** New SecLang design and updates
+* 🏗️ **Project:** Review new seclang-parser
+* 🏗️ **Project:** CRS self-documentation
 
 ### Workshops / Discussions
 
-* **Discussion:** LTS release
+* 💬 **Discussion:** LTS release
+* 💬 **Discussion:** Dev-on-Duty programme.\
+Do the rota participants want to continue with this? With the unfortunate decline in Stack Overflow and friends, it seems like people don't ask us very many CRS questions any more. Are we looking in the right places?
+* 💬 **Discussion:** How should we govern rule ID ranges?
+  * CRS has (outdated) docs
+  * ModSecurity has docs
+  * Multiple engines now
 
-* **Discussion:** Dev-on-Duty programme.
-  <br>Do the rota participants want to continue with this? With the unfortunate decline in Stack Overflow and friends, it seems like people don't ask us very many CRS questions any more. Are we looking in the right places?
-
-* **Workshop:** Other ModSecurity things (tons of them)
-* **Workshop:** Write tests for ModSecurity (MRTS)
+* 🛠️ **Workshop:** Other ModSecurity things (tons of them)
+* 🛠️ **Workshop:** Write tests for ModSecurity (MRTS)
