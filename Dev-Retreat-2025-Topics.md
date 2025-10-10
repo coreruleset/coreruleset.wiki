@@ -25,5 +25,5 @@ Do the rota participants want to continue with this? With the unfortunate declin
   * ModSecurity has docs
   * Multiple engines now
 
-* 🛠️ **Workshop:** Other ModSecurity things (tons of them)
-* 🛠️ **Workshop:** Write tests for ModSecurity (MRTS)
+- 🛠️ **Workshop:** Other ModSecurity things (tons of them)
+- 🛠️ **Workshop:** Write tests for ModSecurity (MRTS)
