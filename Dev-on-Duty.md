@@ -46,7 +46,7 @@
 | Week 38<br/>22 Sep - 28 Sep | @azurit       | 22 Sep, 07:50 CET   |                    | GH: [#4272](https://github.com/coreruleset/coreruleset/pull/4272), [#4264](https://github.com/coreruleset/coreruleset/pull/4264)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 39<br/>29 Sep - 5 Oct  | @airween      | 29 Sep, 09:09 CEST  |                    | GH: -<br/>SO: -<br/>ML: -<br/>TW: -<br/>Slack: -|
 | Week 40<br/>6 Oct - 12 Oct  | @azurit       |  6 Oct, 09:55 CET   | Q4 start           | GH: [#4282](https://github.com/coreruleset/coreruleset/pull/4282), [#4285](https://github.com/coreruleset/coreruleset/pull/4285), [#4286](https://github.com/coreruleset/coreruleset/issues/4286)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 41<br/>13 Oct - 19 Oct | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 41<br/>13 Oct - 19 Oct | @franbuehler  | 13 Oct, 08:00 CEST         |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 42<br/>20 Oct - 26 Oct | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 43<br/>27 Oct - 2 Nov  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 44<br/>3 Nov - 9 Nov   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
