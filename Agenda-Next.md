@@ -20,7 +20,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Rules
 
-* FIXME: Please fill in
+* [Moving rule 941120 from PL2 to PL1](https://github.com/coreruleset/coreruleset/pull/4291)
 
 #### CRS Sandbox
 
