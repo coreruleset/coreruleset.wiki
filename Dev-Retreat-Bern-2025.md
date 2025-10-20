@@ -99,6 +99,9 @@ There's a nice little bouldering gym that I go to frequently. If anyone would li
 #### Swimming
 Bern has three public indoor swimmin pools. They're all a 20-30 minutes from the hotel. Find out more [here](https://www.sportamt-bern.ch/anlagetyp/hallenbad/).
 
+#### Spa
+There's an (apparently) [very well known spa in Bern, a Hammam actually](https://www.aqua-spa-resorts.ch/en/hammam-spa-oktogon-bern) (I've never been, so I can't speak from personal experience).
+
 
 ## Weather
 
