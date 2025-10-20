@@ -79,7 +79,7 @@ Since the inner city is not huge you can easily get around on foot or by taking 
 
 ## Food
 
-There's a lot of cheese, potatoes and meet in "traditional" Swiss cuisine. Fortunately, Bern is a fairly modern city with all manner of food vendors with many different backgrounds and foci. Vegan and vegetarian options can be found on most menues and there are many places that cater specifically to vegans and vegetarians.
+There's a lot of cheese, potatoes and meat in "traditional" Swiss cuisine. Fortunately, Bern is a fairly modern city with all manner of food vendors with many different backgrounds and foci. Vegan and vegetarian options can be found on most menus and there are many places that cater specifically to vegans and vegetarians.
 
 ## Safety
 
