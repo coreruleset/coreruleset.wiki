@@ -21,6 +21,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 #### Rules
 
 * [Moving rule 941120 from PL2 to PL1](https://github.com/coreruleset/coreruleset/pull/4291)
+* In rule 932290([PR #3813](https://github.com/coreruleset/coreruleset/pull/3813)), should we add a stricter sibling for the rule detecting quoted words?
 
 #### CRS Sandbox
 
