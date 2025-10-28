@@ -14,6 +14,7 @@ TBD
 * 🏗️ **Project:** New SecLang design and updates
 * 🏗️ **Project:** Review new seclang-parser
 * 🏗️ **Project:** CRS self-documentation
+* **Discussion:** https://github.com/coreruleset/coreruleset/pull/4304#issuecomment-3441306062
 
 ### Workshops / Discussions
 
