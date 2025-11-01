@@ -171,5 +171,5 @@ One thing we would like to avoid is people feeling it's obvious they contributed
 | Max Leske @theseion           | dev    | full           | standard              | Tool maintenance and development, containers maintainer, website |
 | Jozef Sudolský @azurit        | dev    | 25. - 29.      | standard              | Lots of PRs, Dev-On-Duty, Referer hardening plugin |
 | Felipe Zipitría @fzipi        | dev    | full           | standard              | Co-leading, crslang, projects, etc. |
-| Matteo Pace                   | dev / guest | 25. - 29. | standard              | - |
-| Michela Toscano               | guest  |                | -                     | - |
+| Matteo Pace @M4tteoP            | dev / guest | 25. - 29. | standard            | - |
+| Michela Toscano @michelamarie | guest  | full           | -                     | - |
