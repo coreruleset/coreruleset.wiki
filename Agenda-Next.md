@@ -26,23 +26,22 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Sandbox
 
-* FIXME: Please fill in
+* Updated to latest v4.20.0
 
 #### Security
 
-* FIXME: Please fill in
-
+* No news here
 #### Plugins
 
 * FIXME: Please fill in
 
 #### Documentation and Public Relations
 
-* FIXME: Please fill in
+* @fzipi met with Jerry Hoff for the appsec.fm podcast talking about the OWASP CRS project (To be published).
 
 #### Project Administration and Sponsor relationships
 
-* FIXME: Please fill in
+* No news on this front.
 
 #### Tools
 
@@ -50,7 +49,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Testing incl. Seaweed and many future plans
 
-* FIXME: Please fill in
+* No news here.
 
 #### Containers
 
@@ -64,14 +63,52 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ### PRs that have been merged since the last meeting
 
-* #FIXME
+* #4314
+* #4313
+* #4292
+* #4298
+* #4290
+* #4285
+* #4310
+* #4303
+* #4309
+* #4284
+* #4294
+* #4288
+* #4287
+* #4279
+* #4280
 
-We merged FIXME PRs since the last monthly project chat.
+We merged 15 PRs since the last monthly project chat.
 
-### Open issues and PRs
+## Open PRs
 
-* As of Monday, we have FIXME open issues.
-* As of Monday, we have FIXME open pull requests.
+### Open PRs marked *DRAFT* or *work in progress* or *needs action*
+
+* #4311
+* #4296
+* #4295
+* #3925
+* #4299
+* #4304
+* #4305
+* #4168
+* #4297
+* #4307
+* #4302
+* #4238
+* #3813
+* #3730
+* #4236
+* #4293
+* #4291
+* #4282
+* #3720
+* #4273
+* #4250
+* #4271
+* #4278
+* #4247
 
 ## How to get to our slack and join the meeting?
 
