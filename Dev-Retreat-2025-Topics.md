@@ -16,7 +16,7 @@ TBD
 * 🏗️ **Project:** CRS self-documentation
 * 🏗️ **Project:** Standardised performance metrics
 * **Discussion:** https://github.com/coreruleset/coreruleset/pull/4304#issuecomment-3441306062
-* 🏗️ **Project:** Data Type Prediction for Lazy Rule Execution (Added by @M4tteoP)
+* 🏗️ **Project:** Data Type Prediction for Lazy Rule Execution (added by @M4tteoP)
    * Why: Initially proposed and agreed to be an useful improvement in Woburn, during the Dev Retreat 2024. The goal is to introduce metadata-based filtering of input types (e.g. numeric, URI, boolean) so that rules (think about regexes) are only evaluated when the content matches (or doesn’t match) the predicted type. It is expected to be a performance improvement.\
 Half-backed Coraza PRs for more context: [PR1](https://github.com/corazawaf/coraza/pull/1194), [PR2](https://github.com/corazawaf/coraza/pull/1363). 
    * What: next steps could be: 
@@ -34,6 +34,11 @@ Do the rota participants want to continue with this? With the unfortunate declin
   * CRS has (outdated) docs
   * ModSecurity has docs
   * Multiple engines now
+* 💬 **Discussion:** LLMs and CRS (added by @M4tteoP)
+  * Are CRS developers currently using LLMs? How could LLMs help improve project development or enhance the user experience by lowering the learning curve?
+  * This could eventually evolve into a small project or workshop:
+    * by testing the [modsec-crs-rule-explainer](https://github.com/etiennemunnich/modsec-crs-rule-explainer)
+    * and/or implementing a RAG setup to experiment with the latest models (such as Claude Sonnet 4.5 or GPT-5).
 
 - 🛠️ **Workshop:** Other ModSecurity things (tons of them)
 - 🛠️ **Workshop:** Write tests for ModSecurity (MRTS)
