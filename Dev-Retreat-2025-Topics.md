@@ -16,6 +16,14 @@ TBD
 * 🏗️ **Project:** CRS self-documentation
 * 🏗️ **Project:** Standardised performance metrics
 * **Discussion:** https://github.com/coreruleset/coreruleset/pull/4304#issuecomment-3441306062
+* 🏗️ **Project:** Data Type Prediction for Lazy Rule Execution
+   * Why: Initially proposed and agreed to be an useful improvement in Woburn, during the Dev Retreat 2024. The goal is to introduce metadata-based filtering of input types (e.g. numeric, URI, boolean) so that rules (think about regexes) are only evaluated when the content matches (or doesn’t match) the predicted type. It is expected to be a performance improvement.\
+Half-backed Coraza PRs for more context: [PR1](https://github.com/corazawaf/coraza/pull/1194), [PR2](https://github.com/corazawaf/coraza/pull/1363). 
+   * What: next steps could be: 
+     * Formalize a design document owned by CRS to guide aligned implementations across engines.
+     * Conduct some performance tests/estimations.
+     * Enrich the CRS with the necessary tags.
+     * Facilitate discussions among engine developers about implementation details.
 
 ### Workshops / Discussions
 
