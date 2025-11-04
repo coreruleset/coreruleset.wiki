@@ -1,6 +1,6 @@
 ## Retreat Info
 
-See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2025
+See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-Bern-2025
 
 ## Selected Topics
 
