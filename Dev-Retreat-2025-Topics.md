@@ -11,7 +11,7 @@ TBD
 ### Weeklong Projects
 
 * 🏗️ **Project:** Rewrite CRS linter
-* 🏗️ **Project:** New SecLang design and updates
+* 🏗️ **Project:** New CRSLang design and updates
 * 🏗️ **Project:** Review new seclang-parser
 * 🏗️ **Project:** CRS self-documentation
 * 🏗️ **Project:** Standardised performance metrics
