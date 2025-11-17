@@ -51,7 +51,7 @@
 | Week 43<br/>27 Oct - 2 Nov  | @airween      | 27 Oct, 09:45 CET   |                    | GH: [#4312](https://github.com/coreruleset/coreruleset/issues/4312)<br/>SO: [#1](https://serverfault.com/questions/1193593/secrule-request-headersuser-agent-acting-unexpectedly)<br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1761748551323629)|
 | Week 44<br/>3 Nov - 9 Nov   | @azurit       |  3 Nov, 7:35 CET    |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1762168609723399) |
 | Week 45<br/>10 Nov - 16 Nov | @airween      | 10 Nov, 10:37 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 46<br/>17 Nov - 23 Nov | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 46<br/>17 Nov - 23 Nov | @azurit       | 17 Nov, 8:15 CET    |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 47<br/>24 Nov - 30 Nov | Dev Retreat   |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 48<br/>1 Dec - 7 Dec   | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 49<br/>8 Dec - 14 Dec  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
