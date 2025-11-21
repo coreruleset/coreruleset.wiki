@@ -173,3 +173,4 @@ One thing we would like to avoid is people feeling it's obvious they contributed
 | Felipe Zipitría @fzipi        | dev    | full           | standard              | Co-leading, crslang, projects, etc. |
 | Matteo Pace @M4tteoP            | dev / guest | 25. - 29. | standard            | - |
 | Michela Toscano @michelamarie | guest  | full           | -                     | - |
+| Agustin de Leon @agustindeleon | guest | full           | standard | seclang ANTLR based parser and CRSLang project |
