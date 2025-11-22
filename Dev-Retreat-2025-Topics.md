@@ -25,21 +25,21 @@ Half-backed Coraza PRs for more context: [PR1](https://github.com/corazawaf/cora
 
 ### Workshops / Discussions
 
-* 💬 **Discussion:** LTS release
-* 💬 **Discussion:** https://github.com/coreruleset/coreruleset/pull/4304#issuecomment-3441306062
-* 💬 **Discussion:** Dev-on-Duty programme.\
+* 1 💬 **Discussion:** LTS release
+* 2 💬 **Discussion:** https://github.com/coreruleset/coreruleset/pull/4304#issuecomment-3441306062
+* 3 💬 **Discussion:** Dev-on-Duty programme.\
 Do the rota participants want to continue with this? With the unfortunate decline in Stack Overflow and friends, it seems like people don't ask us very many CRS questions any more. Are we looking in the right places?
-* 💬 **Discussion:** How should we govern rule ID ranges?
+* 4 💬 **Discussion:** How should we govern rule ID ranges?
   * CRS has (outdated) docs
   * ModSecurity has docs
   * Multiple engines now
-* 💬 **Discussion:** LLMs and CRS (added by @M4tteoP)
+* 5 💬 **Discussion:** LLMs and CRS (added by @M4tteoP)
   * Are CRS developers currently using LLMs? How could LLMs help improve project development or enhance the user experience by lowering the learning curve?
   * This could eventually evolve into a small project or workshop:
     * by testing the [modsec-crs-rule-explainer](https://github.com/etiennemunnich/modsec-crs-rule-explainer)
     * and/or implementing a RAG setup to experiment with the latest models (such as Claude Sonnet 4.5 or GPT-5).
-* 💬 **Discussion:** [Syntax highlighter for SecLang](https://github.com/louis-lau/vscode-secrule-language-plugin): do we want to host it in one of our GitHub orgs? Both Highlighting and docs have been generated with the help of GPT-5, so there might be a bunch of errors in there.
-* 💬 **Discussion:** Post-mortem of agile releases
+* 6 💬 **Discussion:** [Syntax highlighter for SecLang](https://github.com/louis-lau/vscode-secrule-language-plugin): do we want to host it in one of our GitHub orgs? Both Highlighting and docs have been generated with the help of GPT-5, so there might be a bunch of errors in there.
+* 7 💬 **Discussion:** Post-mortem of agile releases
 
 - 🛠️ **Workshop:** Other ModSecurity things (tons of them)
 - 🛠️ **Workshop:** Write tests for ModSecurity (MRTS)
