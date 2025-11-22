@@ -39,6 +39,7 @@ Do the rota participants want to continue with this? With the unfortunate declin
     * by testing the [modsec-crs-rule-explainer](https://github.com/etiennemunnich/modsec-crs-rule-explainer)
     * and/or implementing a RAG setup to experiment with the latest models (such as Claude Sonnet 4.5 or GPT-5).
 * 💬 **Discussion:** [Syntax highlighter for SecLang](https://github.com/louis-lau/vscode-secrule-language-plugin): do we want to host it in one of our GitHub orgs? Both Highlighting and docs have been generated with the help of GPT-5, so there might be a bunch of errors in there.
+* 💬 **Discussion:** Post-mortem of agile releases
 
 - 🛠️ **Workshop:** Other ModSecurity things (tons of them)
 - 🛠️ **Workshop:** Write tests for ModSecurity (MRTS)
