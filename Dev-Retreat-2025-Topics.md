@@ -43,3 +43,4 @@ Do the rota participants want to continue with this? With the unfortunate declin
 
 - 🛠️ **Workshop:** Other ModSecurity things (tons of them)
 - 🛠️ **Workshop:** Write tests for ModSecurity (MRTS)
+- 🛠️ **Workshop:** Regex assembly
