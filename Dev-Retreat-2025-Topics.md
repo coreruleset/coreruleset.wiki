@@ -4,11 +4,9 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ## Selected Topics
 
-TBD
+Weeklong projects: 1,2,3,5
 
 ## Freeform list of topics we want to address
-
-1,2,3,5
 
 ### Weeklong Projects
 
