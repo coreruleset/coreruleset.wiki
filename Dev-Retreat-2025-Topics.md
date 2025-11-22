@@ -8,12 +8,14 @@ TBD
 
 ## Freeform list of topics we want to address
 
+1,2,3,5
+
 ### Weeklong Projects
 
-* 🏗️ **Project:** New CRSLang design and updates + CRS self-documentation
-* 🏗️ **Project:** Review new seclang-parser + Rewrite CRS linter
-* 🏗️ **Project:** Standardised performance metrics
-* 🏗️ **Project:** Data Type Prediction for Lazy Rule Execution (added by @M4tteoP)
+* 🏗️ 1 **Project:** New CRSLang design and updates + CRS self-documentation
+* 🏗️ 2 **Project:** Review new seclang-parser + Rewrite CRS linter
+* 🏗️ 3 **Project:** Standardised performance metrics
+* 🏗️ 4 **Project:** Data Type Prediction for Lazy Rule Execution (added by @M4tteoP)
    * Why: Initially proposed and agreed to be an useful improvement in Woburn, during the Dev Retreat 2024. The goal is to introduce metadata-based filtering of input types (e.g. numeric, URI, boolean) so that rules (think about regexes) are only evaluated when the content matches (or doesn’t match) the predicted type. It is expected to be a performance improvement.\
 Half-backed Coraza PRs for more context: [PR1](https://github.com/corazawaf/coraza/pull/1194), [PR2](https://github.com/corazawaf/coraza/pull/1363). 
    * What: next steps could be: 
@@ -21,7 +23,7 @@ Half-backed Coraza PRs for more context: [PR1](https://github.com/corazawaf/cora
      * Conduct some performance tests/estimations.
      * Enrich the CRS with the necessary tags.
      * Facilitate discussions among engine developers about implementation details.
-* 🏗️ **Project:** Review Quantitative tests: are they accurate? Why we never see increments in FPs?
+* 🏗️ 5 **Project:** Review Quantitative tests: are they accurate? Why we never see increments in FPs?
 
 ### Workshops / Discussions
 
