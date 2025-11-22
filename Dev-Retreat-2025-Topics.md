@@ -10,10 +10,8 @@ TBD
 
 ### Weeklong Projects
 
-* 🏗️ **Project:** Rewrite CRS linter
-* 🏗️ **Project:** New CRSLang design and updates
-* 🏗️ **Project:** Review new seclang-parser
-* 🏗️ **Project:** CRS self-documentation
+* 🏗️ **Project:** New CRSLang design and updates + CRS self-documentation
+* 🏗️ **Project:** Review new seclang-parser + Rewrite CRS linter
 * 🏗️ **Project:** Standardised performance metrics
 * 🏗️ **Project:** Data Type Prediction for Lazy Rule Execution (added by @M4tteoP)
    * Why: Initially proposed and agreed to be an useful improvement in Woburn, during the Dev Retreat 2024. The goal is to introduce metadata-based filtering of input types (e.g. numeric, URI, boolean) so that rules (think about regexes) are only evaluated when the content matches (or doesn’t match) the predicted type. It is expected to be a performance improvement.\
