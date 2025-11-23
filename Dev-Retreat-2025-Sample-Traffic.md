@@ -22,6 +22,7 @@ List of characteristics:
 * HTTP response body
 * HTTP response body content type
 * Session characteristics (number, order and rhythm of requests, etc. - we're probably ignoring this)
+* HTTP/2 and 3 specific characteristics like number of streams and the like, but that is not accessible for ModSec right now
 
 
 ## Sources of information HTTP usage
