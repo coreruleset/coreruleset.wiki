@@ -142,3 +142,7 @@ https://bannerclick.github.io/rasaii2023exploring.pdf
 https://arxiv.org/pdf/2301.03690.pdf
 
 ```
+
+Here is the NotebookLM that explored these sources: https://notebooklm.google.com/notebook/e538bf88-87d4-4438-a1ae-0d46b4248581
+
+-> Owned by dune73. Click on the link and request access.
