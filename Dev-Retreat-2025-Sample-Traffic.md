@@ -60,9 +60,6 @@ Here are the table of contents / programs of the annual conference
 
 ### Articles from the PAM programm that might be interesting:
 
-2010 – PAM 2010 (Zurich)
-
-Full papers
 
 * “Web Timeouts and Their Implications” – Zakaria Al-Qudah, Michael Rabinovich, Mark Allman, Long-term measurements of web/HTTP connection timeouts and their impact on users and traffic statistics. 
 
