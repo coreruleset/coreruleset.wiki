@@ -37,7 +37,59 @@ List of characteristics:
 * Average length of a URL (Part 2), Kelvin Tan, 2010, https://web.archive.org/web/20221114203802/https://www.supermind.org/blog/740/average-length-of-a-url-part-2
 * The Web unpacked: a quantitative analysis of global Web usage, Henrique S. Xavier, hxavier@nic.br, 19 April 2024, https://arxiv.org/abs/2404.17095 <br/>
   This is mostly an analysis of top domains and the traffic, non-technical
-* Annually: "Passive and active measurement conference - PAM", 2010 was in Zurich, the conference still happens
+
+### Passive and active measurement conference, Annual PAM Conference
+
+Here are the table of contents / programs of the annual conference
+
+* 2010: https://www.pam2010.ethz.ch/program.html
+* 2011: https://dblp.org/db/conf/pam/pam2011.html
+* 2012: https://dl.acm.org/doi/proceedings/10.5555/2238896
+* 2013: https://pam2013.comp.polyu.edu.hk/program.php
+* 2014: https://web.archive.org/web/20160409124318/http://pam2014.cs.unm.edu/program.html
+* 2015: https://dblp.org/db/conf/pam/pam2015.html
+* 2016: https://projects.ics.forth.gr/pam2016/program.html
+* 2017: https://research.csiro.au/pam2017/program/
+* 2018: https://link.springer.com/book/10.1007/978-3-319-76481-8#toc
+* 2019: https://dblp.org/db/conf/pam/pam2019.html
+* 2020: https://pam2020.cs.uoregon.edu/Accepted_papers.html
+* 2021: https://www.scienceopen.com/book?vid=d0aeaaae-363d-4e49-89fc-e7c29dd84351
+* 2022: https://pam2022.nl/program/
+* 2023: https://pam2023.networks.imdea.org/program/
+* 2024: https://pam2024.cs.northwestern.edu/program/
+
+### Articles from the PAM programm that might be interesting:
+
+2010 – PAM 2010 (Zurich)
+
+Full papers
+
+* “Web Timeouts and Their Implications” – Zakaria Al-Qudah, Michael Rabinovich, Mark Allman, Long-term measurements of web/HTTP connection timeouts and their impact on users and traffic statistics. 
+
+* “A Longitudinal View of HTTP Traffic” – Tom Callahan, Mark Allman, Vern Paxson, Three-and-a-half-year analysis of HTTP traffic traces, characterizing evolution of content types, object sizes, and other HTTP-level statistics.
+
+* “Pitfalls in HTTP Traffic Measurements and Analysis” – Fabian Schneider, Bernhard Ager, Georgios Maier, Anja Feldmann, Steve Uhlig, Meta-study on how we measure HTTP traffic: shows where common methods bias HTTP statistics and how to avoid these pitfalls. 
+
+* “Understanding HTTP Traffic and CDN Behavior from the Eyes of a Mobile ISP” – Pedro Casas, Pierdomenico Fiadino, A. Bär, Measurement study of HTTP flows and CDN usage from a mobile ISP vantage point, including traffic breakdowns and performance stats. 
+* “Is The Web HTTP/2 Yet?” – Matteo Varvello, Kyle Schomp, David Naylor, Jeremy Blackburn, Alessandro Finamore, Konstantina Papagiannaki
+Continuous measurement of HTTP/2 adoption and performance across Alexa top sites; reports detailed HTTP/1.1 vs HTTP/2 stats. 
+* “Modeling HTTP/2 Speed from HTTP/1 Traces” – Kyriakos Zarifis, Mark Holland, Manish Jain, et al., Uses HTTP traffic traces to build models that predict HTTP/2 page-load speed, based on extensive measurement campaigns. 
+
+* “Tracking Personal Identifiers Across the Web”, Large-scale measurement of how personal identifiers (cookies, IDs in URLs, etc.) are propagated via web/HTTP interactions, 
+
+* “Like a Pack of Wolves: Community Structure of Web Trackers”, Mines HTTP-based tracking data to characterize the ecosystem and “communities” of third-party trackers across the web. 
+
+* “The Web, the Users, and the MOS: Influence of HTTP/2 on User Experience” – Enrico Bocchi, Luca De Cicco, Marco Mellia, Dario Rossi, Experimental and user-study-based evaluation of how HTTP/2 vs HTTP/1.1 changes web QoE, with lots of HTTP-level and page-load statistics. 
+
+* “Design and Implementation of Web-based Speed Test Analysis Tool Kit” (short paper, WebTestKit), Presents a toolkit that collects HTTP and timing information from web-based speed tests and compares how different speed tests use HTTP requests; explicitly focuses on HTTP request statistics in its design.
+
+* “A First Look at Third-Party Service Dependencies of Web Services in Africa” – Aqsa Kashaf et al., Crawls and measures African web services to quantify dependencies on third-party CDNs/analytics/etc., using HTTP-level observations.
+
+* “Exploring the Cookieverse: A Multi-Perspective Analysis of Web Cookies” – Ali Rasaii et al., Large-scale measurement and statistical characterization of HTTP cookies (usage patterns, attributes, lifetimes, etc.).
+
+* “Quantifying User Password Exposure to Third-Party CDNs” – Rui Xin, Shihan Lin, Xiaowei Yang, Measurement study of how user passwords can be exposed to third-party CDNs via web/HTTP behaviour, with quantitative exposure stats.
+
+
 
 ## Analysis of sources with Google NotebookLM
 
