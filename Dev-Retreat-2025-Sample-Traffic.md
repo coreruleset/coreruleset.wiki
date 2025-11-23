@@ -84,7 +84,7 @@ Continuous measurement of HTTP/2 adoption and performance across Alexa top sites
 Here is a prompt to analyze the sources above with Google's NotebookLM.
 
 ```
-I'm interested in a best guess on the following values:
+I'm interested in a best guess on the following values based on the sources and your general knowledge:
 
     1 - distribution of HTTP protocol versions
     2 - distributions of HTTP Methods
