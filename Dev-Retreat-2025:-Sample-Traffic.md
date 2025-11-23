@@ -27,3 +27,4 @@ List of characteristics:
 ## Sources of information about
 
 * https://radar.cloudflare.com
+* Henrique S. Xavier [hxavier@nic.br](https://www.google.com/url?sa=E&q=mailto%3Ahxavier%40nic.br)[0000-0002-9601-601X](https://www.google.com/url?sa=E&q=mailto%3Ahxavier%40nic.br)NIC.br Av. das Nações Unidas, 11541, 7º andar São Paulo SP Brazil 04578-000 (2024; 19 April 2024)
