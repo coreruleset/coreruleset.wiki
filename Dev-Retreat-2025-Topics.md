@@ -6,6 +6,11 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 Weeklong projects: 1,2,3,5
 
+Sunday Morning:
+- Felipe, Ervin, Agustin started working in project #2
+- Max, Franziska, Michela working on reviewing Quantitative tests + performance.
+Music theme: Medieval Irish Tavern.
+
 ## Freeform list of topics we want to address
 
 ### Weeklong Projects
