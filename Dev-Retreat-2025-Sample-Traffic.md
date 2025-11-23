@@ -27,5 +27,9 @@ List of characteristics:
 ## Sources of information about
 
 * https://radar.cloudflare.com
+* Landscape of API Traffic by Cloudflare, 2022: https://blog.cloudflare.com/landscape-of-api-traffic
+* Analysis of header usage patterns of HTTP request messages, Maria Carla Calzarossa, 2013 https://peg.unipv.it/MCC/publications/sniffer-preprint.pdf
+* A Longitudinal View of HTTP Traffic, Tom Callahan et al, 2010, https://www.pam2010.ethz.ch/papers/full-length/23.pdf
 * The Web unpacked: a quantitative analysis of global Web usage, Henrique S. Xavier, hxavier@nic.br, 19 April 2024, https://arxiv.org/abs/2404.17095 <br/>
   This is mostly an analysis of top domains and the traffic, non-technical
+* Annually: "Passive and active measurement conference - PAM", 2010 was in Zurich, the conference still happens
