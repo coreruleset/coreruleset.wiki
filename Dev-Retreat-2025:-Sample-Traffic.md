@@ -27,4 +27,4 @@ List of characteristics:
 ## Sources of information about
 
 * https://radar.cloudflare.com
-* The Web unpacked: a quantitative analysis of global Web usage Henrique S. Xavier hxavier@nic.br (2024; 19 April 2024)
+* The Web unpacked: a quantitative analysis of global Web usage, Henrique S. Xavier, hxavier@nic.br, 19 April 2024, https://arxiv.org/abs/2404.17095
