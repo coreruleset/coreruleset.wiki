@@ -15,7 +15,7 @@ List of characteristics:
 * Query string parameters
 * Request body
 * Request body content type: urlencoded, XML, JSON
-* HTTP request headers
+* HTTP request headers, special handling of User-Agent and Referer
 * HTTP request cookies
 * HTTP response status code
 * HTTP response headers
