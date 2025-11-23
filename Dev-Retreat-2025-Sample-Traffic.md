@@ -30,6 +30,8 @@ List of characteristics:
 * Landscape of API Traffic by Cloudflare, 2022: https://blog.cloudflare.com/landscape-of-api-traffic
 * Analysis of header usage patterns of HTTP request messages, Maria Carla Calzarossa, 2013 https://peg.unipv.it/MCC/publications/sniffer-preprint.pdf
 * A Longitudinal View of HTTP Traffic, Tom Callahan et al, 2010, https://www.pam2010.ethz.ch/papers/full-length/23.pdf
+* Beyond the Front Page: Measuring Third Party Dynamics in the Field, Tobias Urban et al, 2020, https://www.researchgate.net/publication/338883844_Beyond_the_Front_Page_Measuring_Third_Party_Dynamics_in_the_Field/download
+* Cookie Synchronization: Everything You Always Wanted to Know But Were Afraid to Ask, Panagiotis Papadopoulos et al., https://www.researchgate.net/publication/325414165_Cookie_Synchronization_Everything_You_Always_Wanted_to_Know_But_Were_Afraid_to_Ask/download
 * The Web unpacked: a quantitative analysis of global Web usage, Henrique S. Xavier, hxavier@nic.br, 19 April 2024, https://arxiv.org/abs/2404.17095 <br/>
   This is mostly an analysis of top domains and the traffic, non-technical
 * Annually: "Passive and active measurement conference - PAM", 2010 was in Zurich, the conference still happens
