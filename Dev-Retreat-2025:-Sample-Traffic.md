@@ -21,6 +21,7 @@ List of characteristics:
 * HTTP response headers
 * HTTP response body
 * HTTP response body content type
+* Session characteristics (number, order and rhythm of requests, etc. - we're probably ignoring this)
 
 
 ## Sources of information about
