@@ -61,30 +61,21 @@ Here are the table of contents / programs of the annual conference
 ### Articles from the PAM programm that might be interesting:
 
 
-* “Web Timeouts and Their Implications” – Zakaria Al-Qudah, Michael Rabinovich, Mark Allman, Long-term measurements of web/HTTP connection timeouts and their impact on users and traffic statistics. 
+* “Web Timeouts and Their Implications” – Zakaria Al-Qudah, Michael Rabinovich, Mark Allman, Long-term measurements of web/HTTP connection timeouts and their impact on users and traffic statistics. https://www.pam2010.ethz.ch/papers/full-length/22.pdf
+* “A Longitudinal View of HTTP Traffic” – Tom Callahan, Mark Allman, Vern Paxson, Three-and-a-half-year analysis of HTTP traffic traces, characterizing evolution of content types, object sizes, and other HTTP-level statistics. https://www.pam2010.ethz.ch/papers/full-length/23.pdf
+* “Pitfalls in HTTP Traffic Measurements and Analysis” – Fabian Schneider, Bernhard Ager, Georgios Maier, Anja Feldmann, Steve Uhlig, Meta-study on how we measure HTTP traffic: shows where common methods bias HTTP statistics and how to avoid these pitfalls. https://www.eecs.qmul.ac.uk/~steve/papers/http-pam2012.pdf
 
-* “A Longitudinal View of HTTP Traffic” – Tom Callahan, Mark Allman, Vern Paxson, Three-and-a-half-year analysis of HTTP traffic traces, characterizing evolution of content types, object sizes, and other HTTP-level statistics.
-
-* “Pitfalls in HTTP Traffic Measurements and Analysis” – Fabian Schneider, Bernhard Ager, Georgios Maier, Anja Feldmann, Steve Uhlig, Meta-study on how we measure HTTP traffic: shows where common methods bias HTTP statistics and how to avoid these pitfalls. 
-
-* “Understanding HTTP Traffic and CDN Behavior from the Eyes of a Mobile ISP” – Pedro Casas, Pierdomenico Fiadino, A. Bär, Measurement study of HTTP flows and CDN usage from a mobile ISP vantage point, including traffic breakdowns and performance stats. 
+* “Understanding HTTP Traffic and CDN Behavior from the Eyes of a Mobile ISP” – Pedro Casas, Pierdomenico Fiadino, A. Bär, Measurement study of HTTP flows and CDN usage from a mobile ISP vantage point, including traffic breakdowns and performance stats. https://link.springer.com/chapter/10.1007/978-3-319-04918-2_28 (preview)
 * “Is The Web HTTP/2 Yet?” – Matteo Varvello, Kyle Schomp, David Naylor, Jeremy Blackburn, Alessandro Finamore, Konstantina Papagiannaki
-Continuous measurement of HTTP/2 adoption and performance across Alexa top sites; reports detailed HTTP/1.1 vs HTTP/2 stats. 
-* “Modeling HTTP/2 Speed from HTTP/1 Traces” – Kyriakos Zarifis, Mark Holland, Manish Jain, et al., Uses HTTP traffic traces to build models that predict HTTP/2 page-load speed, based on extensive measurement campaigns. 
-
-* “Tracking Personal Identifiers Across the Web”, Large-scale measurement of how personal identifiers (cookies, IDs in URLs, etc.) are propagated via web/HTTP interactions, 
-
-* “Like a Pack of Wolves: Community Structure of Web Trackers”, Mines HTTP-based tracking data to characterize the ecosystem and “communities” of third-party trackers across the web. 
-
-* “The Web, the Users, and the MOS: Influence of HTTP/2 on User Experience” – Enrico Bocchi, Luca De Cicco, Marco Mellia, Dario Rossi, Experimental and user-study-based evaluation of how HTTP/2 vs HTTP/1.1 changes web QoE, with lots of HTTP-level and page-load statistics. 
-
-* “Design and Implementation of Web-based Speed Test Analysis Tool Kit” (short paper, WebTestKit), Presents a toolkit that collects HTTP and timing information from web-based speed tests and compares how different speed tests use HTTP requests; explicitly focuses on HTTP request statistics in its design.
-
-* “A First Look at Third-Party Service Dependencies of Web Services in Africa” – Aqsa Kashaf et al., Crawls and measures African web services to quantify dependencies on third-party CDNs/analytics/etc., using HTTP-level observations.
-
-* “Exploring the Cookieverse: A Multi-Perspective Analysis of Web Cookies” – Ali Rasaii et al., Large-scale measurement and statistical characterization of HTTP cookies (usage patterns, attributes, lifetimes, etc.).
-
-* “Quantifying User Password Exposure to Third-Party CDNs” – Rui Xin, Shihan Lin, Xiaowei Yang, Measurement study of how user passwords can be exposed to third-party CDNs via web/HTTP behaviour, with quantitative exposure stats.
+Continuous measurement of HTTP/2 adoption and performance across Alexa top sites; reports detailed HTTP/1.1 vs HTTP/2 stats. https://arxiv.org/abs/1507.06562
+* “Modeling HTTP/2 Speed from HTTP/1 Traces” – Kyriakos Zarifis, Mark Holland, Manish Jain, et al., Uses HTTP traffic traces to build models that predict HTTP/2 page-load speed, based on extensive measurement campaigns. https://www.researchgate.net/publication/314923213_Modeling_HTTP2_Speed_from_HTTP1_Traces
+* “Tracking Personal Identifiers Across the Web”, Large-scale measurement of how personal identifiers (cookies, IDs in URLs, etc.) are propagated via web/HTTP interactions, https://mort.io/publications/pdf/pam16-idtracking.pdf
+* “Like a Pack of Wolves: Community Structure of Web Trackers”, Mines HTTP-based tracking data to characterize the ecosystem and “communities” of third-party trackers across the web. https://dcatkth.github.io/papers/Like%20a%20Pack%20of%20Wolves.pdf
+* “The Web, the Users, and the MOS: Influence of HTTP/2 on User Experience” – Enrico Bocchi, Luca De Cicco, Marco Mellia, Dario Rossi, Experimental and user-study-based evaluation of how HTTP/2 vs HTTP/1.1 changes web QoE, with lots of HTTP-level and page-load statistics, https://core.ac.uk/download/pdf/84251450.pdf
+* “Design and Implementation of Web-based Speed Test Analysis Tool Kit” (short paper, WebTestKit), Presents a toolkit that collects HTTP and timing information from web-based speed tests and compares how different speed tests use HTTP requests; explicitly focuses on HTTP request statistics in its design, http://hdl.handle.net/20.500.11850/545717
+* “A First Look at Third-Party Service Dependencies of Web Services in Africa” – Aqsa Kashaf et al., Crawls and measures African web services to quantify dependencies on third-party CDNs/analytics/etc., using HTTP-level observations, https://www.synergylabs.org/yuvraj/docs/Kashaf_PAM23_AfricaDependencies.pdf
+* “Exploring the Cookieverse: A Multi-Perspective Analysis of Web Cookies” – Ali Rasaii et al., Large-scale measurement and statistical characterization of HTTP cookies (usage patterns, attributes, lifetimes, etc.), https://bannerclick.github.io/rasaii2023exploring.pdf
+* “Quantifying User Password Exposure to Third-Party CDNs” – Rui Xin, Shihan Lin, Xiaowei Yang, Measurement study of how user passwords can be exposed to third-party CDNs via web/HTTP behaviour, with quantitative exposure stats, https://arxiv.org/pdf/2301.03690.pdf
 
 
 
