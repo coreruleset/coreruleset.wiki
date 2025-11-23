@@ -24,7 +24,7 @@ List of characteristics:
 * Session characteristics (number, order and rhythm of requests, etc. - we're probably ignoring this)
 
 
-## Sources of information about
+## Sources of information HTTP usage
 
 * https://radar.cloudflare.com
 * Landscape of API Traffic by Cloudflare, 2022: https://blog.cloudflare.com/landscape-of-api-traffic
