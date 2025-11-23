@@ -99,3 +99,46 @@ I'm interested in a best guess on the following values:
     11 - average size of HTTP response body
     12 - distribution of HTTP response body content types
 ```
+
+List of sources from above, all of the above:
+
+```
+https://radar.cloudflare.com
+https://blog.cloudflare.com/landscape-of-api-traffic
+https://peg.unipv.it/MCC/publications/sniffer-preprint.pdf
+https://www.pam2010.ethz.ch/papers/full-length/23.pdf
+https://www.researchgate.net/publication/338883844_Beyond_the_Front_Page_Measuring_Third_Party_Dynamics_in_the_Field/download
+https://www.researchgate.net/publication/325414165_Cookie_Synchronization_Everything_You_Always_Wanted_to_Know_But_Were_Afraid_to_Ask/download
+https://paulcalvano.com/2020-07-13-an-analysis-of-cookie-sizes-on-the-web
+https://www.ieee-security.org/TC/W2SP/2014/papers/privacy_query_strings.pdf
+https://web.archive.org/web/20221114203802/https://www.supermind.org/blog/740/average-length-of-a-url-part-2
+https://arxiv.org/abs/2404.17095
+https://www.pam2010.ethz.ch/program.html
+https://dblp.org/db/conf/pam/pam2011.html
+https://dl.acm.org/doi/proceedings/10.5555/2238896
+https://pam2013.comp.polyu.edu.hk/program.php
+https://web.archive.org/web/20160409124318/http://pam2014.cs.unm.edu/program.html
+https://dblp.org/db/conf/pam/pam2015.html
+https://projects.ics.forth.gr/pam2016/program.html
+https://research.csiro.au/pam2017/program/
+https://link.springer.com/book/10.1007/978-3-319-76481-8#toc
+https://dblp.org/db/conf/pam/pam2019.html
+https://pam2020.cs.uoregon.edu/Accepted_papers.html
+https://www.scienceopen.com/book?vid=d0aeaaae-363d-4e49-89fc-e7c29dd84351
+https://pam2022.nl/program/
+https://pam2023.networks.imdea.org/program/
+https://pam2024.cs.northwestern.edu/program/
+https://www.pam2010.ethz.ch/papers/full-length/22.pdf
+https://www.pam2010.ethz.ch/papers/full-length/23.pdf
+https://www.eecs.qmul.ac.uk/~steve/papers/http-pam2012.pdf
+https://link.springer.com/chapter/10.1007/978-3-319-04918-2_28 (preview)
+https://arxiv.org/abs/1507.06562
+https://www.researchgate.net/publication/314923213_Modeling_HTTP2_Speed_from_HTTP1_Traces
+https://mort.io/publications/pdf/pam16-idtracking.pdf
+https://dcatkth.github.io/papers/Like%20a%20Pack%20of%20Wolves.pdf
+https://core.ac.uk/download/pdf/84251450.pdf
+https://www.synergylabs.org/yuvraj/docs/Kashaf_PAM23_AfricaDependencies.pdf
+https://bannerclick.github.io/rasaii2023exploring.pdf
+https://arxiv.org/pdf/2301.03690.pdf
+
+```
