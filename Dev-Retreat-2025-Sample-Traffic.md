@@ -33,7 +33,7 @@ List of characteristics:
 * Beyond the Front Page: Measuring Third Party Dynamics in the Field, Tobias Urban et al, 2020, https://www.researchgate.net/publication/338883844_Beyond_the_Front_Page_Measuring_Third_Party_Dynamics_in_the_Field/download
 * Cookie Synchronization: Everything You Always Wanted to Know But Were Afraid to Ask, Panagiotis Papadopoulos et al., https://www.researchgate.net/publication/325414165_Cookie_Synchronization_Everything_You_Always_Wanted_to_Know_But_Were_Afraid_to_Ask/download
 * An Analysis of Cookie Sizes on the Web, Paul Calvano, https://paulcalvano.com/2020-07-13-an-analysis-of-cookie-sizes-on-the-web
-* On the Privacy Concerns of URL Query Strings, Andrew G. West et al., 2014,https://www.ieee-security.org/TC/W2SP/2014/papers/privacy_query_strings.pdf
+* On the Privacy Concerns of URL Query Strings, Andrew G. West et al., 2014, https://www.ieee-security.org/TC/W2SP/2014/papers/privacy_query_strings.pdf
 * Average length of a URL (Part 2), Kelvin Tan, 2010, https://web.archive.org/web/20221114203802/https://www.supermind.org/blog/740/average-length-of-a-url-part-2
 * The Web unpacked: a quantitative analysis of global Web usage, Henrique S. Xavier, hxavier@nic.br, 19 April 2024, https://arxiv.org/abs/2404.17095 <br/>
   This is mostly an analysis of top domains and the traffic, non-technical
