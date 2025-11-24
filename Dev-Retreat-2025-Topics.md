@@ -6,10 +6,12 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 Weeklong projects: 1,2,3,5
 
-Sunday Morning:
+Sunday:
 - Felipe, Ervin, Agustin started working in project #2
 - Max, Franziska, Michela working on reviewing Quantitative tests + performance.
 Music theme: Medieval Irish Tavern.
+
+Monday:
 
 ## Freeform list of topics we want to address
 
@@ -26,7 +28,7 @@ Half-backed Coraza PRs for more context: [PR1](https://github.com/corazawaf/cora
      * Conduct some performance tests/estimations.
      * Enrich the CRS with the necessary tags.
      * Facilitate discussions among engine developers about implementation details.
-* 🏗️ 5 **Project:** Review Quantitative tests: are they accurate? Why we never see increments in FPs?
+* 🏗️ 5 **Project:** [Review Quantitative tests](Dev-Retreat-2025-Quantitative-Tests-Fix): are they accurate? Why we never see increments in FPs?
 
 ### Workshops / Discussions
 
