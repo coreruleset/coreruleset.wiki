@@ -17,7 +17,7 @@ Monday:
 
 ### Weeklong Projects
 
-* 🏗️ 1 **Project:** New CRSLang design and updates + CRS self-documentation
+* 🏗️ 1 **Project:** [New CRSLang design and updates + CRS self-documentation](Dev-Retreat-2025-CRSLang-Design)
 * 🏗️ 2 **Project:** [Review new seclang-parser + Rewrite CRS linter](Dev-Retreat-2025-Seclang-Parser-Linter)
 * 🏗️ 3 **Project:** Standardised performance metrics (including [Sample Traffic](Dev-Retreat-2025-Sample-Traffic))
 * 🏗️ 4 **Project:** Data Type Prediction for Lazy Rule Execution (added by @M4tteoP)
