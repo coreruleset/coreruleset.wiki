@@ -48,7 +48,7 @@ Do the rota participants want to continue with this? With the unfortunate declin
   * CRS has (outdated) docs
   * ModSecurity has docs
   * Multiple engines now
-* 5 💬 **Discussion:** LLMs and CRS (added by @M4tteoP)
+* 5 ~💬 **Discussion:**~ [LLMs and CRS](Dev-Retreat-2025-LLMs-and-CRS) (added by @M4tteoP)
   * Are CRS developers currently using LLMs? How could LLMs help improve project development or enhance the user experience by lowering the learning curve?
   * This could eventually evolve into a small project or workshop:
     * by testing the [modsec-crs-rule-explainer](https://github.com/etiennemunnich/modsec-crs-rule-explainer)
