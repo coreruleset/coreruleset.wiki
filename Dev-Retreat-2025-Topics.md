@@ -14,8 +14,12 @@ Music theme: Medieval Irish Tavern.
 Monday:
 - We continue working on Day 1 work
 - 10:45 we start with CRSLang show & tell + initial thoughts
-
 Music theme: The Witcher 3.
+
+Tuesday:
+- Morning: finish workings from previous days
+- Afternoon: discussions
+Music theme: 
 
 ## Freeform list of topics we want to address
 
