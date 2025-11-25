@@ -27,7 +27,7 @@ Music theme:
 
 * 🏗️ 1 **Project:** [New CRSLang design and updates + CRS self-documentation](Dev-Retreat-2025-CRSLang-Design)
 * 🏗️ 2 **Project:** [Review new seclang-parser + Rewrite CRS linter](Dev-Retreat-2025-Seclang-Parser-Linter)
-* 🏗️ 3 **Project:** Standardised performance metrics (including [Sample Traffic](Dev-Retreat-2025-Sample-Traffic))
+* 🏗️ 3 **Project:** [Standardised performance metrics](Dev-Retreat-2025-Standardised-performance-metrics) (including [Sample Traffic](Dev-Retreat-2025-Sample-Traffic)) - @fzipi
 * 🏗️ 4 **Project:** Data Type Prediction for Lazy Rule Execution (added by @M4tteoP)
    * Why: Initially proposed and agreed to be an useful improvement in Woburn, during the Dev Retreat 2024. The goal is to introduce metadata-based filtering of input types (e.g. numeric, URI, boolean) so that rules (think about regexes) are only evaluated when the content matches (or doesn’t match) the predicted type. It is expected to be a performance improvement.\
 Half-backed Coraza PRs for more context: [PR1](https://github.com/corazawaf/coraza/pull/1194), [PR2](https://github.com/corazawaf/coraza/pull/1363). 
@@ -53,7 +53,9 @@ Do the rota participants want to continue with this? With the unfortunate declin
   * This could eventually evolve into a small project or workshop:
     * by testing the [modsec-crs-rule-explainer](https://github.com/etiennemunnich/modsec-crs-rule-explainer)
     * and/or implementing a RAG setup to experiment with the latest models (such as Claude Sonnet 4.5 or GPT-5).
-* 6 💬 **Discussion:** [Syntax highlighter for SecLang](https://github.com/louis-lau/vscode-secrule-language-plugin): do we want to host it in one of our GitHub orgs? Both Highlighting and docs have been generated with the help of GPT-5, so there might be a bunch of errors in there.
+  Decision: ✅ We are starting a small project to get basic description of what we want.
+* 6 ~💬 **Discussion:**~ [Syntax highlighter for SecLang](https://github.com/louis-lau/vscode-secrule-language-plugin): do we want to host it in one of our GitHub orgs? Both Highlighting and docs have been generated with the help of GPT-5, so there might be a bunch of errors in there.
+  Decision: We are not moving it to the organisation for now.
 
 
 - 🛠️ **Workshop:** Other ModSecurity things (tons of them)
