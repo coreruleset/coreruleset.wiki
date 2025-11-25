@@ -19,6 +19,6 @@
 * Bluetooth speaker (optional)
 * Audio cable for bluetooth speaker (optional; when connected to notebook)
 * T-shirts
-*
+
 
 Fireplace ambient: https://www.youtube.com/watch?v=pFrdrhZEgiw (Celtic Tavern)
