@@ -147,3 +147,12 @@ https://arxiv.org/pdf/2301.03690.pdf
 Here is the NotebookLM that explored these sources: https://notebooklm.google.com/notebook/e538bf88-87d4-4438-a1ae-0d46b4248581
 
 -> Owned by dune73. Click on the link and request access.
+
+
+## Traffic Observation Plugin
+
+Given the lack on research on widespread HTTP use and the questions we are interested in, we developed an official plugin to get the information from live servers:
+
+https://github.com/coreruleset/traffic-observation-plugin/
+
+The plugin comes with a report-creator script that casts the log files written by the plugin into a JSON report that can then be submitted back to the project so we learn about the traffic.
