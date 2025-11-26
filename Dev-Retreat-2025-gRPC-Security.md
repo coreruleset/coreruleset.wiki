@@ -1,1 +1,1 @@
-See https://cheatsheetseries.owasp.org/cheatsheets/gRPC_Security_Cheat_Sheet.html
+See [OWASP gRPC Security](https://cheatsheetseries.owasp.org/cheatsheets/gRPC_Security_Cheat_Sheet.html) and in particular [input validation and security](https://cheatsheetseries.owasp.org/cheatsheets/gRPC_Security_Cheat_Sheet.html#input-validation-and-data-security)
