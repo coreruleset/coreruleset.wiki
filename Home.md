@@ -40,8 +40,8 @@ Welcome to the CRS Project wiki!
 ### Dev-Retreat-2025 Bern
 * [[Dev Retreat in Bern Overview|Dev Retreat Bern 2025]]
 * [[Dev Retreat Topics|Dev Retreat 2025 Topics]]
-  * [[Project Status 2025|Dev Retreat Roadmap 2025-2026]]
   * [[Sample Traffic|Dev Retreat 2025 Sample Traffic]]
+  * [[Visitors Day|Visitors-Day-Bern]]
 
 ### Dev-Retreat-2024 Woburn
 * [Dev Retreat in Woburn Overview](https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2024)
