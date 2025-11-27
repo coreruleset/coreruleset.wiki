@@ -89,7 +89,7 @@ Before you can start your duty for the first time, you need to do following step
 * Sign up for [OWASP on Slack](https://owasp.slack.com/signup) and join _#coreruleset_ channel.
 * Sign up for [Stack Overflow](https://stackoverflow.com/users/signup).
 * Sign up for [LinkedIn](https://linkedin.com)
-* Sign up on twitter or ask for the [@CoreRuleSet](https://twitter.com/CoreRuleSet) twitter account (-> @lifeforms / @dune73)
+* Sign up on twitter or ask for the [@CoreRuleSet](https://twitter.com/CoreRuleSet) twitter account (-> @dune73 / @fzipi / @theseion)
 
 ## Keeping track of Stack Overflow
 
