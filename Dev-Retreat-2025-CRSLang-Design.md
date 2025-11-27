@@ -24,10 +24,12 @@ This is a list of requirements we want to get into the new CRSLang language. The
   - ".ra" file in the same directory as the rule, except common inclusion/exclusions
 
 ```
-/<prefix>/<group>/<rule>/rule.yaml
-                         tests.yaml
-                         ... .ra
-                         ... .chain1.ra
+/<prefix>/<group>/<sub-group>/<rule>/rule.yaml
+                                 .../tests.yaml
+                                 .../*.ra
+                                 .../*.chain1.ra
+      .../dos-plugin/...
+      .../e-mail/roundcube-exclusions/...
 ```
 
 ### Structure
