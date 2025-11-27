@@ -19,7 +19,17 @@ Music theme: The Witcher 3.
 Tuesday:
 - Morning: finish workings from previous days
 - Afternoon: discussions
-Music theme: 
+Music theme: Medieval Irish Tavern.
+
+Wednesday:
+- Morning: workings in weeklong projects + visitors
+- Afternoon: visitors
+Music theme: Medieval Irish Tavern.
+
+Thursday:
+- Morning: discussions about Dev on Duty project
+- Afternoon: free
+Music theme:
 
 ## Freeform list of topics we want to address
 
