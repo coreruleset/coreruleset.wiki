@@ -88,6 +88,7 @@ Before you can start your duty for the first time, you need to do following step
 * Join the [ModSecurity Mailinglist](https://sourceforge.net/projects/mod-security/lists/mod-security-users)
 * Sign up for [OWASP on Slack](https://owasp.slack.com/signup) and join _#coreruleset_ channel.
 * Sign up for [Stack Overflow](https://stackoverflow.com/users/signup).
+* Sign up for [LinkedIn](https://linkedin.com)
 * Sign up on twitter or ask for the [@CoreRuleSet](https://twitter.com/CoreRuleSet) twitter account (-> @lifeforms / @dune73)
 
 ## Keeping track of Stack Overflow
@@ -124,8 +125,19 @@ Please cover the following hashtags / queries:
 * [ModSecurity](https://twitter.com/search?q=ModSecurity&f=live) (covers #ModSecurity hashtag + account @ModSecurity as well)
 * [CoreRuleSet](https://twitter.com/search?q=CoreRuleSet&f=live) (covers #CoreRuleSet hashtag + account @CoreRuleSet as well)
 * [Core Rule Set](https://twitter.com/search?q=%22Core%20Rule%20Set%22&f=live)
+* [OWASP CRS](https://twitter.com/search?q=%22OWASP%20CRS%22&f=live)
+
 
 Queries for CRS3, ModSec and the like brings too much noise.
+
+## Keeping Track of LinkedIn
+
+* [ModSecurity](https://www.linkedin.com/search/results/content/?keywords=%22ModSecurity%22)
+* [Core Rule Set](https://www.linkedin.com/search/results/content/?keywords=%22Core%20Rule%20Set%22)
+* [CoreRuleSet](https://www.linkedin.com/search/results/content/?keywords=%22CoreRuleSet%22)
+* [OWASP CRS](https://www.linkedin.com/search/results/content/?keywords=%22OWASP%20CRS%22)
+
+
 
 ## Hand-over : Assumed Duty column
 
