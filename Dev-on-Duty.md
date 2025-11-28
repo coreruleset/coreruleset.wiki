@@ -140,14 +140,16 @@ Queries for CRS3, ModSec and the like brings too much noise.
 
 ## Keeping Track of GitHub
 
+Install the GH CLI to use the one-liners: https://cli.github.com.
+
 ### Newly opened GitHub issues in the last 24 hours
 ```
-gh search prs --created=">=d=$(date -d "yesterday" +%Y-%m-%d 2>/dev/null || date -v -1d +%Y-%m-%d 2>/dev/null)" --owner coreruleset --state open
+gh search prs --created=">=$(date -d "yesterday" +%Y-%m-%d 2>/dev/null || date -v -1d +%Y-%m-%d 2>/dev/null)" --owner coreruleset --state open
 ```
 
 ### Newly opened GitHub pull requests in the last 24 hours
 ```
-gh search issues --created=">=d=$(date -d "yesterday" +%Y-%m-%d 2>/dev/null || date -v -1d +%Y-%m-%d 2>/dev/null)" --owner coreruleset --state open
+gh search issues --created=">=$(date -d "yesterday" +%Y-%m-%d 2>/dev/null || date -v -1d +%Y-%m-%d 2>/dev/null)" --owner coreruleset --state open
 ```
 
 
