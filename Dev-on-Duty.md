@@ -138,6 +138,17 @@ Queries for CRS3, ModSec and the like brings too much noise.
 * [CoreRuleSet](https://www.linkedin.com/search/results/content/?keywords=%22CoreRuleSet%22)
 * [OWASP CRS](https://www.linkedin.com/search/results/content/?keywords=%22OWASP%20CRS%22)
 
+## Keeping Track of GitHub
+
+### Newly opened GitHub issues in the last 24 hours
+```
+gh search prs --created=">=d=$(date -d "yesterday" +%Y-%m-%d 2>/dev/null || date -v -1d +%Y-%m-%d 2>/dev/null)" --owner coreruleset --state open
+```
+
+### Newly opened GitHub pull requests in the last 24 hours
+```
+gh search issues --created=">=d=$(date -d "yesterday" +%Y-%m-%d 2>/dev/null || date -v -1d +%Y-%m-%d 2>/dev/null)" --owner coreruleset --state open
+```
 
 
 ## Hand-over : Assumed Duty column
