@@ -22,6 +22,7 @@ This is a list of requirements we want to get into the new CRSLang language. The
 - "group" attribute in yaml
   - "description.yaml" file with common documentation
   - ".ra" file in the same directory as the rule, except common inclusion/exclusions
+- ".data" files will be stored top-level, in a "/data" directory
 
 ```
 /<prefix>/<group>/<sub-group>/<rule>/rule.yaml
@@ -30,6 +31,8 @@ This is a list of requirements we want to get into the new CRSLang language. The
                                  .../*.chain1.ra
       .../dos-plugin/...
       .../e-mail/roundcube-exclusions/...
+/data/<datafile1.data>
+...
 ```
 
 ### Structure
