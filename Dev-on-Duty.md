@@ -140,6 +140,10 @@ Queries for CRS3, ModSec and the like brings too much noise.
 
 ## Keeping Track of GitHub
 
+You can either check the [report page](https://coreruleset.github.io/coreruleset/duty.html) (updated hourly) or follow the instructions below to run the check from the command line.
+
+### From The Command Line
+
 Install the GH CLI to use the one-liners: https://cli.github.com.
 
 ### Newly opened GitHub issues in the last 24 hours
