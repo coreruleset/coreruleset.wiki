@@ -52,7 +52,7 @@ Half-backed Coraza PRs for more context: [PR1](https://github.com/corazawaf/cora
 
 * 1 💬 **Discussion:** [LTS release + Post-mortem of agile releases](Dev-Retreat-2025-LTS-Release)
 * 2 💬 **Discussion:** https://github.com/coreruleset/coreruleset/pull/4304#issuecomment-3441306062
-* 3 💬 **Discussion:** [Dev-on-Duty programme](Dev Retreat 2025 ‐ Dev‐on‐Duty Program).\
+* 3 💬 **Discussion:** [Dev-on-Duty programme](Dev-Retreat-2025-‐-Dev‐on‐Duty-Program).\
 Do the rota participants want to continue with this? With the unfortunate decline in Stack Overflow and friends, it seems like people don't ask us very many CRS questions any more. Are we looking in the right places?
 * 4 ~💬 **Discussion:** How should we govern rule ID ranges?~ We will move this to waf.owasp.org
   * CRS has (outdated) docs
