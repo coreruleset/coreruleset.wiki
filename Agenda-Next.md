@@ -56,7 +56,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-- Should we extend restricted file extensions to include Office Documents, json files, compressed archives, and similar at higher paranoia levels? https://github.com/coreruleset/coreruleset/pull/4316
+- Should we extend restricted file extensions to include Office Documents, json files, compressed archives, and similar at higher paranoia levels? https://github.com/coreruleset/coreruleset/pull/4323 https://github.com/coreruleset/coreruleset/pull/4324
 
 * FIXME: Please fill in
 
