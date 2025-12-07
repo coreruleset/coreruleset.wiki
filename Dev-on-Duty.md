@@ -59,6 +59,16 @@
 | Week 51<br/>22 Dec - 28 Dec | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 52<br/>29 Dec - 4 Jan  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
+## Schedule 2026
+
+| *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                  |
+| --------------------------- | ------------- | ------------------- | ------------------ | ------------------------------------------ |
+| Week 1<br/>5 Jan - 11 Jan   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 2<br/>12 Jan - 18 Jan  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 3<br/>19 Jan - 25 Jan  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 4<br/>26 Jan - 1 Feb   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 5<br/>2 Feb - 8 Feb    | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+
 ## Duties
 
 * Being a first responder to inquiries coming in as **GitHub** issues.
