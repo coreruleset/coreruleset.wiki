@@ -54,7 +54,7 @@
 | Week 46<br/>17 Nov - 23 Nov | @azurit       | 17 Nov, 8:15 CET    |                    | GH: [#4344](https://github.com/coreruleset/coreruleset/pull/4344), [#4348](https://github.com/coreruleset/coreruleset/pull/4348), [#36](https://github.com/coreruleset/phpmyadmin-rule-exclusions-plugin/pull/36)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 47<br/>24 Nov - 30 Nov | Dev Retreat   |                     |                    | GH: -<br/>SO: -<br/>ML: -<br/>TW: -<br/>Slack: -|
 | Week 48<br/>1 Dec - 7 Dec   | @airween      | 01 Dec, 09:40 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 49<br/>8 Dec - 14 Dec  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 49<br/>8 Dec - 14 Dec  | @Xhoenix      | 08 Dec, 10:30 IST   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 50<br/>15 Dec - 21 Dec | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 51<br/>22 Dec - 28 Dec | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 52<br/>29 Dec - 4 Jan  | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
