@@ -53,7 +53,7 @@
 | Week 45<br/>10 Nov - 16 Nov | @airween      | 10 Nov, 10:37 CET   |                    | GH: <br/>SO: [#1](https://serverfault.com/questions/1195825/fail2ban-not-banning-apache-modsecurity-reports/)<br/>ML: <br/>TW: <br/>Slack: |
 | Week 46<br/>17 Nov - 23 Nov | @azurit       | 17 Nov, 8:15 CET    |                    | GH: [#4344](https://github.com/coreruleset/coreruleset/pull/4344), [#4348](https://github.com/coreruleset/coreruleset/pull/4348), [#36](https://github.com/coreruleset/phpmyadmin-rule-exclusions-plugin/pull/36)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 47<br/>24 Nov - 30 Nov | Dev Retreat   |                     |                    | GH: -<br/>SO: -<br/>ML: -<br/>TW: -<br/>Slack: -|
-| Week 48<br/>1 Dec - 7 Dec   | @airween      | 01 Dec, 09:40 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 48<br/>1 Dec - 7 Dec   | @airween      | 01 Dec, 09:40 CET   |                    | GH: [#phpmyadmin-rule-exclusions-plugin/37](https://github.com/coreruleset/phpmyadmin-rule-exclusions-plugin/issues/37), [#4370](https://github.com/coreruleset/coreruleset/issues/4370), [#4371](https://github.com/coreruleset/coreruleset/issues/4371)<br/>SO: -<br/>ML: -<br/>TW: -<br/>Slack: -|
 | Week 49<br/>8 Dec - 14 Dec  | @Xhoenix      | 08 Dec, 10:30 IST   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 50<br/>15 Dec - 21 Dec | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 51<br/>22 Dec - 28 Dec | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
