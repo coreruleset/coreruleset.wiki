@@ -55,7 +55,7 @@
 | Week 47<br/>24 Nov - 30 Nov | Dev Retreat   |                     | Pending with OWASP | GH: -<br/>SO: -<br/>ML: -<br/>TW: -<br/>Slack: -|
 | Week 48<br/>1 Dec - 7 Dec   | @airween      | 01 Dec, 09:40 CET   | Pending with OWASP | GH: [#phpmyadmin-rule-exclusions-plugin/37](https://github.com/coreruleset/phpmyadmin-rule-exclusions-plugin/issues/37), [#4370](https://github.com/coreruleset/coreruleset/issues/4370), [#4371](https://github.com/coreruleset/coreruleset/issues/4371)<br/>SO: -<br/>ML: -<br/>TW: -<br/>Slack: -|
 | Week 49<br/>8 Dec - 14 Dec  | @Xhoenix      | 08 Dec, 10:30 IST   | Pending with OWASP | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 50<br/>15 Dec - 21 Dec | @airween      |                     | Pending with OWASP | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 50<br/>15 Dec - 21 Dec | @airween      | 15 Dec, 09:09 CET   | Pending with OWASP | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 51<br/>22 Dec - 28 Dec | @azurit       |                     | Pending with OWASP | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 52<br/>29 Dec - 4 Jan  | @Xhoenix      |                     | Pending with OWASP | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
