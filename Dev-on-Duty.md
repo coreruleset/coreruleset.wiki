@@ -56,14 +56,14 @@
 | Week 48<br/>1 Dec - 7 Dec   | @airween      | 01 Dec, 09:40 CET   | Pending with OWASP | GH: [#phpmyadmin-rule-exclusions-plugin/37](https://github.com/coreruleset/phpmyadmin-rule-exclusions-plugin/issues/37), [#4370](https://github.com/coreruleset/coreruleset/issues/4370), [#4371](https://github.com/coreruleset/coreruleset/issues/4371)<br/>SO: -<br/>ML: -<br/>TW: -<br/>Slack: -|
 | Week 49<br/>8 Dec - 14 Dec  | @Xhoenix      | 08 Dec, 10:30 IST   | Pending with OWASP | GH: [#4370](https://github.com/coreruleset/coreruleset/issues/4370) [#4377](https://github.com/coreruleset/coreruleset/issues/4377) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 50<br/>15 Dec - 21 Dec | @airween      | 15 Dec, 09:09 CET   | Pending with OWASP | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
-| Week 51<br/>22 Dec - 28 Dec | @azurit       |                     | Pending with OWASP | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 51<br/>22 Dec - 28 Dec | @azurit       | 22 Dec, 10:20 CET   | Pending with OWASP | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 52<br/>29 Dec - 4 Jan  | @Xhoenix      |                     | Pending with OWASP | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 
 ## Schedule 2026
 
 | *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                  |
 | --------------------------- | ------------- | ------------------- | ------------------ | ------------------------------------------ |
-| Week 1<br/>5 Jan - 11 Jan   | ...           |                     | Q1 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
+| Week 1<br/>5 Jan - 11 Jan   | @azurit       |                     | Q1 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 2<br/>12 Jan - 18 Jan  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 3<br/>19 Jan - 25 Jan  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 4<br/>26 Jan - 1 Feb   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
