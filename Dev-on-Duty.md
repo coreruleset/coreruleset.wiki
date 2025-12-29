@@ -57,7 +57,7 @@
 | Week 49<br/>8 Dec - 14 Dec  | @Xhoenix      | 08 Dec, 10:30 IST   | Pending with OWASP | GH: [#4370](https://github.com/coreruleset/coreruleset/issues/4370) [#4377](https://github.com/coreruleset/coreruleset/issues/4377) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: |
 | Week 50<br/>15 Dec - 21 Dec | @airween      | 15 Dec, 09:09 CET   | Pending with OWASP | GH: [#4384](https://github.com/coreruleset/coreruleset/issues/4384)<br/>SO: [#1](https://security.stackexchange.com/questions/286498/rule-id-941390-from-owasp-coreruleset-is-detecting-the-malicious-request-but-it)<br/>ML: -<br/>TW: -<br/>Slack: -<br />LinkedIn: -|
 | Week 51<br/>22 Dec - 28 Dec | @azurit       | 22 Dec, 10:20 CET   | Pending with OWASP | GH: [#4390](https://github.com/coreruleset/coreruleset/issues/4390)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br />LinkedIn:|
-| Week 52<br/>29 Dec - 4 Jan  | @Xhoenix      |                     | Pending with OWASP | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br />LinkedIn: |
+| Week 52<br/>29 Dec - 4 Jan  | @Xhoenix      |    29 Dec, 8:30AM IST                 | Pending with OWASP | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br />LinkedIn: |
 
 ## Schedule 2026
 
