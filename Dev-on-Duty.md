@@ -2,6 +2,21 @@
 
 -> [Infos on Invoicing](https://github.com/coreruleset/coreruleset/wiki/Dev-on-Duty-Invoicing)
 
+## Schedule 2026
+
+| *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                                 |
+| --------------------------- | ------------- | ------------------- | ------------------ | --------------------------------------------------------- |
+| Week 1<br/>5 Jan - 11 Jan   | @azurit       | 5 Jan, 9:55 CET     | Q1 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 2<br/>12 Jan - 18 Jan  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 3<br/>19 Jan - 25 Jan  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 4<br/>26 Jan - 1 Feb   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 5<br/>2 Feb - 8 Feb    | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 6<br/>9 Feb - 15 Feb   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 7<br/>16 Feb - 22 Feb  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 8<br/>23 Feb - 1 Mar   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 9<br/>2 Mar - 8 Mar    | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 10<br/>9 Mar - 15 Mar  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+
 ## Schedule 2025
 
 | *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                  |
@@ -58,16 +73,6 @@
 | Week 50<br/>15 Dec - 21 Dec | @airween      | 15 Dec, 09:09 CET   | Pending with OWASP | GH: [#4384](https://github.com/coreruleset/coreruleset/issues/4384)<br/>SO: [#1](https://security.stackexchange.com/questions/286498/rule-id-941390-from-owasp-coreruleset-is-detecting-the-malicious-request-but-it)<br/>ML: -<br/>TW: -<br/>Slack: -<br />LinkedIn: -|
 | Week 51<br/>22 Dec - 28 Dec | @azurit       | 22 Dec, 10:20 CET   | Pending with OWASP | GH: [#4390](https://github.com/coreruleset/coreruleset/issues/4390)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br />LinkedIn:|
 | Week 52<br/>29 Dec - 4 Jan  | @Xhoenix      |    29 Dec, 8:30AM IST                 | Pending with OWASP | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br />LinkedIn: |
-
-## Schedule 2026
-
-| *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                  |
-| --------------------------- | ------------- | ------------------- | ------------------ | ------------------------------------------ |
-| Week 1<br/>5 Jan - 11 Jan   | @azurit       | 5 Jan, 9:55 CET     | Q1 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br />LinkedIn: |
-| Week 2<br/>12 Jan - 18 Jan  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br />LinkedIn: |
-| Week 3<br/>19 Jan - 25 Jan  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br />LinkedIn: |
-| Week 4<br/>26 Jan - 1 Feb   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br />LinkedIn: |
-| Week 5<br/>2 Feb - 8 Feb    | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br />LinkedIn: |
 
 ## Duties
 
