@@ -63,9 +63,9 @@
 
 | *Period*                    | *Dev-on-duty* | *Assumed duty*      | *Payment*          | *Remarks*                                  |
 | --------------------------- | ------------- | ------------------- | ------------------ | ------------------------------------------ |
-| Week 1<br/>5 Jan - 11 Jan   | @azurit       |                     | Q1 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br />LinkedIn: |
+| Week 1<br/>5 Jan - 11 Jan   | @azurit       | 5 Jan, 9:55 CET     | Q1 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br />LinkedIn: |
 | Week 2<br/>12 Jan - 18 Jan  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br />LinkedIn: |
-| Week 3<br/>19 Jan - 25 Jan  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br />LinkedIn: |
+| Week 3<br/>19 Jan - 25 Jan  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br />LinkedIn: |
 | Week 4<br/>26 Jan - 1 Feb   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br />LinkedIn: |
 | Week 5<br/>2 Feb - 8 Feb    | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br />LinkedIn: |
 
