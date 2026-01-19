@@ -8,12 +8,12 @@
 | --------------------------- | ------------- | ------------------- | ------------------ | --------------------------------------------------------- |
 | Week 1<br/>5 Jan - 11 Jan   | @azurit       | 5 Jan, 9:55 CET     | Q1 start           | GH: [#4395](https://github.com/coreruleset/coreruleset/pull/4395), [#4377](https://github.com/coreruleset/coreruleset/issues/4377)<br/>SO: [#1](https://security.stackexchange.com/questions/286596/owasp-crs-rule-942330-regex-potential-false-positive)<br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 2<br/>12 Jan - 18 Jan  | @airween      | 12 Jan, 09:42 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 3<br/>19 Jan - 25 Jan  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 3<br/>19 Jan - 25 Jan  | @azurit       | 19 Jan, 7:00 CET    |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 4<br/>26 Jan - 1 Feb   | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 5<br/>2 Feb - 8 Feb    | @Xhoenix           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 6<br/>9 Feb - 15 Feb   | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 5<br/>2 Feb - 8 Feb    | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 6<br/>9 Feb - 15 Feb   | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 7<br/>16 Feb - 22 Feb  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 8<br/>23 Feb - 1 Mar   | @Xhoenix          |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 8<br/>23 Feb - 1 Mar   | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 9<br/>2 Mar - 8 Mar    | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 10<br/>9 Mar - 15 Mar  | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 
