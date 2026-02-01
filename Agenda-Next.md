@@ -2,11 +2,11 @@
 
 Script to fill the links to PRs etc: https://gist.github.com/fzipi/212a31996a955238b070f3cbdcf828cb
 
-# Title: Monthly Chat Agenda January 2026 (2026-01-05)
+# Title: Monthly Chat Agenda February 2026 (2026-02-02)
 
 This is the Agenda for the Monthly CRS Chat.
 
-The chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2026-01-05, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2026-02-02, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
@@ -20,7 +20,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Rules
 
-* FIXME: Please fill in
+* We did merge a bunch of rules in the first month of this 2026, in preparation for LTS release in March
 
 #### CRS Sandbox
 
@@ -28,7 +28,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Security
 
-* There is an upcoming Security issue.
+* There is another upcoming Security issue.
 
 #### Plugins
 
@@ -55,8 +55,6 @@ Archived previous meetings and their decision are [here](https://github.com/core
 * FIXME: Please fill in
 
 ## Project discussions and decisions
-
-- Should we extend restricted file extensions to include Office Documents, json files, compressed archives, and similar at higher paranoia levels? https://github.com/coreruleset/coreruleset/pull/4323 https://github.com/coreruleset/coreruleset/pull/4324
 
 * FIXME: Please fill in
 
