@@ -2,11 +2,9 @@
 
 Script to fill the links to PRs etc: https://gist.github.com/fzipi/212a31996a955238b070f3cbdcf828cb
 
-# Title: Monthly Chat Agenda February 2026 (2026-02-02)
+# Title: Monthly Chat Agenda February 2026 (2026-03-02)
 
-This is the Agenda for the Monthly CRS Chat.
-
-The chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2026-02-02, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2026-03-02, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
@@ -20,7 +18,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Rules
 
-* We did merged approx. 15 changes (😱) in the first month of this 2026, in preparation for LTS release in March
+* FIXME: Please fill in
 
 #### CRS Sandbox
 
@@ -28,7 +26,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Security
 
-* There is another upcoming Security issue.
+* FIXME: Please fill in
 
 #### Plugins
 
@@ -36,8 +34,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* We released blog posts about secrules_parser and crslang (coming).
-* Call for presentations and general invite for the Open WAF Day in Vienna is coming soon
+* FIXME: Please fill in
 
 #### Project Administration and Sponsor relationships
 
@@ -45,11 +42,11 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Tools
 
-* crs-linter saw some nice enhancements, which allowed us to catch some bugs.
+* FIXME: Please fill in
 
 #### Testing incl. Seaweed and many future plans
 
-* No news here.
+* FIXME: Please fill in
 
 #### Containers
 
