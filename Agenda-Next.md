@@ -20,7 +20,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Rules
 
-* We did merge a bunch of rules in the first month of this 2026, in preparation for LTS release in March
+* We did merged approx. 15 changes (😱) in the first month of this 2026, in preparation for LTS release in March
 
 #### CRS Sandbox
 
@@ -36,7 +36,8 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* FIXME: Please fill in
+* We released blog posts about secrules_parser and crslang (coming).
+* Call for presentations and general invite for the Open WAF Day in Vienna is coming soon
 
 #### Project Administration and Sponsor relationships
 
@@ -44,11 +45,11 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Tools
 
-* FIXME: Please fill in
+* crs-linter saw some nice enhancements, which allowed us to catch some bugs.
 
 #### Testing incl. Seaweed and many future plans
 
-* FIXME: Please fill in
+* No news here.
 
 #### Containers
 
