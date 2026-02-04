@@ -66,6 +66,7 @@ We merged FIXME PRs since the last monthly project chat.
 
 ### Open issues and PRs
 
+* Issue [#4440](https://github.com/coreruleset/coreruleset/issues/4440) request for addition of a new anomaly score.
 * As of Monday, we have FIXME open issues.
 * As of Monday, we have FIXME open pull requests.
 
