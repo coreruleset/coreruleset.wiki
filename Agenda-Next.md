@@ -54,7 +54,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* https://github.com/coreruleset/coreruleset/pull/4446
+* https://github.com/coreruleset/coreruleset/pull/4446 - discuss FPs increase
 
 ## Rules development, key project numbers
 
