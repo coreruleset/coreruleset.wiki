@@ -12,7 +12,7 @@
 | Week 4<br/>26 Jan - 1 Feb   | @airween      | 26 Jan, 09:22 CET   |                    | GH: [#4434](https://github.com/coreruleset/coreruleset/issues/4434), [#4437](https://github.com/coreruleset/coreruleset/issues/4437)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 5<br/>2 Feb - 8 Feb    | @Xhoenix      | 2 Feb, 09:00 IST    |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 6<br/>9 Feb - 15 Feb   | @azurit       | 9 Feb, 9:30 CET     |                    | GH: [#40](https://github.com/coreruleset/phpmyadmin-rule-exclusions-plugin/pull/40), [#4453](https://github.com/coreruleset/coreruleset/issues/4453), [#4447](https://github.com/coreruleset/coreruleset/pull/4447)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 7<br/>16 Feb - 22 Feb  | @airween      | 16 Feb, 09:29 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 7<br/>16 Feb - 22 Feb  | @airween      | 16 Feb, 09:29 CEST  |                    | GH: [#4471](https://github.com/coreruleset/coreruleset/issues/4471)<br/>SO: <br/>ML: <br/>TW: [#1](https://x.com/Y3JvbWJleQ/status/2022083924659515545)<br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1771331767744689)<br/>LinkedIn: |
 | Week 8<br/>23 Feb - 1 Mar   | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 9<br/>2 Mar - 8 Mar    | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 10<br/>9 Mar - 15 Mar  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
