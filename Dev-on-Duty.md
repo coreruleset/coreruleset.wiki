@@ -13,7 +13,7 @@
 | Week 5<br/>2 Feb - 8 Feb    | @Xhoenix      | 2 Feb, 09:00 IST    |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 6<br/>9 Feb - 15 Feb   | @azurit       | 9 Feb, 9:30 CET     |                    | GH: [#40](https://github.com/coreruleset/phpmyadmin-rule-exclusions-plugin/pull/40), [#4453](https://github.com/coreruleset/coreruleset/issues/4453), [#4447](https://github.com/coreruleset/coreruleset/pull/4447)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 7<br/>16 Feb - 22 Feb  | @airween      | 16 Feb, 09:29 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 8<br/>23 Feb - 1 Mar   | @azurit       | 23 Feb, 9:20 CET    |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 8<br/>23 Feb - 1 Mar   | @azurit       | 23 Feb, 9:20 CET    |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1771874465303069)<br/>LinkedIn: |
 | Week 9<br/>2 Mar - 8 Mar    | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 10<br/>9 Mar - 15 Mar  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 11<br/>16 Mar - 22 Mar  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
