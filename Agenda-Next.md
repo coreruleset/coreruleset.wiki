@@ -55,6 +55,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 ## Project discussions and decisions
 
 * https://github.com/coreruleset/coreruleset/pull/4446 - discuss FPs increase
+* https://github.com/coreruleset/nextcloud-rule-exclusions-plugin/issues/146 Should we split the Collabora Online rules into it's own plugin?
 
 ## Rules development, key project numbers
 
