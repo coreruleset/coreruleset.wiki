@@ -2,7 +2,7 @@
 
 Script to fill the links to PRs etc: https://gist.github.com/fzipi/212a31996a955238b070f3cbdcf828cb
 
-# Title: Monthly Chat Agenda February 2026 (2026-03-02)
+# Title: Monthly Chat Agenda March 2026 (2026-03-02)
 
 The chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2026-03-02, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
@@ -30,8 +30,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Plugins
 
-* FIXME: Please fill in
-
+* There is a proposal for a https://github.com/coreruleset/coreruleset/issues/4479
 #### Documentation and Public Relations
 
 * FIXME: Please fill in
@@ -46,16 +45,17 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Testing incl. Seaweed and many future plans
 
-* FIXME: Please fill in
+* Nothing here.
 
 #### Containers
 
-* FIXME: Please fill in
+* Versions updated with CRS 4.24.0 shipped.
 
 ## Project discussions and decisions
 
 * https://github.com/coreruleset/coreruleset/pull/4446 - discuss FPs increase
 * https://github.com/coreruleset/nextcloud-rule-exclusions-plugin/issues/146 Should we split the Collabora Online rules into it's own plugin?
+* LTS release is coming by end of month
 
 ## Rules development, key project numbers
 
