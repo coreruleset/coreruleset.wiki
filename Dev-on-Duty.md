@@ -15,7 +15,7 @@
 | Week 7<br/>16 Feb - 22 Feb  | @airween      | 16 Feb, 09:29 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 8<br/>23 Feb - 1 Mar   | @azurit       | 23 Feb, 9:20 CET    |                    | GH: [#4478](https://github.com/coreruleset/coreruleset/issues/4478), [#4405](https://github.com/coreruleset/coreruleset/pull/4405)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1771874465303069)<br/>LinkedIn: |
 | Week 9<br/>2 Mar - 8 Mar    | @airween      | 02 Mar, 09:25 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 10<br/>9 Mar - 15 Mar  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 10<br/>9 Mar - 15 Mar  | @franbuehler  | 09 Mar, 08:30 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 11<br/>16 Mar - 22 Mar  | @azurit      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 12<br/>23 Mar - 29 Mar  | @airween     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 
