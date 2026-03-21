@@ -4,6 +4,7 @@ Welcome to the CRS Project wiki!
 
 * [[Release Policy]]
 * [[Release Procedure]]
+* [[LTS Release Procedure]]
 * [Use of Stale Bot on GitHub Issues](https://github.com/coreruleset/coreruleset/wiki/Use-of-Stale-Bot-on-GitHub-Issues) (to close stale issues before they are solved)
 * [[New plugin creation and integration]]
 
