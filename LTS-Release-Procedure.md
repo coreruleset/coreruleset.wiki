@@ -138,7 +138,7 @@ For each LTS point release (v4.25.1, v4.25.2, ...):
 
    ```bash
    git checkout lts/v4.25.x
-   crs-toolchain chore update-copyright -y $(date +%Y) -v 4.25.N+1-dev
+   crs-toolchain chore update-copyright -y $(date +%Y) -v 4.25.N+1
    ```
 
    Commit and push as a post-release PR with labels `post-release` and `release:ignore`.
