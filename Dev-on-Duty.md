@@ -18,7 +18,7 @@
 | Week 10<br/>9 Mar - 15 Mar  | @franbuehler  | 09 Mar, 08:30 CET   |                    | GH: [#4540](https://github.com/coreruleset/coreruleset/pull/4540), [#4542](https://github.com/coreruleset/coreruleset/pull/4542), [#4543](https://github.com/coreruleset/coreruleset/pull/4543) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 11<br/>16 Mar - 22 Mar | @azurit       | 16 Mar, 06:40 CET   |                    | GH: [#4558](https://github.com/coreruleset/coreruleset/pull/4558), [#4405](https://github.com/coreruleset/coreruleset/pull/4405)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 12<br/>23 Mar - 29 Mar | @airween      | 23 Mar, 10:33 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: [#1](https://x.com/UndercodeUpdate/status/2037281100280533193)<br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1774348706769009)<br/>LinkedIn: |
-| Week 13<br/>30 Mar - 5 Apr  | @franbuehler  | 30 Mar, 09:11 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 13<br/>30 Mar - 5 Apr  | @franbuehler  | 30 Mar, 09:11 CEST  |                    | GH: [#4602](https://github.com/coreruleset/coreruleset/issues/4602) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 14<br/>6 Apr - 12 Apr  | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 15<br/>13 Apr - 19 Apr | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 16<br/>20 Apr - 26 Apr |               |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
