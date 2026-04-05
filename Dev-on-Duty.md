@@ -23,7 +23,7 @@
 | Week 15<br/>13 Apr - 19 Apr | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 16<br/>20 Apr - 26 Apr | @fzipi        |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 17<br/>27 Apr - 3 May  | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 18<br/>4 May - 10 May  |               |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 18<br/>4 May - 10 May  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 19<br/>11 May - 17 May |               |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 
 ## Schedule 2025
