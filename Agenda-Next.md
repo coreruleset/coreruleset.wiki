@@ -2,9 +2,9 @@
 
 Script to fill the links to PRs etc: https://gist.github.com/fzipi/212a31996a955238b070f3cbdcf828cb
 
-# Title: Monthly Chat Agenda March 2026 (2026-03-02)
+# Title: Monthly Chat Agenda April 2026 (2026-04-06)
 
-The chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2026-03-02, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2026-04-06, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
@@ -22,18 +22,19 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Sandbox
 
-* FIXME: Please fill in
+* Sandbox is updating for having better resiliency.
 
 #### Security
 
-* FIXME: Please fill in
+* https://github.com/coreruleset/coreruleset/security/advisories/GHSA-qmx4-jfcv-fgww
 
 #### Plugins
 
-* There is a proposal for a https://github.com/coreruleset/coreruleset/issues/4479
+* FIXME: Please fill in
+
 #### Documentation and Public Relations
 
-* FIXME: Please fill in
+* There is a series of posts coming on migrating to v4 LTS
 
 #### Project Administration and Sponsor relationships
 
@@ -49,13 +50,11 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Containers
 
-* Versions updated with CRS 4.24.0 shipped.
+* Versions updated with CRS 4.25.0 LTS shipped.
 
 ## Project discussions and decisions
 
-* https://github.com/coreruleset/coreruleset/pull/4446 - discuss FPs increase
-* https://github.com/coreruleset/nextcloud-rule-exclusions-plugin/issues/146 Should we split the Collabora Online rules into it's own plugin?
-* LTS release is coming by end of month
+* Use of AI. We should create a document on what we allow, what is expected from people that will send PRs, or create issues.
 
 ## Rules development, key project numbers
 
@@ -67,7 +66,6 @@ We merged FIXME PRs since the last monthly project chat.
 
 ### Open issues and PRs
 
-* Issue [#4440](https://github.com/coreruleset/coreruleset/issues/4440) request for addition of a new anomaly score.
 * As of Monday, we have FIXME open issues.
 * As of Monday, we have FIXME open pull requests.
 
