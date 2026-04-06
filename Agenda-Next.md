@@ -58,75 +58,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Rules development, key project numbers
 
-### PRs that have been merged since the last meeting
-
-* #4585
-* #4586
-* #4536
-* #4572
-* #4570
-* #4583
-* #4566
-* #4582
-* #4581
-* #4579
-* #4576
-* #4557
-* #4577
-* #4575
-* #4563
-* #4526
-* #4558
-* #4405
-* #4562
-* #4535
-* #4498
-* #4556
-* #4551
-* #4550
-* #4522
-* #4553
-* #4549
-* #4446
-* #4548
-* #4546
-
-We merged 30 PRs since the last monthly project chat.
-
-## Open PRs
-
-### Open PRs marked *DRAFT* or *work in progress* or *needs action*
-
-* #4594
-* #4605
-* #4604
-* #4599
-* #4590
-* #4601
-* #4588
-* #4587
-* #4603
-* #3813
-* #4591
-* #4571
-* #4600
-* #4592
-* #4598
-* #4596
-* #4593
-* #4595
-* #4597
-* #4589
-* #4433
-* #4328
-* #4325
-* #4323
-* #4302
-* #4271
-* #4238
-* #4011
-* #4304
-* #3720
+<INSERT SCRIPT OUTPUT>
 
 ## How to get to our slack and join the meeting?
 
