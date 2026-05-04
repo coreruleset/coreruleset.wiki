@@ -2,7 +2,7 @@
 
 Script to fill the links to PRs etc: https://gist.github.com/fzipi/212a31996a955238b070f3cbdcf828cb
 
-# Title: Monthly Chat Agenda April 2026 (2026-04-06)
+# Title: Monthly Chat Agenda May 2026 (2026-05-04)
 
 The chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2026-04-06, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
@@ -22,11 +22,11 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### CRS Sandbox
 
-* Sandbox is updating for having better resiliency.
+* Sandbox was updated to fully run on ECS
 
 #### Security
 
-* https://github.com/coreruleset/coreruleset/security/advisories/GHSA-qmx4-jfcv-fgww
+* ModSecurity has released updated versions
 
 #### Plugins
 
@@ -34,7 +34,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 #### Documentation and Public Relations
 
-* There is a series of posts coming on migrating to v4 LTS
+* Nothing much here.
 
 #### Project Administration and Sponsor relationships
 
@@ -54,7 +54,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* Use of AI. We should create a document on what we allow, what is expected from people that will send PRs, or create issues.
+* 
 
 ## Rules development, key project numbers
 
