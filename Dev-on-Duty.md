@@ -22,8 +22,8 @@
 | Week 14<br/>6 Apr - 12 Apr  | @azurit       | 6 Apr, 14:25 CET    |                    | GH: [#45](https://github.com/coreruleset/phpmyadmin-rule-exclusions-plugin/pull/45)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 15<br/>13 Apr - 19 Apr | @airween      | 13 Apr, 10:04 CEST  |                    | GH: -<br/>SO: -<br/>ML: -<br/>TW: -<br/>Slack: -<br/>LinkedIn: -|
 | Week 16<br/>20 Apr - 26 Apr | @fzipi        |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 17<br/>27 Apr - 3 May  | @franbuehler  |  27 Apr, 09:34 CEST        |                    | GH: [4627](https://github.com/coreruleset/coreruleset/pull/4627) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 18<br/>4 May - 10 May  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 17<br/>27 Apr - 3 May  | @franbuehler  |  27 Apr, 09:34 CEST |                    | GH: [4627](https://github.com/coreruleset/coreruleset/pull/4627) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 18<br/>4 May - 10 May  | @airween      |  04 May, 09:43 CEST |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 19<br/>11 May - 17 May | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 20<br/>18 May - 24 May | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 21<br/>25 May - 31 May |               |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
