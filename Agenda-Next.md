@@ -1,10 +1,4 @@
-# Generator Script
-
-Script to fill the links to PRs etc: https://gist.github.com/fzipi/212a31996a955238b070f3cbdcf828cb
-
-# Title: Monthly Chat Agenda May 2026 (2026-05-04)
-
-The chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, 2026-05-04, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
+The chat is going to happen on https://owasp.slack.com in the channel #coreruleset on Monday, {{CHAT_DATE}}, at 20:30 CET (CEST during summer in the Northern Hemisphere). That's the 1st Monday of the month. Please note that we have a [CRS calendar](https://calendar.google.com/calendar/u/0/embed?src=c_glsll5etlmcb3it0k433fcl5rc@group.calendar.google.com) (maintained by @fzipi).
 
 Archived previous meetings and their decision are [here](https://github.com/coreruleset/project-chat-archive/blob/master/README.md).
 
@@ -54,11 +48,11 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* 
+* FIXME: Please fill in
 
 ## Rules development, key project numbers
 
-<INSERT SCRIPT OUTPUT>
+{{PR_STATS}}
 
 ## How to get to our slack and join the meeting?
 
