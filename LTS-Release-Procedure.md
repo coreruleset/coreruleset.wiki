@@ -59,7 +59,7 @@ For each LTS point release (v4.25.1, v4.25.2, ...):
 1. Ensure all pending cherry-picks from labeled PRs (`backport:lts-4.25`) have been applied and merged.\
     Shell:
     ```bash
-    gh search prs --label backport:lts-4.25 --state open
+    gh search prs --repo coreruleset --owner coreruleset --label backport:lts-4.25 --state open
     ```
     Website: [backport PRs](https://github.com/coreruleset/coreruleset/pulls?q=is%3Apr+label%3A%22backport%3Alts-4.25%22+is%3Aopen)
 
