@@ -24,7 +24,7 @@
 | Week 16<br/>20 Apr - 26 Apr | @fzipi        |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 17<br/>27 Apr - 3 May  | @franbuehler  |  27 Apr, 09:34 CEST |                    | GH: [4627](https://github.com/coreruleset/coreruleset/pull/4627) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 18<br/>4 May - 10 May  | @airween      |  04 May, 09:43 CEST |                    | GH: [#4633])https://github.com/coreruleset/coreruleset/issues/4633)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 19<br/>11 May - 17 May | @azurit       | 11 May, 06:20 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 19<br/>11 May - 17 May | @azurit       | 11 May, 06:20 CET   |                    | GH: [#4636](https://github.com/coreruleset/coreruleset/issues/4636)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 20<br/>18 May - 24 May | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 21<br/>25 May - 31 May | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 22<br/>1 Jun - 7 Jun   | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
