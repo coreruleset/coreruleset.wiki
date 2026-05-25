@@ -53,7 +53,7 @@ Archived previous meetings and their decision are [here](https://github.com/core
 
 ## Project discussions and decisions
 
-* FIXME: Please fill in
+* Should we enable `crs_validate_utf8_encoding` by default? Reference: https://github.com/coreruleset/coreruleset/issues/4612#issuecomment-4256771029
 
 ## Rules development, key project numbers
 
