@@ -10,7 +10,7 @@ Let's use as an example here the release semantic version `4.2.0`.
 - all [changes have proper tags for the release](https://github.com/coreruleset/coreruleset/pulls?q=is%3Apr+is%3Amerged+sort%3Acreated-desc). If there are PRs without tags, add them.
   - to get the latest release date, use: `git log --tags --simplify-by-decoration --pretty="format:%ci %d" | grep '(tag: v' | head -1 | cut -f1 -d' '` and look at the last release tag date.
   - then use that date to list merged PRs using: `https://github.com/coreruleset/coreruleset/pulls?q=is%3Apr+merged%3A>2026-05-04` (replace the date from the previous step)
-  - One liner: `printf "https://github.com/coreruleset/coreruleset/pulls\?q\=is%%3Apr+merged%%3A>%s\n" $(git log --tags --simplify-by-decoration --pretty="format:%ci %d" | grep '(tag: v' | head -1 | cut -f1 -d' ')`
+  - One liner: `printf "https://github.com/coreruleset/coreruleset/pulls?q=is%%3Apr+merged%%3A>%s\n" $(git log --tags --simplify-by-decoration --pretty="format:%ci %d" | grep '(tag: v' | head -1 | cut -f1 -d' ')`
 
 ## Release
 
