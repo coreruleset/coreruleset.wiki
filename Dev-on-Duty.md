@@ -32,7 +32,7 @@
 | Week 24<br/>15 Jun - 21 Jun | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 25<br/>22 Jun - 28 Jun | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 26<br/>29 Jun - 5 Jul  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 27<br/>6 Jul - 12 Jul  |               |    @Xhoenix        | Q3 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 27<br/>6 Jul - 12 Jul  |    @Xhoenix           |        | Q3 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 28<br/>13 Jul - 19 Jul |               |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 
 ## Duties
