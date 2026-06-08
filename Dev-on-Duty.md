@@ -28,7 +28,7 @@
 | Week 20<br/>18 May - 24 May | @franbuehler  | 18 May, 09:10 CEST  |                    | GH: <br/>SO: [#1](https://stackoverflow.com/questions/79943941/http-403-forbidden-on-flutter-→-php-api-hostinger-cloud-hosting-issue-on-ios-o) <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 21<br/>25 May - 31 May | @airween      | 25 May, 10:44 CEST  |                    | GH: -<br/>SO: -<br/>ML: -<br/>TW: -<br/>Slack: -<br/>LinkedIn: [#1](https://www.linkedin.com/posts/mbowen_ending-waf-paranoia-share-7461220432864518144-qgvi/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAaLoNkBrT5FcxdvRb-gp9j8L2FVTQnLd6k) |
 | Week 22<br/>1 Jun - 7 Jun   | @azurit       | 1 Jun, 08:20 CET    |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 23<br/>8 Jun - 14 Jun  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 23<br/>8 Jun - 14 Jun  | @airween      | 8 Jun, 10:16 CEST   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 24<br/>15 Jun - 21 Jun | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 25<br/>22 Jun - 28 Jun | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 26<br/>29 Jun - 5 Jul  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
