@@ -30,7 +30,7 @@
 | Week 22<br/>1 Jun - 7 Jun   | @azurit       | 1 Jun, 08:20 CET    |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 23<br/>8 Jun - 14 Jun  | @airween      | 8 Jun, 10:16 CEST   |                    | GH: [#4662](https://github.com/coreruleset/coreruleset/issues/4662)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 24<br/>15 Jun - 21 Jun | @franbuehler  | 15 Jun, 09:12 CEST  |                    | GH: [#4668](https://github.com/coreruleset/coreruleset/issues/4668) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 25<br/>22 Jun - 28 Jun | @azurit       | 22 Jun, 12:55 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 25<br/>22 Jun - 28 Jun | @azurit       | 22 Jun, 12:55 CET   |                    | GH: [#4675](https://github.com/coreruleset/coreruleset/pull/4675)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 26<br/>29 Jun - 5 Jul  | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 27<br/>6 Jul - 12 Jul  | @Xhoenix      |                     | Q3 start           | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 28<br/>13 Jul - 19 Jul | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
