@@ -54,6 +54,7 @@ Archived previous meetings and their decisions are available in the [project cha
 ## Project discussions and decisions
 
 - Should we start testing PL-2 and higher for false positive to catch PR's that accidently introduce a big spike in false positives? See: https://github.com/coreruleset/coreruleset/issues/4660
+- 2026 CRS developer retreat 
 
 * FIXME: Please fill in
 
