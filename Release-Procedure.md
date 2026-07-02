@@ -4,7 +4,7 @@ Let's use as an example here the release semantic version `4.2.0`.
 
 ## Preparation
 
-👉 Send communications on internal channels when you start the release process. This should signal a merge freeze, so you can work without interruptions 👈
+👉 Send communications on internal channels when you start the release process. This should signal a merge freeze, so you can work without interruptions. Nobody outside the Release Master is allowed to merge during the merge freeze period. 👈
 
 - Send this text in the `#coreruleset-devs` channel in slack:  "👉 Started releasing v4.2.0 - Please do not merge anything until I say the sky is clear again". The release will involve approvals, so better to let the team know.
 - all [changes have proper tags for the release](https://github.com/coreruleset/coreruleset/pulls?q=is%3Apr+is%3Amerged+sort%3Acreated-desc). If there are PRs without tags, add them.
