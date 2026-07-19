@@ -54,7 +54,9 @@ These steps are performed exactly once when the LTS branch is created:
 
 Rather than waiting until a release is being cut to backport everything labeled `backport:lts-4.25.N` at once, cherry-pick each PR directly into `lts/v4.25.x` as soon as it merges to `main` and is labeled — one small, independent PR per backport. Batching many backports together right before a release compounds exactly the conflict risk this section exists to avoid: the longer a cherry-pick waits, the further `main` and `lts/v4.25.x` have drifted, and stacking several PRs' appended tests into the same YAML files at once produces tangled `test_id` collisions that are much harder to reason about than one at a time. Doing it incrementally keeps each conflict small and isolated, and keeps the branch continuously release-ready instead of requiring a scramble right before a release or when an urgent out-of-band security fix is needed.
 
-**`release/vX.Y.Z` branches are reserved for the actual release cut** (see "Prepare the Release" below) — never use that naming for an individual incremental backport, since it collides with the release-branch convention. Each backport gets its own short-lived branch instead.
+**`release/vX.Y.Z` branches are reserved for the actual release cut** (see "Prepare the Release" below) — never use that naming for an individual incremental backport, since it collides with the release-branch convention.
+
+**Never name an incremental backport branch under `lts/**` either.** A repository ruleset ("LTS releases") requires the two regression status checks to already be recorded for a commit before it can become the tip of any `refs/heads/lts/**` branch — including on first creation. A brand-new commit has never had CI run against it in any context, so pushing (or renaming into) a fresh `lts/v4.25.x-backport-...`-style branch is rejected outright (`GH013` / "repository rule violations"). Use the **`lts-backport/<PR#>`** prefix instead (`<PR#>` is the original PR number on `main`, e.g. `lts-backport/4713`) — a different top-level path segment, so the ruleset (which only matches `lts/**`) doesn't apply, and the branch can be created and pushed immediately.
 
 ### Label conventions
 
@@ -64,12 +66,12 @@ Rather than waiting until a release is being cut to backport everything labeled 
 
 ### Steps, per backport
 
-1. **Create a dedicated branch off the current LTS tip**, named `lts/v4.25.x-backport-<PR#>` (`<PR#>` is the original PR number on `main`, e.g. `lts/v4.25.x-backport-4713`):
+1. **Create a dedicated branch off the current LTS tip**, named `lts-backport/<PR#>`:
 
    ```bash
    git checkout lts/v4.25.x
    git pull origin lts/v4.25.x
-   git checkout -b lts/v4.25.x-backport-<PR#>
+   git checkout -b lts-backport/<PR#>
    ```
 
 2. **Cherry-pick the merged PR's commit(s)**:
@@ -89,9 +91,11 @@ Rather than waiting until a release is being cut to backport everything labeled 
 
 5. **Add the `CHANGES.md` entry for this backport in the same commit/PR**, not at release-cut time. Append to (or create, if this is the first backport this cycle) the `### v4.25.N - YYYY-MM-DD` section for the upcoming point release, with the date left as a literal `YYYY-MM-DD` placeholder until the release is actually cut. This spreads the changelog-writing work across the whole cycle instead of requiring someone to reconstruct it from a cherry-pick log right before release.
 
-6. **Push and open a PR**: `lts/v4.25.x-backport-<PR#>` targeting `lts/v4.25.x` directly, labeled `backport:release-lts-4.25.x` **and** `release:ignore`. Once merged, delete the branch — it's single-use, not reused across backports.
+6. **Push and open a PR**: `lts-backport/<PR#>` targeting `lts/v4.25.x` directly, labeled `backport:release-lts-4.25.x` **and** `release:ignore`. Once merged, delete the branch — it's single-use, not reused across backports.
 
 By the time an actual release is ready to cut, `lts/v4.25.x` already has every accumulated backport merged in directly, and `CHANGES.md` already has accurate entries for the cycle — "Prepare the Release" below only needs to fill in the date and bump the version, not reconstruct any of it.
+
+**Never rename a branch that has an open PR against it, for any reason** (fixing a typo, matching a naming convention, anything) — GitHub's branch-rename API closes the PR instead of repointing it to the new name, discarding no data but forcing you to recreate the PR (same title/body/labels/reviewers, new number) from the renamed branch. If a backport branch is misnamed, either live with it for that one backport or accept the PR-recreation churn; don't assume the rename will follow through.
 
 ## LTS Point Release Procedure (Recurring)
 
