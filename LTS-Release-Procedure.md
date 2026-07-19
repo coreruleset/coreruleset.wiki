@@ -50,6 +50,52 @@ These steps are performed exactly once when the LTS branch is created:
    - Require status checks to pass.
    - Do not allow force pushes.
 
+## Incremental Cherry-Pick Workflow (Between Releases)
+
+Rather than waiting until a release is being cut to backport everything labeled `backport:lts-4.25.N` at once, cherry-pick each PR onto the release branch as soon as it merges to `main` and is labeled. Batching many backports together right before a release compounds exactly the conflict risk this section exists to avoid: the longer a cherry-pick waits, the further `main` and `lts/v4.25.x` have drifted, and stacking several PRs' appended tests into the same YAML files at once produces tangled `test_id` collisions that are much harder to reason about than one at a time. Doing it incrementally keeps each conflict small and isolated, and keeps the branch continuously release-ready instead of requiring a scramble right before a release or when an urgent out-of-band security fix is needed.
+
+### Label conventions
+
+- `backport:lts-4.25.N` — applied to the **original PR on `main`** to mark it as queued for backporting. This is the to-do label; do not reuse it on the release/backport PR itself.
+- `backport:release-lts-4.25.x` — applied to the **release branch's own PR** (`release/v4.25.N` targeting `lts/v4.25.x`), which accumulates the incrementally cherry-picked commits over the cycle.
+
+### Steps, per backport
+
+1. **Create or fast-forward the release branch.** If `release/v4.25.N` doesn't exist yet for this cycle, cut it from the current `lts/v4.25.x` tip:
+
+   ```bash
+   git checkout lts/v4.25.x
+   git pull origin lts/v4.25.x
+   git checkout -b release/v4.25.N
+   ```
+
+   If a stale local `release/v4.25.N` already exists from an earlier backport this cycle, fast-forward it instead of recreating it — confirm it's a clean ancestor of the LTS tip first:
+
+   ```bash
+   git merge-base --is-ancestor release/v4.25.N lts/v4.25.x && git merge --ff-only lts/v4.25.x
+   ```
+
+2. **Cherry-pick the merged PR's commit(s)**, in `mergedAt` order relative to any other pending backports:
+
+   ```bash
+   git cherry-pick -n <commit-sha>
+   ```
+
+3. **Resolve conflicts by intent, not by line.** The two shapes to expect:
+   - **Generated-regex conflicts** (`.ra` files and their compiled `rules/*.conf` output): never hand-merge two conflicting regex strings. If the LTS branch's `.ra` file has diverged from `main`'s — e.g. it predates an unrelated formatting/refactor PR that was never itself backported — re-derive the *equivalent* fix directly against the LTS branch's own `.ra` structure instead of pulling in the unrelated refactor just to make the cherry-pick apply cleanly. Then run `crs-toolchain regex compare <id>` to see the diff, `crs-toolchain regex update <id>` to regenerate, and `crs-toolchain regex compare <id>` again to confirm it now matches.
+   - **Test file `test_id` collisions**: keep the LTS-only tests first, append the incoming ones, then run `crs-toolchain util renumber-tests <id>` to close any gaps or renumber into a clean sequence.
+
+4. **Verify before pushing**:
+   - Revert the fix in the working tree and confirm the newly-merged tests fail; reinstate and confirm they pass. This proves the backport actually changes behavior on this branch, not just that the diff applied cleanly.
+   - Run the full regression suite for the affected rule family — shared `.ra` includes can affect sibling rules.
+   - Run the CI-pinned `crs-linter` against **both** the unmodified LTS baseline and the branch with the cherry-pick applied, and diff the `::error` lines. The bar is "no new errors," not "zero errors" — LTS branches carry pre-existing, unrelated lint deviations.
+
+5. **Add the `CHANGES.md` entry for this backport now**, not at release-cut time — one entry per backport, appended to the same `### v4.25.N - YYYY-MM-DD` section (create that section, with the date left as a literal `YYYY-MM-DD` placeholder, the first time it's needed this cycle). This spreads the changelog-writing work across the whole cycle instead of requiring someone to reconstruct it from a cherry-pick log right before release.
+
+6. **Push and open (or update) the PR**: `release/v4.25.N` targeting `lts/v4.25.x`, labeled `backport:release-lts-4.25.x`. If the PR already exists from an earlier backport this cycle, this step just adds a commit to it.
+
+By the time an actual release is ready to cut, "Prepare the Release" below is mostly already done — the release branch exists, is up to date, and `CHANGES.md` already has accurate entries; only the date placeholder and version bump remain.
+
 ## LTS Point Release Procedure (Recurring)
 
 For each LTS point release (v4.25.1, v4.25.2, ...):
@@ -71,7 +117,7 @@ For each LTS point release (v4.25.1, v4.25.2, ...):
 
    where `N-1` is the previous point release number. Verify that every commit falls within the backport policy.
 
-3. Create a release branch:
+3. Create a release branch — **or, if backports for this cycle were already cherry-picked incrementally** (see [Incremental Cherry-Pick Workflow](#incremental-cherry-pick-workflow-between-releases) above), `release/v4.25.N` already exists with an open PR against `lts/v4.25.x`; just check it out and pull the latest instead of recreating it:
 
    ```bash
    git checkout lts/v4.25.x
@@ -79,7 +125,7 @@ For each LTS point release (v4.25.1, v4.25.2, ...):
    git checkout -b release/v4.25.N
    ```
 
-4. Update `CHANGES.md` with the changes included in this release. Use a concise format:
+4. Update `CHANGES.md` with the changes included in this release. **If entries were already added incrementally per backport**, this is just filling in the actual date on the `### v4.25.N - YYYY-MM-DD` heading and doing a final read-through, not writing it from scratch. Otherwise, reconstruct it from the cherry-pick log using this concise format:
 
    ```markdown
    ### v4.25.N - YYYY-MM-DD
@@ -99,7 +145,7 @@ For each LTS point release (v4.25.1, v4.25.2, ...):
 
 6. Do a `git diff` and review for anomalies. Commit the changes.
 
-7. Create a PR from `release/v4.25.N` targeting `lts/v4.25.x`. Add labels: `release` and `release:ignore`.
+7. Create a PR from `release/v4.25.N` targeting `lts/v4.25.x` — **or, if the PR already exists from incremental backporting**, add the `release` and `release:ignore` labels to it now (alongside its existing `backport:release-lts-4.25.x` label) rather than opening a new one.
 
 8. Get at least one core developer approval.
 
