@@ -60,6 +60,7 @@ Rather than waiting until a release is being cut to backport everything labeled 
 
 - `backport:lts-4.25.N` — applied to the **original PR on `main`** to mark it as queued for backporting. This is the to-do label; do not reuse it on the backport PR itself.
 - `backport:release-lts-4.25.x` — applied to **each individual backport PR** that merges the fix directly into `lts/v4.25.x`.
+- `release:ignore` — also applied to **each individual backport PR**. Without it, the backport PR gets picked up as an unreleased change against `main` (since it's a merged PR that was never itself merged to `main`) and ends up listed in `main`'s own release notes/changelog generation, even though it's LTS-only content that's already covered by the LTS release's own `CHANGES.md` entry.
 
 ### Steps, per backport
 
@@ -88,7 +89,7 @@ Rather than waiting until a release is being cut to backport everything labeled 
 
 5. **Add the `CHANGES.md` entry for this backport in the same commit/PR**, not at release-cut time. Append to (or create, if this is the first backport this cycle) the `### v4.25.N - YYYY-MM-DD` section for the upcoming point release, with the date left as a literal `YYYY-MM-DD` placeholder until the release is actually cut. This spreads the changelog-writing work across the whole cycle instead of requiring someone to reconstruct it from a cherry-pick log right before release.
 
-6. **Push and open a PR**: `lts/v4.25.x-backport-<PR#>` targeting `lts/v4.25.x` directly, labeled `backport:release-lts-4.25.x`. Once merged, delete the branch — it's single-use, not reused across backports.
+6. **Push and open a PR**: `lts/v4.25.x-backport-<PR#>` targeting `lts/v4.25.x` directly, labeled `backport:release-lts-4.25.x` **and** `release:ignore`. Once merged, delete the branch — it's single-use, not reused across backports.
 
 By the time an actual release is ready to cut, `lts/v4.25.x` already has every accumulated backport merged in directly, and `CHANGES.md` already has accurate entries for the cycle — "Prepare the Release" below only needs to fill in the date and bump the version, not reconstruct any of it.
 
