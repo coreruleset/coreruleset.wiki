@@ -51,6 +51,14 @@ General description of likely weather/climate.
 
 ## Daily schedules
 
+### TEMPLATE Schedule 1: We work in the venue all day, Sunday, Monday, Wednesday, Thursday, Saturday
+
+| *Timeslot*  | *Topic* | *Remarks* |
+|-------------|---------|-----------|
+| 0800 - 0900 | Breakfast |         |
+| 0900 - 1230 | Big Projects |      |
+| 1230 - 1400 | Extended lunch time | |
+
 ### Power connector type
 
 The UK uses three-pin [Type G](https://www.worldstandards.eu/electricity/plugs-and-sockets/g/) power plugs and sockets (the same as Ireland).
