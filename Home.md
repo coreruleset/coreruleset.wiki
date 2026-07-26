@@ -38,6 +38,10 @@ Welcome to the CRS Project wiki!
 
 * [[Dev-Retreat-Packing-List]]
 
+### Dev-Retreat-2026 Southampton [TBC]
+* [[Dev Retreat in Southampton Overview|Dev-Retreat-2026]]
+* [[Dev Retreat Topics|Dev-Retreat-2026-Topics]]
+
 ### Dev-Retreat-2025 Bern
 * [[Dev Retreat in Bern Overview|Dev Retreat Bern 2025]]
 * [[Dev Retreat Topics|Dev Retreat 2025 Topics]]
