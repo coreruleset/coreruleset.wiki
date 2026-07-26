@@ -96,11 +96,7 @@ One thing we would like to avoid is people feeling it's obvious they contributed
 |-------------|--------|----------------|----------------------|--------------------------------------------------------------------|
 | Foo @foobar | dev    | full           | none                 | Dev-on-duty                                                        |
 
-## Getting around in Host City
-
-## Safety
-
-### Sports
+### Getting around in Host City
 
 ### Power connector type
 
@@ -123,8 +119,3 @@ As of 16 September, via Google: 1 GBP = 1.19 EUR = 1.11 CHF = X USD
 [Tipping](https://en.wikipedia.org/wiki/Gratuity) is generally _not_ expected in the UK. The assumption is that service staff are paid sufficiently to not require tips (although low pay is increasingly an issue in the UK.)
 
 The only exceptions to this likely to be encountered are eating at a restaurant (you may find a ~10% 'service charge' automatically added to the bill: if so, there's usually no need to add an _additional_ tip on top of that, unless you receive spectacular service) and maybe taxi journeys (consider rounding up to the nearest pound, e.g. a £9.30 taxi journey becomes £10).
-
-## More about Host Country And City
-
-- General but helpful facts about [Switzerland](https://bern.com/en?srsltid=AfmBOoon66tr5g9u4mrWM86TeDtnP7o7_7SxKoMesul-k1vzZ3CjzxTl)
-- More tourist information about [Bern](https://bern.com/en?srsltid=AfmBOoon66tr5g9u4mrWM86TeDtnP7o7_7SxKoMesul-k1vzZ3CjzxTl)
