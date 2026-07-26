@@ -36,8 +36,6 @@ Description of venue and its location.
 
 ### By Road 🚗
 
-## Food
-
 ## Weather
 
 ### Host City Climate
@@ -59,11 +57,36 @@ General description of likely weather/climate.
 | 0900 - 1230 | Big Projects |      |
 | 1230 - 1400 | Extended lunch time | |
 
+## External activities
+
+Here is a list of activity ideas:
+
+* Foo
+* Bar
+
+## Participants/Capacity
+
+### Minimal contribution to qualify for participation as developer
+
+We ask all developers to state what they think they contributed to the project. Everyone should decide for themselves, whether they feel they qualify for participation. The project leaders may reach out when they feel that the qualification is not justified.
+
+One thing we would like to avoid is people feeling it's obvious they contributed a ton and they do not want to declare this themselves. It's important everyone writes a few items or the plan does not work and we need to become stricter. So please fill out the column.
+
+| Name        | Role   | Length of stay | Dietary requirements | Self-declaration of contribution to project since last dev retreat | 
+|-------------|--------|----------------|----------------------|--------------------------------------------------------------------|
+| Foo @foobar | dev    | full           | none                 | Dev-on-duty                                                        |
+
+## Getting around in Host City
+
+## Safety
+
+### Sports
+
 ### Power connector type
 
 The UK uses three-pin [Type G](https://www.worldstandards.eu/electricity/plugs-and-sockets/g/) power plugs and sockets (the same as Ireland).
 
-## Drinking Water
+### Drinking water
 
 ### Currency, paying
 
@@ -83,34 +106,3 @@ The only exceptions to this likely to be encountered are eating at a restaurant 
 
 - General but helpful facts about [Switzerland](https://bern.com/en?srsltid=AfmBOoon66tr5g9u4mrWM86TeDtnP7o7_7SxKoMesul-k1vzZ3CjzxTl)
 - More tourist information about [Bern](https://bern.com/en?srsltid=AfmBOoon66tr5g9u4mrWM86TeDtnP7o7_7SxKoMesul-k1vzZ3CjzxTl)
-
-### Special Events In Bern During The CRS Dev Retreat 2025
-
-#### Ziebelemärit
-[A market](https://bern.com/en/event/onion-market-zibelemarit_704295616?date=2025-11-24) taking place always at the end of November every year and focusing on onions (“Ziebele” is the Bernese word for "onion", "Märit" the word for "market).
-
-#### Sternenmarkt
-One of the newer but most charming [Christmas markets in Bern](https://bernersternenmarkt.ch).
-
-#### Rendez-vous Bundesplatz
-[A captivating audiovisual display](https://bern.com/en/event/onion-market-zibelemarit_704295616?date=2025-11-24) at the Swiss parliament building.
-
-## Participants/Capacity
-
-### Minimal contribution to qualify for participation as developer
-
-We ask all developers to state what they think they contributed to the project. Everyone should decide for themselves, whether they feel they qualify for participation. The project leaders may reach out when they feel that the qualification is not justified.
-
-One thing we would like to avoid is people feeling it's obvious they contributed a ton and they do not want to declare this themselves. It's important everyone writes a few items or the plan does not work and we need to become stricter. So please fill out the column.
-
-| Name        | Role   | Length of stay | Dietary requirements | Self-declaration of contribution to project since last dev retreat | 
-|-------------|--------|----------------|----------------------|--------------------------------------------------------------------|
-| Foo @foobar | dev    | full           | none                 | Dev-on-duty                                                        |
-
-## Getting around in Host City
-
-## Safety
-
-## External activities
-
-### Sports
