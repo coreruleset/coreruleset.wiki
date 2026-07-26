@@ -38,14 +38,6 @@ Description of venue and its location.
 
 ## Food
 
-## Getting around in Host City
-
-## Safety
-
-## External activities
-
-### Sports
-
 ## Weather
 
 ### Host City Climate
@@ -103,15 +95,14 @@ We ask all developers to state what they think they contributed to the project. 
 
 One thing we would like to avoid is people feeling it's obvious they contributed a ton and they do not want to declare this themselves. It's important everyone writes a few items or the plan does not work and we need to become stricter. So please fill out the column.
 
-| Name                          | Role   | Length of Stay  | Dietary requirements | Self-declaration of contribution to project since last dev retreat | 
-|-------------------------------|--------|-----------------|------------|--------------------------------------------------------------------|
-| Franziska Bühler @franbuehler | dev    | full           | standard              | Dev-on-duty, CRS chats, few PRs |
-| Christian Folini @dune73      | dev    | full           | standard              | My contribution has gone down to the minimum, but I reviewed a few PRs, I hosted the first two community calls |
-| Ervin Hegedüs @airween        | dev    | full           | standard              | Rewrite CRS linter; Design new SecLang; Review new seclang-parser; Write tests for ModSecurity (MRTS); Other ModSecurity things (tons of them); CRS self-documentation "project" |
-| Andrew Howe @RedXanadu        | dev    | full           | vegetarian            | Dev-on-Duty coordination & participation; contributed to a few issues this year; found/fixed a few ModSec bugs (inc. CVE-2025-52891). This has generally been my least active year with CRS, overall. |
-| Max Leske @theseion           | dev    | full           | standard              | Tool maintenance and development, containers maintainer, website |
-| Jozef Sudolský @azurit        | dev    | 25. - 29.      | standard              | Lots of PRs, Dev-On-Duty, Referer hardening plugin |
-| Felipe Zipitría @fzipi        | dev    | full           | standard              | Co-leading, crslang, projects, etc. |
-| Matteo Pace @M4tteoP            | dev / guest | 25. - 29. | standard            | - |
-| Michela Toscano @michelamarie | guest  | full           | -                     | - |
-| Agustin de Leon @agustindeleon | guest | full           | standard | seclang ANTLR based parser and CRSLang project |
+| Name        | Role   | Length of stay | Dietary requirements | Self-declaration of contribution to project since last dev retreat | 
+|-------------|--------|----------------|----------------------|--------------------------------------------------------------------|
+| Foo @foobar | dev    | full           | none                 | Dev-on-duty                                                        |
+
+## Getting around in Host City
+
+## Safety
+
+## External activities
+
+### Sports
