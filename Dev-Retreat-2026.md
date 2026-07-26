@@ -25,9 +25,14 @@ Description of venue and its location.
 
 ### Airports ✈️
 
-#### asdf
+* **Milan Malpensa Airport** (MXP) (Aeroporto di Milano Malpensa) ([Map](https://www.openstreetmap.org/way/240969735))
+  * Closer to the venue, but fewer flights from some locations.
+* **Other Airport** (OTH) ([Map](https://www.openstreetmap.org/way/240969735))
 
 ### Trains 🚅
+
+* **Gazzada-Schianno-Morazzone Station** ([Map](https://www.openstreetmap.org/node/793765655))
+  * 250 metres from the venue.
 
 ### By Road
 
