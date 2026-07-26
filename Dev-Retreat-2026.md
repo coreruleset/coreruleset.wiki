@@ -36,9 +36,9 @@ Description of venue and its location.
 
 ### By Road 🚗
 
-## Getting around in Host City
-
 ## Food
+
+## Getting around in Host City
 
 ## Safety
 
@@ -56,6 +56,8 @@ General description of likely weather/climate.
 - MONTH Mean Daily Low: y °C
 
 ### Weather Forecast
+
+## Daily schedules
 
 ## Power connector type
 
@@ -81,7 +83,7 @@ One of the newer but most charming [Christmas markets in Bern](https://bernerste
 #### Rendez-vous Bundesplatz
 [A captivating audiovisual display](https://bern.com/en/event/onion-market-zibelemarit_704295616?date=2025-11-24) at the Swiss parliament building.
 
-## Participants
+## Participants/Capacity
 
 ### Minimal contribution to qualify for participation as developer
 
