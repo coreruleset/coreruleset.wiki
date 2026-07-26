@@ -21,15 +21,13 @@ Address continued<br>
 
 Description of venue and its location.
 
-## Location
+## Getting there
 
-Description of host city and what it has to offer.
+### Airports ✈️
 
-## Getting There
+#### asdf
 
-### From the Airports
-
-### By Train
+### Trains 🚅
 
 ### By Road
 
