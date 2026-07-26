@@ -88,6 +88,8 @@ The UK uses three-pin [Type G](https://www.worldstandards.eu/electricity/plugs-a
 
 ### Drinking water
 
+Tap water is safe to drink everywhere in the UK, unless otherwise stated (e.g. a sink in a train toilet might have a sign stating "Not drinking water".)
+
 ### Currency, paying
 
 The official currency is the British pound / pound sterling (GBP) (£).
