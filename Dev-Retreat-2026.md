@@ -4,7 +4,11 @@ See separate page at `https://github.com/coreruleset/coreruleset/wiki/Dev-Retrea
 
 ## Dates
 
-TBC
+TBC (these are templated dates, please ignore :) )
+
+* Sat Oct XX - Sat Nov XX
+* The first meal we'll serve will be dinner on Oct XX
+* The last meal we'll serve will be breakfast on Nov XX
 
 ## The Venue
 
