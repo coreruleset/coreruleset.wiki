@@ -1,0 +1,91 @@
+## Topics
+
+See separate page at `https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2026-Topics`
+
+## Dates
+
+TBC
+
+## The Venue
+
+[Hotel Foo](https://example.com), Location
+
+Description of venue and its location.
+
+## Location
+
+Description of host city and what it has to offer.
+
+## Getting There
+
+### From the Airports
+
+### By Train
+
+### By Road
+
+## Getting around in Host City
+
+## Food
+
+## Safety
+
+## External activities
+
+### Sports
+
+## Weather
+
+### Host City Climate
+
+General description of likely weather/climate.
+
+- MONTH Mean Daily High: x °C
+- MONTH Mean Daily Low: y °C
+
+### Weather Forecast
+
+## Power connector type
+
+## Drinking Water
+
+## Currency, paying
+
+### Tipping culture
+
+## More about Host Country And City
+
+- General but helpful facts about [Switzerland](https://bern.com/en?srsltid=AfmBOoon66tr5g9u4mrWM86TeDtnP7o7_7SxKoMesul-k1vzZ3CjzxTl)
+- More tourist information about [Bern](https://bern.com/en?srsltid=AfmBOoon66tr5g9u4mrWM86TeDtnP7o7_7SxKoMesul-k1vzZ3CjzxTl)
+
+### Special Events In Bern During The CRS Dev Retreat 2025
+
+#### Ziebelemärit
+[A market](https://bern.com/en/event/onion-market-zibelemarit_704295616?date=2025-11-24) taking place always at the end of November every year and focusing on onions (“Ziebele” is the Bernese word for "onion", "Märit" the word for "market).
+
+#### Sternenmarkt
+One of the newer but most charming [Christmas markets in Bern](https://bernersternenmarkt.ch).
+
+#### Rendez-vous Bundesplatz
+[A captivating audiovisual display](https://bern.com/en/event/onion-market-zibelemarit_704295616?date=2025-11-24) at the Swiss parliament building.
+
+## Participants
+
+### Minimal contribution to qualify for participation as developer
+
+We ask all developers to state what they think they contributed to the project. Everyone should decide for themselves, whether they feel they qualify for participation. The project leaders may reach out when they feel that the qualification is not justified.
+
+One thing we would like to avoid is people feeling it's obvious they contributed a ton and they do not want to declare this themselves. It's important everyone writes a few items or the plan does not work and we need to become stricter. So please fill out the column.
+
+| Name                          | Role   | Length of Stay  | Dietary requirements | Self-declaration of contribution to project since last dev retreat | 
+|-------------------------------|--------|-----------------|------------|--------------------------------------------------------------------|
+| Franziska Bühler @franbuehler | dev    | full           | standard              | Dev-on-duty, CRS chats, few PRs |
+| Christian Folini @dune73      | dev    | full           | standard              | My contribution has gone down to the minimum, but I reviewed a few PRs, I hosted the first two community calls |
+| Ervin Hegedüs @airween        | dev    | full           | standard              | Rewrite CRS linter; Design new SecLang; Review new seclang-parser; Write tests for ModSecurity (MRTS); Other ModSecurity things (tons of them); CRS self-documentation "project" |
+| Andrew Howe @RedXanadu        | dev    | full           | vegetarian            | Dev-on-Duty coordination & participation; contributed to a few issues this year; found/fixed a few ModSec bugs (inc. CVE-2025-52891). This has generally been my least active year with CRS, overall. |
+| Max Leske @theseion           | dev    | full           | standard              | Tool maintenance and development, containers maintainer, website |
+| Jozef Sudolský @azurit        | dev    | 25. - 29.      | standard              | Lots of PRs, Dev-On-Duty, Referer hardening plugin |
+| Felipe Zipitría @fzipi        | dev    | full           | standard              | Co-leading, crslang, projects, etc. |
+| Matteo Pace @M4tteoP            | dev / guest | 25. - 29. | standard            | - |
+| Michela Toscano @michelamarie | guest  | full           | -                     | - |
+| Agustin de Leon @agustindeleon | guest | full           | standard | seclang ANTLR based parser and CRSLang project |
