@@ -59,10 +59,30 @@ General description of likely weather/climate.
 
 ## External activities
 
-Here is a list of activity ideas:
+We are planning some activities to do as a group while at the retreat. Here are some options:
 
-* Foo
-* Bar
+TEMPLATE IDEAS, PLEASE IGNORE FOR NOW :)
+
+### Near Southampton
+
+- [Bletchley Park](https://bletchleypark.org.uk/plan-a-visit/groups-2/)
+  - Let's crack some enigmas! WWII, the Engima machine, Alan Turing, Colossus: the world's first programmable digital electronic computer…
+
+### London
+
+- [Tate Modern](https://www.tate.org.uk/visit/tate-modern)
+  - Large gallery of modern and contemporary art
+- [V&A _(Victoria and Albert Museum)_](https://www.vam.ac.uk/)
+  - "The world's largest museum of applied arts, decorative arts and design"
+- [The Royal Observatory (& Planetarium)](https://www.rmg.co.uk/royal-observatory/)
+  - Home of Greenwich Mean Time (GMT) & the Prime Meridian (0° longitude)
+- [Natural History Museum](https://www.nhm.ac.uk/)
+  - Think dinosaur skeletons, fossils, and all things nature
+- [Science Museum](https://www.sciencemuseum.org.uk/)
+  - Interactive science/art exhibitions
+- [The Postal Museum](https://www.postalmuseum.org/)
+  - 500 years of postal history and "ride on Mail Rail, London’s secret Post Office underground railway" (I'm told that the tiny train is fun)
+- [St Paul's Cathedral](https://www.stpauls.co.uk/)
 
 ## Participants/Capacity
 
