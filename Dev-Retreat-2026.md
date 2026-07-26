@@ -34,7 +34,7 @@ Description of venue and its location.
 * **Gazzada-Schianno-Morazzone Station** ([Map](https://www.openstreetmap.org/node/793765655))
   * 250 metres from the venue.
 
-### By Road
+### By Road 🚗
 
 ## Getting around in Host City
 
