@@ -10,9 +10,14 @@ TBC (these are templated dates, please ignore :) )
 * The first meal we'll serve will be dinner on Oct XX
 * The last meal we'll serve will be breakfast on Nov XX
 
-## The Venue
+## The venue
 
-[Hotel Foo](https://example.com), Location
+### Location
+
+[Hotel Foo](https://example.com)<br>
+Address Line 1<br>
+Address continued<br>
+([Map](https://www.openstreetmap.org/))
 
 Description of venue and its location.
 
