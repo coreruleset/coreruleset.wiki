@@ -53,9 +53,7 @@ Archived previous meetings and their decisions are available in the [project cha
 
 ## Project discussions and decisions
 
-- Should we start testing PL-2 and higher for false positive to catch PR's that accidently introduce a big spike in false positives? See: https://github.com/coreruleset/coreruleset/issues/4660
-- 2026 CRS developer retreat 
-
+- We have lots of open issues for creating plugins and there hasn't been much movement on these issues. Should we close these issues, move them to the plugin registry so that maybe the community will create a 3rd party plugin, or close them? We probably don't have the manpower to develop all these plugins and maintain them. https://github.com/coreruleset/coreruleset/issues/2127 https://github.com/coreruleset/coreruleset/issues/2500 https://github.com/coreruleset/coreruleset/issues/2501 https://github.com/coreruleset/coreruleset/issues/2502 https://github.com/coreruleset/coreruleset/issues/4479 https://github.com/coreruleset/coreruleset/issues/4527
 * FIXME: Please fill in
 
 ## Rules development, key project numbers
