@@ -57,7 +57,7 @@ Archived previous meetings and their decisions are available in the [project cha
   - [Write an OData rule exclusion set (#2127)](https://github.com/coreruleset/coreruleset/issues/2127)
   - [Write a GeoIP plugin (#2500)](https://github.com/coreruleset/coreruleset/issues/2500)
   - [Write an RBL plugin (#2501)](https://github.com/coreruleset/coreruleset/issues/2501)
-  - [Write an XML external (XEE) entity plugin (#2502)](https://github.com/coreruleset/coreruleset/issues/2502)
+  - [Write an XML external entity (XEE) plugin (#2502)](https://github.com/coreruleset/coreruleset/issues/2502)
   - [Write an HTTPD fingerprinting plugin (#4479)](https://github.com/coreruleset/coreruleset/issues/4479)
   - [Write an AI crawler detection plugin (#4527)](https://github.com/coreruleset/coreruleset/issues/4527)
 * FIXME: Please fill in
