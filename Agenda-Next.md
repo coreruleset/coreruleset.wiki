@@ -49,7 +49,7 @@ Archived previous meetings and their decisions are available in the [project cha
 
 #### Containers
 
-* FIXME: Please fill in
+* nginx image adds HTTP3 support: https://github.com/coreruleset/modsecurity-crs-docker/pull/457
 
 ## Project discussions and decisions
 
