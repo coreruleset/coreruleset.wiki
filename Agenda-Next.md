@@ -45,7 +45,22 @@ Archived previous meetings and their decisions are available in the [project cha
 
 #### Testing incl. Seaweed and many future plans
 
-* FIXME: Please fill in
+[Project Seaweed](https://github.com/coreruleset/project-seaweed) (the weekly CRS-vs-CVE scan) got a round of fixes. The short version: it was testing far fewer CVEs than it appeared to, and mis-reporting some of what it did test. Decisions and the measurements behind them are recorded in [docs/adr](https://github.com/coreruleset/project-seaweed/tree/main/docs/adr).
+
+* **Gated CVE templates never fired their payload.** Many Nuclei CVE templates only send the attack if an earlier request recognises the app (`flow: http(1) && http(2)`). Against the old fixed-response backend, 101 of 114 such templates stopped at the fingerprint step — and were reported as "not blocked" for payloads that were never sent. The backend is now an nginx mock serving a page generated from the templates' own fingerprint strings: [#150](https://github.com/coreruleset/project-seaweed/pull/150)
+* **The templates are pinned.** They used to be downloaded fresh on every run, so week-to-week numbers were not comparable. Pinning also exposed that the generated fingerprint page had drifted badly: it covered 102 of 264 gated templates in the version actually being scanned, and 264 of 264 once regenerated. CI now fails if it drifts again: [#156](https://github.com/coreruleset/project-seaweed/pull/156)
+* **A dead backend was scored as the WAF failing to block.** 1158 of 7752 responses in the last archived run were `503`s from an unreachable backend, every one counted as an attack getting through. The run now waits for a request to round-trip through the WAF before scanning, buckets upstream errors (`408/500/502/503/504`) separately from verdicts, and fails outright above a 10% error rate: [#150](https://github.com/coreruleset/project-seaweed/pull/150), [#151](https://github.com/coreruleset/project-seaweed/pull/151)
+* **Reports are per CVE.** Each CVE lands in exactly one bucket — blocked, partially blocked, not blocked, no verdict. Also fixed: a 64 KB line limit that silently dropped whole trace files, a glob that only ever matched one directory level, and clustered traces that put 20 empty-string entries in the last report: [#151](https://github.com/coreruleset/project-seaweed/pull/151)
+* **The CRS audit log is now collected** as a run artifact, with the rule IDs behind each block (55 distinct CRS rules in a small test run). Previously it was written inside the container and thrown away. Same change stopped the WAF error log from flooding the job log — tens of MB down to ~15 KB: [#156](https://github.com/coreruleset/project-seaweed/pull/156)
+* **A failed run used to say nothing at all.** Slack now gets a red alert on failure, and the success summary leads with the block rate rather than six raw counts: [#155](https://github.com/coreruleset/project-seaweed/pull/155), [#157](https://github.com/coreruleset/project-seaweed/pull/157)
+* **CI runs the tests and linters on PRs.** CodeQL was already running; the project's own tests and linters were not: [#154](https://github.com/coreruleset/project-seaweed/pull/154)
+
+Still open, and worth a few minutes of discussion:
+
+* **Run-over-run comparison** — "CVE-X was blocked last week, isn't now" is the signal a weekly job should produce. Currently the README says TBD.
+* **Telling a CRS block from any other 403** — the audit log is now collected but not yet read by the report, so an Apache `400` still counts as "not blocked".
+* **Paranoia level sweep** — everything runs at PL4 only; the PL1–PL4 curve is more interesting to us.
+* **False positive rate** — a block rate with no FP rate is unfalsifiable. Possibly reuse the go-ftw corpus.
 
 #### Containers
 
