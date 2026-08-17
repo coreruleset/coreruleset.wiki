@@ -38,7 +38,7 @@
 | Week 30<br/>27 Jul - 2 Aug  | @Xhoenix      | 27 July, 08:00 IST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1785413364538049?thread_ts=1785413364.538049&cid=CBKGH8A5P)<br/>LinkedIn: |
 | Week 31<br/>3 Aug - 9 Aug   | @airween      | 03 Aug, 10:24 CEST  |                    | GH: [#4753](https://github.com/coreruleset/coreruleset/issues/4753), [#4754](https://github.com/coreruleset/coreruleset/issues/4754)<br/>SO: -<br/>ML: -<br/>TW: -<br/>Slack: -<br/>LinkedIn: |
 | Week 32<br/>10 Aug - 16 Aug | @franbuehler  | 10 Aug, 09:42 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 33<br/>17 Aug - 23 Aug | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 33<br/>17 Aug - 23 Aug | @azurit       | 17 Aug, 11:10 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 34<br/>24 Aug - 30 Aug | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 35<br/>31 Aug - 6 Sept | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 36<br/>7 Sept - 13 Sept | @Xhoenix     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
