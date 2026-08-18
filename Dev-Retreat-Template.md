@@ -1,4 +1,5 @@
-For the page:
+To stay consistent you should title your new page using the format:
+
 Dev-Retreat-20XX
 
 Here is a basic template mashed together in 2026 from all of the previous Dev Retreat wiki pages.
