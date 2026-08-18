@@ -49,20 +49,22 @@ Archived previous meetings and their decisions are available in the [project cha
 
 **The WAF under test was CRS 4.1.0**, pinned by a dated tag Renovate could not parse, so it sat 27 releases behind while everything was measured against current templates. Now on 4.28.0 ([#174](https://github.com/coreruleset/project-seaweed/pull/174)).
 
-Current numbers, from [run 32084724654](https://github.com/coreruleset/project-seaweed/actions/runs/32084724654), 2710 CVEs:
+Current numbers, from [run 32088128453](https://github.com/coreruleset/project-seaweed/actions/runs/32088128453), 3289 CVEs:
 
 | paranoia | CVEs blocked | rate | false positives |
 | --- | --- | --- | --- |
-| PL1 | 1375 | 54% | 0 |
-| PL2 | 1465 | 58% | 0 |
-| PL3 | 1520 | 60% | 0 |
-| PL4 | 1623 | 64% | 0 |
+| PL1 | 1495 | 48% | 0 |
+| PL2 | 1651 | 53% | 0 |
+| PL3 | 1889 | 60% | 0 |
+| PL4 | 2021 | 64% | 0 |
 
 Previously only PL4 was scanned and no false positive rate existed.
 
 * **False positives** are measured by replaying the 940 stages of the CRS regression suite that assert a rule must not fire, and reading the audit log for whether one did. Calibrated against go-ftw: on CRS's own reference stack go-ftw reports 0 failures, on ours it reports 100 and seaweed finds 97 of them — a strict subset. Matching the WAF's CRS release to the corpus takes both to 0. ([#173](https://github.com/coreruleset/project-seaweed/pull/173), [#175](https://github.com/coreruleset/project-seaweed/pull/175))
 * **Reclassification.** 789 CVEs reported "not blocked" became 557. 136 requests were refused by Apache before the backend saw them, mostly `%2f` rejected by `AllowEncodedSlashes`; 66 CVEs were never gated and so never untested, 20 of which were blocked and filed under the opposite label. ([#159](https://github.com/coreruleset/project-seaweed/pull/159), [#166](https://github.com/coreruleset/project-seaweed/pull/166), [#168](https://github.com/coreruleset/project-seaweed/pull/168))
-* **Coverage.** Flow-gated templates stopped at their detection step and were counted as unblocked. A generated fingerprint page fixed 91 of 114; extracting `dsl` gate literals took the untested count from 194 to 80. ([#150](https://github.com/coreruleset/project-seaweed/pull/150), [#167](https://github.com/coreruleset/project-seaweed/pull/167))
+* **Coverage: 2710 CVEs tested became 3289, and 3775 requests became 5355.** Flow-gated templates stopped at their detection step; a generated fingerprint page and `dsl` gate literals fixed most. Beyond that, templates were failing for reasons unrelated to gates: no `{{username}}`/`{{password}}` supplied, payload wordlists unreadable because the templates were mounted outside nuclei's own directory, and `-ni` disabling interactsh so every `oast`-tagged template was skipped. Interactsh now runs as a side container, self-hosted, so nothing leaves the runner. ([#150](https://github.com/coreruleset/project-seaweed/pull/150), [#167](https://github.com/coreruleset/project-seaweed/pull/167), [#177](https://github.com/coreruleset/project-seaweed/pull/177), [#178](https://github.com/coreruleset/project-seaweed/pull/178), [#180](https://github.com/coreruleset/project-seaweed/pull/180))
+* **The spread between PL1 and PL4 widened from 10 points to 16** once those payloads were actually sent. The extra coverage is mostly OAST and authenticated-endpoint attacks, which the higher paranoia levels catch and PL1 does not, so the earlier curve understated what raising the level buys.
+* **Rules behind the blocks** are reported from the audit log: at PL4, 920273 contributes to most, then the 942 SQL character anomaly rules. A short second list names attack rules that fired without blocking. ([#176](https://github.com/coreruleset/project-seaweed/pull/176))
 * **Reproducibility.** Nuclei templates and the CRS test corpus are pinned; run-to-run comparison reports CVEs that changed bucket. Two identical runs still differ on ~48 CVEs because nuclei randomises the User-Agent and it cannot be disabled. ([#156](https://github.com/coreruleset/project-seaweed/pull/156), [#169](https://github.com/coreruleset/project-seaweed/pull/169))
 * **A CRS false positive was found and reported.** Rule 932237 fired 113 times in one scan on ordinary browser User-Agents: `ss` in `(SS; Linux x86_64)`, and `es)` / `nl)` in Spanish and Dutch locale tags. Reproduced on 4.25.1, PL3+. [coreruleset#4761](https://github.com/coreruleset/coreruleset/issues/4761)
 
