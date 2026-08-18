@@ -1,6 +1,8 @@
-To stay consistent you should title your new page using the format:
+To stay consistent you should name your new wiki page using the format:
 
-Dev-Retreat-20XX
+[[Dev-Retreat-20XX]]
+
+e.g. [[Dev-Retreat-2022]], [[Dev-Retreat-2023]], etc.
 
 Here is a basic template mashed together in 2026 from all of the previous Dev Retreat wiki pages.
 This may save the next organiser some time to get started :)
