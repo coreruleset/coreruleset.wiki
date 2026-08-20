@@ -49,28 +49,41 @@ Archived previous meetings and their decisions are available in the [project cha
 
 **The WAF under test was CRS 4.1.0**, pinned by a dated tag Renovate could not parse, so it sat 27 releases behind while everything was measured against current templates. Now on 4.28.0 ([#174](https://github.com/coreruleset/project-seaweed/pull/174)).
 
-Current numbers, from [run 32088128453](https://github.com/coreruleset/project-seaweed/actions/runs/32088128453), 3289 CVEs:
+Current numbers, from [run 32184771851](https://github.com/coreruleset/project-seaweed/actions/runs/32184771851), **4122 CVEs**:
 
 | paranoia | CVEs blocked | rate | false positives |
 | --- | --- | --- | --- |
-| PL1 | 1495 | 48% | 0 |
-| PL2 | 1651 | 53% | 0 |
-| PL3 | 1889 | 60% | 0 |
-| PL4 | 2021 | 64% | 0 |
+| PL1 | 1655 | 41% | 0 |
+| PL2 | 1919 | 48% | 0 |
+| PL3 | 2219 | 55% | 0 |
+| PL4 | 2405 | 60% | 0 |
 
 Previously only PL4 was scanned and no false positive rate existed.
+
+**The rate went down because the corpus went up, and that is the finding.** The scan selected
+templates with `-tags lfi,xss,sqli,rce,…` — twelve vulnerability classes that read like a
+complete list and were not: they matched 3311 of the 4149 CVE templates, and the 838 dropped
+were 838 distinct CVEs no other template covered, 667 of them for carrying nuclei's generic
+`vuln` tag. Those newly included CVEs are blocked at **41%**, against **64%** for the set
+already being scanned. The old list was selecting the classes CRS is strongest at, so every
+figure published before this run was inflated by that selection.
+([#185](https://github.com/coreruleset/project-seaweed/pull/185), [ADR 16](https://github.com/coreruleset/project-seaweed/blob/main/docs/adr/0016-test-every-cve-template.md))
 
 * **False positives** are measured by replaying the 940 stages of the CRS regression suite that assert a rule must not fire, and reading the audit log for whether one did. Calibrated against go-ftw: on CRS's own reference stack go-ftw reports 0 failures, on ours it reports 100 and seaweed finds 97 of them — a strict subset. Matching the WAF's CRS release to the corpus takes both to 0. ([#173](https://github.com/coreruleset/project-seaweed/pull/173), [#175](https://github.com/coreruleset/project-seaweed/pull/175))
 * **Reclassification.** 789 CVEs reported "not blocked" became 557. 136 requests were refused by Apache before the backend saw them, mostly `%2f` rejected by `AllowEncodedSlashes`; 66 CVEs were never gated and so never untested, 20 of which were blocked and filed under the opposite label. ([#159](https://github.com/coreruleset/project-seaweed/pull/159), [#166](https://github.com/coreruleset/project-seaweed/pull/166), [#168](https://github.com/coreruleset/project-seaweed/pull/168))
 * **Coverage: 2710 CVEs tested became 3289, and 3775 requests became 5355.** Flow-gated templates stopped at their detection step; a generated fingerprint page and `dsl` gate literals fixed most. Beyond that, templates were failing for reasons unrelated to gates: no `{{username}}`/`{{password}}` supplied, payload wordlists unreadable because the templates were mounted outside nuclei's own directory, and `-ni` disabling interactsh so every `oast`-tagged template was skipped. Interactsh now runs as a side container, self-hosted, so nothing leaves the runner. ([#150](https://github.com/coreruleset/project-seaweed/pull/150), [#167](https://github.com/coreruleset/project-seaweed/pull/167), [#177](https://github.com/coreruleset/project-seaweed/pull/177), [#178](https://github.com/coreruleset/project-seaweed/pull/178), [#180](https://github.com/coreruleset/project-seaweed/pull/180))
-* **The spread between PL1 and PL4 widened from 10 points to 16** once those payloads were actually sent. The extra coverage is mostly OAST and authenticated-endpoint attacks, which the higher paranoia levels catch and PL1 does not, so the earlier curve understated what raising the level buys.
+* **The spread between PL1 and PL4 is now 19 points**, up from 10 before any of this work. The extra coverage is mostly OAST and authenticated-endpoint attacks, which the higher paranoia levels catch and PL1 does not, so the earlier curve understated what raising the level buys.
 * **Rules behind the blocks** are reported from the audit log: at PL4, 920273 contributes to most, then the 942 SQL character anomaly rules. A short second list names attack rules that fired without blocking. ([#176](https://github.com/coreruleset/project-seaweed/pull/176))
 * **Reproducibility.** Nuclei templates and the CRS test corpus are pinned; run-to-run comparison reports CVEs that changed bucket. Two identical runs still differ on ~48 CVEs because nuclei randomises the User-Agent and it cannot be disabled. ([#156](https://github.com/coreruleset/project-seaweed/pull/156), [#169](https://github.com/coreruleset/project-seaweed/pull/169))
 * **A CRS false positive was found and reported.** Rule 932237 fired 113 times in one scan on ordinary browser User-Agents: `ss` in `(SS; Linux x86_64)`, and `es)` / `nl)` in Spanish and Dutch locale tags. Reproduced on 4.25.1, PL3+. [coreruleset#4761](https://github.com/coreruleset/coreruleset/issues/4761)
 
-Note: next week's run-to-run diff will show a large jump, because the CRS bump moved the baseline.
+* **Encoded traversal now reaches the rules.** Apache decodes `%2F` during URI translation and answered 404 before ModSecurity's phase 2, so 56 CVEs a run got no verdict at all — about exactly the attack rules 930100/930110 exist for. `AllowEncodedSlashes NoDecode` on the vhost turns those 404s into 403s. The directive is not inherited by vhosts, so setting it at server level looks right and does nothing. ([#186](https://github.com/coreruleset/project-seaweed/pull/186), [ADR 17](https://github.com/coreruleset/project-seaweed/blob/main/docs/adr/0017-let-crs-see-encoded-slashes.md))
+* **Where CRS misses, and why.** Every request from a never-blocked CVE was replayed against a live PL4 instance with `SecAuditEngine On`, because the default configuration logs relevant transactions only and a clean pass never appears. **1032 of 1304 scored exactly zero** — the ruleset sees nothing, so threshold and paranoia tuning cannot reach them. Three gaps from that analysis are filed: [#4765](https://github.com/coreruleset/coreruleset/issues/4765) WordPress plugin metadata enumeration, [#4766](https://github.com/coreruleset/coreruleset/issues/4766) management endpoints absent from `restricted-files.data`, [#4767](https://github.com/coreruleset/coreruleset/issues/4767) XXE, where the entity declaration turns out not to be present in any variable CRS rules target.
+* **The response side is unmeasured and looks reachable.** 124 of the never-blocked CVEs prove themselves with response content a generic rule could recognise — 70 return `/etc/passwd` contents, 20 credentials. The outbound engine is on and works: a directory listing is blocked by 950130 and a SQL error by 951230. Leaked passwd contents, PEM blocks, `DB_PASSWORD=` and phpinfo output are not. Scoring any of it needs the mock to serve per-path evidence, which is the routing table [ADR 1](https://github.com/coreruleset/project-seaweed/blob/main/docs/adr/0001-generate-mock-backend-fingerprints.md) rejected when one static page covered the request side.
 
-Open: naming the rule behind each block ([#161](https://github.com/coreruleset/project-seaweed/issues/161)) and the 80 CVEs still never exercised ([#162](https://github.com/coreruleset/project-seaweed/issues/162)).
+Note: next week's diff will show another jump — the corpus change moved the baseline again, and two reclassifications are in flight ([#188](https://github.com/coreruleset/project-seaweed/pull/188), [#189](https://github.com/coreruleset/project-seaweed/pull/189)) worth about a point on the rate.
+
+Open: naming the rule behind each block ([#161](https://github.com/coreruleset/project-seaweed/issues/161)) and the CVEs still never exercised ([#162](https://github.com/coreruleset/project-seaweed/issues/162)) — 42 at PL4 after the coverage work, of which 34 want per-path `status_code` and `content_type` responses.
 
 #### Containers
 
