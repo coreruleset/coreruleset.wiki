@@ -49,14 +49,14 @@ Archived previous meetings and their decisions are available in the [project cha
 
 **The WAF under test was CRS 4.1.0**, pinned by a dated tag Renovate could not parse, so it sat 27 releases behind while everything was measured against current templates. Now on 4.28.0 ([#174](https://github.com/coreruleset/project-seaweed/pull/174)).
 
-Current numbers, from [run 32421286430](https://github.com/coreruleset/project-seaweed/actions/runs/32421286430), **4122 CVEs**:
+Current numbers, from [run 32513703527](https://github.com/coreruleset/project-seaweed/actions/runs/32513703527), **4122 CVEs**:
 
 | paranoia | CVEs blocked | rate | false positives |
 | --- | --- | --- | --- |
-| PL1 | 1966 | 50% | 0 |
-| PL2 | 2265 | 57% | 0 |
-| PL3 | 2565 | 65% | 0 |
-| PL4 | 2772 | 70% | 0 |
+| PL1 | 2176 | 55% | 0 |
+| PL2 | 2479 | 63% | 0 |
+| PL3 | 2619 | 66% | 0 |
+| PL4 | 2828 | 72% | 0 |
 
 Previously only PL4 was scanned and no false positive rate existed.
 
@@ -67,8 +67,11 @@ errors were found and fixed, and one of them cut the other way:
   "partially blocked" CVEs, 413 had nothing get through. 290 send reconnaissance first and
   then an attack that is refused; 109 are the reverse — the attack is refused and the template
   then fetches the artefact it would have created, so a `200` for a webshell the blocked
-  upload never wrote was being counted against the WAF. Worth +10 points.
-  ([#191](https://github.com/coreruleset/project-seaweed/pull/191), [ADR 19](https://github.com/coreruleset/project-seaweed/blob/main/docs/adr/0019-every-payload-blocked-is-a-block.md))
+  upload never wrote was being counted against the WAF. A follow-up found the same error in the
+  login step: a template that signs in before attacking got a `200` for the login, and that
+  was counted as an attack getting through — credentials are not a payload. Together worth
+  about +10 points at PL4 and more at PL1, where a login body more often passes cleanly.
+  ([#191](https://github.com/coreruleset/project-seaweed/pull/191), [#194](https://github.com/coreruleset/project-seaweed/pull/194), [ADR 19](https://github.com/coreruleset/project-seaweed/blob/main/docs/adr/0019-every-payload-blocked-is-a-block.md))
 * **Fetching a plugin's readme is not an attack.** The most common single request in a run is
   `GET /wp-content/plugins/<slug>/readme.txt`; 58 of the 60 templates that stop there read a
   version and run it through `compare_versions`. Those are unexercised, not unblocked. +1 point.
@@ -84,7 +87,7 @@ errors were found and fixed, and one of them cut the other way:
 authentication, improper access control — where the malicious request is byte for byte one a
 legitimate user could send. Whether it is an attack depends on who sent it, which the
 application knows and a WAF does not. They stay in the counts, and the rate without them is
-reported beside the headline: **74.5%** at PL4. CRS blocks 121 of them anyway, so they cannot
+reported beside the headline: **76.1%** at PL4. CRS blocks 121 of them anyway, so they cannot
 simply be dropped.
 ([#190](https://github.com/coreruleset/project-seaweed/pull/190), [ADR 18](https://github.com/coreruleset/project-seaweed/blob/main/docs/adr/0018-count-access-control-cves-separately.md))
 
