@@ -129,6 +129,13 @@ Open: the CVEs still never exercised ([#162](https://github.com/coreruleset/proj
   - [Write an XML external entity (XEE) plugin (#2502)](https://github.com/coreruleset/coreruleset/issues/2502)
   - [Write an HTTPD fingerprinting plugin (#4479)](https://github.com/coreruleset/coreruleset/issues/4479)
   - [Write an AI crawler detection plugin (#4527)](https://github.com/coreruleset/coreruleset/issues/4527)
+- proposal: adopt a centralized CodeRabbit configuration for the whole org — [coreruleset/coderabbit-proposal](https://github.com/coreruleset/coderabbit-proposal)
+  - one org-level `.coderabbit.yaml` applied to every repo. repos can still override it locally, but only if they set `inheritance: true`; without that flag a local config replaces the org one entirely and silently drops every check
+  - review guidance is scoped per path, so the rule set (seclang `.conf`, regex-assembly `.ra`, go-ftw YAML) and the tooling (Go, Python) are each reviewed on their own terms instead of one being reviewed as the other
+  - it encodes conventions a generic reviewer has no way to know: rule ID ranges and approved tags, paranoia-level tags matching their guard, RE2 compatibility, `.ra` as the source of truth for compiled regexes (a hand-edited `.conf` regex is reverted by pre-commit.ci), go-ftw coverage for every rule change, and proof that a claimed false negative is not already covered by a sibling rule at a higher PL
+  - it auto-applies the `release:` labels that `.github/release.yml` consumes, one per PR, and flags a missing or generic `## ai disclosure` per AI-CONTRIBUTIONS.md
+  - everything is advisory: all checks are `mode: warning` and `request_changes_workflow` is off, so nothing blocks a merge until we have seen the false-positive rate on real PRs
+  - decisions needed: do we adopt it org-wide? rename the repo to `coreruleset/coderabbit`? who owns changes to the config?
 * FIXME: Please fill in
 
 ## Rules development, key project numbers
