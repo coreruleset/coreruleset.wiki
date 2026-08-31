@@ -71,12 +71,14 @@ Most of the movement since earlier reports was the report learning to count, not
 ## Project discussions and decisions
 
 - We have lots of open issues for creating plugins and there hasn't been much movement on these issues. Should we close these issues or move them to the plugin registry so that maybe the community will create a 3rd party plugin? We probably don't have the manpower to develop all these plugins and maintain them.
-  - [Write an OData rule exclusion set (#2127)](https://github.com/coreruleset/coreruleset/issues/2127)
-  - [Write a GeoIP plugin (#2500)](https://github.com/coreruleset/coreruleset/issues/2500)
-  - [Write an RBL plugin (#2501)](https://github.com/coreruleset/coreruleset/issues/2501)
-  - [Write an XML external entity (XEE) plugin (#2502)](https://github.com/coreruleset/coreruleset/issues/2502)
-  - [Write an HTTPD fingerprinting plugin (#4479)](https://github.com/coreruleset/coreruleset/issues/4479)
-  - [Write an AI crawler detection plugin (#4527)](https://github.com/coreruleset/coreruleset/issues/4527)
+  - four of these have been transferred to the plugin registry, where a third party can pick them up:
+    - [Create GeoIP plugin (plugin-registry#41)](https://github.com/coreruleset/plugin-registry/issues/41) — overlaps [Transfer GeoIP Plugin? (plugin-registry#19)](https://github.com/coreruleset/plugin-registry/issues/19), so one of the two should be closed as a duplicate
+    - [Create RBL plugin (plugin-registry#42)](https://github.com/coreruleset/plugin-registry/issues/42) — blocked on [@rbl operator does not support IPv6 (owasp-modsecurity/ModSecurity#3131)](https://github.com/owasp-modsecurity/ModSecurity/issues/3131)
+    - [Create httpd fingerprinting detection plugin (plugin-registry#43)](https://github.com/coreruleset/plugin-registry/issues/43)
+    - [Rules for AI Crawlers (plugin-registry#44)](https://github.com/coreruleset/plugin-registry/issues/44)
+  - two are still in the rule set repository, because neither is a dormant plugin request:
+    - [Add exclusion set for OData standard (#2127)](https://github.com/coreruleset/coreruleset/issues/2127) — assigned, re-analyzed against current `main` in July 2026: standard OData queries collide with three rule families, so a plugin may be the fix rather than the ask
+    - [Improve XML External Entity (XXE) detection (#2502)](https://github.com/coreruleset/coreruleset/issues/2502) — assigned and active, covers documentation and a Coraza-side fix, not only a plugin; two third-party plugins already exist
 - proposal: adopt a centralized CodeRabbit configuration for the whole org — [coreruleset/coderabbit-proposal](https://github.com/coreruleset/coderabbit-proposal)
   - one org-level `.coderabbit.yaml` applied to every repo. repos can still override it locally, but only if they set `inheritance: true`; without that flag a local config replaces the org one entirely and silently drops every check
   - review guidance is scoped per path, so the rule set (seclang `.conf`, regex-assembly `.ra`, go-ftw YAML) and the tooling (Go, Python) are each reviewed on their own terms instead of one being reviewed as the other
