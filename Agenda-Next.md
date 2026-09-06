@@ -70,6 +70,8 @@ Most of the movement since earlier reports was the report learning to count, not
 
 ## Project discussions and decisions
 
+- CRS Developer retreat dates
+  - Proposal for Sun 8 - Sun 15
 - We have lots of open issues for creating plugins and there hasn't been much movement on these issues. Should we close these issues or move them to the plugin registry so that maybe the community will create a 3rd party plugin? We probably don't have the manpower to develop all these plugins and maintain them.
   - four of these have been transferred to the plugin registry, where a third party can pick them up:
     - [Create GeoIP plugin (plugin-registry#41)](https://github.com/coreruleset/plugin-registry/issues/41) — overlaps [Transfer GeoIP Plugin? (plugin-registry#19)](https://github.com/coreruleset/plugin-registry/issues/19), so one of the two should be closed as a duplicate
