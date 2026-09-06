@@ -43,7 +43,8 @@
 | Week 35<br/>31 Aug - 6 Sept | @airween      | 31 Aug, 09:59 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 36<br/>7 Sept - 13 Sept | @Xhoenix     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 37<br/>14 Sept - 20 Sept | @azurit     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-
+| Week 38<br/>21 Sept - 27 Sept | @     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 39<br/>28 Sept - 04 Oct | @Xhoenix     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 ## Duties
 
 * Being a first responder to inquiries coming in as **GitHub** issues.
