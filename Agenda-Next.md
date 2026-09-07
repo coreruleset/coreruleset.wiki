@@ -45,50 +45,14 @@ Archived previous meetings and their decisions are available in the [project cha
 
 #### Testing incl. Seaweed and many future plans
 
-[Project Seaweed](https://github.com/coreruleset/project-seaweed), the weekly CRS-vs-CVE scan, was rebuilt and now runs every CVE template (4122) at all four paranoia levels against a current CRS. Decisions and measurements are in [docs/adr](https://github.com/coreruleset/project-seaweed/tree/main/docs/adr).
-
-Latest run ([32513703527](https://github.com/coreruleset/project-seaweed/actions/runs/32513703527)):
-
-| paranoia | CVEs blocked | rate | false positives |
-| --- | --- | --- | --- |
-| PL1 | 2176 | 55% | 0 |
-| PL2 | 2479 | 63% | 0 |
-| PL3 | 2619 | 66% | 0 |
-| PL4 | 2828 | 72% | 0 |
-
-Most of the movement since earlier reports was the report learning to count, not CRS changing: reconnaissance, plugin-readme fetches and login steps were being scored as attacks that got through. Run-to-run churn is down from ~48 to **2** now the User-Agent is pinned, so a diff finally means something. **390 CVEs are access-control classes** a WAF cannot decide without app context; excluding them the PL4 rate is **76%**.
-
-**Filed upstream from the misses:** [#4765](https://github.com/coreruleset/coreruleset/issues/4765) WordPress plugin metadata enumeration, [#4766](https://github.com/coreruleset/coreruleset/issues/4766) management endpoints missing from `restricted-files.data`, [#4767](https://github.com/coreruleset/coreruleset/issues/4767) XXE (the entity declaration is in no variable CRS rules target). A User-Agent false positive was also reported: [#4761](https://github.com/coreruleset/coreruleset/issues/4761).
-
-**Open / next:**
-- **Response side + never-exercised CVEs** ([#162](https://github.com/coreruleset/project-seaweed/issues/162)) both want a mock that answers per path instead of one page — this is the next big piece.
-- **A benign-traffic baseline to measure false positives.** The PL1→PL4 gap is carried by a few high-FP rules (`920273`, `932350`, `931130`); deciding whether any can move down needs realistic benign traffic, which the synthetic suite is not. Proposed as a sibling project — see draft charter.
+* FIXME: Please fill in
 
 #### Containers
 
-* nginx image adds HTTP3 support: https://github.com/coreruleset/modsecurity-crs-docker/pull/457
+* FIXME: Please fill in
 
 ## Project discussions and decisions
 
-- CRS Developer retreat dates
-  - Proposal for Sun 8 - Sun 15
-- We have lots of open issues for creating plugins and there hasn't been much movement on these issues. Should we close these issues or move them to the plugin registry so that maybe the community will create a 3rd party plugin? We probably don't have the manpower to develop all these plugins and maintain them. (don't know original creator, fzipi updated)
-  - four of these have been transferred to the plugin registry, where a third party can pick them up:
-    - [Create GeoIP plugin (plugin-registry#41)](https://github.com/coreruleset/plugin-registry/issues/41) — overlaps [Transfer GeoIP Plugin? (plugin-registry#19)](https://github.com/coreruleset/plugin-registry/issues/19), so one of the two should be closed as a duplicate
-    - [Create RBL plugin (plugin-registry#42)](https://github.com/coreruleset/plugin-registry/issues/42) — blocked on [@rbl operator does not support IPv6 (owasp-modsecurity/ModSecurity#3131)](https://github.com/owasp-modsecurity/ModSecurity/issues/3131)
-    - [Create httpd fingerprinting detection plugin (plugin-registry#43)](https://github.com/coreruleset/plugin-registry/issues/43)
-    - [Rules for AI Crawlers (plugin-registry#44)](https://github.com/coreruleset/plugin-registry/issues/44)
-  - two are still in the rule set repository, because neither is a dormant plugin request:
-    - [Add exclusion set for OData standard (#2127)](https://github.com/coreruleset/coreruleset/issues/2127) — assigned, re-analyzed against current `main` in July 2026: standard OData queries collide with three rule families, so a plugin may be the fix rather than the ask
-    - [Improve XML External Entity (XXE) detection (#2502)](https://github.com/coreruleset/coreruleset/issues/2502) — assigned and active, covers documentation and a Coraza-side fix, not only a plugin; two third-party plugins already exist
-- discussion: https://github.com/coreruleset/coreruleset/issues/4780 (fzipi)
-- proposal: adopt a centralized CodeRabbit configuration for the whole org — [coreruleset/coderabbit-proposal](https://github.com/coreruleset/coderabbit-proposal) (fzipi)
-  - one org-level `.coderabbit.yaml` applied to every repo. repos can still override it locally, but only if they set `inheritance: true`; without that flag a local config replaces the org one entirely and silently drops every check
-  - review guidance is scoped per path, so the rule set (seclang `.conf`, regex-assembly `.ra`, go-ftw YAML) and the tooling (Go, Python) are each reviewed on their own terms instead of one being reviewed as the other
-  - it encodes conventions a generic reviewer has no way to know: rule ID ranges and approved tags, paranoia-level tags matching their guard, RE2 compatibility, `.ra` as the source of truth for compiled regexes (a hand-edited `.conf` regex is reverted by pre-commit.ci), go-ftw coverage for every rule change, and proof that a claimed false negative is not already covered by a sibling rule at a higher PL
-  - it auto-applies the `release:` labels that `.github/release.yml` consumes, one per PR, and flags a missing or generic `## ai disclosure` per AI-CONTRIBUTIONS.md
-  - everything is advisory: all checks are `mode: warning` and `request_changes_workflow` is off, so nothing blocks a merge until we have seen the false-positive rate on real PRs
-  - decisions needed: do we adopt it org-wide? rename the repo to `coreruleset/coderabbit`? who owns changes to the config?
 * FIXME: Please fill in
 
 ## Rules development, key project numbers
