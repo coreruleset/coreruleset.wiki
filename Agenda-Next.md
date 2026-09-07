@@ -72,7 +72,7 @@ Most of the movement since earlier reports was the report learning to count, not
 
 - CRS Developer retreat dates
   - Proposal for Sun 8 - Sun 15
-- We have lots of open issues for creating plugins and there hasn't been much movement on these issues. Should we close these issues or move them to the plugin registry so that maybe the community will create a 3rd party plugin? We probably don't have the manpower to develop all these plugins and maintain them.
+- We have lots of open issues for creating plugins and there hasn't been much movement on these issues. Should we close these issues or move them to the plugin registry so that maybe the community will create a 3rd party plugin? We probably don't have the manpower to develop all these plugins and maintain them. (don't know original creator, fzipi updated)
   - four of these have been transferred to the plugin registry, where a third party can pick them up:
     - [Create GeoIP plugin (plugin-registry#41)](https://github.com/coreruleset/plugin-registry/issues/41) — overlaps [Transfer GeoIP Plugin? (plugin-registry#19)](https://github.com/coreruleset/plugin-registry/issues/19), so one of the two should be closed as a duplicate
     - [Create RBL plugin (plugin-registry#42)](https://github.com/coreruleset/plugin-registry/issues/42) — blocked on [@rbl operator does not support IPv6 (owasp-modsecurity/ModSecurity#3131)](https://github.com/owasp-modsecurity/ModSecurity/issues/3131)
@@ -81,7 +81,8 @@ Most of the movement since earlier reports was the report learning to count, not
   - two are still in the rule set repository, because neither is a dormant plugin request:
     - [Add exclusion set for OData standard (#2127)](https://github.com/coreruleset/coreruleset/issues/2127) — assigned, re-analyzed against current `main` in July 2026: standard OData queries collide with three rule families, so a plugin may be the fix rather than the ask
     - [Improve XML External Entity (XXE) detection (#2502)](https://github.com/coreruleset/coreruleset/issues/2502) — assigned and active, covers documentation and a Coraza-side fix, not only a plugin; two third-party plugins already exist
-- proposal: adopt a centralized CodeRabbit configuration for the whole org — [coreruleset/coderabbit-proposal](https://github.com/coreruleset/coderabbit-proposal)
+- discussion: https://github.com/coreruleset/coreruleset/issues/4780 (fzipi)
+- proposal: adopt a centralized CodeRabbit configuration for the whole org — [coreruleset/coderabbit-proposal](https://github.com/coreruleset/coderabbit-proposal) (fzipi)
   - one org-level `.coderabbit.yaml` applied to every repo. repos can still override it locally, but only if they set `inheritance: true`; without that flag a local config replaces the org one entirely and silently drops every check
   - review guidance is scoped per path, so the rule set (seclang `.conf`, regex-assembly `.ra`, go-ftw YAML) and the tooling (Go, Python) are each reviewed on their own terms instead of one being reviewed as the other
   - it encodes conventions a generic reviewer has no way to know: rule ID ranges and approved tags, paranoia-level tags matching their guard, RE2 compatibility, `.ra` as the source of truth for compiled regexes (a hand-edited `.conf` regex is reverted by pre-commit.ci), go-ftw coverage for every rule change, and proof that a claimed false negative is not already covered by a sibling rule at a higher PL
