@@ -4,35 +4,35 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ## Dates
 
-TBC (these are templated dates, please ignore :) )
-
-* Sat Oct XX - Sat Nov XX
-* The first meal we'll serve will be dinner on Oct XX
-* The last meal we'll serve will be breakfast on Nov XX
+* Sun 8 November - Sun 15 November
+* The first meal we'll serve will be dinner on Nov 8
+* The last meal we'll serve will be breakfast on Nov 15
 
 ## The venue
 
 ### Location
 
-[Hotel Foo](https://example.com)<br>
-Address Line 1<br>
-Address continued<br>
-([Map](https://www.openstreetmap.org/))
+[The Leonardo](https://www.google.com/maps/@50.9106034,-1.4008214,193m)<br>
+Southampton city centre<br>
+([Map](https://www.openstreetmap.org/way/376654253))
 
-Description of venue and its location.
+In the city centre, within walking distance of the train station, pubs and restaurants. It's a bit smaller than previous venues and encircled by a busy road.
 
 ## Getting there
 
 ### Airports ✈️
 
-* **Milan Malpensa Airport** (MXP) (Aeroporto di Milano Malpensa) ([Map](https://www.openstreetmap.org/way/240969735))
-  * Closer to the venue, but fewer flights from some locations.
-* **Other Airport** (OTH) ([Map](https://www.openstreetmap.org/way/240969735))
+* **Southampton Airport** (SOU) ([Map](https://www.google.com/maps/search/?api=1&query=Southampton+Airport))
+  * Closest airport, with a direct rail link to Southampton Central, a short walk/taxi from the venue. Fewer flights than London.
+* **London Heathrow Airport** (LHR) ([Map](https://www.google.com/maps/search/?api=1&query=London+Heathrow+Airport))
+  * Largest UK airport with the most international connections; roughly 1.5-2 hours from Southampton by coach or train (via London).
+* **London Gatwick Airport** (LGW) ([Map](https://www.google.com/maps/search/?api=1&query=London+Gatwick+Airport))
+  * Another well-connected option, roughly 2 hours from Southampton by train.
 
 ### Trains 🚅
 
-* **Gazzada-Schianno-Morazzone Station** ([Map](https://www.openstreetmap.org/node/793765655))
-  * 250 metres from the venue.
+* **Southampton Central Station** ([Map](https://www.google.com/maps/search/?api=1&query=Southampton+Central+railway+station))
+  * The main station serving the city; short walk from the venue.
 
 ### By Road 🚗
 
