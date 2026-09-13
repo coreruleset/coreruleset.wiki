@@ -29,4 +29,6 @@ Vote with your name.
 
 ### Workshops / Discussions
 
-* **Discussion:**
+* 💬 **Discussion:** Roadmap 2026-2027. A recurring retreat topic (2024 had "Roadmap 2024-2025") — worth revisiting given CRSLang v2 is now well underway and several other multi-year efforts (data type prediction, RCE hardening) are converging this year.
+* 💬 **Discussion:** Dev-on-Duty programme review. The Dev-on-Duty wiki page has seen active updates recently, and 2025's retreat already raised the question of whether it's still worth it given the decline in Stack Overflow-style questions. Worth a proper check-in: is it working, should it continue as-is, or does it need to change?
+* 💬 **Discussion:** GOVERNANCE.md. Review and discuss the draft governance document before proposing it to the project.
