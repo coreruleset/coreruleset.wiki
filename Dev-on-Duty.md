@@ -41,7 +41,7 @@
 | Week 33<br/>17 Aug - 23 Aug | @azurit       | 17 Aug, 11:10 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 34<br/>24 Aug - 30 Aug | @franbuehler  | 24 Aug, 08:30 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 35<br/>31 Aug - 6 Sept | @airween      | 31 Aug, 09:59 CEST  |                    | GH: [#4773](https://github.com/coreruleset/coreruleset/issues/4773), [#4776](https://github.com/coreruleset/coreruleset/issues/4776)<br/>SO: -<br/>ML: -<br/>TW: -<br/>Slack: -<br/>LinkedIn: -|
-| Week 36<br/>7 Sept - 13 Sept | @Xhoenix     | 07 Sept, 06:54 IST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 36<br/>7 Sept - 13 Sept | @Xhoenix     | 07 Sept, 06:54 IST  |                    | GH [#4797](https://github.com/coreruleset/coreruleset/issues/4797), [#4790](https://github.com/coreruleset/coreruleset/issues/4790), [#4789](https://github.com/coreruleset/coreruleset/issues/4789), [#4783](https://github.com/coreruleset/coreruleset/issues/4783), [#4782](https://github.com/coreruleset/coreruleset/issues/4782)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 37<br/>14 Sept - 20 Sept | @azurit     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 38<br/>21 Sept - 27 Sept | @airween    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 39<br/>28 Sept - 04 Oct | @Xhoenix     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
