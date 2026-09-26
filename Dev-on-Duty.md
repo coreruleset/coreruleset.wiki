@@ -45,8 +45,7 @@
 | Week 37<br/>14 Sept - 20 Sept | @azurit     | 14 Sept, 15:45 CET  |                    | GH: [#19](https://github.com/coreruleset/body-decompress-plugin/pull/19), [#4806](https://github.com/coreruleset/coreruleset/pull/4806), [#55](https://github.com/coreruleset/phpmyadmin-rule-exclusions-plugin/pull/55), [#4807](https://github.com/coreruleset/coreruleset/pull/4807), [#4806](https://github.com/coreruleset/coreruleset/pull/4806)<br/>SO: [#1](https://stackoverflow.com/questions/80004391/inbound-anomaly-score-exceeded-blocks-legitimate-multipart-file-uploads)<br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 38<br/>21 Sept - 27 Sept | @airween    | 21 Sept, 09:36 CEST |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 39<br/>28 Sept - 04 Oct  | @Xhoenix    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 40<br/>05 Oct - 11 Oct   | @azurit     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/
->LinkedIn: |
+| Week 40<br/>05 Oct - 11 Oct   | @azurit     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 41<br/>12 Oct - 18 Oct   | @airween    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 ## Duties
 
