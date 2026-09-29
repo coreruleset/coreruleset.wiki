@@ -47,7 +47,8 @@
 | Week 39<br/>28 Sept - 04 Oct  | @Xhoenix    | 28 Sept, 10:26 IST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 40<br/>05 Oct - 11 Oct   | @azurit     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 41<br/>12 Oct - 18 Oct   | @airween    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 42<br/>12 Oct - 18 Oct   | @Xhoenix    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 42<br/>19 Oct - 25 Oct   | @Xhoenix    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+
 ## Duties
 
 * Being a first responder to inquiries coming in as **GitHub** issues.
