@@ -29,7 +29,7 @@ Archived previous meetings and their decisions are available in the [project cha
 
 #### Plugins
 
-* FIXME: Please fill in
+* https://github.com/coreruleset/phpbb-rule-exclusions-plugin/pull/15#issuecomment-5968616099
 
 #### Documentation and Public Relations
 
