@@ -30,6 +30,7 @@ Archived previous meetings and their decisions are available in the [project cha
 #### Plugins
 
 * https://github.com/coreruleset/phpbb-rule-exclusions-plugin/pull/15#issuecomment-5968616099
+* https://owasp.slack.com/archives/G01K88J8SDB/p1790948791839229
 
 #### Documentation and Public Relations
 
