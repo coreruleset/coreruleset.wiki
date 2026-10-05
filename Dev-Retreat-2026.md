@@ -95,7 +95,7 @@ One thing we would like to avoid is people feeling it's obvious they contributed
 | Name              | Role   | Length of stay | Dietary requirements | Self-declaration of contribution to project since last dev retreat | 
 |-------------------|--------|----------------|----------------------|--------------------------------------------------------------------|
 | Andrew Howe @RedXanadu | dev    | full      | vegetarian           | Dev Retreat org; Dev-on-Duty organisation.                         |
-| Ervin Hegedüs @airween | dev    | full      | my body needs soup   | maintaining contact with engines; Help in tools development; Dev-on-duty |
+| Ervin Hegedüs @airween | dev    | full      | my body needs soup   | maintaining contact with engines; Help in tools development; Dev-on-duty; reported/handled security issues in CRS |
 
 ### Getting around in Host City
 
