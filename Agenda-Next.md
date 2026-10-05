@@ -29,8 +29,7 @@ Archived previous meetings and their decisions are available in the [project cha
 
 #### Plugins
 
-* https://github.com/coreruleset/phpbb-rule-exclusions-plugin/pull/15#issuecomment-5968616099
-* https://owasp.slack.com/archives/G01K88J8SDB/p1790948791839229
+* FIXME: Please fill in
 
 #### Documentation and Public Relations
 
@@ -54,12 +53,6 @@ Archived previous meetings and their decisions are available in the [project cha
 
 ## Project discussions and decisions
 
-- `REQUEST_FILENAME` in the 932 rules: URL path false positives at PL1 (fzipi)
-  - the GHSA-575j-qr6p-9763 fix added `REQUEST_FILENAME` to most 932 rules in v4.30.0 and LTS v4.25.2. Since then, 932260 matches ordinary URL paths whose segments start with a command name, for example `/recipes/chef-salad` or `/blog/docker-tips`; reported in https://github.com/coreruleset/coreruleset/issues/4840
-  - the quantitative corpus only sends sentences as arguments, so it can't catch false positives in paths
-  - #4821 already dropped the target from 932200 for the same reason, but 932260 is part of the advisory fix, so removing it there needs care
-  - options: exclude `chef-` at PL1 for the next point release, drop `REQUEST_FILENAME` from 932260 and its siblings, or match paths with a separate rule
-  - decision needed: which option, and whether it goes into LTS 4.25.3. Details are in the security tracker (A6D-261005)
 * FIXME: Please fill in
 
 ## Rules development, key project numbers
