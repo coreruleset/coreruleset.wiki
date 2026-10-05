@@ -92,9 +92,9 @@ We ask all developers to state what they think they contributed to the project. 
 
 One thing we would like to avoid is people feeling it's obvious they contributed a ton and they do not want to declare this themselves. It's important everyone writes a few items or the plan does not work and we need to become stricter. So please fill out the column.
 
-| Name        | Role   | Length of stay | Dietary requirements | Self-declaration of contribution to project since last dev retreat | 
-|-------------|--------|----------------|----------------------|--------------------------------------------------------------------|
-| Foo @foobar | dev    | full           | none                 | Dev-on-duty                                                        |
+| Name              | Role   | Length of stay | Dietary requirements | Self-declaration of contribution to project since last dev retreat | 
+|-------------------|--------|----------------|----------------------|--------------------------------------------------------------------|
+| Andrew Howe @RedXanadu | dev    | full      | vegetarian           | Dev Retreat org; Dev-on-Duty organisation.                         |
 
 ### Getting around in Host City
 
