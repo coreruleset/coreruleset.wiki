@@ -48,6 +48,7 @@
 | Week 40<br/>05 Oct - 11 Oct   | @azurit     | 05 Oct, 07:35 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 41<br/>12 Oct - 18 Oct   | @airween    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 42<br/>19 Oct - 25 Oct   | @azurit     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 43<br/>26 Oct - 01 Nov   | @Xhoenix     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 
 ## Duties
 
