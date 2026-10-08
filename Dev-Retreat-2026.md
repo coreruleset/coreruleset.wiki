@@ -99,6 +99,7 @@ One thing we would like to avoid is people feeling it's obvious they contributed
 | Franziska Bühler @franbuehler | dev | Tue–Sun | - | Dev-on-Duty, PR reviews (regex-assembly refactoring, new detections, website), FN fixes, issue triage |
 | Jozef Sudolsky @azurit | dev | Tue-Sun | beer and airween's palinka | Dev-on-Duty, lots of PRs, few reviews, work on plugins            |
 | Matteo Pace  @m4tteop  | dev    | full     | no cheese | maintaining contact with engines, some PRs (across tools, tests and ci) and PR reviews | 
+| Felipe Zipitria  @fzipi  | leader    | full     | no | I've contributed some stuff :P |
 
 ### Getting around in Host City
 
