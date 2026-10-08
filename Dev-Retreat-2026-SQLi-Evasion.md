@@ -1,0 +1,41 @@
+# SQL injection evasion
+
+Several recent reports claim SQL injection bypasses that start at paranoia level 1, while a second group of older reports shows the same SQLi rules producing false positives. The retreat is the place to decide, together, how far the PL1 regexes should go before anyone writes more fixes.
+
+The bypass reports are [#4817](https://github.com/coreruleset/coreruleset/issues/4817) (`MEMBER OF`), [#4835](https://github.com/coreruleset/coreruleset/issues/4835) (plain `SELECT` statements), [#4733](https://github.com/coreruleset/coreruleset/issues/4733) (backtick payloads), [#4722](https://github.com/coreruleset/coreruleset/issues/4722) (single-pass percent-encoding) and [#4363](https://github.com/coreruleset/coreruleset/issues/4363) (comment-based evasions). They differ a lot in quality. Some have a maintainer acknowledging the gap, some were disputed or could not be reproduced by a maintainer, and in several the reporter is testing against the public sandbox rather than a real backend. The false positive reports are [#4342](https://github.com/coreruleset/coreruleset/issues/4342) (942190), [#3914](https://github.com/coreruleset/coreruleset/issues/3914) (942360) and [#3335](https://github.com/coreruleset/coreruleset/issues/3335) (942440, Punycode). All three are still open; #3335 dates from 2023 and was explicitly kept open as "warrants a fix".
+
+PL1 SQLi detection relies mainly on libinjection (942100), and Xhoenix noted in #4817 that most SQLi rules are stricter from PL2 onwards. A PL1 gap can therefore be a libinjection blind spot rather than a bug in a CRS regex. Tightening a PL1 regex to close such a gap also adds false positive risk for every user at the default paranoia level, which is the other half of the table below.
+
+## Outcome we want
+
+* a written position on the PL1 baseline: stay with libinjection plus the existing PL1 regexes, or deliberately grow PL1 for a defined set of constructs
+* for each bypass report, a verdict reached with the repository's method: probe the exact payload, and its already-detected sibling, against the full rule set at PL4 and map every rule that fires to its paranoia level before any pattern is added
+* reports that turn out to be covered at a higher PL, not reproducible, or not a working injection closed with that explanation
+* for confirmed gaps, an agreed list of fixes and owners, with false positive reports ([#4342](https://github.com/coreruleset/coreruleset/issues/4342), [#3914](https://github.com/coreruleset/coreruleset/issues/3914), [#3335](https://github.com/coreruleset/coreruleset/issues/3335)) considered in the same pass, since they touch the same rules
+
+## Issues and PRs
+
+"Maintainer view" is taken from the comments as of this draft. It is not a verdict on the report.
+
+| # | Title | State | Author | What it is about (one line) |
+|-|-|-|-|-|
+| [#4817](https://github.com/coreruleset/coreruleset/issues/4817) | Member OF SQL Injection full bypass, PL1 up to PL3 | open | HackingRepo | `MEMBER OF` payloads, with comments and UNION/blind variants, reported allowed from PL1 to PL3 on the sandbox. Maintainer view: Xhoenix says most SQLi rules are stricter from PL2 but "it's a bypass nonetheless" and invites a PR; nobody has probed PL4 in the thread, so "all PLs" is unconfirmed. |
+| [#4835](https://github.com/coreruleset/coreruleset/issues/4835) | Detect SQL SELECT statements | open | EsadCetiner | Plain `SELECT * FROM users` is reported as detected only at PL4 (via 920273/942432). Maintainer view: disputed by Xhoenix, who says SELECT statements are detected at several PLs and that a payload starting directly with a statement is not a realistic injection. |
+| [#4733](https://github.com/coreruleset/coreruleset/issues/4733) | Serious Backtick MySQL sqli payloads not detected from PL1 to PL3 | open | HackingRepo | `` `OR 1=1 -- `` is reported allowed at PL1-PL3. Maintainer view: fzipi asked for a working MySQL example; michelamarie could not replicate it and asked for a demonstration against a real database. Unconfirmed. |
+| [#4722](https://github.com/coreruleset/coreruleset/issues/4722) | SQLi detection bypass via single-pass percent-encoded SQL syntax | open | kuuhakunk | Percent-encoded SQL syntax reported allowed while the canonical form is blocked. Maintainer view: airween could not reproduce, the request was blocked at PL1 by 942100; the reporter replied with a corrected GET reproduction. No maintainer confirmation seen. |
+| [#4363](https://github.com/coreruleset/coreruleset/issues/4363) | How to improve resistance to comment-based evasions ? | open | touchweb-vincent | Asks how to make PL1 resist C-style comment evasions such as `INSERT /*test*/ INTO`; reporter's rule changes have run for years without front-office false positives. Maintainer view: dune73 called it a worthwhile discussion; no decision. |
+| [#4325](https://github.com/coreruleset/coreruleset/pull/4325) | fix(942360): avoid c-type comment evasion | closed, not merged | touchweb-vincent | First of two PRs referenced by #4363; closed in June 2026 without merging. |
+| [#4328](https://github.com/coreruleset/coreruleset/pull/4328) | feat(942500): stronger hardening to improve PL1 protection | open | touchweb-vincent | Second PR from #4363, strengthening handling of C-style comments in 942500. dune73 called it a reasonable step; EsadCetiner found one comment-obfuscated SELECT still allowed because there is no dedicated SELECT rule. |
+| [#4342](https://github.com/coreruleset/coreruleset/issues/4342) | False positive 942190 on string containing SELECT | open | pete-layerhealth | JSON string starting with `select` blocked by 942190 at PL1. EsadCetiner found it only reproduces when the JSON is sent URL-encoded, not as `application/json`; a later comment shows 942360 firing as well. |
+| [#3914](https://github.com/coreruleset/coreruleset/issues/3914) | Rule 942-APPLICATION-ATTACK-SQLI (id: 942360) contain false positive | open | abudawud | `1. update your apps` matches a branch of 942360 (`^[\W\d]+\s*?update\s+\w+`); RedXanadu says that if it fires at PL1 it should be fixed and suggests rethinking the pattern. |
+| [#3335](https://github.com/coreruleset/coreruleset/issues/3335) | False positive with rule 942440 and Punycode domain name conversion (IDNA encoding) | open | foliv57 | `xn--bcher-kva.example` matches the `--` comment sequence in 942440 at PL2. theseion suggested excluding the mandatory `xn--` prefix, with care not to create an evasion; no fix landed. |
+
+## Likely contentious
+
+* **PL1 baseline.** Two readings are available and the page does not choose between them. One treats libinjection (942100) as the PL1 SQLi baseline, so a gap there is a libinjection matter or a PL2+ matter, and moving a class of payload into a PL1 regex is a paranoia-level policy change that needs to be argued as such. The other treats the reports as evidence that the PL1 regexes should cover more, accepting the false positive cost at the default level. The repository's own guidance and the quantitative false positive check on every PR both bear on this.
+* **What counts as proven.** The method is to show the payload undetected at PL4 and to probe the already-detected sibling payload, because several of these may only be PL2-PL4 detections (the #4817 and #4835 threads do not settle it). Whether a sandbox-only reproduction without a working database exploit (#4733, #4722) is enough to keep a report open is a judgment call for the group.
+* **Synthetic payloads versus realistic injections.** #4835 is disputed on the grounds that real injections rarely start with a bare statement, and #4733 asks whether the payload runs on MySQL at all. Where the group sets the bar for "an attacker could use this" decides how many of these reports become changes.
+* **Comment handling.** #4363 trades a more aggressive stance on C-style comments at PL1 against back-office false positives from WYSIWYG content. The reporter argues this is not a real false positive, which the group may or may not accept.
+* **Fixing false positives by exclusion.** The prefix-based exclusion proposed for #3335 (`xn--`) and the pattern rethink for #3914 risk becoming evasion primitives if written loosely, as theseion warned in #3335.
+
+## Notes from the retreat
