@@ -100,6 +100,7 @@ One thing we would like to avoid is people feeling it's obvious they contributed
 | Jozef Sudolsky @azurit | dev | Tue-Sun | beer and airween's palinka | Dev-on-Duty, lots of PRs, few reviews, work on plugins            |
 | Matteo Pace  @m4tteop  | dev    | full     | no cheese | maintaining contact with engines, some PRs (across tools, tests and ci) and PR reviews | 
 | Felipe Zipitria  @fzipi  | leader    | full     | no | I've contributed some stuff :P |
+| Max Leske @theseion | leader | full | - | Mostly PR reviews, chat moderation, and emotional support :) |
 
 ### Getting around in Host City
 
