@@ -46,10 +46,12 @@
 | Week 38<br/>21 Sept - 27 Sept | @airween    | 21 Sept, 09:36 CEST |                    | GH: [#4810](https://github.com/coreruleset/coreruleset/issues/4810)<br/>SO: -<br/>ML: -<br/>TW: -<br/>Slack: -<br/>LinkedIn: -|
 | Week 39<br/>28 Sept - 04 Oct  | @Xhoenix    | 28 Sept, 10:26 IST  |                    | GH: [#1](https://github.com/coreruleset/coreruleset/issues/4817)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 40<br/>05 Oct - 11 Oct   | @azurit     | 05 Oct, 07:35 CET   |                    | GH: [#4839](https://github.com/coreruleset/coreruleset/pull/4839), [#4844](https://github.com/coreruleset/coreruleset/issues/4844), [#4846](https://github.com/coreruleset/coreruleset/pull/4846), [#17](https://github.com/coreruleset/body-decompress-plugin/pull/17)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 41<br/>12 Oct - 18 Oct   | @airween    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 41<br/>12 Oct - 18 Oct   | @airween    | 12 Oct, 09:56 CEST  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 42<br/>19 Oct - 25 Oct   | @azurit     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 43<br/>26 Oct - 01 Nov   | @Xhoenix     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 44<br/>02 Nov - 08 Nov   | @franbuehler   |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 43<br/>26 Oct - 01 Nov   | @Xhoenix    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 44<br/>02 Nov - 08 Nov   | @franbuehler |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 45<br/>09 Nov - 15 Nov   | All star    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 46<br/>16 Nov - 22 Nov   | @airween    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 
 ## Duties
 
