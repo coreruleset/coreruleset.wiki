@@ -52,6 +52,7 @@
 | Week 44<br/>02 Nov - 08 Nov   | @franbuehler |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 45<br/>09 Nov - 15 Nov   | All star    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 46<br/>16 Nov - 22 Nov   | @airween    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 47<br/>23 Nov - 29 Nov   | @Xhoenix    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 
 ## Duties
 
