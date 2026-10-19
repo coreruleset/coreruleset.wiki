@@ -47,12 +47,13 @@
 | Week 39<br/>28 Sept - 04 Oct  | @Xhoenix    | 28 Sept, 10:26 IST  |                    | GH: [#1](https://github.com/coreruleset/coreruleset/issues/4817)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 40<br/>05 Oct - 11 Oct   | @azurit     | 05 Oct, 07:35 CET   |                    | GH: [#4839](https://github.com/coreruleset/coreruleset/pull/4839), [#4844](https://github.com/coreruleset/coreruleset/issues/4844), [#4846](https://github.com/coreruleset/coreruleset/pull/4846), [#17](https://github.com/coreruleset/body-decompress-plugin/pull/17)<br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 41<br/>12 Oct - 18 Oct   | @airween    | 12 Oct, 09:56 CEST  |                    | GH: [#4855](https://github.com/coreruleset/coreruleset/issues/4855), [#4859](https://github.com/coreruleset/coreruleset/issues/4859), [#4864](https://github.com/coreruleset/coreruleset/issues/4864), [#4870](https://github.com/coreruleset/coreruleset/issues/4870), [#4871](https://github.com/coreruleset/coreruleset/issues/4871), [#4875](https://github.com/coreruleset/coreruleset/issues/4875), [#4876](https://github.com/coreruleset/coreruleset/issues/4876), [#4879](https://github.com/coreruleset/coreruleset/issues/4879)<br/>SO: [#1](https://stackoverflow.com/questions/80009408/joomla-4-403-forbidden-error-when-saving-custom-html-module-containing-inline-j)<br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: [#1](https://lnkd.in/p/dWNgkBDV) |
-| Week 42<br/>19 Oct - 25 Oct   | @azurit     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 42<br/>19 Oct - 25 Oct   | @azurit     | 19 Oct, 10:25 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 43<br/>26 Oct - 01 Nov   | @Xhoenix    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 44<br/>02 Nov - 08 Nov   | @franbuehler |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 44<br/>02 Nov - 08 Nov   | @franbuehler |                    |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 45<br/>09 Nov - 15 Nov   | All star    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 46<br/>16 Nov - 22 Nov   | @airween    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 47<br/>23 Nov - 29 Nov   | @Xhoenix    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 47<br/>23 Nov - 29 Nov   | @azurit     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 47<br/>30 Nov - 06 Dec   | @Xhoenix    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 
 ## Duties
 
