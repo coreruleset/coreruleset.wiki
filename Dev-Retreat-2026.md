@@ -95,7 +95,7 @@ One thing we would like to avoid is people feeling it's obvious they contributed
 | Name              | Role   | Length of stay | Dietary requirements | Self-declaration of contribution to project since last dev retreat | 
 |-------------------|--------|----------------|----------------------|--------------------------------------------------------------------|
 | Andrew Howe @RedXanadu | dev    | full      | vegetarian           | Dev Retreat org; Dev-on-Duty organisation.                         |
-| Ervin Hegedüs @airween | dev    | full      | my body needs soup   | maintaining contact with engines; Help in tools development; Dev-on-duty; reported/handled security issues in CRS |
+| Ervin Hegedüs @airween | dev    | full - have to go back on Saturday late afternoon | my body needs soup   | maintaining contact with engines; Help in tools development; Dev-on-duty; reported/handled security issues in CRS |
 | Franziska Bühler @franbuehler | dev | Tue–Sun | - | Dev-on-Duty, PR reviews (regex-assembly refactoring, new detections, website), FN fixes, issue triage |
 | Jozef Sudolsky @azurit | dev | Tue-Sun | beer and airween's palinka | Dev-on-Duty, lots of PRs, few reviews, work on plugins            |
 | Matteo Pace  @m4tteop  | dev    | full     | no cheese | maintaining contact with engines, some PRs (across tools, tests and ci) and PR reviews | 
