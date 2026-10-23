@@ -53,7 +53,7 @@ Archived previous meetings and their decisions are available in the [project cha
 
 ## Project discussions and decisions
 
-* FIXME: Please fill in
+* https://github.com/coreruleset/coreruleset/pull/4881
 
 ## Rules development, key project numbers
 
