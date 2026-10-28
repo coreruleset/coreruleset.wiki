@@ -101,7 +101,7 @@ One thing we would like to avoid is people feeling it's obvious they contributed
 | Matteo Pace  @m4tteop  | dev    | full     | no cheese | maintaining contact with engines, some PRs (across tools, tests and ci) and PR reviews | 
 | Felipe Zipitria  @fzipi  | leader    | full     | no | I've contributed some stuff :P |
 | Max Leske @theseion | leader | full | - | Mostly PR reviews, chat moderation, and emotional support :) |
-| Christian Folini @dune73 | dev | Wed late at night - Sat morning | - | Very little, advocacy, I plan to pay the trip myself, can also pay the hotel if that helps |
+| Christian Folini @dune73 | dev | Wed late at night - Sat morning | - | Very little, some advocacy (Geneva Cyber Week, OSCE lately), I plan to pay the trip myself, can also pay the hotel if that helps |
 
 ### Getting around in Host City
 
