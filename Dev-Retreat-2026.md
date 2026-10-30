@@ -36,16 +36,16 @@ In the city centre, within 1.0 km / 15 minutes walk of Southampton Central train
 * **Southampton Central Station** ([Map](https://www.google.com/maps/search/?api=1&query=Southampton+Central+railway+station))
   * The main station serving the city; short walk from the venue.
 
-### By Road 🚗
-
 ## Weather
 
 ### Host City Climate
 
-General description of likely weather/climate.
+The UK is experiencing one of the hottest years on record. It has been unseasonably warm lately. Anticipate daytime temperatures of around 10-15 °C and expect some rain 🌧️.
 
-- MONTH Mean Daily High: x °C
-- MONTH Mean Daily Low: y °C
+Temperature data for a normal year:
+
+- November Mean Daily High: 12 °C
+- November Mean Daily Low: 6 °C
 
 ### Weather Forecast
 
