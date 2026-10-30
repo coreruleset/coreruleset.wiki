@@ -78,11 +78,11 @@ We are planning some activities to do as a group while at the retreat. Here are 
 Our host city!
 
 - [Solent Sky Museum](https://www.tripadvisor.co.uk/Attraction_Review-g186299-d215546-Reviews-Solent_Sky_Museum-Southampton_Hampshire_England.html)
-  - asdf
+  - Museum containing lots of historic planes
 - [SeaCity Museum](https://www.tripadvisor.co.uk/Attraction_Review-g186299-d2666933-Reviews-SeaCity_Museum-Southampton_Hampshire_England.html)
-  - asdf
+  - All about the Titanic and Southampton's nautical history (500 m from the hotel)
 - [Southampton City Art Gallery](https://www.tripadvisor.co.uk/Attraction_Review-g186299-d2100797-Reviews-Southampton_City_Art_Gallery-Southampton_Hampshire_England.html)
-  - asdf
+  - Free art gallery (500 m from the hotel)
 - [The Tudor House](https://www.tripadvisor.co.uk/Attraction_Review-g186299-d216093-Reviews-Tudor_House_and_Garden-Southampton_Hampshire_England.html) museum & garden
 - [The Adventures of Prince Achmed](https://www.turnersims.co.uk/whats-on/the-adventures-of-prince-achmed/), Friday night
   - Silent movie with live viola score: "…the earliest surviving feature length film in animation history."
