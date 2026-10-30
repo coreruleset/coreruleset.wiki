@@ -73,12 +73,12 @@ _([Data source](https://www.bbc.co.uk/weather/so15))_
 
 We are planning some activities to do as a group while at the retreat. Here are some options:
 
-TEMPLATE IDEAS, PLEASE IGNORE FOR NOW :)
+### Winchester
 
-### Near Southampton
+The historic city of Winchester, the seat of royal power in medieval England. 19 minutes away by train.
 
-- [Bletchley Park](https://bletchleypark.org.uk/plan-a-visit/groups-2/)
-  - Let's crack some enigmas! WWII, the Engima machine, Alan Turing, Colossus: the world's first programmable digital electronic computer…
+- [Winchester Cathedral](https://en.wikipedia.org/wiki/Winchester_Cathedral)
+- [The Great Hall](https://en.wikipedia.org/wiki/Winchester_Castle)
 
 ### London
 
