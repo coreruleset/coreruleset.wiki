@@ -101,6 +101,8 @@ The historic city of Winchester, the seat of royal power in medieval England. 19
 
 London is ~80 minutes away by train.
 
+- [The London Eye](https://en.wikipedia.org/wiki/London_Eye)
+  - 🎡
 - [Tate Modern](https://www.tate.org.uk/visit/tate-modern)
   - Large gallery of modern and contemporary art
 - [V&A _(Victoria and Albert Museum)_](https://www.vam.ac.uk/)
