@@ -38,7 +38,7 @@ In the city centre, within 1.0 km / 15 minutes walk of Southampton Central train
 
 ## Weather
 
-### Host City Climate
+### Southampton Climate
 
 The UK is experiencing one of the hottest years on record. It has been unseasonably warm lately. Anticipate daytime temperatures of around 10-15 °C and expect some rain 🌧️.
 
