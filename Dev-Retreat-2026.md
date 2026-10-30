@@ -84,6 +84,8 @@ Our host city!
 - [Southampton City Art Gallery](https://www.tripadvisor.co.uk/Attraction_Review-g186299-d2100797-Reviews-Southampton_City_Art_Gallery-Southampton_Hampshire_England.html)
   - asdf
 - [The Tudor House](https://www.tripadvisor.co.uk/Attraction_Review-g186299-d216093-Reviews-Tudor_House_and_Garden-Southampton_Hampshire_England.html) museum & garden
+- [The Adventures of Prince Achmed](https://www.turnersims.co.uk/whats-on/the-adventures-of-prince-achmed/), Friday night
+  - Silent movie with live viola score: "…the earliest surviving feature length film in animation history."
 
 ### Winchester
 
