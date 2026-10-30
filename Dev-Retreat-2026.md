@@ -52,7 +52,7 @@ Temperature data for a normal year:
 | Day       | Sun 8 Nov | Mon 9 Nov | Tue 10 Nov | Wed 11 Nov | Thu 12 Nov | Fri 13 Nov | Sat 14 Nov | Sun 15 Nov |
 | --------- | --------- | --------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
 | Weather   | 🌧️        | 🌧️        | 🌧️         | 🌧️         | 🌧️         | n/a        | n/a        | n/a        | 
-| High (°C) | 12        | 12        | 12         | 12         | 12         | 12         |            |            |
+| High (°C) | 12        | 12        | 12         | 12         | 12         |            |            |            |
 | Low (°C)  | 7         | 7         | 6          | 6          | 6          |            |            |            |
  
 _Updated 2026-10-30_
