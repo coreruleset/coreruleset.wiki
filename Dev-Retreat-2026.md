@@ -79,6 +79,8 @@ The historic city of Winchester, the seat of royal power in medieval England. 19
 
 - [Winchester Cathedral](https://en.wikipedia.org/wiki/Winchester_Cathedral)
 - [The Great Hall](https://en.wikipedia.org/wiki/Winchester_Castle)
+- [Winchester City Museum](https://www.tripadvisor.co.uk/Attraction_Review-g186300-d5973605-Reviews-Winchester_City_Museum-Winchester_Hampshire_England.html)
+- [Westgate Museum](https://www.tripadvisor.co.uk/Attraction_Review-g186300-d261023-Reviews-Westgate_Museum-Winchester_Hampshire_England.html)
 
 ### London
 
