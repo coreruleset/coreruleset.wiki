@@ -12,11 +12,13 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 
 ### Location
 
-[The Leonardo](https://www.google.com/maps/@50.9106034,-1.4008214,193m)<br>
-Southampton city centre<br>
+[Leonardo Hotel Southampton](https://www.google.com/maps/@50.9106034,-1.4008214,193m)<br>
+Charlotte Place<br/>
+Southampton<br/>
+SO14 0TB<br>
 ([Map](https://www.openstreetmap.org/way/376654253))
 
-In the city centre, within walking distance of the train station, pubs and restaurants. It's a bit smaller than previous venues and encircled by a busy road.
+In the city centre, within 1.0 km / 15 minutes walk of Southampton Central train station, and very close to many pubs and restaurants. It's a bit smaller than previous venues and encircled by a busy road.
 
 ## Getting there
 
