@@ -73,6 +73,18 @@ _([Data source](https://www.bbc.co.uk/weather/so15))_
 
 We are planning some activities to do as a group while at the retreat. Here are some options:
 
+### Southampton
+
+Our host city!
+
+- [Solent Sky Museum](https://www.tripadvisor.co.uk/Attraction_Review-g186299-d215546-Reviews-Solent_Sky_Museum-Southampton_Hampshire_England.html)
+  - asdf
+- [SeaCity Museum](https://www.tripadvisor.co.uk/Attraction_Review-g186299-d2666933-Reviews-SeaCity_Museum-Southampton_Hampshire_England.html)
+  - asdf
+- [Southampton City Art Gallery](https://www.tripadvisor.co.uk/Attraction_Review-g186299-d2100797-Reviews-Southampton_City_Art_Gallery-Southampton_Hampshire_England.html)
+  - asdf
+- [The Tudor House](https://www.tripadvisor.co.uk/Attraction_Review-g186299-d216093-Reviews-Tudor_House_and_Garden-Southampton_Hampshire_England.html) museum & garden
+
 ### Winchester
 
 The historic city of Winchester, the seat of royal power in medieval England. 19 minutes away by train.
