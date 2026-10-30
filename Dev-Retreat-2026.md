@@ -5,8 +5,8 @@ See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat
 ## Dates
 
 * Sun 8 November - Sun 15 November
-* The first meal we'll serve will be dinner on Nov 8
-* The last meal we'll serve will be breakfast on Nov 15
+* The first meal we'll serve will be dinner on Sunday Nov 8
+* The last meal we'll serve will be breakfast on Sunday Nov 15
 
 ## The venue
 
