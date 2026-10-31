@@ -15,6 +15,9 @@ Archived previous meetings and their decisions are available in the [project cha
 
 ### Inside development
 
+#### Issues
+
+* Should we add HTTP QUERY method of allowed methods list: [#4930](https://github.com/coreruleset/coreruleset/issues/4930)
 #### Rules
 
 * FIXME: Please fill in
