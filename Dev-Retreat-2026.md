@@ -136,6 +136,19 @@ One thing we would like to avoid is people feeling it's obvious they contributed
 | Max Leske @theseion | leader | full | - | Mostly PR reviews, chat moderation, and emotional support :) |
 | Christian Folini @dune73 | dev | Wed late at night - Sat morning | - | Very little, some advocacy (Geneva Cyber Week, OSCE lately), I plan to pay the trip myself, can also pay the hotel if that helps |
 
+### Venue capacity / meal plan
+
+| *Day*      | *Rooms* | *Breakfasts* | *Lunches* | *Dinners* | *Remarks* |
+|------------|---------|--------------|-----------|-----------|-----------|
+| Sun 8 Nov  | 5       | -            | -         | 6         |           |
+| Mon 9 Nov  | 5       | 5            | 6         | 6         |           |
+| Tue 10 Nov | 6       | 5            | 7         | 7         | Franziska joins |
+| Wed 11 Nov | 7       | 6            | 7         | 7         | Christian joins this evening |
+| Thu 12 Nov | 7       | 7            | 8         | 8         |           |
+| Fri 13 Nov | 7       | 7            | 8         | 8         |           |
+| Sat 14 Nov | 5       | 7            | 7         | 6         | Christian leaves this morning; Ervin leaves late afternoon |
+| Sun 15 Nov | -       | 5            | -         | -         |           |
+
 ### Getting around in Host City
 
 ### Power connector type
