@@ -37,45 +37,53 @@ Decision-only topics (no AI work, humans in the room) are the discussions in the
 
 ## Rhythm
 
-Full work day, then a half day (work in the morning, social in the afternoon), alternating. Rain is forecast all week, so every outing has an indoor option.
+Andrew's split is the base: breakfast 07:30-09:30, work starts at 09:30, lunch 13:00, dinner 19:00. Social activities fit in a two-hour afternoon slot (Tue, Thu) or after the afternoon block (Fri). Work continues in the evening after dinner, on the projects, for whoever wants to.
 
-| Day | Type |
-|-|-|
-| Sun 8 | Arrival |
-| Mon 9 | **Full day** |
-| Tue 10 | Half day, social PM |
-| Wed 11 | **Full day**, visitors |
-| Thu 12 | Half day, social PM |
-| Fri 13 | **Full day**, film in the evening |
-| Sat 14 | Half day, wrap-up, departures |
-| Sun 15 | Departure |
+| Day | Social | Dinner (19:00) |
+|-|-|-|
+| Sun 8 | - | Hotel |
+| Mon 9 | - | 7Bone Burger Co. (6) |
+| Tue 10 | 14:00-16:00 SeaCity Museum & city art gallery | Mamacitas (7) |
+| Wed 11 | - (visitors) | Piecaramba! (7) |
+| Thu 12 | 14:00-16:00 Southampton Old Town guided tour; evening: The Hobbit Pub | Kohinoor of Kerala (8) |
+| Fri 13 | 16:00-19:00 Escape room | Hokkaido (8) |
+| Sat 14 | - | Hotel |
+| Sun 15 | - | - |
+
+Rain is forecast all week, so the outdoor parts have indoor fallbacks.
 
 ## Schedule
 
 | Day | Time | Title | Description |
 |:-:|:-:|-|-|
-| Sunday 8th | Afternoon, late | Kickoff | **Arrival.** Dinner 18:30. Vote on projects, form committees per project, set the AI workflow and review rules |
-| Monday 9th | 09:00 | Decision session #1 | Decisions that unblock AI work: **CRSLang ADR-0009 (language base)**, `(?i)` vs `t:lowercase`, SQLi PL1 policy, RCE overhaul approach, JSON arg names approach |
-| Monday 9th | Rest of morning | Weeklong projects | All projects start. 10:45 CRSLang show & tell, then the ADR-0009 decision |
-| Monday 9th | Afternoon | Discussion #1 | Release signing (Sigstore #4751, attestations #4750, key hardening) |
-| Monday 9th | Afternoon, late | Discussion #2 | Plugin API (#4286), rule retirement/performance (#3895, #4633, #3229, #3267). 16:00 review checkpoint |
-| Tuesday 10th | Morning | Standup + weeklong projects | Review Monday's AI output, answer open questions. Franziska joins |
-| Tuesday 10th | Afternoon | **Social #1** | SeaCity Museum (Titanic, 500 m from the hotel) and Solent Sky Museum, indoors; walk the city walls if it stops raining |
-| Tuesday 10th | Evening | Dinner out | Restaurant or pub near the hotel |
-| Wednesday 11th | 09:00 | Standup + visitor prep | Shortlist of results to show guests |
-| Wednesday 11th | 12:30 | Lunch with visitors | **Arrival of guests:** sponsor companies, OWASP HQ, engine maintainers (Coraza, ModSecurity) |
-| Wednesday 11th | Afternoon | Visitors #1 | State of CRS: what each project is doing and how AI is used, sponsorship and funding, Q&A with companies and OWASP HQ |
-| Wednesday 11th | Afternoon, late | Visitors #2 | SecLang spec ADR review with the engine teams, HTTP/3 Host header discussion |
-| Wednesday 11th | Evening | Dinner with visitors | Christian joins late at night |
-| Thursday 12th | Morning | Discussion #3 | **GOVERNANCE.md (draft v0.2)**: role by role, owners, single points of failure. Christian and all leaders present |
-| Thursday 12th | Afternoon | **Social #2** | Day trip to Winchester (19 min by train): cathedral, Great Hall, city museum |
-| Thursday 12th | Evening | Dinner | Back in Southampton |
-| Friday 13th | 09:00 | Discussion #4 | **Roadmap 2026-2027** and access control dimensions (#4615) |
-| Friday 13th | Late morning | Discussion #5 | Dev-on-Duty review (ties into governance), new attack classes (SAML, ESI, SOAP, XXE, WordPress) |
-| Friday 13th | Afternoon | Decision session #2 | Mid-to-late review of AI output on all projects, rule on open questions, kill what isn't working. 16:00 review checkpoint |
-| Friday 13th | Evening | **Social #3** | The Adventures of Prince Achmed, silent film with live viola score (Turner Sims) |
-| Saturday 14th | Morning | Final review + merge | Last human review of AI-prepared PRs. Christian leaves this morning |
-| Saturday 14th | Afternoon | Wrap-up | Results per project, issues with owners for anything unmerged, Dev Retreat 2027 planning. Ervin leaves late afternoon |
+| Sunday 8th | Afternoon, late | Arrival | Dinner at the hotel, 19:00 |
+| Sunday 8th | After dinner | Kickoff | Vote on projects, form committees per project, set the AI workflow and review rules |
+| Monday 9th | 09:30 | Decision session #1 | Decisions that unblock AI work: **CRSLang ADR-0009 (language base)**, `(?i)` vs `t:lowercase`, SQLi PL1 policy, RCE overhaul approach, JSON arg names approach |
+| Monday 9th | 10:45 | Weeklong projects | All projects start. CRSLang show & tell, then the ADR-0009 decision |
+| Monday 9th | 14:00-16:00 | Discussion #1 | Release signing (Sigstore #4751, attestations #4750, key hardening) |
+| Monday 9th | 16:00-17:00 | Discussion #2 | Plugin API (#4286), rule retirement/performance (#3895, #4633, #3229, #3267) |
+| Monday 9th | 17:00-19:00 | Weeklong projects | Review checkpoint at 17:00 |
+| Monday 9th | Evening | Projects | Optional project work after dinner (7Bone Burger Co.) |
+| Tuesday 10th | 09:30 | Standup + weeklong projects | Review Monday's AI output, answer open questions. Franziska joins |
+| Tuesday 10th | 14:00-16:00 | **Social #1** | SeaCity Museum & city art gallery |
+| Tuesday 10th | 16:00-19:00 | Weeklong projects | Review checkpoint at 16:00 |
+| Tuesday 10th | Evening | Projects | Dinner at Mamacitas, optional project work afterwards |
+| Wednesday 11th | 09:30 | Standup + visitor prep | Shortlist of results to show guests |
+| Wednesday 11th | 13:00 | Lunch with visitors | **Arrival of guests:** sponsor companies, OWASP HQ, engine maintainers (Coraza, ModSecurity) |
+| Wednesday 11th | 14:00-16:00 | Visitors #1 | State of CRS: what each project is doing and how AI is used, sponsorship and funding, Q&A with companies and OWASP HQ |
+| Wednesday 11th | 16:00-19:00 | Visitors #2 | SecLang spec ADR review with the engine teams, HTTP/3 Host header discussion |
+| Wednesday 11th | Evening | Dinner | Piecaramba!. Christian joins late at night |
+| Thursday 12th | 09:30-13:00 | Discussion #3 | **GOVERNANCE.md (draft v0.2)**: role by role, owners, single points of failure. Christian and all leaders present |
+| Thursday 12th | 14:00-16:00 | **Social #2** | Southampton Old Town guided tour |
+| Thursday 12th | 16:00-19:00 | Discussion #4 | **Roadmap 2026-2027** and access control dimensions (#4615) |
+| Thursday 12th | Evening | **Social #3** | Dinner at Kohinoor of Kerala, then The Hobbit Pub |
+| Friday 13th | 09:30 | Discussion #5 | Dev-on-Duty review (ties into governance), new attack classes (SAML, ESI, SOAP, XXE, WordPress) |
+| Friday 13th | 14:00-16:00 | Decision session #2 | Late review of AI output on all projects, rule on open questions, kill what isn't working |
+| Friday 13th | 16:00-19:00 | **Social #4** | Escape room |
+| Friday 13th | Evening | Projects | Dinner at Hokkaido, optional project work afterwards. Last evening with Christian |
+| Saturday 14th | 09:30 | Final review + merge | Last human review of AI-prepared PRs. Christian leaves this morning |
+| Saturday 14th | 14:00 | Wrap-up | Results per project, issues with owners for anything unmerged, Dev Retreat 2027 planning. Ervin leaves late afternoon |
+| Saturday 14th | Evening | Dinner | Hotel |
 | Sunday 15th | Morning | Departure | Breakfast, the end |
 
 ## Freeform list of topics we want to address
