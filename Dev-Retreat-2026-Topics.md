@@ -2,20 +2,81 @@
 
 See separate page at https://github.com/coreruleset/coreruleset/wiki/Dev-Retreat-2026
 
-## Selected Topics
+> **PROPOSAL (draft, not final).** This agenda is a proposal for discussion. Project selection, committees and timing are decided together at the Sunday kickoff.
 
-* Weeklong Project #1:
-* Weeklong Project #2:
-* Weeklong Project #3:
-* Weeklong Project #4:
+## Working model
+
+AI-assisted retreat: humans decide, AI executes. Decisions are **committee-based, per topic**: each weeklong project has a small committee (2-3 people, formed in the Sunday vote) that rules on its decision questions and reviews what the AI produces. One member acts as **coordinator** (keeps the question list, records the outcome); the coordinator does not decide alone. AI agents do the analysis, drafting, regex-assembly, test writing, corpus runs and PR preparation in parallel across projects.
+
+Rules of thumb:
+* Decisions come first (Sunday/Monday), so the AI has direction for the rest of the week.
+* Decisions are recorded as the committee's outcome (agreed / not agreed + reasoning), in the project's wiki page. Without consensus, the project's committee escalates to the leaders (Felipe, Max) at the next decision session.
+* Nothing AI-generated is merged without a human reviewer who is not the author of the AI prompt or task.
+* Every project ends the week with: merged PRs, or an issue with an owner. No "to be continued" without an owner.
+* Check the sandbox/CI results (go-ftw on both engines, quantitative corpus) before a human review, not after.
+
+CRSLang is not a bulk migration: the conversion batch is deliberately chosen to stress the model (chains with side effects, `ctl`, `multi_match`) so the gaps become new ADRs, not a surprise later. Moving every rule file to v2 is out of scope for the retreat.
+
+## Selected Topics (proposal, to be confirmed by vote)
+
+| # | Weeklong project | Committee | Human decision needed | AI does |
+|:-:|-|-|-|-|
+| 1 | CRSLang v2: ADR ratification, then a stress-test conversion batch | TBD | Per ADR: Accepted, Rejected or Superseded, **ADR-0009 (language base) first** since phases 2-4 depend on it; open 2025 questions (extra YAML levels, explicit vs implicit `and`); backward compatibility with v1 YAML; which rules go in the first batch | Pre-write a pros/cons and impact summary per ADR, update ADRs with the decisions and draft the superseding ones, reconcile the directory layout (crslang#60 vs ADR-0013/0014), convert the chosen batch and verify it compiles back to equivalent SecLang |
+| 2 | RCE/shell-evasion hardening (#4789, #4790, #4732, #4356, #4788) | TBD | Overhaul approach for the Unix rules; PL placement | Triage the 5 open PRs on the same includes, rebuild `.ra` files, bug-bounty and FTW tests |
+| 3 | SecLang spec ADR review (25 ADRs) | TBD | Per ADR: does the spec or the engine move? (with engine teams on Wed) | Pre-fill the divergence table per engine, draft follow-up issues |
+| 4 | JSON argument name handling (#4810) | TBD | One approach across ModSecurity v2, libmodsecurity3 and Coraza | Test the rule list against all three engines, draft the fix |
+| 5 | False-positive measurement round 2 (#4354, #4391) | TBD | Benign-traffic baseline; which rules (920273, 932350, 931130) can drop a PL | Run the quantitative corpus, fix the go-ftw PL4 blocker |
+| 6 | SQLi evasion (#4817, #4835, #4733, #4722, #4363) | TBD | How far PL1 regexes should go beyond libinjection (policy) | Reproduce each bypass and FP, draft regex candidates per decision |
+| 7 | Transformation and target audit, then case-insensitive migration | TBD | Standard for `(?i)` vs `t:lowercase`; baseline `t:` chains per family | Walk every rule's `t:` chain, migrate the 47 rules, add the crs-linter check |
+| 8 | PHP error leakage cleanup (#4858) | TBD | Whether PL1 requires error framing and bare fragments move to PL2 | Fix the generator, regenerate `php-errors.data`, lint check, FP baseline |
+| 9 | Engine error checks and CRS-owned engine config | TBD | Scoring vs blocking; how much of the recommended config CRS owns | Add the 949/959 check, test on both ModSecurity engines |
+| 10 | Website and documentation review | TBD | What is out of date and what gets deleted | Diff docs against current rules, list gaps from the 2021 plan, draft fixes |
+| 11 | Data type prediction for lazy rule execution | TBD | Go/no-go given coraza#1534 | Write the design doc, run performance estimates |
+
+Decision-only topics (no AI work, humans in the room) are the discussions in the schedule below.
+
+## Rhythm
+
+Full work day, then a half day (work in the morning, social in the afternoon), alternating. Rain is forecast all week, so every outing has an indoor option.
+
+| Day | Type |
+|-|-|
+| Sun 8 | Arrival |
+| Mon 9 | **Full day** |
+| Tue 10 | Half day, social PM |
+| Wed 11 | **Full day**, visitors |
+| Thu 12 | Half day, social PM |
+| Fri 13 | **Full day**, film in the evening |
+| Sat 14 | Half day, wrap-up, departures |
+| Sun 15 | Departure |
 
 ## Schedule
 
 | Day | Time | Title | Description |
 |:-:|:-:|-|-|
-| Sunday 8th | | | Arrival |
-| Saturday 14th | | | |
-| Sunday 15th | | | Departure |
+| Sunday 8th | Afternoon, late | Kickoff | **Arrival.** Dinner 18:30. Vote on projects, form committees per project, set the AI workflow and review rules |
+| Monday 9th | 09:00 | Decision session #1 | Decisions that unblock AI work: **CRSLang ADR-0009 (language base)**, `(?i)` vs `t:lowercase`, SQLi PL1 policy, RCE overhaul approach, JSON arg names approach |
+| Monday 9th | Rest of morning | Weeklong projects | All projects start. 10:45 CRSLang show & tell, then the ADR-0009 decision |
+| Monday 9th | Afternoon | Discussion #1 | Release signing (Sigstore #4751, attestations #4750, key hardening) |
+| Monday 9th | Afternoon, late | Discussion #2 | Plugin API (#4286), rule retirement/performance (#3895, #4633, #3229, #3267). 16:00 review checkpoint |
+| Tuesday 10th | Morning | Standup + weeklong projects | Review Monday's AI output, answer open questions. Franziska joins |
+| Tuesday 10th | Afternoon | **Social #1** | SeaCity Museum (Titanic, 500 m from the hotel) and Solent Sky Museum, indoors; walk the city walls if it stops raining |
+| Tuesday 10th | Evening | Dinner out | Restaurant or pub near the hotel |
+| Wednesday 11th | 09:00 | Standup + visitor prep | Shortlist of results to show guests |
+| Wednesday 11th | 12:30 | Lunch with visitors | **Arrival of guests:** sponsor companies, OWASP HQ, engine maintainers (Coraza, ModSecurity) |
+| Wednesday 11th | Afternoon | Visitors #1 | State of CRS: what each project is doing and how AI is used, sponsorship and funding, Q&A with companies and OWASP HQ |
+| Wednesday 11th | Afternoon, late | Visitors #2 | SecLang spec ADR review with the engine teams, HTTP/3 Host header discussion |
+| Wednesday 11th | Evening | Dinner with visitors | Christian joins late at night |
+| Thursday 12th | Morning | Discussion #3 | **GOVERNANCE.md (draft v0.2)**: role by role, owners, single points of failure. Christian and all leaders present |
+| Thursday 12th | Afternoon | **Social #2** | Day trip to Winchester (19 min by train): cathedral, Great Hall, city museum |
+| Thursday 12th | Evening | Dinner | Back in Southampton |
+| Friday 13th | 09:00 | Discussion #4 | **Roadmap 2026-2027** and access control dimensions (#4615) |
+| Friday 13th | Late morning | Discussion #5 | Dev-on-Duty review (ties into governance), new attack classes (SAML, ESI, SOAP, XXE, WordPress) |
+| Friday 13th | Afternoon | Decision session #2 | Mid-to-late review of AI output on all projects, rule on open questions, kill what isn't working. 16:00 review checkpoint |
+| Friday 13th | Evening | **Social #3** | The Adventures of Prince Achmed, silent film with live viola score (Turner Sims) |
+| Saturday 14th | Morning | Final review + merge | Last human review of AI-prepared PRs. Christian leaves this morning |
+| Saturday 14th | Afternoon | Wrap-up | Results per project, issues with owners for anything unmerged, Dev Retreat 2027 planning. Ervin leaves late afternoon |
+| Sunday 15th | Morning | Departure | Breakfast, the end |
 
 ## Freeform list of topics we want to address
 

@@ -61,13 +61,31 @@ _([Data source](https://www.bbc.co.uk/weather/so15))_
 
 ## Daily schedules
 
-### TEMPLATE Schedule 1: We work in the venue all day, Sunday, Monday, Wednesday, Thursday, Saturday
+_Proposal, see [Dev-Retreat-2026-Topics](Dev-Retreat-2026-Topics) for the agenda._
+
+### Full work day (Mon, Wed, Fri)
 
 | *Timeslot*  | *Topic* | *Remarks* |
 |-------------|---------|-----------|
 | 0800 - 0900 | Breakfast |         |
-| 0900 - 1230 | Big Projects |      |
+| 0900 - 0930 | Standup / decisions | Humans answer the AI's open questions first |
+| 0930 - 1230 | Big Projects | AI agents run; humans review and decide |
 | 1230 - 1400 | Extended lunch time | |
+| 1400 - 1600 | Discussions / workshops | |
+| 1600 - 1630 | Review checkpoint | Review AI output, merge or reject |
+| 1630 - 1830 | Big Projects / workshops | |
+| 1830 - 2000 | Extended supper time | |
+
+### Half day (Tue, Thu, Sat)
+
+| *Timeslot*  | *Topic* | *Remarks* |
+|-------------|---------|-----------|
+| 0800 - 0900 | Breakfast |         |
+| 0900 - 0930 | Standup / decisions | |
+| 0930 - 1230 | Big Projects / discussion | Decisions before lunch, so the AI works while we are out |
+| 1230 - 1400 | Lunch | |
+| 1400 - 1800 | Social activity | Agents keep running; no review expected |
+| 1830 - 2000 | Dinner | |
 
 ## External activities
 
