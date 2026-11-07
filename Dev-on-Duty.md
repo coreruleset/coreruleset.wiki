@@ -53,7 +53,11 @@
 | Week 45<br/>09 Nov - 15 Nov   | All star    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 46<br/>16 Nov - 22 Nov   | @airween    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 47<br/>23 Nov - 29 Nov   | @azurit     |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 47<br/>30 Nov - 06 Dec   | @Xhoenix    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 48<br/>30 Nov - 06 Dec   | @Xhoenix    |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 49<br/>07 Dec - 13 Dec   | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 50<br/>14 Dec - 20 Dec   | ...         |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 51<br/>21 Dec - 27 Dec   | ...         |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 52<br/>28 Dec - 03 Jan   | ...         |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 
 ## Duties
 
