@@ -64,9 +64,9 @@ Rain is forecast all week, so the outdoor parts have indoor fallbacks.
 | Monday 9th | 16:00-17:00 | Discussion #2 | Plugin API (#4286), rule retirement/performance (#3895, #4633, #3229, #3267) |
 | Monday 9th | 17:00-19:00 | Weeklong projects | Review checkpoint at 17:00 |
 | Monday 9th | Evening | Projects | Optional project work after dinner (7Bone Burger Co.) |
-| Tuesday 10th | 09:30 | Standup + weeklong projects | Review Monday's AI output, answer open questions. Franziska joins |
+| Tuesday 10th | 09:30 | Standup + weeklong projects | Review Monday's AI output, answer open questions. |
 | Tuesday 10th | 14:00-16:00 | **Social #1** | SeaCity Museum & city art gallery |
-| Tuesday 10th | 16:00-19:00 | Weeklong projects | Review checkpoint at 16:00 |
+| Tuesday 10th | 16:00-19:00 | Weeklong projects | Review checkpoint at 16:00. Franziska joins |
 | Tuesday 10th | Evening | Projects | Dinner at Mamacitas, optional project work afterwards |
 | Wednesday 11th | 09:30 | Standup + visitor prep | Shortlist of results to show guests |
 | Wednesday 11th | 13:00 | Lunch with visitors | **Arrival of guests:** sponsor companies, OWASP HQ, engine maintainers (Coraza, ModSecurity) |
