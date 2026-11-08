@@ -147,14 +147,14 @@ One thing we would like to avoid is people feeling it's obvious they contributed
 
 | *Day*      | *Rooms* | *Breakfasts* | *Lunches* | *Dinners* | *Remarks* |
 |------------|---------|--------------|-----------|-----------|-----------|
-| Sun 8 Nov  | 5       | -            | -         | 6         |           |
-| Mon 9 Nov  | 5       | 5            | 6         | 6         |           |
-| Tue 10 Nov | 6       | 5            | 7         | 7         | Franziska joins |
-| Wed 11 Nov | 7       | 6            | 7         | 7         | Christian joins this evening |
-| Thu 12 Nov | 7       | 7            | 8         | 8         |           |
-| Fri 13 Nov | 7       | 7            | 8         | 8         |           |
-| Sat 14 Nov | 5       | 7            | 7         | 6         | Christian leaves this morning; Ervin leaves late afternoon |
-| Sun 15 Nov | -       | 5            | -         | -         |           |
+| Sun 8 Nov  | 4       | -            | -         | 5         |           |
+| Mon 9 Nov  | 4       | 4            | 5         | 5         |           |
+| Tue 10 Nov | 5       | 4            | 6         | 6         | Franziska joins |
+| Wed 11 Nov | 6       | 5            | 6         | 7         | Christian joins this evening |
+| Thu 12 Nov | 6       | 6            | 7         | 7         |           |
+| Fri 13 Nov | 6       | 6            | 7         | 7         |           |
+| Sat 14 Nov | 4       | 6            | 6         | 5         | Christian leaves this morning; Ervin leaves late afternoon |
+| Sun 15 Nov | -       | 4            | -         | -         |           |
 
 ### Getting around in Host City
 
