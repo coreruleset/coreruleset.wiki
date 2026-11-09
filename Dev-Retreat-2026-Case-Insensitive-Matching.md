@@ -81,3 +81,21 @@ The hook exists. crs-linter 1.3.0 already ships `lowercase_ignorecase` (`crs_lin
 
 ## Notes from the retreat
 
+Ervin proposed moving every case-insensitive rule to `(?i)` and dropping `t:lowercase`. That is option 1 above, and the follow-up is [#4943](https://github.com/coreruleset/coreruleset/pull/4943). It migrates 34 `@rx` statements and adds the guideline below to CONTRIBUTING.md ("Case-Insensitive Matching").
+
+### When not to replace `t:lowercase` with `(?i)`
+
+* **The operator is not `@rx`.** `@within`, `@streq`, `@contains`, `@beginsWith`, `@pm` and the other non-regex operators have no case-insensitive flag, so they keep `t:lowercase`. This covers 920420, 920440, 920480 (chain), 920650 (chain), 921250, 922100, 941181 and 955300. It also covers the new `!@beginsWith #:~:text=` link in 932207, which used to receive the lowercased value from the first link.
+* **The lowercased value is stored and compared later by a non-regex operator.** 901370 builds `tx.allowed_request_content_type` from its capture, and 920420 compares the request's lowercased Content-Type against it. 920450 and 920451 store the header name, and their chain link compares it against a lowercase list with `@within`. With `(?i)` the stored value keeps its original casing and the comparison breaks.
+* **`t:lowercase` runs before a transformation whose result depends on case.** `t:jsDecode` only decodes the lowercase escapes `\x` and `\u`, so in 941310 (`t:lowercase,t:urlDecodeUni,t:htmlEntityDecode,t:jsDecode`) the lowercasing also makes `\X3C` and `\U003C` decode. This was tested on ModSecurity v2, v3 and Coraza. `t:urlDecodeUni` (`%U003C`) and `t:htmlEntityDecode` (`&LT;`, `&#X3C;`) are case-insensitive on all three, so lowercasing before them is safe to drop.
+* **`t:lowercase` sits in front of something other than a match.** In 920520 it ran before `t:length`, where it does nothing on ModSecurity and shrinks non-ASCII input on Coraza. That one is removed outright in [#4942](https://github.com/coreruleset/coreruleset/pull/4942).
+
+### What to check when migrating
+
+* **Chain links that read the matched value.** Links that read `MATCHED_VAR`, `MATCHED_VARS`, `TX:0` or `TX:1` used to get the lowercased value and now get the original one. In #4943, 944120's `MATCHED_VARS` link needed `(?i)`, and 932207's `@beginsWith` link needed its own `t:lowercase`. The other readers (932200, 932205, 932206) only use case-neutral patterns.
+* **Patterns that don't depend on case.** A regex with no letters, or only ranges that already cover both cases, needs neither form. 922130 and 932200–932207 just lose `t:lowercase`. crs-toolchain refuses `##!+ i` when a character class contains uppercase letters, which is how 932200 surfaced.
+* **Hidden upper-case literals.** A `t:lowercase` rule containing upper-case letters has a dead branch. 921160 listed `originating-IP` and `x-originating-IP`, which could never match. Moving it to `(?i)` fixes that, with test 921160-7.
+* **Intended visible change.** `MATCHED_VAR` and `logdata` now show the original casing.
+* **Coraza Unicode folding.** It is not a blocker (see "Unicode folding" above). Coraza stays broader than ModSecurity on U+212A and U+017F under `(?i)`, just as it was on U+212A and U+0130 under `t:lowercase`.
+
+How the migration was verified: each migrated statement and chain was compared old against new on its test payloads plus case and `%XX` variants, about 300K inputs. The only difference was the 921160 fix. The full go-ftw suite (5,271 tests) passes on modsec2-apache and modsec3-nginx, all 30 changed regexes compile in Go RE2, and crs-linter is clean.
