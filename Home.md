@@ -39,7 +39,7 @@ Welcome to the CRS Project wiki!
 * [[Dev-Retreat-Packing-List]]
 * [[Dev-Retreat-Template]]
 
-### Dev-Retreat-2026 Southampton [TBC]
+### Dev-Retreat-2026 Southampton
 * [[Dev Retreat in Southampton Overview|Dev-Retreat-2026]]
 * [[Dev Retreat Topics|Dev-Retreat-2026-Topics]]
 
