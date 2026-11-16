@@ -51,11 +51,11 @@
 | Week 43<br/>26 Oct - 01 Nov | @Xhoenix      | 26 Oct, 07:44 IST   |                    | GH: [#4930](https://github.com/coreruleset/coreruleset/issues/4930) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 44<br/>02 Nov - 08 Nov | @franbuehler  | 02 Nov, 08:17 CET   |                    | GH: [#4934](https://github.com/coreruleset/coreruleset/issues/4934), [#4935](https://github.com/coreruleset/coreruleset/pull/4935), [#4936](https://github.com/coreruleset/coreruleset/pull/4936), [#4937](https://github.com/coreruleset/coreruleset/pull/4937), [#4933](https://github.com/coreruleset/coreruleset/issues/4933), [#4938](https://github.com/coreruleset/coreruleset/pull/4938) <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 45<br/>09 Nov - 15 Nov | All star      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 46<br/>16 Nov - 22 Nov | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 46<br/>16 Nov - 22 Nov | @airween      | 16 Nov, 10:19 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 47<br/>23 Nov - 29 Nov | @azurit       |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 48<br/>30 Nov - 06 Dec | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 49<br/>07 Dec - 13 Dec | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 50<br/>14 Dec - 20 Dec | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 50<br/>14 Dec - 20 Dec | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 51<br/>21 Dec - 27 Dec | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 52<br/>28 Dec - 03 Jan | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 
