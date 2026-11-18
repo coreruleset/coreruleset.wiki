@@ -57,7 +57,7 @@
 | Week 49<br/>07 Dec - 13 Dec | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 50<br/>14 Dec - 20 Dec | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 51<br/>21 Dec - 27 Dec | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 52<br/>28 Dec - 03 Jan | ...           |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 52<br/>28 Dec - 03 Jan | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 
 ## Duties
 
