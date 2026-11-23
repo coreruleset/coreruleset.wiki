@@ -30,9 +30,9 @@ crs-toolchain chore update-copyright -y 2024 -v 4.2.0
 7. Commit your changes and push the new branch. Create PR for the new branch and look for approvals (tag: `core-developers` group). Add labels to the PR: `release:ignore` (so it won't come listed in the next release notes), and `release` (so we can find all release PRs).
 8. After merging the branch `release/v4.2.0` to main, create an annotated tag for the next release. Use `git tag -a -s "chore: release v4.2.0"` for the new annotated tag. Push the tag afterwards! `git push --tags`
 9. Perform the [release from the github interface](https://github.com/coreruleset/coreruleset/releases/new). Select the tag created the previous step.
-10. 🆕 Add new files to the release, only with the rules and plugins files. This is to allow people to get a smaller version of the CRS. This release is called "minimal".
-11. Sign the release using GPG. There is a script for that in [this gist](https://gist.github.com/fzipi/c7a8a32f782d254b50dc17a1e9089420): confirm you have the `gh` cli tool, run.
-12. Steps 9 and 10 can be done with this gist: https://gist.github.com/fzipi/2d58181f2b5d9d627c256e397850ce92
+10. Publishing the release runs the `Attest release artifacts` workflow (`.github/workflows/attest-release.yaml`). It builds the "minimal" archives (only the rules and plugins files, for people who want a smaller version of the CRS), attaches them to the release, and attests the build provenance of all four archives. Check that the workflow passed and that `coreruleset-X.Y.Z-minimal.zip` and `.tar.gz` are attached. Never rebuild or re-upload these archives: different bytes break their attestation.
+11. Sign the release using GPG with [`sign-crs-release-minimal.sh`](https://gist.github.com/fzipi/2d58181f2b5d9d627c256e397850ce92) (needs the `gh` cli tool and the CRS key): `./sign-crs-release-minimal.sh X.Y.Z`. When the release already has the minimal archives, it downloads them, verifies the attestations, signs the four archives and uploads only the `.asc` files. On a release without them (an LTS branch without the attest workflow), it builds and uploads the minimal archives first.
+12. Check the result: download one archive and its `.asc` from the release and run `gpg --verify` and `gh attestation verify <file> --repo coreruleset/coreruleset`.
 13. Post release: updating text in files to have the new `-dev` version.
   - pull main branch and create a new branch `post-release/v4.3.0-dev`
   - Perform step 6. again, with the updated dev release version. E.g. `crs-toolchain chore update-copyright -y 2024 -v 4.3.0-dev`
@@ -41,7 +41,7 @@ crs-toolchain chore update-copyright -y 2024 -v 4.2.0
 
 ### Automated signing process 🆕 
 
-- Use https://gist.github.com/fzipi/c7a8a32f782d254b50dc17a1e9089420
+- Use [`sign-crs-release-minimal.sh`](https://gist.github.com/fzipi/2d58181f2b5d9d627c256e397850ce92) (step 11). Don't use the older `sign-crs-release.sh` gist: it signs minimal archives it builds itself, and those signatures don't match the minimal archives attached by the workflow.
 
 ### Manual signing process
 
@@ -50,12 +50,16 @@ crs-toolchain chore update-copyright -y 2024 -v 4.2.0
 ```sh
 gpg --armor --detach-sign coreruleset-3.3.0.zip
 gpg --armor --detach-sign coreruleset-3.3.0.tar.gz
+gpg --armor --detach-sign coreruleset-3.3.0-minimal.zip      # the ones downloaded from the release
+gpg --armor --detach-sign coreruleset-3.3.0-minimal.tar.gz
 ```
 
 * "Edit" the release on GitHub. Attach the PGP signatures by dropping them on the upload field:
 
 - coreruleset-4.0.0-rc1.zip.asc
 - coreruleset-4.0.0-rc1.tar.gz.asc
+- coreruleset-4.0.0-rc1-minimal.zip.asc
+- coreruleset-4.0.0-rc1-minimal.tar.gz.asc
 
 # Quality assurance before publishing
 
