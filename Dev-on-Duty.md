@@ -54,7 +54,7 @@
 | Week 46<br/>16 Nov - 22 Nov | @airween      | 16 Nov, 10:19 CET   |                    | GH: [#4971](https://github.com/coreruleset/coreruleset/pull/4971), [#4979](https://github.com/coreruleset/coreruleset/pull/4979)<br/>SO: [#1](https://stackoverflow.com/questions/80014814/phase-4-response-body-interruption-fails-http-200-headers-flushed-before-modsec)<br/>ML: <br/>TW: <br/>Slack: [#1](https://owasp.slack.com/archives/CBKGH8A5P/p1794900794360679), [#2](https://owasp.slack.com/archives/CBKGH8A5P/p1794950624533639)<br/>LinkedIn: |
 | Week 47<br/>23 Nov - 29 Nov | @azurit       | 23 Nov, 10:35 CET   |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 48<br/>30 Nov - 06 Dec | @Xhoenix      | 30 Nov, 11:53 IST                 |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
-| Week 49<br/>07 Dec - 13 Dec | @franbuehler  |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
+| Week 49<br/>07 Dec - 13 Dec | @franbuehler  |  7 Dec, 08:19 CET  |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 50<br/>14 Dec - 20 Dec | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 51<br/>21 Dec - 27 Dec | @Xhoenix      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
 | Week 52<br/>28 Dec - 03 Jan | @airween      |                     |                    | GH: <br/>SO: <br/>ML: <br/>TW: <br/>Slack: <br/>LinkedIn: |
